@@ -98,9 +98,19 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-29T16:00:00Z",
-   "actual": "2026-11-29T15:59:00Z"
+   "actual": "2026-11-29T16:04:00Z"
+  },
+  "7R 298|2026-11-29T18:50:00Z": {
+   "number": "7R 298",
+   "airline": "RusLine",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Bombardier CRJ200",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T18:50:00Z",
+   "actual": "2026-11-29T18:50:00Z"
   }
  },
  "fetched": [
@@ -114,6 +124,7 @@
   "2026-11-29T10:07:26Z",
   "2026-11-29T12:07:26Z",
   "2026-11-29T14:07:25Z",
-  "2026-11-29T16:07:24Z"
+  "2026-11-29T16:07:24Z",
+  "2026-11-29T18:07:25Z"
  ]
 }

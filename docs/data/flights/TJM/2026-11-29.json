@@ -297,7 +297,7 @@
    "airline": "UTAir",
    "to": "EVN",
    "to_name": "Yerevan",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-800 (winglets)",
    "status": "Departed",
    "scheduled": "2026-11-29T14:55:00Z",
    "actual": "2026-11-29T15:42:00Z"
@@ -318,9 +318,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T15:45:00Z",
-   "actual": "2026-11-29T16:50:00Z"
+   "actual": "2026-11-29T17:11:00Z"
+  },
+  "S7 5354|2026-11-29T17:30:00Z": {
+   "number": "S7 5354",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-11-29T17:30:00Z",
+   "actual": "2026-11-29T17:38:00Z"
+  },
+  "FV 6468|2026-11-29T18:05:00Z": {
+   "number": "FV 6468",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-11-29T18:05:00Z",
+   "actual": "2026-11-29T18:05:00Z"
   }
  },
  "fetched": [
@@ -334,6 +354,7 @@
   "2026-11-29T10:07:26Z",
   "2026-11-29T12:07:26Z",
   "2026-11-29T14:07:25Z",
-  "2026-11-29T16:07:24Z"
+  "2026-11-29T16:07:24Z",
+  "2026-11-29T18:07:25Z"
  ]
 }

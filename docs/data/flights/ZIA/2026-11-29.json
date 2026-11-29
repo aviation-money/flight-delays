@@ -68,7 +68,7 @@
    "to": "TBS",
    "to_name": "Tbilisi",
    "model": "Sukhoi Superjet 100-95",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T14:00:00Z",
    "actual": "2026-11-29T14:00:00Z"
   },
@@ -101,6 +101,26 @@
    "status": "Unknown",
    "scheduled": "2026-11-29T16:00:00Z",
    "actual": null
+  },
+  "U6 2441|2026-11-29T18:25:00Z": {
+   "number": "U6 2441",
+   "airline": "Ural",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-11-29T18:25:00Z",
+   "actual": "2026-11-29T18:25:00Z"
+  },
+  "SZ 332|2026-11-29T19:00:00Z": {
+   "number": "SZ 332",
+   "airline": "Somon Air",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-11-29T19:00:00Z",
+   "actual": "2026-11-29T19:00:00Z"
   }
  },
  "fetched": [
@@ -113,6 +133,7 @@
   "2026-11-29T10:07:26Z",
   "2026-11-29T12:07:26Z",
   "2026-11-29T14:07:25Z",
-  "2026-11-29T16:07:24Z"
+  "2026-11-29T16:07:24Z",
+  "2026-11-29T18:07:25Z"
  ]
 }

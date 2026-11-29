@@ -68,9 +68,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T16:25:00Z",
-   "actual": "2026-11-29T16:25:00Z"
+   "actual": "2026-11-29T16:34:00Z"
   },
   "RT 581|2026-11-29T14:50:00Z": {
    "number": "RT 581",
@@ -78,9 +78,29 @@
    "to": "CEK",
    "to_name": "Chelyabinsk",
    "model": "Bombardier CRJ200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T14:50:00Z",
-   "actual": "2026-11-29T17:00:00Z"
+   "actual": "2026-11-29T17:05:00Z"
+  },
+  "FV 6108|2026-11-29T17:15:00Z": {
+   "number": "FV 6108",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-11-29T17:15:00Z",
+   "actual": "2026-11-29T17:23:00Z"
+  },
+  "HY 9672|2026-11-29T19:00:00Z": {
+   "number": "HY 9672",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T19:00:00Z",
+   "actual": "2026-11-29T19:00:00Z"
   }
  },
  "fetched": [
@@ -93,6 +113,7 @@
   "2026-11-29T10:07:26Z",
   "2026-11-29T12:07:26Z",
   "2026-11-29T14:07:25Z",
-  "2026-11-29T16:07:24Z"
+  "2026-11-29T16:07:24Z",
+  "2026-11-29T18:07:25Z"
  ]
 }
