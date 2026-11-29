@@ -228,7 +228,7 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-29T10:10:00Z",
    "actual": "2026-11-29T10:10:00Z"
   },
@@ -238,9 +238,39 @@
    "to": "Kogalym",
    "to_name": "Kogalym",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T10:45:00Z",
    "actual": "2026-11-29T10:45:00Z"
+  },
+  "UT 509|2026-11-29T12:05:00Z": {
+   "number": "UT 509",
+   "airline": "UTAir",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-11-29T12:05:00Z",
+   "actual": "2026-11-29T12:05:00Z"
+  },
+  "S7 5352|2026-11-29T12:35:00Z": {
+   "number": "S7 5352",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Boarding",
+   "scheduled": "2026-11-29T12:35:00Z",
+   "actual": "2026-11-29T12:35:00Z"
+  },
+  "UT 464|2026-11-29T13:00:00Z": {
+   "number": "UT 464",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T13:00:00Z",
+   "actual": "2026-11-29T13:00:00Z"
   }
  },
  "fetched": [
@@ -251,6 +281,7 @@
   "2026-11-29T04:07:26Z",
   "2026-11-29T06:07:32Z",
   "2026-11-29T08:07:24Z",
-  "2026-11-29T10:07:26Z"
+  "2026-11-29T10:07:26Z",
+  "2026-11-29T12:07:26Z"
  ]
 }

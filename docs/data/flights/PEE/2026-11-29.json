@@ -87,10 +87,20 @@
    "airline": "Uzbekistan",
    "to": "NMA",
    "to_name": "Namangan",
-   "model": "Airbus",
-   "status": "GateClosed",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-11-29T10:10:00Z",
-   "actual": "2026-11-29T10:10:00Z"
+   "actual": "2026-11-29T10:19:00Z"
+  },
+  "S7 5040|2026-11-29T12:10:00Z": {
+   "number": "S7 5040",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-11-29T12:10:00Z",
+   "actual": "2026-11-29T12:10:00Z"
   }
  },
  "fetched": [
@@ -101,6 +111,7 @@
   "2026-11-29T04:07:26Z",
   "2026-11-29T06:07:32Z",
   "2026-11-29T08:07:24Z",
-  "2026-11-29T10:07:26Z"
+  "2026-11-29T10:07:26Z",
+  "2026-11-29T12:07:26Z"
  ]
 }

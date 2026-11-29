@@ -75,12 +75,12 @@
   "ЛЩ 9631|2026-11-29T08:00:00Z": {
    "number": "ЛЩ 9631",
    "airline": "Mars Avia",
-   "to": "KAMYShOVO",
-   "to_name": "KAMYShOVO",
+   "to": "Astrakhan",
+   "to_name": "Astrakhan",
    "model": null,
-   "status": "Delayed",
+   "status": "Canceled",
    "scheduled": "2026-11-29T08:00:00Z",
-   "actual": "2026-11-29T08:30:00Z"
+   "actual": "2026-11-29T08:00:00Z"
   },
   "DP 6962|2026-11-29T07:40:00Z": {
    "number": "DP 6962",
@@ -108,9 +108,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-29T09:40:00Z",
-   "actual": "2026-11-29T09:40:00Z"
+   "actual": "2026-11-29T10:14:00Z"
+  },
+  "LUK 9804|2026-11-29T11:20:00Z": {
+   "number": "LUK 9804",
+   "airline": "Lukoyl-Avia",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-11-29T11:20:00Z",
+   "actual": "2026-11-29T11:20:00Z"
   }
  },
  "fetched": [
@@ -121,6 +131,7 @@
   "2026-11-29T04:07:26Z",
   "2026-11-29T06:07:32Z",
   "2026-11-29T08:07:24Z",
-  "2026-11-29T10:07:26Z"
+  "2026-11-29T10:07:26Z",
+  "2026-11-29T12:07:26Z"
  ]
 }

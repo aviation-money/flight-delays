@@ -37,7 +37,7 @@
    "airline": "Ural",
    "to": "DYU",
    "to_name": "Dushanbe",
-   "model": "Airbus A321",
+   "model": "Airbus A320-200",
    "status": "Departed",
    "scheduled": "2026-11-29T08:00:00Z",
    "actual": "2026-11-29T08:35:00Z"
@@ -51,6 +51,16 @@
    "status": "Departed",
    "scheduled": "2026-11-29T09:00:00Z",
    "actual": "2026-11-29T09:25:00Z"
+  },
+  "B2 954|2026-11-29T12:35:00Z": {
+   "number": "B2 954",
+   "airline": "Belavia",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Embraer 195",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T12:35:00Z",
+   "actual": "2026-11-29T12:35:00Z"
   }
  },
  "fetched": [
@@ -60,6 +70,7 @@
   "2026-11-29T04:07:26Z",
   "2026-11-29T06:07:32Z",
   "2026-11-29T08:07:24Z",
-  "2026-11-29T10:07:26Z"
+  "2026-11-29T10:07:26Z",
+  "2026-11-29T12:07:26Z"
  ]
 }
