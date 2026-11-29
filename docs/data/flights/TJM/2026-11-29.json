@@ -277,7 +277,7 @@
    "airline": "Nordwind",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Airbus A321",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-11-29T13:10:00Z",
    "actual": "2026-11-29T13:32:00Z"
@@ -288,9 +288,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-29T14:05:00Z",
-   "actual": "2026-11-29T14:05:00Z"
+   "actual": "2026-11-29T14:21:00Z"
   },
   "UT 875|2026-11-29T14:55:00Z": {
    "number": "UT 875",
@@ -298,9 +298,29 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T14:55:00Z",
-   "actual": "2026-11-29T14:55:00Z"
+   "actual": "2026-11-29T15:42:00Z"
+  },
+  "UT 102|2026-11-29T16:30:00Z": {
+   "number": "UT 102",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-11-29T16:30:00Z",
+   "actual": "2026-11-29T16:30:00Z"
+  },
+  "FV 6764|2026-11-29T15:45:00Z": {
+   "number": "FV 6764",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T15:45:00Z",
+   "actual": "2026-11-29T16:50:00Z"
   }
  },
  "fetched": [
@@ -313,6 +333,7 @@
   "2026-11-29T08:07:24Z",
   "2026-11-29T10:07:26Z",
   "2026-11-29T12:07:26Z",
-  "2026-11-29T14:07:25Z"
+  "2026-11-29T14:07:25Z",
+  "2026-11-29T16:07:24Z"
  ]
 }

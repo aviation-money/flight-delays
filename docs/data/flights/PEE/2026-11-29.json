@@ -130,7 +130,27 @@
    "model": "Bombardier",
    "status": "Departed",
    "scheduled": "2026-11-29T10:30:00Z",
-   "actual": "2026-11-29T13:57:00Z"
+   "actual": "2026-11-29T14:00:00Z"
+  },
+  "UT 206|2026-11-29T14:05:00Z": {
+   "number": "UT 206",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "Boarding",
+   "scheduled": "2026-11-29T14:05:00Z",
+   "actual": "2026-11-29T16:30:00Z"
+  },
+  "SU 1769|2026-11-29T15:25:00Z": {
+   "number": "SU 1769",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T15:25:00Z",
+   "actual": "2026-11-29T16:40:00Z"
   }
  },
  "fetched": [
@@ -143,6 +163,7 @@
   "2026-11-29T08:07:24Z",
   "2026-11-29T10:07:26Z",
   "2026-11-29T12:07:26Z",
-  "2026-11-29T14:07:25Z"
+  "2026-11-29T14:07:25Z",
+  "2026-11-29T16:07:24Z"
  ]
 }
