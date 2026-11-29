@@ -18,7 +18,7 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-29T17:10:00Z",
    "actual": "2026-11-29T17:18:00Z"
   },
@@ -60,13 +60,64 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-11-29T20:35:00Z",
-   "actual": "2026-11-29T20:35:00Z"
+   "actual": "2026-11-29T20:55:00Z"
+  },
+  "S7 6404|2026-11-29T21:45:00Z": {
+   "number": "S7 6404",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-11-29T21:45:00Z",
+   "actual": "2026-11-29T21:52:00Z"
+  },
+  "HZ 5600|2026-11-29T22:00:00Z": {
+   "number": "HZ 5600",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-11-29T22:00:00Z",
+   "actual": "2026-11-29T22:00:00Z"
+  },
+  "U6 572|2026-11-29T22:20:00Z": {
+   "number": "U6 572",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-11-29T22:20:00Z",
+   "actual": "2026-11-29T22:45:00Z"
+  },
+  "S7 5204|2026-11-29T22:50:00Z": {
+   "number": "S7 5204",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-11-29T22:50:00Z",
+   "actual": "2026-11-29T22:50:00Z"
+  },
+  "FV 2463|2026-11-29T23:05:00Z": {
+   "number": "FV 2463",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-11-29T23:05:00Z",
+   "actual": "2026-11-29T23:05:00Z"
   }
  },
  "fetched": [
   "2026-11-29T14:07:25Z",
   "2026-11-29T16:07:24Z",
   "2026-11-29T18:07:25Z",
-  "2026-11-29T20:07:30Z"
+  "2026-11-29T20:07:30Z",
+  "2026-11-29T22:07:27Z"
  ]
 }

@@ -7,7 +7,7 @@
    "airline": "Nordwind",
    "to": "HKT",
    "to_name": "Phuket",
-   "model": "Airbus A330-300",
+   "model": "Airbus A330",
    "status": "Departed",
    "scheduled": "2026-11-29T19:30:00Z",
    "actual": "2026-11-29T19:43:00Z"
@@ -18,9 +18,9 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-29T19:55:00Z",
-   "actual": "2026-11-29T19:55:00Z"
+   "actual": "2026-11-29T20:08:00Z"
   },
   "U6 775|2026-11-29T19:50:00Z": {
    "number": "U6 775",
@@ -28,12 +28,33 @@
    "to": "PKX",
    "to_name": "Beijing",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-29T19:50:00Z",
-   "actual": "2026-11-29T20:00:00Z"
+   "actual": "2026-11-29T20:29:00Z"
+  },
+  "FZ 980|2026-11-29T21:20:00Z": {
+   "number": "FZ 980",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-11-29T21:20:00Z",
+   "actual": "2026-11-29T21:20:00Z"
+  },
+  "J2 646|2026-11-29T21:50:00Z": {
+   "number": "J2 646",
+   "airline": "AZAL Azerbaijan",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-11-29T21:50:00Z",
+   "actual": "2026-11-29T21:50:00Z"
   }
  },
  "fetched": [
-  "2026-11-29T20:07:30Z"
+  "2026-11-29T20:07:30Z",
+  "2026-11-29T22:07:27Z"
  ]
 }
