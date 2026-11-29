@@ -25,8 +25,8 @@
   "DP 6524|2026-11-28T23:20:00Z": {
    "number": "DP 6524",
    "airline": "Pobeda",
-   "to": "SVO",
-   "to_name": "Moscow",
+   "to": "Moskva Sheremetevo",
+   "to_name": "Moskva Sheremetevo",
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-11-28T23:20:00Z",
@@ -88,9 +88,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-29T02:05:00Z",
-   "actual": "2026-11-29T02:05:00Z"
+   "actual": "2026-11-29T02:54:00Z"
   },
   "EO 760|2026-11-29T02:25:00Z": {
    "number": "EO 760",
@@ -101,6 +101,16 @@
    "status": "Expected",
    "scheduled": "2026-11-29T02:25:00Z",
    "actual": "2026-11-29T02:25:00Z"
+  },
+  "IQ 522|2026-11-29T04:00:00Z": {
+   "number": "IQ 522",
+   "airline": "Qazaq Air",
+   "to": "NQZ",
+   "to_name": "Astana",
+   "model": "Bombardier Dash 8 Q400 / DHC-8-400",
+   "status": "Expected",
+   "scheduled": "2026-11-29T04:00:00Z",
+   "actual": "2026-11-29T04:00:00Z"
   }
  },
  "fetched": [
@@ -108,6 +118,7 @@
   "2026-11-28T20:07:28Z",
   "2026-11-28T22:07:26Z",
   "2026-11-29T00:07:34Z",
-  "2026-11-29T02:07:25Z"
+  "2026-11-29T02:07:25Z",
+  "2026-11-29T04:07:26Z"
  ]
 }

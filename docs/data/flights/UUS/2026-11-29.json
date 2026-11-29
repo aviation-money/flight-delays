@@ -78,9 +78,39 @@
    "to": "NGK",
    "to_name": "Nogliki-Sakhalin Island",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-29T02:30:00Z",
-   "actual": "2026-11-29T02:30:00Z"
+   "actual": "2026-11-29T02:28:00Z"
+  },
+  "HZ 5681|2026-11-29T03:30:00Z": {
+   "number": "HZ 5681",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-11-29T03:30:00Z",
+   "actual": "2026-11-29T03:30:00Z"
+  },
+  "SU 1743|2026-11-29T03:50:00Z": {
+   "number": "SU 1743",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Departed",
+   "scheduled": "2026-11-29T03:50:00Z",
+   "actual": "2026-11-29T03:40:00Z"
+  },
+  "HZ 3018|2026-11-29T04:15:00Z": {
+   "number": "HZ 3018",
+   "airline": "Aurora",
+   "to": "Kurilsk",
+   "to_name": "Kurilsk",
+   "model": "Bombardier Dash 8 Q400 / DHC-8-400",
+   "status": "Boarding",
+   "scheduled": "2026-11-29T04:15:00Z",
+   "actual": "2026-11-29T04:15:00Z"
   }
  },
  "fetched": [
@@ -90,6 +120,7 @@
   "2026-11-28T20:07:28Z",
   "2026-11-28T22:07:26Z",
   "2026-11-29T00:07:34Z",
-  "2026-11-29T02:07:25Z"
+  "2026-11-29T02:07:25Z",
+  "2026-11-29T04:07:26Z"
  ]
 }

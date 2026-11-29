@@ -178,7 +178,7 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-29T01:35:00Z",
    "actual": "2026-11-29T01:35:00Z"
   },
@@ -198,7 +198,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-11-29T00:05:00Z",
    "actual": "2026-11-29T02:30:00Z"
   },
@@ -208,7 +208,7 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T03:00:00Z",
    "actual": "2026-11-29T03:00:00Z"
   },
@@ -218,7 +218,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T03:00:00Z",
    "actual": "2026-11-29T03:00:00Z"
   },
@@ -228,9 +228,39 @@
    "to": "Igarka",
    "to_name": "Igarka",
    "model": "Boeing 737-400",
-   "status": "CheckIn",
+   "status": "Delayed",
    "scheduled": "2026-11-29T01:50:00Z",
-   "actual": "2026-11-29T03:00:00Z"
+   "actual": "2026-11-29T04:15:00Z"
+  },
+  "Y7 3210|2026-11-29T03:40:00Z": {
+   "number": "Y7 3210",
+   "airline": "NordStar",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-11-29T03:40:00Z",
+   "actual": "2026-11-29T03:40:00Z"
+  },
+  "FV 6797|2026-11-29T03:50:00Z": {
+   "number": "FV 6797",
+   "airline": "Rossiya",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Expected",
+   "scheduled": "2026-11-29T03:50:00Z",
+   "actual": "2026-11-29T03:50:00Z"
+  },
+  "SU 1483|2026-11-29T04:05:00Z": {
+   "number": "SU 1483",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T04:05:00Z",
+   "actual": "2026-11-29T04:50:00Z"
   }
  },
  "fetched": [
@@ -238,6 +268,7 @@
   "2026-11-28T20:07:28Z",
   "2026-11-28T22:07:26Z",
   "2026-11-29T00:07:34Z",
-  "2026-11-29T02:07:25Z"
+  "2026-11-29T02:07:25Z",
+  "2026-11-29T04:07:26Z"
  ]
 }
