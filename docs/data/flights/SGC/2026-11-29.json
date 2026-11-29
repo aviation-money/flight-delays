@@ -178,9 +178,9 @@
    "to": "PEE",
    "to_name": "Perm",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-29T10:15:00Z",
-   "actual": "2026-11-29T12:50:00Z"
+   "actual": "2026-11-29T13:06:00Z"
   },
   "UT 296|2026-11-29T13:00:00Z": {
    "number": "UT 296",
@@ -190,7 +190,17 @@
    "model": "Boeing 737-800",
    "status": "CheckIn",
    "scheduled": "2026-11-29T13:00:00Z",
-   "actual": "2026-11-29T13:00:00Z"
+   "actual": "2026-11-29T15:00:00Z"
+  },
+  "UT 119|2026-11-29T13:45:00Z": {
+   "number": "UT 119",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-11-29T13:45:00Z",
+   "actual": "2026-11-29T13:45:00Z"
   }
  },
  "fetched": [
@@ -202,6 +212,7 @@
   "2026-11-29T06:07:32Z",
   "2026-11-29T08:07:24Z",
   "2026-11-29T10:07:26Z",
-  "2026-11-29T12:07:26Z"
+  "2026-11-29T12:07:26Z",
+  "2026-11-29T14:07:25Z"
  ]
 }

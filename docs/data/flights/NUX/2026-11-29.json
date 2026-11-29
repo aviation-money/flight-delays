@@ -127,10 +127,10 @@
    "airline": "UTAir",
    "to": "UFA",
    "to_name": "Ufa",
-   "model": "Boeing 737-400",
-   "status": "GateClosed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-11-29T11:30:00Z",
-   "actual": "2026-11-29T11:30:00Z"
+   "actual": "2026-11-29T12:05:00Z"
   },
   "YC 146|2026-11-29T11:45:00Z": {
    "number": "YC 146",
@@ -138,7 +138,7 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-29T11:45:00Z",
    "actual": "2026-11-29T11:45:00Z"
   },
@@ -148,9 +148,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T11:55:00Z",
-   "actual": "2026-11-29T11:55:00Z"
+   "actual": "2026-11-29T12:18:00Z"
   }
  },
  "fetched": [
@@ -162,6 +162,7 @@
   "2026-11-29T06:07:32Z",
   "2026-11-29T08:07:24Z",
   "2026-11-29T10:07:26Z",
-  "2026-11-29T12:07:26Z"
+  "2026-11-29T12:07:26Z",
+  "2026-11-29T14:07:25Z"
  ]
 }

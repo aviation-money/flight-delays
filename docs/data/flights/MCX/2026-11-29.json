@@ -48,7 +48,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-29T09:20:00Z",
    "actual": null
   },
@@ -65,10 +65,10 @@
   "DP 941|2026-11-29T10:20:00Z": {
    "number": "DP 941",
    "airline": "Pobeda",
-   "to": "Istanbul",
+   "to": "IST",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "Unknown",
+   "status": "Expected",
    "scheduled": "2026-11-29T10:20:00Z",
    "actual": null
   },
@@ -107,7 +107,7 @@
    "airline": "Nordwind",
    "to": "SGC",
    "to_name": "Surgut",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-8KN",
    "status": "Expected",
    "scheduled": "2026-11-29T12:40:00Z",
    "actual": null
@@ -121,6 +121,16 @@
    "status": "Expected",
    "scheduled": "2026-11-29T13:00:00Z",
    "actual": null
+  },
+  "FV 6066|2026-11-29T13:40:00Z": {
+   "number": "FV 6066",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-11-29T13:40:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -131,6 +141,7 @@
   "2026-11-29T06:07:32Z",
   "2026-11-29T08:07:24Z",
   "2026-11-29T10:07:26Z",
-  "2026-11-29T12:07:26Z"
+  "2026-11-29T12:07:26Z",
+  "2026-11-29T14:07:25Z"
  ]
 }

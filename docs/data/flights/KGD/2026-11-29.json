@@ -187,20 +187,20 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
-   "status": "GateClosed",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Departed",
    "scheduled": "2026-11-29T12:00:00Z",
-   "actual": "2026-11-29T12:00:00Z"
+   "actual": "2026-11-29T12:18:00Z"
   },
   "D2 507|2026-11-29T12:25:00Z": {
    "number": "D2 507",
    "airline": "Severstal Aircompany",
    "to": "PES",
    "to_name": "Petrozavodsk",
-   "model": "Bombardier CRJ200",
-   "status": "Boarding",
+   "model": "Canadair CRJ 200",
+   "status": "Departed",
    "scheduled": "2026-11-29T12:25:00Z",
-   "actual": "2026-11-29T12:25:00Z"
+   "actual": "2026-11-29T12:23:00Z"
   },
   "U6 628|2026-11-29T12:30:00Z": {
    "number": "U6 628",
@@ -208,9 +208,79 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T12:30:00Z",
-   "actual": "2026-11-29T12:45:00Z"
+   "actual": "2026-11-29T12:41:00Z"
+  },
+  "FV 6334|2026-11-29T13:10:00Z": {
+   "number": "FV 6334",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-11-29T13:10:00Z",
+   "actual": "2026-11-29T13:21:00Z"
+  },
+  "N4 732|2026-11-29T13:25:00Z": {
+   "number": "N4 732",
+   "airline": "Nordwind",
+   "to": "Kazan",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T13:25:00Z",
+   "actual": "2026-11-29T13:25:00Z"
+  },
+  "SU 1005|2026-11-29T13:30:00Z": {
+   "number": "SU 1005",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-11-29T13:30:00Z",
+   "actual": "2026-11-29T13:40:00Z"
+  },
+  "5N 530|2026-11-29T14:00:00Z": {
+   "number": "5N 530",
+   "airline": "Smartavia",
+   "to": "MMK",
+   "to_name": "Murmansk",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T14:00:00Z",
+   "actual": "2026-11-29T14:00:00Z"
+  },
+  "5N 514|2026-11-29T14:00:00Z": {
+   "number": "5N 514",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-11-29T14:00:00Z",
+   "actual": "2026-11-29T14:10:00Z"
+  },
+  "S7 1212|2026-11-29T14:55:00Z": {
+   "number": "S7 1212",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T14:55:00Z",
+   "actual": "2026-11-29T14:55:00Z"
+  },
+  "FV 6662|2026-11-29T14:40:00Z": {
+   "number": "FV 6662",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T14:40:00Z",
+   "actual": "2026-11-29T15:05:00Z"
   }
  },
  "fetched": [
@@ -221,6 +291,7 @@
   "2026-11-29T06:07:32Z",
   "2026-11-29T08:07:24Z",
   "2026-11-29T10:07:26Z",
-  "2026-11-29T12:07:26Z"
+  "2026-11-29T12:07:26Z",
+  "2026-11-29T14:07:25Z"
  ]
 }
