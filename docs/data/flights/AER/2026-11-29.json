@@ -498,9 +498,29 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-29T18:40:00Z",
-   "actual": "2026-11-29T18:55:00Z"
+   "actual": "2026-11-29T18:56:00Z"
+  },
+  "FV 6568|2026-11-29T17:10:00Z": {
+   "number": "FV 6568",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-11-29T17:10:00Z",
+   "actual": "2026-11-29T17:10:00Z"
+  },
+  "DP 365|2026-11-29T20:35:00Z": {
+   "number": "DP 365",
+   "airline": "Pobeda",
+   "to": "PEE",
+   "to_name": "Perm",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-11-29T20:35:00Z",
+   "actual": "2026-11-29T20:35:00Z"
   }
  },
  "fetched": [
@@ -514,6 +534,7 @@
   "2026-11-29T12:07:26Z",
   "2026-11-29T14:07:25Z",
   "2026-11-29T16:07:24Z",
-  "2026-11-29T18:07:25Z"
+  "2026-11-29T18:07:25Z",
+  "2026-11-29T20:07:30Z"
  ]
 }
