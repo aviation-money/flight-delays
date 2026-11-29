@@ -58,9 +58,29 @@
    "to": "RGK",
    "to_name": "Gorno-Altaysk",
    "model": "Bombardier",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-29T03:10:00Z",
-   "actual": "2026-11-29T06:30:00Z"
+   "actual": "2026-11-29T06:52:00Z"
+  },
+  "DP 570|2026-11-29T00:20:00Z": {
+   "number": "DP 570",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-11-29T00:20:00Z",
+   "actual": "2026-11-29T07:30:00Z"
+  },
+  "SU 1201|2026-11-29T08:10:00Z": {
+   "number": "SU 1201",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-11-29T08:10:00Z",
+   "actual": "2026-11-29T08:10:00Z"
   }
  },
  "fetched": [
@@ -69,6 +89,7 @@
   "2026-11-29T00:07:34Z",
   "2026-11-29T02:07:25Z",
   "2026-11-29T04:07:26Z",
-  "2026-11-29T06:07:32Z"
+  "2026-11-29T06:07:32Z",
+  "2026-11-29T08:07:24Z"
  ]
 }

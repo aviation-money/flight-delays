@@ -55,12 +55,62 @@
   "DP 112|2026-11-29T06:01:00Z": {
    "number": "DP 112",
    "airline": "Pobeda",
-   "to": "Moscow",
+   "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-29T06:01:00Z",
    "actual": "2026-11-29T06:01:00Z"
+  },
+  "FV 6203|2026-11-29T05:35:00Z": {
+   "number": "FV 6203",
+   "airline": "Rossiya",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-11-29T05:35:00Z",
+   "actual": "2026-11-29T07:38:00Z"
+  },
+  "SU 1153|2026-11-29T07:54:00Z": {
+   "number": "SU 1153",
+   "airline": "Aeroflot",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-11-29T07:54:00Z",
+   "actual": "2026-11-29T07:54:00Z"
+  },
+  "A4 5071|2026-11-29T08:00:00Z": {
+   "number": "A4 5071",
+   "airline": "Azimuth",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-11-29T08:00:00Z",
+   "actual": "2026-11-29T08:00:00Z"
+  },
+  "DP 6946|2026-11-29T06:50:00Z": {
+   "number": "DP 6946",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-11-29T06:50:00Z",
+   "actual": "2026-11-29T08:05:00Z"
+  },
+  "U6 220|2026-11-29T08:55:00Z": {
+   "number": "U6 220",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-11-29T08:55:00Z",
+   "actual": "2026-11-29T08:55:00Z"
   }
  },
  "fetched": [
@@ -68,6 +118,7 @@
   "2026-11-29T00:07:34Z",
   "2026-11-29T02:07:25Z",
   "2026-11-29T04:07:26Z",
-  "2026-11-29T06:07:32Z"
+  "2026-11-29T06:07:32Z",
+  "2026-11-29T08:07:24Z"
  ]
 }

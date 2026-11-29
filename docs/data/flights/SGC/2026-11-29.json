@@ -147,7 +147,7 @@
    "airline": "UTAir",
    "to": "GRV",
    "to_name": "Grozny",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-800 (winglets)",
    "status": "Departed",
    "scheduled": "2026-11-29T04:10:00Z",
    "actual": "2026-11-29T04:37:00Z"
@@ -161,6 +161,16 @@
    "status": "Departed",
    "scheduled": "2026-11-29T04:50:00Z",
    "actual": "2026-11-29T05:13:00Z"
+  },
+  "UT 139|2026-11-29T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "Boarding",
+   "scheduled": "2026-11-29T08:25:00Z",
+   "actual": "2026-11-29T08:25:00Z"
   }
  },
  "fetched": [
@@ -169,6 +179,7 @@
   "2026-11-29T00:07:34Z",
   "2026-11-29T02:07:25Z",
   "2026-11-29T04:07:26Z",
-  "2026-11-29T06:07:32Z"
+  "2026-11-29T06:07:32Z",
+  "2026-11-29T08:07:24Z"
  ]
 }

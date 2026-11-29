@@ -78,9 +78,19 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus",
-   "status": "Delayed",
+   "status": "GateClosed",
    "scheduled": "2026-11-29T06:00:00Z",
    "actual": "2026-11-29T07:00:00Z"
+  },
+  "SU 1535|2026-11-29T07:30:00Z": {
+   "number": "SU 1535",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Departed",
+   "scheduled": "2026-11-29T07:30:00Z",
+   "actual": "2026-11-29T07:31:00Z"
   }
  },
  "fetched": [
@@ -89,6 +99,7 @@
   "2026-11-29T00:07:34Z",
   "2026-11-29T02:07:25Z",
   "2026-11-29T04:07:26Z",
-  "2026-11-29T06:07:32Z"
+  "2026-11-29T06:07:32Z",
+  "2026-11-29T08:07:24Z"
  ]
 }

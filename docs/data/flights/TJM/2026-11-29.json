@@ -181,6 +181,46 @@
    "status": "Departed",
    "scheduled": "2026-11-29T05:00:00Z",
    "actual": "2026-11-29T05:01:00Z"
+  },
+  "YC 9741|2026-11-29T07:20:00Z": {
+   "number": "YC 9741",
+   "airline": "Yamal",
+   "to": "Sabetta",
+   "to_name": "Sabetta",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-11-29T07:20:00Z",
+   "actual": "2026-11-29T07:33:00Z"
+  },
+  "SU 1505|2026-11-29T08:25:00Z": {
+   "number": "SU 1505",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-11-29T08:25:00Z",
+   "actual": "2026-11-29T08:25:00Z"
+  },
+  "S7 6438|2026-11-29T08:30:00Z": {
+   "number": "S7 6438",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-11-29T08:30:00Z",
+   "actual": "2026-11-29T08:30:00Z"
+  },
+  "UT 209|2026-11-29T08:50:00Z": {
+   "number": "UT 209",
+   "airline": "UTAir",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T08:50:00Z",
+   "actual": "2026-11-29T08:50:00Z"
   }
  },
  "fetched": [
@@ -189,6 +229,7 @@
   "2026-11-29T00:07:34Z",
   "2026-11-29T02:07:25Z",
   "2026-11-29T04:07:26Z",
-  "2026-11-29T06:07:32Z"
+  "2026-11-29T06:07:32Z",
+  "2026-11-29T08:07:24Z"
  ]
 }
