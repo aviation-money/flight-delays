@@ -28,9 +28,29 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T04:00:00Z",
-   "actual": "2026-11-29T05:00:00Z"
+   "actual": "2026-11-29T05:30:00Z"
+  },
+  "UT 418|2026-11-29T00:50:00Z": {
+   "number": "UT 418",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-500",
+   "status": "Boarding",
+   "scheduled": "2026-11-29T00:50:00Z",
+   "actual": "2026-11-29T06:15:00Z"
+  },
+  "3F 3384|2026-11-29T06:15:00Z": {
+   "number": "3F 3384",
+   "airline": "FlyOne Armenia",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Airbus A320",
+   "status": "Delayed",
+   "scheduled": "2026-11-29T06:15:00Z",
+   "actual": "2026-11-29T06:40:00Z"
   }
  },
  "fetched": [
@@ -38,6 +58,7 @@
   "2026-11-28T22:07:26Z",
   "2026-11-29T00:07:34Z",
   "2026-11-29T02:07:25Z",
-  "2026-11-29T04:07:26Z"
+  "2026-11-29T04:07:26Z",
+  "2026-11-29T06:07:32Z"
  ]
 }

@@ -67,10 +67,20 @@
    "airline": "Pobeda",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737",
-   "status": "Boarding",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-11-29T00:30:00Z",
-   "actual": "2026-11-29T04:10:00Z"
+   "actual": "2026-11-29T04:28:00Z"
+  },
+  "SU 7326|2026-11-29T06:00:00Z": {
+   "number": "SU 7326",
+   "airline": "Aeroflot",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus",
+   "status": "Delayed",
+   "scheduled": "2026-11-29T06:00:00Z",
+   "actual": "2026-11-29T07:00:00Z"
   }
  },
  "fetched": [
@@ -78,6 +88,7 @@
   "2026-11-28T22:07:26Z",
   "2026-11-29T00:07:34Z",
   "2026-11-29T02:07:25Z",
-  "2026-11-29T04:07:26Z"
+  "2026-11-29T04:07:26Z",
+  "2026-11-29T06:07:32Z"
  ]
 }

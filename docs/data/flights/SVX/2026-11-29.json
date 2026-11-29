@@ -87,7 +87,7 @@
    "airline": "Nesma",
    "to": "HRG",
    "to_name": "Hurghada",
-   "model": null,
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-11-29T00:50:00Z",
    "actual": "2026-11-29T02:48:00Z"
@@ -187,10 +187,10 @@
    "airline": "AlMasria",
    "to": "HRG",
    "to_name": "Hurghada",
-   "model": null,
-   "status": "Delayed",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-11-29T02:20:00Z",
-   "actual": "2026-11-29T04:00:00Z"
+   "actual": "2026-11-29T05:49:00Z"
   },
   "DP 6542|2026-11-29T01:00:00Z": {
    "number": "DP 6542",
@@ -238,9 +238,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-29T03:30:00Z",
-   "actual": "2026-11-29T04:00:00Z"
+   "actual": "2026-11-29T04:54:00Z"
   },
   "FZ 998|2026-11-29T03:15:00Z": {
    "number": "FZ 998",
@@ -248,9 +248,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-11-29T03:15:00Z",
-   "actual": "2026-11-29T04:15:00Z"
+   "actual": "2026-11-29T05:09:00Z"
   },
   "U6 272|2026-11-29T04:30:00Z": {
    "number": "U6 272",
@@ -258,9 +258,69 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-29T04:30:00Z",
-   "actual": "2026-11-29T04:30:00Z"
+   "actual": "2026-11-29T04:38:00Z"
+  },
+  "U6 623|2026-11-29T05:05:00Z": {
+   "number": "U6 623",
+   "airline": "Ural",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-11-29T05:05:00Z",
+   "actual": "2026-11-29T05:51:00Z"
+  },
+  "UT 105|2026-11-29T06:20:00Z": {
+   "number": "UT 105",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-11-29T06:20:00Z",
+   "actual": "2026-11-29T06:20:00Z"
+  },
+  "D2 182|2026-11-29T06:20:00Z": {
+   "number": "D2 182",
+   "airline": "Severstal Aircompany",
+   "to": "CEE",
+   "to_name": "Cherepovets",
+   "model": "Bombardier CRJ200",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T06:20:00Z",
+   "actual": "2026-11-29T06:20:00Z"
+  },
+  "UT 281|2026-11-29T06:50:00Z": {
+   "number": "UT 281",
+   "airline": "UTAir",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T06:50:00Z",
+   "actual": "2026-11-29T06:50:00Z"
+  },
+  "U6 300|2026-11-29T07:00:00Z": {
+   "number": "U6 300",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T07:00:00Z",
+   "actual": "2026-11-29T07:00:00Z"
+  },
+  "FV 6792|2026-11-29T07:05:00Z": {
+   "number": "FV 6792",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T07:05:00Z",
+   "actual": "2026-11-29T07:05:00Z"
   }
  },
  "fetched": [
@@ -268,6 +328,7 @@
   "2026-11-28T22:07:26Z",
   "2026-11-29T00:07:34Z",
   "2026-11-29T02:07:25Z",
-  "2026-11-29T04:07:26Z"
+  "2026-11-29T04:07:26Z",
+  "2026-11-29T06:07:32Z"
  ]
 }

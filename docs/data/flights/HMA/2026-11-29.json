@@ -18,7 +18,7 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-29T03:00:00Z",
    "actual": "2026-11-29T03:00:00Z"
   },
@@ -28,9 +28,19 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T05:00:00Z",
-   "actual": "2026-11-29T05:00:00Z"
+   "actual": "2026-11-29T05:01:00Z"
+  },
+  "UT 303|2026-11-29T07:00:00Z": {
+   "number": "UT 303",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-11-29T07:00:00Z",
+   "actual": "2026-11-29T07:00:00Z"
   }
  },
  "fetched": [
@@ -38,6 +48,7 @@
   "2026-11-28T22:07:26Z",
   "2026-11-29T00:07:34Z",
   "2026-11-29T02:07:25Z",
-  "2026-11-29T04:07:26Z"
+  "2026-11-29T04:07:26Z",
+  "2026-11-29T06:07:32Z"
  ]
 }

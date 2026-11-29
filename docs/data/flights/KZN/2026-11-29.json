@@ -8,9 +8,9 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Airbus A321",
-   "status": "Delayed",
+   "status": "Boarding",
    "scheduled": "2026-11-28T22:00:00Z",
-   "actual": "2026-11-29T04:30:00Z"
+   "actual": "2026-11-29T06:00:00Z"
   },
   "FZ 974|2026-11-28T22:10:00Z": {
    "number": "FZ 974",
@@ -18,9 +18,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-28T22:10:00Z",
-   "actual": "2026-11-29T03:30:00Z"
+   "actual": "2026-11-29T04:32:00Z"
   },
   "EO 759|2026-11-28T23:00:00Z": {
    "number": "EO 759",
@@ -28,9 +28,9 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "Embraer 190",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-11-28T23:00:00Z",
-   "actual": "2026-11-29T05:00:00Z"
+   "actual": "2026-11-29T05:50:00Z"
   },
   "RT 541|2026-11-29T01:00:00Z": {
    "number": "RT 541",
@@ -38,15 +38,56 @@
    "to": "PEE",
    "to_name": "Perm",
    "model": "Canadair CRJ 200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T01:00:00Z",
-   "actual": "2026-11-29T04:30:00Z"
+   "actual": "2026-11-29T05:03:00Z"
+  },
+  "SU 1279|2026-11-29T03:50:00Z": {
+   "number": "SU 1279",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Boarding",
+   "scheduled": "2026-11-29T03:50:00Z",
+   "actual": "2026-11-29T05:40:00Z"
+  },
+  "WZ 1068|2026-11-29T04:25:00Z": {
+   "number": "WZ 1068",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-11-29T04:25:00Z",
+   "actual": "2026-11-29T06:00:00Z"
+  },
+  "N4 60|2026-11-29T06:40:00Z": {
+   "number": "N4 60",
+   "airline": "Nordwind",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-11-29T06:40:00Z",
+   "actual": "2026-11-29T06:40:00Z"
+  },
+  "SZ 206|2026-11-29T01:15:00Z": {
+   "number": "SZ 206",
+   "airline": "Somon Air",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-11-29T01:15:00Z",
+   "actual": "2026-11-29T07:00:00Z"
   }
  },
  "fetched": [
   "2026-11-28T22:07:26Z",
   "2026-11-29T00:07:34Z",
   "2026-11-29T02:07:25Z",
-  "2026-11-29T04:07:26Z"
+  "2026-11-29T04:07:26Z",
+  "2026-11-29T06:07:32Z"
  ]
 }
