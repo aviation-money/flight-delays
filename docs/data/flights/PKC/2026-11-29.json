@@ -1,13 +1,35 @@
 {
  "airport": "PKC",
  "date": "2026-11-29",
- "flights": {},
+ "flights": {
+  "S7 5250|2026-11-28T23:30:00Z": {
+   "number": "S7 5250",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-11-28T23:30:00Z",
+   "actual": "2026-11-28T23:30:00Z"
+  },
+  "TGA 2653|2026-11-28T22:20:00Z": {
+   "number": "TGA 2653",
+   "airline": "Taiga",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-11-28T22:20:00Z",
+   "actual": "2026-11-28T23:35:00Z"
+  }
+ },
  "fetched": [
   "2026-11-28T12:07:27Z",
   "2026-11-28T14:07:25Z",
   "2026-11-28T16:07:26Z",
   "2026-11-28T18:07:24Z",
   "2026-11-28T20:07:28Z",
-  "2026-11-28T22:07:26Z"
+  "2026-11-28T22:07:26Z",
+  "2026-11-29T00:07:34Z"
  ]
 }

@@ -21,12 +21,63 @@
    "status": "Departed",
    "scheduled": "2026-11-28T20:45:00Z",
    "actual": "2026-11-28T20:45:00Z"
+  },
+  "U6 623|2026-11-28T23:00:00Z": {
+   "number": "U6 623",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-11-28T23:00:00Z",
+   "actual": "2026-11-28T23:35:00Z"
+  },
+  "S7 5224|2026-11-28T23:30:00Z": {
+   "number": "S7 5224",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-11-28T23:30:00Z",
+   "actual": "2026-11-29T00:02:00Z"
+  },
+  "АЯ 173|2026-11-29T00:30:00Z": {
+   "number": "АЯ 173",
+   "airline": "Aeroservis",
+   "to": "Kyra",
+   "to_name": "Kyra",
+   "model": null,
+   "status": "Canceled",
+   "scheduled": "2026-11-29T00:30:00Z",
+   "actual": "2026-11-29T00:30:00Z"
+  },
+  "U6 94|2026-11-29T00:20:00Z": {
+   "number": "U6 94",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T00:20:00Z",
+   "actual": "2026-11-29T00:50:00Z"
+  },
+  "S7 3046|2026-11-29T01:05:00Z": {
+   "number": "S7 3046",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320 NEO",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T01:05:00Z",
+   "actual": "2026-11-29T01:05:00Z"
   }
  },
  "fetched": [
   "2026-11-28T16:07:26Z",
   "2026-11-28T18:07:24Z",
   "2026-11-28T20:07:28Z",
-  "2026-11-28T22:07:26Z"
+  "2026-11-28T22:07:26Z",
+  "2026-11-29T00:07:34Z"
  ]
 }

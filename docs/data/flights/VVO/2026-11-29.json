@@ -90,7 +90,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-11-28T21:45:00Z",
-   "actual": "2026-11-28T21:45:00Z"
+   "actual": "2026-11-28T21:58:00Z"
   },
   "HZ 5600|2026-11-28T22:00:00Z": {
    "number": "HZ 5600",
@@ -98,9 +98,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-28T22:00:00Z",
-   "actual": "2026-11-28T22:00:00Z"
+   "actual": "2026-11-28T22:09:00Z"
   },
   "U6 572|2026-11-28T22:20:00Z": {
    "number": "U6 572",
@@ -110,7 +110,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-11-28T22:20:00Z",
-   "actual": "2026-11-28T22:50:00Z"
+   "actual": "2026-11-28T23:19:00Z"
   },
   "S7 5204|2026-11-28T22:50:00Z": {
    "number": "S7 5204",
@@ -120,7 +120,27 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-11-28T22:50:00Z",
-   "actual": "2026-11-28T22:50:00Z"
+   "actual": "2026-11-28T22:57:00Z"
+  },
+  "HZ 5680|2026-11-29T00:40:00Z": {
+   "number": "HZ 5680",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-11-29T00:40:00Z",
+   "actual": "2026-11-29T00:40:00Z"
+  },
+  "SU 644|2026-11-29T00:55:00Z": {
+   "number": "SU 644",
+   "airline": "Aeroflot",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-11-29T00:55:00Z",
+   "actual": "2026-11-29T00:55:00Z"
   }
  },
  "fetched": [
@@ -128,6 +148,7 @@
   "2026-11-28T16:07:26Z",
   "2026-11-28T18:07:24Z",
   "2026-11-28T20:07:28Z",
-  "2026-11-28T22:07:26Z"
+  "2026-11-28T22:07:26Z",
+  "2026-11-29T00:07:34Z"
  ]
 }

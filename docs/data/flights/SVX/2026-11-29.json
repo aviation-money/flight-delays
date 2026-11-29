@@ -28,9 +28,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-28T21:20:00Z",
-   "actual": "2026-11-28T21:30:00Z"
+   "actual": "2026-11-28T22:13:00Z"
   },
   "SU 652|2026-11-28T21:30:00Z": {
    "number": "SU 652",
@@ -38,9 +38,9 @@
    "to": "BKK",
    "to_name": "Bangkok",
    "model": "Airbus A330-300",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-28T21:30:00Z",
-   "actual": "2026-11-28T21:55:00Z"
+   "actual": "2026-11-28T22:26:00Z"
   },
   "7R 815|2026-11-28T22:25:00Z": {
    "number": "7R 815",
@@ -50,11 +50,52 @@
    "model": "Bombardier CRJ",
    "status": "Departed",
    "scheduled": "2026-11-28T22:25:00Z",
-   "actual": "2026-11-28T22:50:00Z"
+   "actual": "2026-11-28T23:14:00Z"
+  },
+  "FV 6122|2026-11-29T00:05:00Z": {
+   "number": "FV 6122",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-11-29T00:05:00Z",
+   "actual": "2026-11-29T00:15:00Z"
+  },
+  "UJ 662|2026-11-28T22:30:00Z": {
+   "number": "UJ 662",
+   "airline": "AlMasria",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-11-28T22:30:00Z",
+   "actual": "2026-11-29T00:25:00Z"
+  },
+  "DP 406|2026-11-29T00:50:00Z": {
+   "number": "DP 406",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T00:50:00Z",
+   "actual": "2026-11-29T00:50:00Z"
+  },
+  "NE 431|2026-11-29T00:50:00Z": {
+   "number": "NE 431",
+   "airline": "Nesma",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T00:50:00Z",
+   "actual": "2026-11-29T00:50:00Z"
   }
  },
  "fetched": [
   "2026-11-28T20:07:28Z",
-  "2026-11-28T22:07:26Z"
+  "2026-11-28T22:07:26Z",
+  "2026-11-29T00:07:34Z"
  ]
 }

@@ -1,9 +1,31 @@
 {
  "airport": "PEE",
  "date": "2026-11-29",
- "flights": {},
+ "flights": {
+  "4B 9107|2026-11-29T00:10:00Z": {
+   "number": "4B 9107",
+   "airline": "Aviastar-TU",
+   "to": "Nizhnekamsk",
+   "to_name": "Nizhnekamsk",
+   "model": "Tu-204",
+   "status": "Expected",
+   "scheduled": "2026-11-29T00:10:00Z",
+   "actual": "2026-11-29T00:10:00Z"
+  },
+  "DP 434|2026-11-29T00:50:00Z": {
+   "number": "DP 434",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T00:50:00Z",
+   "actual": "2026-11-29T00:50:00Z"
+  }
+ },
  "fetched": [
   "2026-11-28T20:07:28Z",
-  "2026-11-28T22:07:26Z"
+  "2026-11-28T22:07:26Z",
+  "2026-11-29T00:07:34Z"
  ]
 }
