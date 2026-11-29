@@ -48,9 +48,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-29T08:15:00Z",
-   "actual": "2026-11-29T08:15:00Z"
+   "actual": "2026-11-29T08:48:00Z"
   },
   "SU 1319|2026-11-29T08:40:00Z": {
    "number": "SU 1319",
@@ -60,7 +60,7 @@
    "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-11-29T08:40:00Z",
-   "actual": "2026-11-29T08:40:00Z"
+   "actual": "2026-11-29T09:15:00Z"
   },
   "FV 6344|2026-11-29T09:05:00Z": {
    "number": "FV 6344",
@@ -68,9 +68,29 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T09:05:00Z",
-   "actual": "2026-11-29T09:05:00Z"
+   "actual": "2026-11-29T09:24:00Z"
+  },
+  "5N 529|2026-11-29T10:00:00Z": {
+   "number": "5N 529",
+   "airline": "Smartavia",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T10:00:00Z",
+   "actual": "2026-11-29T10:00:00Z"
+  },
+  "5N 522|2026-11-29T10:50:00Z": {
+   "number": "5N 522",
+   "airline": "Smartavia",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T10:50:00Z",
+   "actual": "2026-11-29T10:50:00Z"
   }
  },
  "fetched": [
@@ -79,6 +99,7 @@
   "2026-11-29T02:07:25Z",
   "2026-11-29T04:07:26Z",
   "2026-11-29T06:07:32Z",
-  "2026-11-29T08:07:24Z"
+  "2026-11-29T08:07:24Z",
+  "2026-11-29T10:07:26Z"
  ]
 }

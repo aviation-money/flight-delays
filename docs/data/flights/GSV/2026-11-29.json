@@ -7,10 +7,20 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
-   "status": "GateClosed",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Departed",
    "scheduled": "2026-11-29T07:55:00Z",
-   "actual": "2026-11-29T07:55:00Z"
+   "actual": "2026-11-29T08:24:00Z"
+  },
+  "DP 330|2026-11-29T06:35:00Z": {
+   "number": "DP 330",
+   "airline": "Pobeda",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T06:35:00Z",
+   "actual": "2026-11-29T10:55:00Z"
   }
  },
  "fetched": [
@@ -20,6 +30,7 @@
   "2026-11-29T02:07:25Z",
   "2026-11-29T04:07:26Z",
   "2026-11-29T06:07:32Z",
-  "2026-11-29T08:07:24Z"
+  "2026-11-29T08:07:24Z",
+  "2026-11-29T10:07:26Z"
  ]
 }

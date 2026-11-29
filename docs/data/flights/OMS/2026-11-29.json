@@ -98,9 +98,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Embraer 190",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-29T02:25:00Z",
-   "actual": "2026-11-29T02:25:00Z"
+   "actual": "2026-11-29T09:15:00Z"
   },
   "IQ 522|2026-11-29T04:00:00Z": {
    "number": "IQ 522",
@@ -118,7 +118,7 @@
    "to": "NYM",
    "to_name": "Nadym",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-29T08:10:00Z",
    "actual": "2026-11-29T08:10:00Z"
   },
@@ -128,9 +128,29 @@
    "to": "NJC",
    "to_name": "Nizhnevartovsk",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-29T08:40:00Z",
    "actual": "2026-11-29T08:40:00Z"
+  },
+  "S7 5342|2026-11-29T09:10:00Z": {
+   "number": "S7 5342",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "EMB170",
+   "status": "Departed",
+   "scheduled": "2026-11-29T09:10:00Z",
+   "actual": "2026-11-29T09:17:00Z"
+  },
+  "UT 140|2026-11-29T10:55:00Z": {
+   "number": "UT 140",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-11-29T10:55:00Z",
+   "actual": "2026-11-29T10:55:00Z"
   }
  },
  "fetched": [
@@ -141,6 +161,7 @@
   "2026-11-29T02:07:25Z",
   "2026-11-29T04:07:26Z",
   "2026-11-29T06:07:32Z",
-  "2026-11-29T08:07:24Z"
+  "2026-11-29T08:07:24Z",
+  "2026-11-29T10:07:26Z"
  ]
 }
