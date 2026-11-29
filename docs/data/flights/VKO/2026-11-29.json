@@ -60,7 +60,7 @@
    "model": "Boeing 737-800",
    "status": "CheckIn",
    "scheduled": "2026-11-28T22:10:00Z",
-   "actual": "2026-11-28T22:40:00Z"
+   "actual": "2026-11-29T03:00:00Z"
   },
   "TK 412|2026-11-28T23:05:00Z": {
    "number": "TK 412",
@@ -68,9 +68,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Airbus A321",
-   "status": "Boarding",
+   "status": "GateClosed",
    "scheduled": "2026-11-28T23:05:00Z",
-   "actual": "2026-11-29T00:00:00Z"
+   "actual": "2026-11-29T00:45:00Z"
   },
   "VF 276|2026-11-28T23:50:00Z": {
    "number": "VF 276",
@@ -78,9 +78,9 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-28T23:50:00Z",
-   "actual": "2026-11-29T00:00:00Z"
+   "actual": "2026-11-29T00:35:00Z"
   },
   "TK 422|2026-11-28T23:40:00Z": {
    "number": "TK 422",
@@ -88,9 +88,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-28T23:40:00Z",
-   "actual": "2026-11-29T00:00:00Z"
+   "actual": "2026-11-29T00:45:00Z"
   },
   "PC 387|2026-11-29T00:10:00Z": {
    "number": "PC 387",
@@ -98,9 +98,9 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Airbus A321 NEO",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-29T00:10:00Z",
-   "actual": "2026-11-29T00:40:00Z"
+   "actual": "2026-11-29T01:37:00Z"
   },
   "3F 3324|2026-11-28T23:50:00Z": {
    "number": "3F 3324",
@@ -108,13 +108,44 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-28T23:50:00Z",
-   "actual": "2026-11-29T00:45:00Z"
+   "actual": "2026-11-29T01:13:00Z"
+  },
+  "PC 1577|2026-11-29T01:10:00Z": {
+   "number": "PC 1577",
+   "airline": "Pegasus",
+   "to": "AYT",
+   "to_name": "Antalya",
+   "model": "Airbus A320 NEO",
+   "status": "Departed",
+   "scheduled": "2026-11-29T01:10:00Z",
+   "actual": "2026-11-29T01:42:00Z"
+  },
+  "PC 1521|2026-11-29T01:10:00Z": {
+   "number": "PC 1521",
+   "airline": "Pegasus",
+   "to": "ADB",
+   "to_name": "İzmir",
+   "model": "Airbus A320 NEO",
+   "status": "GateClosed",
+   "scheduled": "2026-11-29T01:10:00Z",
+   "actual": "2026-11-29T01:50:00Z"
+  },
+  "VF 588|2026-11-29T02:30:00Z": {
+   "number": "VF 588",
+   "airline": "AJet",
+   "to": "ESB",
+   "to_name": "Ankara",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-11-29T02:30:00Z",
+   "actual": "2026-11-29T02:40:00Z"
   }
  },
  "fetched": [
   "2026-11-28T22:07:26Z",
-  "2026-11-29T00:07:34Z"
+  "2026-11-29T00:07:34Z",
+  "2026-11-29T02:07:25Z"
  ]
 }

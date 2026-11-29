@@ -110,7 +110,7 @@
    "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-11-28T23:10:00Z",
-   "actual": "2026-11-28T23:13:00Z"
+   "actual": "2026-11-29T00:25:00Z"
   },
   "PC 397|2026-11-28T23:30:00Z": {
    "number": "PC 397",
@@ -128,9 +128,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-29T00:20:00Z",
-   "actual": "2026-11-29T00:20:00Z"
+   "actual": "2026-11-29T00:30:00Z"
   },
   "VF 292|2026-11-29T00:35:00Z": {
    "number": "VF 292",
@@ -138,13 +138,54 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T00:35:00Z",
-   "actual": "2026-11-29T00:35:00Z"
+   "actual": "2026-11-29T00:51:00Z"
+  },
+  "TK 404A|2026-11-28T23:10:00Z": {
+   "number": "TK 404A",
+   "airline": "Turkish",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-11-28T23:10:00Z",
+   "actual": "2026-11-29T00:51:00Z"
+  },
+  "JU 125|2026-11-29T01:10:00Z": {
+   "number": "JU 125",
+   "airline": "Air Serbia",
+   "to": "BEG",
+   "to_name": "Belgrade",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-11-29T01:10:00Z",
+   "actual": "2026-11-29T02:02:00Z"
+  },
+  "U6 547|2026-11-29T03:00:00Z": {
+   "number": "U6 547",
+   "airline": "Ural",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A320",
+   "status": "Canceled",
+   "scheduled": "2026-11-29T03:00:00Z",
+   "actual": "2026-11-29T03:00:00Z"
+  },
+  "SM 902|2026-11-29T03:00:00Z": {
+   "number": "SM 902",
+   "airline": "Air Cairo",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A320 NEO",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T03:00:00Z",
+   "actual": "2026-11-29T03:00:00Z"
   }
  },
  "fetched": [
   "2026-11-28T22:07:26Z",
-  "2026-11-29T00:07:34Z"
+  "2026-11-29T00:07:34Z",
+  "2026-11-29T02:07:25Z"
  ]
 }

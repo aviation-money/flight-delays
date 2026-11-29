@@ -1,10 +1,32 @@
 {
  "airport": "HMA",
  "date": "2026-11-29",
- "flights": {},
+ "flights": {
+  "SU 1383|2026-11-29T01:50:00Z": {
+   "number": "SU 1383",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T01:50:00Z",
+   "actual": "2026-11-29T01:50:00Z"
+  },
+  "UT 300|2026-11-29T03:00:00Z": {
+   "number": "UT 300",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-11-29T03:00:00Z",
+   "actual": "2026-11-29T03:00:00Z"
+  }
+ },
  "fetched": [
   "2026-11-28T20:07:28Z",
   "2026-11-28T22:07:26Z",
-  "2026-11-29T00:07:34Z"
+  "2026-11-29T00:07:34Z",
+  "2026-11-29T02:07:25Z"
  ]
 }

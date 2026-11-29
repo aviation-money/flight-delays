@@ -237,7 +237,7 @@
    "airline": "Southwind",
    "to": "IST",
    "to_name": "Istanbul",
-   "model": "Boeing 737 MAX",
+   "model": "Boeing 737 MAX 8",
    "status": "Departed",
    "scheduled": "2026-11-28T21:50:00Z",
    "actual": "2026-11-28T23:08:00Z"
@@ -258,9 +258,9 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Airbus A321",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-28T23:00:00Z",
-   "actual": "2026-11-29T00:00:00Z"
+   "actual": "2026-11-29T00:10:00Z"
   },
   "AT 223|2026-11-28T22:35:00Z": {
    "number": "AT 223",
@@ -298,9 +298,9 @@
    "to": "CXR",
    "to_name": "Nha Trang",
    "model": "Boeing 777",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-28T23:50:00Z",
-   "actual": "2026-11-28T23:50:00Z"
+   "actual": "2026-11-29T00:28:00Z"
   },
   "SU 1890|2026-11-28T23:55:00Z": {
    "number": "SU 1890",
@@ -320,7 +320,7 @@
    "model": "Airbus A330",
    "status": "Departed",
    "scheduled": "2026-11-28T23:35:00Z",
-   "actual": "2026-11-29T00:15:00Z"
+   "actual": "2026-11-29T00:31:00Z"
   },
   "VJ 5209|2026-11-28T21:15:00Z": {
    "number": "VJ 5209",
@@ -328,9 +328,9 @@
    "to": "CXR",
    "to_name": "Nha Trang",
    "model": "Airbus A330",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-28T21:15:00Z",
-   "actual": "2026-11-29T00:30:00Z"
+   "actual": "2026-11-29T01:17:00Z"
   },
   "FV 6277|2026-11-29T00:35:00Z": {
    "number": "FV 6277",
@@ -338,9 +338,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Boeing 777",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-29T00:35:00Z",
-   "actual": "2026-11-29T00:35:00Z"
+   "actual": "2026-11-29T00:34:00Z"
   },
   "JU 135|2026-11-28T21:40:00Z": {
    "number": "JU 135",
@@ -348,9 +348,9 @@
    "to": "BEG",
    "to_name": "Belgrade",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-28T21:40:00Z",
-   "actual": "2026-11-29T00:50:00Z"
+   "actual": "2026-11-29T01:32:00Z"
   },
   "FV 5955|2026-11-28T21:05:00Z": {
    "number": "FV 5955",
@@ -358,13 +358,44 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-28T21:05:00Z",
-   "actual": "2026-11-29T01:05:00Z"
+   "actual": "2026-11-29T01:09:00Z"
+  },
+  "JU 139|2026-11-29T01:00:00Z": {
+   "number": "JU 139",
+   "airline": "Air Serbia",
+   "to": "BEG",
+   "to_name": "Belgrade",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-11-29T01:00:00Z",
+   "actual": "2026-11-29T01:55:00Z"
+  },
+  "SU 2132|2026-11-29T02:35:00Z": {
+   "number": "SU 2132",
+   "airline": "Aeroflot",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-11-29T02:35:00Z",
+   "actual": "2026-11-29T02:35:00Z"
+  },
+  "SU 1264|2026-11-29T02:40:00Z": {
+   "number": "SU 1264",
+   "airline": "Aeroflot",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-11-29T02:40:00Z",
+   "actual": "2026-11-29T02:40:00Z"
   }
  },
  "fetched": [
   "2026-11-28T22:07:26Z",
-  "2026-11-29T00:07:34Z"
+  "2026-11-29T00:07:34Z",
+  "2026-11-29T02:07:25Z"
  ]
 }
