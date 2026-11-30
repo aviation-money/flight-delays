@@ -68,9 +68,19 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-11-30T11:00:00Z",
-   "actual": "2026-11-30T11:00:00Z"
+   "actual": "2026-11-30T11:42:00Z"
+  },
+  "FV 6222|2026-11-30T11:15:00Z": {
+   "number": "FV 6222",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-11-30T11:15:00Z",
+   "actual": "2026-11-30T11:33:00Z"
   }
  },
  "fetched": [
@@ -80,6 +90,7 @@
   "2026-11-30T04:07:33Z",
   "2026-11-30T06:07:25Z",
   "2026-11-30T08:07:29Z",
-  "2026-11-30T10:07:27Z"
+  "2026-11-30T10:07:27Z",
+  "2026-11-30T12:07:27Z"
  ]
 }

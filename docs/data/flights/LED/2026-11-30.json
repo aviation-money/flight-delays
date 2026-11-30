@@ -918,9 +918,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T10:05:00Z",
-   "actual": "2026-11-30T10:05:00Z"
+   "actual": "2026-11-30T11:12:00Z"
   },
   "HY 634|2026-11-30T10:15:00Z": {
    "number": "HY 634",
@@ -928,9 +928,9 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A321 (Sharklets)",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-30T10:15:00Z",
-   "actual": "2026-11-30T10:15:00Z"
+   "actual": "2026-11-30T10:17:00Z"
   },
   "FV 6333|2026-11-30T10:30:00Z": {
    "number": "FV 6333",
@@ -938,9 +938,9 @@
    "to": "KGD",
    "to_name": "Kaliningrad",
    "model": "Sukhoi Superjet 100-95",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-30T10:30:00Z",
-   "actual": "2026-11-30T10:30:00Z"
+   "actual": "2026-11-30T10:23:00Z"
   },
   "S7 5004|2026-11-30T10:30:00Z": {
    "number": "S7 5004",
@@ -948,9 +948,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T10:30:00Z",
-   "actual": "2026-11-30T10:30:00Z"
+   "actual": "2026-11-30T10:38:00Z"
   },
   "D2 171|2026-11-30T10:50:00Z": {
    "number": "D2 171",
@@ -958,9 +958,9 @@
    "to": "OVS",
    "to_name": "Sovetskiy",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T10:50:00Z",
-   "actual": "2026-11-30T10:50:00Z"
+   "actual": "2026-11-30T10:56:00Z"
   },
   "TK 402|2026-11-30T10:55:00Z": {
    "number": "TK 402",
@@ -968,9 +968,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T10:55:00Z",
-   "actual": "2026-11-30T10:55:00Z"
+   "actual": "2026-11-30T11:09:00Z"
   },
   "FV 6216|2026-11-30T11:00:00Z": {
    "number": "FV 6216",
@@ -978,7 +978,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T11:00:00Z",
    "actual": "2026-11-30T11:00:00Z"
   },
@@ -988,9 +988,169 @@
    "to": "OGZ",
    "to_name": "Vladikavkaz",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T05:45:00Z",
-   "actual": "2026-11-30T11:05:00Z"
+   "actual": "2026-11-30T11:22:00Z"
+  },
+  "FV 6031|2026-11-30T11:30:00Z": {
+   "number": "FV 6031",
+   "airline": "Rossiya",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-11-30T11:30:00Z",
+   "actual": "2026-11-30T11:25:00Z"
+  },
+  "FV 6567|2026-11-30T11:30:00Z": {
+   "number": "FV 6567",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-11-30T11:30:00Z",
+   "actual": "2026-11-30T11:29:00Z"
+  },
+  "DP 513|2026-11-30T07:55:00Z": {
+   "number": "DP 513",
+   "airline": "Pobeda",
+   "to": "KVX",
+   "to_name": "Kirov",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-11-30T07:55:00Z",
+   "actual": "2026-11-30T11:37:00Z"
+  },
+  "2S 118|2026-11-30T11:40:00Z": {
+   "number": "2S 118",
+   "airline": "Southwind",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737 MAX 8",
+   "status": "Departed",
+   "scheduled": "2026-11-30T11:40:00Z",
+   "actual": "2026-11-30T11:39:00Z"
+  },
+  "5N 148|2026-11-30T10:40:00Z": {
+   "number": "5N 148",
+   "airline": "Smartavia",
+   "to": "ARH",
+   "to_name": "Arkhangelsk",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-11-30T10:40:00Z",
+   "actual": "2026-11-30T11:46:00Z"
+  },
+  "FV 6246|2026-11-30T12:00:00Z": {
+   "number": "FV 6246",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-11-30T12:00:00Z",
+   "actual": "2026-11-30T12:00:00Z"
+  },
+  "DP 565|2026-11-30T09:20:00Z": {
+   "number": "DP 565",
+   "airline": "Pobeda",
+   "to": "ULV",
+   "to_name": "Ulyanovsk",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-11-30T09:20:00Z",
+   "actual": "2026-11-30T12:10:00Z"
+  },
+  "5N 509|2026-11-30T11:35:00Z": {
+   "number": "5N 509",
+   "airline": "Smartavia",
+   "to": "GOJ",
+   "to_name": "Nizhniy Novgorod",
+   "model": "Boeing 737-700",
+   "status": "Boarding",
+   "scheduled": "2026-11-30T11:35:00Z",
+   "actual": "2026-11-30T12:10:00Z"
+  },
+  "N4 253|2026-11-30T09:45:00Z": {
+   "number": "N4 253",
+   "airline": "Nordwind",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T09:45:00Z",
+   "actual": "2026-11-30T12:15:00Z"
+  },
+  "FV 6925|2026-11-30T12:15:00Z": {
+   "number": "FV 6925",
+   "airline": "Rossiya",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T12:15:00Z",
+   "actual": "2026-11-30T12:15:00Z"
+  },
+  "N4 281|2026-11-30T10:50:00Z": {
+   "number": "N4 281",
+   "airline": "Nordwind",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T10:50:00Z",
+   "actual": "2026-11-30T12:25:00Z"
+  },
+  "B2 940|2026-11-30T12:30:00Z": {
+   "number": "B2 940",
+   "airline": "Belavia",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Embraer 195",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T12:30:00Z",
+   "actual": "2026-11-30T12:30:00Z"
+  },
+  "FV 6013|2026-11-30T12:30:00Z": {
+   "number": "FV 6013",
+   "airline": "Rossiya",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T12:30:00Z",
+   "actual": "2026-11-30T12:30:00Z"
+  },
+  "5N 503|2026-11-30T12:35:00Z": {
+   "number": "5N 503",
+   "airline": "Smartavia",
+   "to": "SCW",
+   "to_name": "Syktyvkar",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T12:35:00Z",
+   "actual": "2026-11-30T12:35:00Z"
+  },
+  "U6 624|2026-11-30T13:00:00Z": {
+   "number": "U6 624",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T13:00:00Z",
+   "actual": "2026-11-30T13:00:00Z"
+  },
+  "SU 29|2026-11-30T13:00:00Z": {
+   "number": "SU 29",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-8MC",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T13:00:00Z",
+   "actual": "2026-11-30T13:00:00Z"
   }
  },
  "fetched": [
@@ -1000,6 +1160,7 @@
   "2026-11-30T04:07:33Z",
   "2026-11-30T06:07:25Z",
   "2026-11-30T08:07:29Z",
-  "2026-11-30T10:07:27Z"
+  "2026-11-30T10:07:27Z",
+  "2026-11-30T12:07:27Z"
  ]
 }

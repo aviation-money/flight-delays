@@ -88,9 +88,9 @@
    "to": "NNM",
    "to_name": "Naryan Mar",
    "model": "Bombardier",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T10:40:00Z",
-   "actual": "2026-11-30T10:40:00Z"
+   "actual": "2026-11-30T10:44:00Z"
   },
   "SU 1203|2026-11-30T11:00:00Z": {
    "number": "SU 1203",
@@ -98,9 +98,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T11:00:00Z",
-   "actual": "2026-11-30T11:00:00Z"
+   "actual": "2026-11-30T11:01:00Z"
+  },
+  "S7 5040|2026-11-30T12:10:00Z": {
+   "number": "S7 5040",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T12:10:00Z",
+   "actual": "2026-11-30T12:10:00Z"
+  },
+  "RT 239|2026-11-30T12:20:00Z": {
+   "number": "RT 239",
+   "airline": "UVT Aero",
+   "to": "USK",
+   "to_name": "Usinsk",
+   "model": "Bombardier",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T12:20:00Z",
+   "actual": "2026-11-30T12:20:00Z"
   }
  },
  "fetched": [
@@ -111,6 +131,7 @@
   "2026-11-30T04:07:33Z",
   "2026-11-30T06:07:25Z",
   "2026-11-30T08:07:29Z",
-  "2026-11-30T10:07:27Z"
+  "2026-11-30T10:07:27Z",
+  "2026-11-30T12:07:27Z"
  ]
 }

@@ -188,19 +188,19 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T10:10:00Z",
-   "actual": "2026-11-30T10:10:00Z"
+   "actual": "2026-11-30T11:23:00Z"
   },
   "4G 296|2026-11-30T10:45:00Z": {
    "number": "4G 296",
    "airline": "Gazpromavia",
-   "to": "VKO",
+   "to": "Moscow",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T10:45:00Z",
-   "actual": "2026-11-30T10:45:00Z"
+   "actual": "2026-11-30T11:01:00Z"
   },
   "S7 5356|2026-11-30T10:15:00Z": {
    "number": "S7 5356",
@@ -208,9 +208,39 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-11-30T10:15:00Z",
-   "actual": "2026-11-30T11:00:00Z"
+   "actual": "2026-11-30T11:21:00Z"
+  },
+  "S7 5352|2026-11-30T12:35:00Z": {
+   "number": "S7 5352",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-11-30T12:35:00Z",
+   "actual": "2026-11-30T12:35:00Z"
+  },
+  "WZ 5934|2026-11-30T12:50:00Z": {
+   "number": "WZ 5934",
+   "airline": "Red Wings",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T12:50:00Z",
+   "actual": "2026-11-30T12:50:00Z"
+  },
+  "UT 464|2026-11-30T13:00:00Z": {
+   "number": "UT 464",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T13:00:00Z",
+   "actual": "2026-11-30T13:00:00Z"
   }
  },
  "fetched": [
@@ -221,6 +251,7 @@
   "2026-11-30T04:07:33Z",
   "2026-11-30T06:07:25Z",
   "2026-11-30T08:07:29Z",
-  "2026-11-30T10:07:27Z"
+  "2026-11-30T10:07:27Z",
+  "2026-11-30T12:07:27Z"
  ]
 }
