@@ -98,9 +98,9 @@
    "to": "WNR",
    "to_name": "Novyy Urengoy",
    "model": null,
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-11-30T07:00:00Z",
-   "actual": "2026-11-30T08:00:00Z"
+   "actual": "2026-11-30T08:20:00Z"
   },
   "UT 542|2026-11-30T07:30:00Z": {
    "number": "UT 542",
@@ -118,9 +118,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-11-30T05:10:00Z",
-   "actual": "2026-11-30T08:10:00Z"
+   "actual": "2026-11-30T08:44:00Z"
   },
   "YC 222|2026-11-30T05:25:00Z": {
    "number": "YC 222",
@@ -128,9 +128,29 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-11-30T05:25:00Z",
-   "actual": "2026-11-30T08:40:00Z"
+   "actual": "2026-11-30T08:58:00Z"
+  },
+  "YAL 24128|2026-11-30T10:30:00Z": {
+   "number": "YAL 24128",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-11-30T10:30:00Z",
+   "actual": "2026-11-30T10:30:00Z"
+  },
+  "FV 6818|2026-11-30T08:40:00Z": {
+   "number": "FV 6818",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-11-30T08:40:00Z",
+   "actual": "2026-11-30T10:40:00Z"
   }
  },
  "fetched": [
@@ -140,6 +160,7 @@
   "2026-11-30T02:07:26Z",
   "2026-11-30T04:07:33Z",
   "2026-11-30T06:07:25Z",
-  "2026-11-30T08:07:29Z"
+  "2026-11-30T08:07:29Z",
+  "2026-11-30T10:07:27Z"
  ]
 }

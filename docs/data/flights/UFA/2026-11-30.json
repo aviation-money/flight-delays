@@ -80,7 +80,7 @@
    "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-11-30T01:25:00Z",
-   "actual": "2026-11-30T07:00:00Z"
+   "actual": "2026-11-30T10:25:00Z"
   },
   "SU 1261|2026-11-30T02:55:00Z": {
    "number": "SU 1261",
@@ -158,9 +158,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T07:45:00Z",
-   "actual": "2026-11-30T07:45:00Z"
+   "actual": "2026-11-30T08:07:00Z"
   },
   "UT 185|2026-11-30T07:55:00Z": {
    "number": "UT 185",
@@ -168,9 +168,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T07:55:00Z",
-   "actual": "2026-11-30T07:55:00Z"
+   "actual": "2026-11-30T08:22:00Z"
   },
   "UT 9045|2026-11-30T07:50:00Z": {
    "number": "UT 9045",
@@ -180,7 +180,7 @@
    "model": "Boeing 737-500",
    "status": "CheckIn",
    "scheduled": "2026-11-30T07:50:00Z",
-   "actual": "2026-11-30T08:20:00Z"
+   "actual": "2026-11-30T11:00:00Z"
   },
   "UT 106|2026-11-30T04:05:00Z": {
    "number": "UT 106",
@@ -190,7 +190,57 @@
    "model": "ATR 72",
    "status": "CheckIn",
    "scheduled": "2026-11-30T04:05:00Z",
-   "actual": "2026-11-30T09:00:00Z"
+   "actual": "2026-11-30T10:00:00Z"
+  },
+  "SU 1231|2026-11-30T09:10:00Z": {
+   "number": "SU 1231",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-11-30T09:10:00Z",
+   "actual": "2026-11-30T09:20:00Z"
+  },
+  "FV 6606|2026-11-30T09:30:00Z": {
+   "number": "FV 6606",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T09:30:00Z",
+   "actual": "2026-11-30T10:00:00Z"
+  },
+  "C6 476|2026-11-30T10:40:00Z": {
+   "number": "C6 476",
+   "airline": "Centrum Air",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A321 NEO",
+   "status": "Boarding",
+   "scheduled": "2026-11-30T10:40:00Z",
+   "actual": "2026-11-30T10:40:00Z"
+  },
+  "7R 257|2026-11-30T10:50:00Z": {
+   "number": "7R 257",
+   "airline": "RusLine",
+   "to": "NNM",
+   "to_name": "Naryan Mar",
+   "model": "Bombardier CRJ1",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T10:50:00Z",
+   "actual": "2026-11-30T10:50:00Z"
+  },
+  "S7 1136|2026-11-30T10:55:00Z": {
+   "number": "S7 1136",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T10:55:00Z",
+   "actual": "2026-11-30T10:55:00Z"
   }
  },
  "fetched": [
@@ -200,6 +250,7 @@
   "2026-11-30T02:07:26Z",
   "2026-11-30T04:07:33Z",
   "2026-11-30T06:07:25Z",
-  "2026-11-30T08:07:29Z"
+  "2026-11-30T08:07:29Z",
+  "2026-11-30T10:07:27Z"
  ]
 }

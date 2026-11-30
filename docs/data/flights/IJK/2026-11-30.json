@@ -37,9 +37,29 @@
    "airline": "Nordwind",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-800",
-   "status": "Expected",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-11-30T08:55:00Z",
+   "actual": "2026-11-30T09:00:00Z"
+  },
+  "I8 925|2026-11-30T09:30:00Z": {
+   "number": "I8 925",
+   "airline": "Izhavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-11-30T09:30:00Z",
+   "actual": null
+  },
+  "FV 6374|2026-11-30T10:05:00Z": {
+   "number": "FV 6374",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-11-30T10:05:00Z",
    "actual": null
   }
  },
@@ -50,6 +70,7 @@
   "2026-11-30T02:07:26Z",
   "2026-11-30T04:07:33Z",
   "2026-11-30T06:07:25Z",
-  "2026-11-30T08:07:29Z"
+  "2026-11-30T08:07:29Z",
+  "2026-11-30T10:07:27Z"
  ]
 }
