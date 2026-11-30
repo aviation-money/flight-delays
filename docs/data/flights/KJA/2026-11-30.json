@@ -357,7 +357,7 @@
    "airline": "Rossiya",
    "to": "TAS",
    "to_name": "Tashkent",
-   "model": "Boeing 737-800",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-11-30T13:25:00Z",
    "actual": "2026-11-30T13:25:00Z"
@@ -368,7 +368,7 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T13:40:00Z",
    "actual": "2026-11-30T13:40:00Z"
   },
@@ -378,7 +378,7 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100-95",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T13:35:00Z",
    "actual": "2026-11-30T13:50:00Z"
   },
@@ -388,7 +388,7 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Sukhoi Superjet 100-95",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T14:25:00Z",
    "actual": "2026-11-30T14:25:00Z"
   },
@@ -398,7 +398,7 @@
    "to": "CEK",
    "to_name": "Chelyabinsk",
    "model": "Sukhoi Superjet 100-95",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T14:40:00Z",
    "actual": "2026-11-30T14:40:00Z"
   },
@@ -408,9 +408,39 @@
    "to": "ALA",
    "to_name": "Almaty",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T14:50:00Z",
    "actual": "2026-11-30T14:50:00Z"
+  },
+  "S7 5320|2026-11-30T15:00:00Z": {
+   "number": "S7 5320",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-11-30T15:00:00Z",
+   "actual": "2026-11-30T15:25:00Z"
+  },
+  "FV 6795|2026-11-30T16:00:00Z": {
+   "number": "FV 6795",
+   "airline": "Rossiya",
+   "to": "BSZ",
+   "to_name": "Bishkek",
+   "model": "Airbus A319",
+   "status": "Delayed",
+   "scheduled": "2026-11-30T16:00:00Z",
+   "actual": "2026-11-30T16:00:00Z"
+  },
+  "FV 6623|2026-11-30T15:15:00Z": {
+   "number": "FV 6623",
+   "airline": "Rossiya",
+   "to": "SYX",
+   "to_name": "Sanya",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T15:15:00Z",
+   "actual": "2026-11-30T16:00:00Z"
   }
  },
  "fetched": [
@@ -424,6 +454,7 @@
   "2026-11-30T08:07:29Z",
   "2026-11-30T10:07:27Z",
   "2026-11-30T12:07:27Z",
-  "2026-11-30T14:07:28Z"
+  "2026-11-30T14:07:28Z",
+  "2026-11-30T16:07:31Z"
  ]
 }

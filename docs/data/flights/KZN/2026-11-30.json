@@ -268,7 +268,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T12:35:00Z",
    "actual": "2026-11-30T14:35:00Z"
   },
@@ -278,7 +278,7 @@
    "to": "MCX",
    "to_name": "Makhachkala",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T14:40:00Z",
    "actual": "2026-11-30T14:40:00Z"
   },
@@ -288,9 +288,59 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Embraer 190",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T14:50:00Z",
-   "actual": "2026-11-30T14:50:00Z"
+   "actual": "2026-11-30T14:49:00Z"
+  },
+  "DP 6844|2026-11-30T14:20:00Z": {
+   "number": "DP 6844",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-11-30T14:20:00Z",
+   "actual": "2026-11-30T15:21:00Z"
+  },
+  "VJ 6854|2026-11-30T15:10:00Z": {
+   "number": "VJ 6854",
+   "airline": "VietJetAir",
+   "to": "Phy Quoc",
+   "to_name": "Phy Quoc",
+   "model": "Airbus A330",
+   "status": "Boarding",
+   "scheduled": "2026-11-30T15:10:00Z",
+   "actual": "2026-11-30T15:21:00Z"
+  },
+  "5N 538|2026-11-30T16:10:00Z": {
+   "number": "5N 538",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-11-30T16:10:00Z",
+   "actual": "2026-11-30T16:10:00Z"
+  },
+  "SU 1283|2026-11-30T16:35:00Z": {
+   "number": "SU 1283",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-8LJ",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T16:35:00Z",
+   "actual": "2026-11-30T16:35:00Z"
+  },
+  "SU 862|2026-11-30T14:00:00Z": {
+   "number": "SU 862",
+   "airline": "Aeroflot",
+   "to": "SYX",
+   "to_name": "Sanya",
+   "model": "Airbus A330-300",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T14:00:00Z",
+   "actual": "2026-11-30T17:00:00Z"
   }
  },
  "fetched": [
@@ -302,6 +352,7 @@
   "2026-11-30T08:07:29Z",
   "2026-11-30T10:07:27Z",
   "2026-11-30T12:07:27Z",
-  "2026-11-30T14:07:28Z"
+  "2026-11-30T14:07:28Z",
+  "2026-11-30T16:07:31Z"
  ]
 }

@@ -135,7 +135,7 @@
   "A4 6069|2026-11-30T10:20:00Z": {
    "number": "A4 6069",
    "airline": "Azimuth",
-   "to": "IST",
+   "to": "Istanbul",
    "to_name": "Istanbul",
    "model": "Sukhoi Superjet 100",
    "status": "Departed",
@@ -188,9 +188,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T12:30:00Z",
-   "actual": "2026-11-30T12:55:00Z"
+   "actual": "2026-11-30T14:20:00Z"
   },
   "SU 1313|2026-11-30T12:35:00Z": {
    "number": "SU 1313",
@@ -218,9 +218,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T13:05:00Z",
-   "actual": "2026-11-30T13:05:00Z"
+   "actual": "2026-11-30T13:54:00Z"
   },
   "S7 5128|2026-11-30T10:35:00Z": {
    "number": "S7 5128",
@@ -238,9 +238,9 @@
    "to": "Perm",
    "to_name": "Perm",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T14:00:00Z",
-   "actual": "2026-11-30T14:00:00Z"
+   "actual": "2026-11-30T15:04:00Z"
   },
   "SU 1301|2026-11-30T14:05:00Z": {
    "number": "SU 1301",
@@ -248,9 +248,49 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T14:05:00Z",
-   "actual": "2026-11-30T14:05:00Z"
+   "actual": "2026-11-30T15:20:00Z"
+  },
+  "SU 1317|2026-11-30T15:40:00Z": {
+   "number": "SU 1317",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T15:40:00Z",
+   "actual": "2026-11-30T15:40:00Z"
+  },
+  "S7 2168|2026-11-30T15:10:00Z": {
+   "number": "S7 2168",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-11-30T15:10:00Z",
+   "actual": "2026-11-30T15:48:00Z"
+  },
+  "A4 1170|2026-11-30T15:10:00Z": {
+   "number": "A4 1170",
+   "airline": "Azimuth",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-11-30T15:10:00Z",
+   "actual": "2026-11-30T15:48:00Z"
+  },
+  "DP 6916|2026-11-30T12:20:00Z": {
+   "number": "DP 6916",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T12:20:00Z",
+   "actual": "2026-11-30T16:10:00Z"
   }
  },
  "fetched": [
@@ -262,6 +302,7 @@
   "2026-11-30T08:07:29Z",
   "2026-11-30T10:07:27Z",
   "2026-11-30T12:07:27Z",
-  "2026-11-30T14:07:28Z"
+  "2026-11-30T14:07:28Z",
+  "2026-11-30T16:07:31Z"
  ]
 }
