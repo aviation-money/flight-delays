@@ -27,7 +27,7 @@
    "airline": "S7",
    "to": "OVB",
    "to_name": "Novosibirsk",
-   "model": "Airbus Industrie А320",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-11-29T20:45:00Z",
    "actual": "2026-11-29T21:20:00Z"
@@ -118,9 +118,9 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T00:30:00Z",
-   "actual": "2026-11-30T00:30:00Z"
+   "actual": "2026-11-30T00:44:00Z"
   },
   "HZ 5612|2026-11-30T00:55:00Z": {
    "number": "HZ 5612",
@@ -128,9 +128,29 @@
    "to": "GDX",
    "to_name": "Magadan",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T00:55:00Z",
-   "actual": "2026-11-30T00:55:00Z"
+   "actual": "2026-11-30T01:16:00Z"
+  },
+  "VJ 6843|2026-11-30T01:20:00Z": {
+   "number": "VJ 6843",
+   "airline": "VietJetAir",
+   "to": "Fukuok",
+   "to_name": "Fukuok",
+   "model": "Airbus A321 NEO",
+   "status": "Departed",
+   "scheduled": "2026-11-30T01:20:00Z",
+   "actual": "2026-11-30T01:35:00Z"
+  },
+  "НИ 411|2026-11-30T02:50:00Z": {
+   "number": "НИ 411",
+   "airline": "Khabavia",
+   "to": "Chegdomyn",
+   "to_name": "Chegdomyn",
+   "model": "Mil Mi-8",
+   "status": "Delayed",
+   "scheduled": "2026-11-30T02:50:00Z",
+   "actual": "2026-11-30T02:50:00Z"
   }
  },
  "fetched": [
@@ -139,6 +159,7 @@
   "2026-11-29T18:07:25Z",
   "2026-11-29T20:07:30Z",
   "2026-11-29T22:07:27Z",
-  "2026-11-30T00:07:27Z"
+  "2026-11-30T00:07:27Z",
+  "2026-11-30T02:07:26Z"
  ]
 }

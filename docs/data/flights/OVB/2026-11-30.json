@@ -385,12 +385,12 @@
   "Y7 916|2026-11-30T00:20:00Z": {
    "number": "Y7 916",
    "airline": "NordStar",
-   "to": "Norilsk",
+   "to": "NSK",
    "to_name": "Norilsk",
-   "model": null,
-   "status": "GateClosed",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-11-30T00:20:00Z",
-   "actual": "2026-11-30T00:20:00Z"
+   "actual": "2026-11-30T00:34:00Z"
   },
   "S7 2502|2026-11-30T00:25:00Z": {
    "number": "S7 2502",
@@ -398,9 +398,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T00:25:00Z",
-   "actual": "2026-11-30T00:25:00Z"
+   "actual": "2026-11-30T00:26:00Z"
   },
   "FV 6542|2026-11-30T00:30:00Z": {
    "number": "FV 6542",
@@ -408,9 +408,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-30T00:30:00Z",
-   "actual": "2026-11-30T00:30:00Z"
+   "actual": "2026-11-30T00:42:00Z"
   },
   "FZ 964|2026-11-29T21:20:00Z": {
    "number": "FZ 964",
@@ -418,9 +418,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T21:20:00Z",
-   "actual": "2026-11-30T00:45:00Z"
+   "actual": "2026-11-30T01:30:00Z"
   },
   "S7 5785|2026-11-30T00:55:00Z": {
    "number": "S7 5785",
@@ -428,9 +428,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T00:55:00Z",
-   "actual": "2026-11-30T00:55:00Z"
+   "actual": "2026-11-30T01:02:00Z"
   },
   "S7 5305|2026-11-30T01:05:00Z": {
    "number": "S7 5305",
@@ -438,9 +438,9 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T01:05:00Z",
-   "actual": "2026-11-30T01:05:00Z"
+   "actual": "2026-11-30T01:16:00Z"
   },
   "5N 572|2026-11-30T01:05:00Z": {
    "number": "5N 572",
@@ -448,15 +448,86 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T01:05:00Z",
-   "actual": "2026-11-30T01:05:00Z"
+   "actual": "2026-11-30T01:23:00Z"
+  },
+  "S7 5115|2026-11-30T01:20:00Z": {
+   "number": "S7 5115",
+   "airline": "S7",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-11-30T01:20:00Z",
+   "actual": "2026-11-30T01:20:00Z"
+  },
+  "S7 7087|2026-11-30T01:25:00Z": {
+   "number": "S7 7087",
+   "airline": "S7",
+   "to": "NOJ",
+   "to_name": "Noyabrsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-11-30T01:25:00Z",
+   "actual": "2026-11-30T01:36:00Z"
+  },
+  "S7 2504|2026-11-30T01:30:00Z": {
+   "number": "S7 2504",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-11-30T01:30:00Z",
+   "actual": "2026-11-30T01:39:00Z"
+  },
+  "S7 5347|2026-11-30T01:30:00Z": {
+   "number": "S7 5347",
+   "airline": "S7",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-11-30T01:30:00Z",
+   "actual": "2026-11-30T01:44:00Z"
+  },
+  "S7 5231|2026-11-30T02:10:00Z": {
+   "number": "S7 5231",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T02:10:00Z",
+   "actual": "2026-11-30T02:10:00Z"
+  },
+  "DP 6526|2026-11-30T00:50:00Z": {
+   "number": "DP 6526",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T00:50:00Z",
+   "actual": "2026-11-30T02:55:00Z"
+  },
+  "S7 7001|2026-11-30T03:05:00Z": {
+   "number": "S7 7001",
+   "airline": "S7",
+   "to": "BAX",
+   "to_name": "Barnaul",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T03:05:00Z",
+   "actual": "2026-11-30T03:05:00Z"
   }
  },
  "fetched": [
   "2026-11-29T18:07:25Z",
   "2026-11-29T20:07:30Z",
   "2026-11-29T22:07:27Z",
-  "2026-11-30T00:07:27Z"
+  "2026-11-30T00:07:27Z",
+  "2026-11-30T02:07:26Z"
  ]
 }

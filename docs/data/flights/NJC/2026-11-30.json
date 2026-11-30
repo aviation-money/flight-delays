@@ -18,7 +18,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-29T23:00:00Z",
    "actual": null
   },
@@ -41,11 +41,22 @@
    "status": "Expected",
    "scheduled": "2026-11-30T00:45:00Z",
    "actual": null
+  },
+  "FV 6112|2026-11-30T02:05:00Z": {
+   "number": "FV 6112",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-11-30T02:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-11-29T20:07:30Z",
   "2026-11-29T22:07:27Z",
-  "2026-11-30T00:07:27Z"
+  "2026-11-30T00:07:27Z",
+  "2026-11-30T02:07:26Z"
  ]
 }

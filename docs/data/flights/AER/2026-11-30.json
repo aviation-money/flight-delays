@@ -28,13 +28,34 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-29T23:35:00Z",
-   "actual": "2026-11-30T00:10:00Z"
+   "actual": "2026-11-30T01:03:00Z"
+  },
+  "A4 5007|2026-11-30T01:16:00Z": {
+   "number": "A4 5007",
+   "airline": "Azimuth",
+   "to": "Makhachkala",
+   "to_name": "Makhachkala",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-11-30T01:16:00Z",
+   "actual": "2026-11-30T01:16:00Z"
+  },
+  "A4 5051|2026-11-30T03:00:00Z": {
+   "number": "A4 5051",
+   "airline": "Azimuth",
+   "to": "AYT",
+   "to_name": "Antalya",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-11-30T03:00:00Z",
+   "actual": "2026-11-30T03:00:00Z"
   }
  },
  "fetched": [
   "2026-11-29T22:07:27Z",
-  "2026-11-30T00:07:27Z"
+  "2026-11-30T00:07:27Z",
+  "2026-11-30T02:07:26Z"
  ]
 }

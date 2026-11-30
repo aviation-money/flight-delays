@@ -7,7 +7,7 @@
    "airline": "Nordwind",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-8KN",
    "status": "Expected",
    "scheduled": "2026-11-29T23:00:00Z",
    "actual": null
@@ -21,10 +21,31 @@
    "status": "Expected",
    "scheduled": "2026-11-30T00:20:00Z",
    "actual": null
+  },
+  "DP 596|2026-11-30T01:20:00Z": {
+   "number": "DP 596",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-11-30T01:20:00Z",
+   "actual": null
+  },
+  "UT 560|2026-11-30T03:00:00Z": {
+   "number": "UT 560",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-11-30T03:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-11-29T22:07:27Z",
-  "2026-11-30T00:07:27Z"
+  "2026-11-30T00:07:27Z",
+  "2026-11-30T02:07:26Z"
  ]
 }
