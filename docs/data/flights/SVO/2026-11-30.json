@@ -138,19 +138,19 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Boeing 737",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-29T21:55:00Z",
-   "actual": "2026-11-29T21:55:00Z"
+   "actual": "2026-11-29T22:13:00Z"
   },
   "2S 86|2026-11-29T21:55:00Z": {
    "number": "2S 86",
    "airline": "Southwind",
    "to": "IST",
    "to_name": "Istanbul",
-   "model": "Boeing 737 MAX",
-   "status": "Boarding",
+   "model": "Boeing 737 MAX 8",
+   "status": "Departed",
    "scheduled": "2026-11-29T21:55:00Z",
-   "actual": "2026-11-29T21:55:00Z"
+   "actual": "2026-11-29T22:10:00Z"
   },
   "SU 1382|2026-11-29T21:45:00Z": {
    "number": "SU 1382",
@@ -168,9 +168,9 @@
    "to": "OSS",
    "to_name": "Osh",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-29T22:00:00Z",
-   "actual": "2026-11-29T22:00:00Z"
+   "actual": "2026-11-29T22:05:00Z"
   },
   "FV 6805|2026-11-29T22:00:00Z": {
    "number": "FV 6805",
@@ -198,9 +198,9 @@
    "to": "ALA",
    "to_name": "Almaty",
    "model": "Airbus A321",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-29T22:05:00Z",
-   "actual": "2026-11-29T22:05:00Z"
+   "actual": "2026-11-29T22:17:00Z"
   },
   "SU 1482|2026-11-29T22:10:00Z": {
    "number": "SU 1482",
@@ -208,9 +208,9 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Airbus A321",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-29T22:10:00Z",
-   "actual": "2026-11-29T22:10:00Z"
+   "actual": "2026-11-29T22:09:00Z"
   },
   "AT 223|2026-11-29T22:35:00Z": {
    "number": "AT 223",
@@ -218,9 +218,9 @@
    "to": "CMN",
    "to_name": "Casablanca",
    "model": "Boeing 737",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-29T22:35:00Z",
-   "actual": "2026-11-29T22:35:00Z"
+   "actual": "2026-11-29T22:31:00Z"
   },
   "SU 1512|2026-11-29T22:35:00Z": {
    "number": "SU 1512",
@@ -228,7 +228,7 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-29T22:35:00Z",
    "actual": "2026-11-29T22:35:00Z"
   },
@@ -238,7 +238,7 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-29T22:45:00Z",
    "actual": "2026-11-29T22:45:00Z"
   },
@@ -248,9 +248,9 @@
    "to": "KGF",
    "to_name": "Qaraghandy",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-29T22:50:00Z",
-   "actual": "2026-11-29T22:50:00Z"
+   "actual": "2026-11-29T22:48:00Z"
   },
   "SM 792|2026-11-29T22:25:00Z": {
    "number": "SM 792",
@@ -258,12 +258,43 @@
    "to": "DBB",
    "to_name": "El Alamein",
    "model": "Airbus A320 NEO",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-29T22:25:00Z",
-   "actual": "2026-11-29T23:05:00Z"
+   "actual": "2026-11-29T22:50:00Z"
+  },
+  "SM 794|2026-11-29T22:15:00Z": {
+   "number": "SM 794",
+   "airline": "Air Cairo",
+   "to": "DBB",
+   "to_name": "El Alamein",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-11-29T22:15:00Z",
+   "actual": "2026-11-29T23:04:00Z"
+  },
+  "5G 710|2026-11-30T00:10:00Z": {
+   "number": "5G 710",
+   "airline": "Shirak Avia",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Boeing 737",
+   "status": "Canceled",
+   "scheduled": "2026-11-30T00:10:00Z",
+   "actual": "2026-11-30T00:10:00Z"
+  },
+  "UJ 604|2026-11-30T01:00:00Z": {
+   "number": "UJ 604",
+   "airline": "AlMasria",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T01:00:00Z",
+   "actual": "2026-11-30T01:00:00Z"
   }
  },
  "fetched": [
-  "2026-11-29T22:07:27Z"
+  "2026-11-29T22:07:27Z",
+  "2026-11-30T00:07:27Z"
  ]
 }
