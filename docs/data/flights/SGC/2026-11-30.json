@@ -148,9 +148,29 @@
    "to": "CEK",
    "to_name": "Chelyabinsk",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T04:45:00Z",
-   "actual": "2026-11-30T07:00:00Z"
+   "actual": "2026-11-30T07:11:00Z"
+  },
+  "RT 456|2026-11-30T08:05:00Z": {
+   "number": "RT 456",
+   "airline": "Yuvtaero",
+   "to": "NBC",
+   "to_name": "Nizhnekamsk",
+   "model": "Bombardier CRJ200",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T08:05:00Z",
+   "actual": "2026-11-30T08:05:00Z"
+  },
+  "UT 139|2026-11-30T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T08:25:00Z",
+   "actual": "2026-11-30T08:25:00Z"
   }
  },
  "fetched": [
@@ -159,6 +179,7 @@
   "2026-11-30T00:07:27Z",
   "2026-11-30T02:07:26Z",
   "2026-11-30T04:07:33Z",
-  "2026-11-30T06:07:25Z"
+  "2026-11-30T06:07:25Z",
+  "2026-11-30T08:07:29Z"
  ]
 }

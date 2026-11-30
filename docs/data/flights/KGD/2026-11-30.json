@@ -17,7 +17,7 @@
    "airline": "Air Cairo",
    "to": "Sharm el-Sheikh",
    "to_name": "Sharm el-Sheikh",
-   "model": null,
+   "model": "Airbus A320 NEO",
    "status": "Departed",
    "scheduled": "2026-11-30T05:05:00Z",
    "actual": "2026-11-30T05:19:00Z"
@@ -31,6 +31,56 @@
    "status": "Boarding",
    "scheduled": "2026-11-30T06:45:00Z",
    "actual": "2026-11-30T06:45:00Z"
+  },
+  "SU 1001|2026-11-30T07:15:00Z": {
+   "number": "SU 1001",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-11-30T07:15:00Z",
+   "actual": "2026-11-30T07:28:00Z"
+  },
+  "FV 6324|2026-11-30T07:35:00Z": {
+   "number": "FV 6324",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T07:35:00Z",
+   "actual": "2026-11-30T07:35:00Z"
+  },
+  "LUK 9621|2026-11-30T07:30:00Z": {
+   "number": "LUK 9621",
+   "airline": "LUK",
+   "to": "Kaliningrad",
+   "to_name": "Kaliningrad",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-11-30T07:30:00Z",
+   "actual": "2026-11-30T07:41:00Z"
+  },
+  "DP 6836|2026-11-30T08:15:00Z": {
+   "number": "DP 6836",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Canceled",
+   "scheduled": "2026-11-30T08:15:00Z",
+   "actual": "2026-11-30T08:15:00Z"
+  },
+  "U6 404|2026-11-30T08:20:00Z": {
+   "number": "U6 404",
+   "airline": "Ural",
+   "to": "Yekaterinburg",
+   "to_name": "Yekaterinburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T08:20:00Z",
+   "actual": "2026-11-30T08:35:00Z"
   }
  },
  "fetched": [
@@ -38,6 +88,7 @@
   "2026-11-30T00:07:27Z",
   "2026-11-30T02:07:26Z",
   "2026-11-30T04:07:33Z",
-  "2026-11-30T06:07:25Z"
+  "2026-11-30T06:07:25Z",
+  "2026-11-30T08:07:29Z"
  ]
 }

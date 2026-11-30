@@ -68,9 +68,9 @@
    "to": "APU",
    "to_name": "Apucarana",
    "model": "Mil Mi-8",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T05:30:00Z",
-   "actual": "2026-11-30T06:10:00Z"
+   "actual": "2026-11-30T06:14:00Z"
   },
   "RT 276|2026-11-30T06:20:00Z": {
    "number": "RT 276",
@@ -78,9 +78,9 @@
    "to": "RMZ",
    "to_name": "Tobolsk",
    "model": "Bombardier CRJ200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T06:20:00Z",
-   "actual": "2026-11-30T06:20:00Z"
+   "actual": "2026-11-30T06:38:00Z"
   },
   "YC 22|2026-11-30T06:40:00Z": {
    "number": "YC 22",
@@ -88,9 +88,9 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T06:40:00Z",
-   "actual": "2026-11-30T06:40:00Z"
+   "actual": "2026-11-30T07:01:00Z"
   },
   "UTH 8925|2026-11-30T07:00:00Z": {
    "number": "UTH 8925",
@@ -98,9 +98,39 @@
    "to": "WNR",
    "to_name": "Novyy Urengoy",
    "model": null,
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-11-30T07:00:00Z",
-   "actual": "2026-11-30T07:00:00Z"
+   "actual": "2026-11-30T08:00:00Z"
+  },
+  "UT 542|2026-11-30T07:30:00Z": {
+   "number": "UT 542",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-11-30T07:30:00Z",
+   "actual": "2026-11-30T07:30:00Z"
+  },
+  "YC 845|2026-11-30T05:10:00Z": {
+   "number": "YC 845",
+   "airline": "Yamal",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-11-30T05:10:00Z",
+   "actual": "2026-11-30T08:10:00Z"
+  },
+  "YC 222|2026-11-30T05:25:00Z": {
+   "number": "YC 222",
+   "airline": "Yamal",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-11-30T05:25:00Z",
+   "actual": "2026-11-30T08:40:00Z"
   }
  },
  "fetched": [
@@ -109,6 +139,7 @@
   "2026-11-30T00:07:27Z",
   "2026-11-30T02:07:26Z",
   "2026-11-30T04:07:33Z",
-  "2026-11-30T06:07:25Z"
+  "2026-11-30T06:07:25Z",
+  "2026-11-30T08:07:29Z"
  ]
 }

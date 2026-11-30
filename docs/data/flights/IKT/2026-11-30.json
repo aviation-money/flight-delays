@@ -308,7 +308,7 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T04:10:00Z",
    "actual": null
   },
@@ -317,7 +317,7 @@
    "airline": "Aeroflot",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-8MC",
    "status": "Expected",
    "scheduled": "2026-11-30T04:30:00Z",
    "actual": null
@@ -327,7 +327,7 @@
    "airline": "S7",
    "to": "SVX",
    "to_name": "Ekaterinburg",
-   "model": "Boeing 737-800",
+   "model": "Airbus A320",
    "status": "Expected",
    "scheduled": "2026-11-30T04:40:00Z",
    "actual": null
@@ -391,6 +391,16 @@
    "status": "Expected",
    "scheduled": "2026-11-30T06:25:00Z",
    "actual": null
+  },
+  "UT 6238|2026-11-30T09:00:00Z": {
+   "number": "UT 6238",
+   "airline": "UTAir",
+   "to": "BTK",
+   "to_name": "Bratsk",
+   "model": "ATR 72",
+   "status": "Unknown",
+   "scheduled": "2026-11-30T09:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -401,6 +411,7 @@
   "2026-11-30T00:07:27Z",
   "2026-11-30T02:07:26Z",
   "2026-11-30T04:07:33Z",
-  "2026-11-30T06:07:25Z"
+  "2026-11-30T06:07:25Z",
+  "2026-11-30T08:07:29Z"
  ]
 }

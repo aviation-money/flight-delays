@@ -60,7 +60,7 @@
    "model": "Mil Mi",
    "status": "GateClosed",
    "scheduled": "2026-11-30T03:30:00Z",
-   "actual": "2026-11-30T06:00:00Z"
+   "actual": "2026-11-30T08:00:00Z"
   },
   "UT 301|2026-11-30T03:30:00Z": {
    "number": "UT 301",
@@ -98,9 +98,39 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "Mil Mi",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T05:40:00Z",
-   "actual": "2026-11-30T06:10:00Z"
+   "actual": "2026-11-30T06:19:00Z"
+  },
+  "A2 321|2026-11-30T07:40:00Z": {
+   "number": "A2 321",
+   "airline": "A2",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "An-24",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T07:40:00Z",
+   "actual": "2026-11-30T07:40:00Z"
+  },
+  "NF 975|2026-11-30T07:40:00Z": {
+   "number": "NF 975",
+   "airline": "Air Vanuatu",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Mil Mi",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T07:40:00Z",
+   "actual": "2026-11-30T08:10:00Z"
+  },
+  "UT 305|2026-11-30T09:00:00Z": {
+   "number": "UT 305",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T09:00:00Z",
+   "actual": "2026-11-30T09:00:00Z"
   }
  },
  "fetched": [
@@ -109,6 +139,7 @@
   "2026-11-30T00:07:27Z",
   "2026-11-30T02:07:26Z",
   "2026-11-30T04:07:33Z",
-  "2026-11-30T06:07:25Z"
+  "2026-11-30T06:07:25Z",
+  "2026-11-30T08:07:29Z"
  ]
 }
