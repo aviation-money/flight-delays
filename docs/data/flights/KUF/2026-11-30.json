@@ -178,9 +178,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T13:20:00Z",
-   "actual": "2026-11-30T15:50:00Z"
+   "actual": "2026-11-30T16:04:00Z"
   },
   "S7 1074|2026-11-30T16:50:00Z": {
    "number": "S7 1074",
@@ -188,9 +188,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T16:50:00Z",
-   "actual": "2026-11-30T16:50:00Z"
+   "actual": "2026-11-30T16:55:00Z"
   },
   "SU 1215|2026-11-30T16:55:00Z": {
    "number": "SU 1215",
@@ -198,9 +198,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T16:55:00Z",
-   "actual": "2026-11-30T16:55:00Z"
+   "actual": "2026-11-30T17:07:00Z"
+  },
+  "EO 5493|2026-11-30T18:00:00Z": {
+   "number": "EO 5493",
+   "airline": "Pegas Fly",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 777-200",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T18:00:00Z",
+   "actual": "2026-11-30T18:00:00Z"
+  },
+  "SU 1217|2026-11-30T18:55:00Z": {
+   "number": "SU 1217",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T18:55:00Z",
+   "actual": "2026-11-30T18:55:00Z"
   }
  },
  "fetched": [
@@ -214,6 +234,7 @@
   "2026-11-30T10:07:27Z",
   "2026-11-30T12:07:27Z",
   "2026-11-30T14:07:28Z",
-  "2026-11-30T16:07:31Z"
+  "2026-11-30T16:07:31Z",
+  "2026-11-30T18:07:29Z"
  ]
 }
