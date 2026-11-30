@@ -170,7 +170,27 @@
    "model": "Airbus A319",
    "status": "Departed",
    "scheduled": "2026-11-30T17:55:00Z",
-   "actual": "2026-11-30T17:55:00Z"
+   "actual": "2026-11-30T18:05:00Z"
+  },
+  "SU 1781|2026-11-30T18:45:00Z": {
+   "number": "SU 1781",
+   "airline": "Aeroflot",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-11-30T18:45:00Z",
+   "actual": "2026-11-30T19:19:00Z"
+  },
+  "DP 5856|2026-11-30T18:45:00Z": {
+   "number": "DP 5856",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T18:45:00Z",
+   "actual": "2026-11-30T20:40:00Z"
   }
  },
  "fetched": [
@@ -184,6 +204,7 @@
   "2026-11-30T12:07:27Z",
   "2026-11-30T14:07:28Z",
   "2026-11-30T16:07:31Z",
-  "2026-11-30T18:07:29Z"
+  "2026-11-30T18:07:29Z",
+  "2026-11-30T20:07:28Z"
  ]
 }

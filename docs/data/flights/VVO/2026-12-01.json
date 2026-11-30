@@ -30,7 +30,7 @@
    "model": "Airbus A330-300",
    "status": "Expected",
    "scheduled": "2026-11-30T18:10:00Z",
-   "actual": "2026-11-30T18:10:00Z"
+   "actual": "2026-11-30T18:40:00Z"
   },
   "FV 6645|2026-11-30T19:00:00Z": {
    "number": "FV 6645",
@@ -41,11 +41,42 @@
    "status": "Expected",
    "scheduled": "2026-11-30T19:00:00Z",
    "actual": "2026-11-30T19:00:00Z"
+  },
+  "S7 5202|2026-11-30T19:40:00Z": {
+   "number": "S7 5202",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-11-30T19:40:00Z",
+   "actual": "2026-11-30T19:50:00Z"
+  },
+  "S7 6241|2026-11-30T20:35:00Z": {
+   "number": "S7 6241",
+   "airline": "S7",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-11-30T20:35:00Z",
+   "actual": "2026-11-30T20:35:00Z"
+  },
+  "HZ 5696|2026-11-30T22:30:00Z": {
+   "number": "HZ 5696",
+   "airline": "Aurora",
+   "to": "DYR",
+   "to_name": "Anadyr",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-11-30T22:30:00Z",
+   "actual": "2026-11-30T21:00:00Z"
   }
  },
  "fetched": [
   "2026-11-30T14:07:28Z",
   "2026-11-30T16:07:31Z",
-  "2026-11-30T18:07:29Z"
+  "2026-11-30T18:07:29Z",
+  "2026-11-30T20:07:28Z"
  ]
 }

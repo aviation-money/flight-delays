@@ -511,6 +511,36 @@
    "status": "Departed",
    "scheduled": "2026-11-30T17:03:00Z",
    "actual": "2026-11-30T17:03:00Z"
+  },
+  "DP 323|2026-11-30T20:15:00Z": {
+   "number": "DP 323",
+   "airline": "Pobeda",
+   "to": "CEK",
+   "to_name": "Chelyabinsk",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-11-30T20:15:00Z",
+   "actual": "2026-11-30T20:15:00Z"
+  },
+  "A4 5185|2026-11-30T20:00:00Z": {
+   "number": "A4 5185",
+   "airline": "Azimuth",
+   "to": "SKD",
+   "to_name": "Samarkand",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T20:00:00Z",
+   "actual": "2026-11-30T20:20:00Z"
+  },
+  "Y7 3211|2026-11-30T20:30:00Z": {
+   "number": "Y7 3211",
+   "airline": "NordStar",
+   "to": "Minsk",
+   "to_name": "Minsk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-11-30T20:30:00Z",
+   "actual": "2026-11-30T20:30:00Z"
   }
  },
  "fetched": [
@@ -524,6 +554,7 @@
   "2026-11-30T12:07:27Z",
   "2026-11-30T14:07:28Z",
   "2026-11-30T16:07:31Z",
-  "2026-11-30T18:07:29Z"
+  "2026-11-30T18:07:29Z",
+  "2026-11-30T20:07:28Z"
  ]
 }

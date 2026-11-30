@@ -278,9 +278,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T15:15:00Z",
-   "actual": "2026-11-30T17:40:00Z"
+   "actual": "2026-11-30T17:59:00Z"
   },
   "U6 168|2026-11-30T17:55:00Z": {
    "number": "U6 168",
@@ -291,6 +291,16 @@
    "status": "Departed",
    "scheduled": "2026-11-30T17:55:00Z",
    "actual": "2026-11-30T17:51:00Z"
+  },
+  "DP 1264|2026-11-30T18:25:00Z": {
+   "number": "DP 1264",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-11-30T18:25:00Z",
+   "actual": "2026-11-30T19:50:00Z"
   }
  },
  "fetched": [
@@ -304,6 +314,7 @@
   "2026-11-30T12:07:27Z",
   "2026-11-30T14:07:28Z",
   "2026-11-30T16:07:31Z",
-  "2026-11-30T18:07:29Z"
+  "2026-11-30T18:07:29Z",
+  "2026-11-30T20:07:28Z"
  ]
 }

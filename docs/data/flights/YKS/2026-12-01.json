@@ -1,9 +1,31 @@
 {
  "airport": "YKS",
  "date": "2026-12-01",
- "flights": {},
+ "flights": {
+  "R3 295|2026-11-30T19:20:00Z": {
+   "number": "R3 295",
+   "airline": "Yakutia",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-11-30T19:20:00Z",
+   "actual": "2026-11-30T19:27:00Z"
+  },
+  "PI 217|2026-11-30T21:00:00Z": {
+   "number": "PI 217",
+   "airline": "Polar",
+   "to": "Srednekolymsk",
+   "to_name": "Srednekolymsk",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-11-30T21:00:00Z",
+   "actual": "2026-11-30T21:00:00Z"
+  }
+ },
  "fetched": [
   "2026-11-30T16:07:31Z",
-  "2026-11-30T18:07:29Z"
+  "2026-11-30T18:07:29Z",
+  "2026-11-30T20:07:28Z"
  ]
 }
