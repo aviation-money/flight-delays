@@ -38,9 +38,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T03:35:00Z",
-   "actual": "2026-11-30T04:05:00Z"
+   "actual": "2026-11-30T05:24:00Z"
   },
   "YC 9793|2026-11-30T04:15:00Z": {
    "number": "YC 9793",
@@ -48,9 +48,9 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": null,
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-30T04:15:00Z",
-   "actual": "2026-11-30T04:15:00Z"
+   "actual": "2026-11-30T04:36:00Z"
   },
   "4G 9814|2026-11-30T04:00:00Z": {
    "number": "4G 9814",
@@ -58,9 +58,49 @@
    "to": "WNR",
    "to_name": "Novyy Urengoy",
    "model": null,
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-11-30T04:00:00Z",
-   "actual": "2026-11-30T05:00:00Z"
+   "actual": "2026-11-30T05:32:00Z"
+  },
+  "ЯЛ 44|2026-11-30T05:30:00Z": {
+   "number": "ЯЛ 44",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "APU",
+   "to_name": "Apucarana",
+   "model": "Mil Mi-8",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T05:30:00Z",
+   "actual": "2026-11-30T06:10:00Z"
+  },
+  "RT 276|2026-11-30T06:20:00Z": {
+   "number": "RT 276",
+   "airline": "UVT Aero",
+   "to": "RMZ",
+   "to_name": "Tobolsk",
+   "model": "Bombardier CRJ200",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T06:20:00Z",
+   "actual": "2026-11-30T06:20:00Z"
+  },
+  "YC 22|2026-11-30T06:40:00Z": {
+   "number": "YC 22",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T06:40:00Z",
+   "actual": "2026-11-30T06:40:00Z"
+  },
+  "UTH 8925|2026-11-30T07:00:00Z": {
+   "number": "UTH 8925",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-11-30T07:00:00Z",
+   "actual": "2026-11-30T07:00:00Z"
   }
  },
  "fetched": [
@@ -68,6 +108,7 @@
   "2026-11-29T22:07:27Z",
   "2026-11-30T00:07:27Z",
   "2026-11-30T02:07:26Z",
-  "2026-11-30T04:07:33Z"
+  "2026-11-30T04:07:33Z",
+  "2026-11-30T06:07:25Z"
  ]
 }

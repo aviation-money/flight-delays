@@ -137,7 +137,7 @@
    "airline": "VietJetAir",
    "to": "Fukuok",
    "to_name": "Fukuok",
-   "model": "Airbus A321 NEO",
+   "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-11-30T01:20:00Z",
    "actual": "2026-11-30T01:35:00Z"
@@ -158,9 +158,9 @@
    "to": "HTA",
    "to_name": "Chita",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T03:40:00Z",
-   "actual": "2026-11-30T03:40:00Z"
+   "actual": "2026-11-30T03:55:00Z"
   },
   "FV 5707|2026-11-30T03:50:00Z": {
    "number": "FV 5707",
@@ -168,19 +168,19 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T03:50:00Z",
-   "actual": "2026-11-30T03:50:00Z"
+   "actual": "2026-11-30T04:17:00Z"
   },
   "НИ 469|2026-11-30T04:00:00Z": {
    "number": "НИ 469",
    "airline": "Khabavia",
    "to": "BQG",
    "to_name": "Bogorodskoye",
-   "model": "An-24",
-   "status": "Expected",
+   "model": "LET L-410",
+   "status": "Departed",
    "scheduled": "2026-11-30T04:00:00Z",
-   "actual": "2026-11-30T04:00:00Z"
+   "actual": "2026-11-30T04:10:00Z"
   },
   "HZ 5628|2026-11-30T04:00:00Z": {
    "number": "HZ 5628",
@@ -198,19 +198,19 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-11-30T04:45:00Z",
-   "actual": "2026-11-30T04:45:00Z"
+   "actual": "2026-11-30T06:05:00Z"
   },
   "S7 6220|2026-11-30T04:50:00Z": {
    "number": "S7 6220",
    "airline": "S7",
    "to": "VVO",
    "to_name": "Vladivostok",
-   "model": "del2",
-   "status": "Expected",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-11-30T04:50:00Z",
-   "actual": "2026-11-30T04:50:00Z"
+   "actual": "2026-11-30T05:09:00Z"
   },
   "S7 8313|2026-11-30T05:00:00Z": {
    "number": "S7 8313",
@@ -218,9 +218,39 @@
    "to": "Nizhnekamsk",
    "to_name": "Nizhnekamsk",
    "model": "Airbus Industrie А320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T05:00:00Z",
-   "actual": "2026-11-30T05:00:00Z"
+   "actual": "2026-11-30T05:37:00Z"
+  },
+  "HZ 3102|2026-11-30T05:10:00Z": {
+   "number": "HZ 3102",
+   "airline": "Aurora",
+   "to": "Nikolayevsk-na-Amure Airport",
+   "to_name": "Nikolayevsk-na-Amure Airport",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Departed",
+   "scheduled": "2026-11-30T05:10:00Z",
+   "actual": "2026-11-30T05:43:00Z"
+  },
+  "SU 5807|2026-11-30T05:15:00Z": {
+   "number": "SU 5807",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus Industrie А330-200",
+   "status": "Delayed",
+   "scheduled": "2026-11-30T05:15:00Z",
+   "actual": "2026-11-30T05:50:00Z"
+  },
+  "FV 6280|2026-11-30T07:05:00Z": {
+   "number": "FV 6280",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300",
+   "status": "Expected",
+   "scheduled": "2026-11-30T07:05:00Z",
+   "actual": "2026-11-30T07:05:00Z"
   }
  },
  "fetched": [
@@ -231,6 +261,7 @@
   "2026-11-29T22:07:27Z",
   "2026-11-30T00:07:27Z",
   "2026-11-30T02:07:26Z",
-  "2026-11-30T04:07:33Z"
+  "2026-11-30T04:07:33Z",
+  "2026-11-30T06:07:25Z"
  ]
 }
