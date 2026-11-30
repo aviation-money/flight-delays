@@ -98,9 +98,9 @@
    "to": "Keperveem",
    "to_name": "Keperveem",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T01:30:00Z",
-   "actual": "2026-11-30T01:30:00Z"
+   "actual": "2026-11-30T02:13:00Z"
   },
   "IO 9659|2026-11-30T01:30:00Z": {
    "number": "IO 9659",
@@ -108,9 +108,39 @@
    "to": "Kupol",
    "to_name": "Kupol",
    "model": "An-24",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T01:30:00Z",
-   "actual": "2026-11-30T02:30:00Z"
+   "actual": "2026-11-30T03:12:00Z"
+  },
+  "FV 6290|2026-11-30T03:35:00Z": {
+   "number": "FV 6290",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T03:35:00Z",
+   "actual": "2026-11-30T03:35:00Z"
+  },
+  "IO 9707|2026-11-30T03:30:00Z": {
+   "number": "IO 9707",
+   "airline": "IrAero",
+   "to": "Baimskaya",
+   "to_name": "Baimskaya",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T03:30:00Z",
+   "actual": "2026-11-30T04:00:00Z"
+  },
+  "HZ 5613|2026-11-30T04:50:00Z": {
+   "number": "HZ 5613",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-11-30T04:50:00Z",
+   "actual": "2026-11-30T04:50:00Z"
   }
  },
  "fetched": [
@@ -120,6 +150,7 @@
   "2026-11-29T20:07:30Z",
   "2026-11-29T22:07:27Z",
   "2026-11-30T00:07:27Z",
-  "2026-11-30T02:07:26Z"
+  "2026-11-30T02:07:26Z",
+  "2026-11-30T04:07:33Z"
  ]
 }

@@ -8,9 +8,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T02:50:00Z",
-   "actual": "2026-11-30T02:50:00Z"
+   "actual": "2026-11-30T02:58:00Z"
   },
   "YC 189|2026-11-30T03:05:00Z": {
    "number": "YC 189",
@@ -18,15 +18,56 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T03:05:00Z",
-   "actual": "2026-11-30T03:05:00Z"
+   "actual": "2026-11-30T03:06:00Z"
+  },
+  "S7 2572|2026-11-30T03:20:00Z": {
+   "number": "S7 2572",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-11-30T03:20:00Z",
+   "actual": "2026-11-30T03:20:00Z"
+  },
+  "WZ 5304|2026-11-30T03:35:00Z": {
+   "number": "WZ 5304",
+   "airline": "Red Wings",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T03:35:00Z",
+   "actual": "2026-11-30T04:05:00Z"
+  },
+  "YC 9793|2026-11-30T04:15:00Z": {
+   "number": "YC 9793",
+   "airline": "Yamal",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-11-30T04:15:00Z",
+   "actual": "2026-11-30T04:15:00Z"
+  },
+  "4G 9814|2026-11-30T04:00:00Z": {
+   "number": "4G 9814",
+   "airline": "Gazpromavia",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-11-30T04:00:00Z",
+   "actual": "2026-11-30T05:00:00Z"
   }
  },
  "fetched": [
   "2026-11-29T20:07:30Z",
   "2026-11-29T22:07:27Z",
   "2026-11-30T00:07:27Z",
-  "2026-11-30T02:07:26Z"
+  "2026-11-30T02:07:26Z",
+  "2026-11-30T04:07:33Z"
  ]
 }
