@@ -97,7 +97,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-11-30T11:00:00Z",
    "actual": "2026-11-30T11:01:00Z"
@@ -108,9 +108,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T12:10:00Z",
-   "actual": "2026-11-30T12:10:00Z"
+   "actual": "2026-11-30T12:20:00Z"
   },
   "RT 239|2026-11-30T12:20:00Z": {
    "number": "RT 239",
@@ -118,9 +118,19 @@
    "to": "USK",
    "to_name": "Usinsk",
    "model": "Bombardier",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T12:20:00Z",
-   "actual": "2026-11-30T12:20:00Z"
+   "actual": "2026-11-30T12:24:00Z"
+  },
+  "FV 6074|2026-11-30T13:25:00Z": {
+   "number": "FV 6074",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-11-30T13:25:00Z",
+   "actual": "2026-11-30T13:47:00Z"
   }
  },
  "fetched": [
@@ -132,6 +142,7 @@
   "2026-11-30T06:07:25Z",
   "2026-11-30T08:07:29Z",
   "2026-11-30T10:07:27Z",
-  "2026-11-30T12:07:27Z"
+  "2026-11-30T12:07:27Z",
+  "2026-11-30T14:07:28Z"
  ]
 }

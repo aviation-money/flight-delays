@@ -188,9 +188,9 @@
    "to": "LBD",
    "to_name": "Khudzhand",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T12:40:00Z",
-   "actual": "2026-11-30T12:40:00Z"
+   "actual": "2026-11-30T13:50:00Z"
   },
   "UT 296|2026-11-30T13:00:00Z": {
    "number": "UT 296",
@@ -198,9 +198,19 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T13:00:00Z",
-   "actual": "2026-11-30T13:00:00Z"
+   "actual": "2026-11-30T13:21:00Z"
+  },
+  "UT 119|2026-11-30T13:45:00Z": {
+   "number": "UT 119",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-11-30T13:45:00Z",
+   "actual": "2026-11-30T13:45:00Z"
   }
  },
  "fetched": [
@@ -212,6 +222,7 @@
   "2026-11-30T06:07:25Z",
   "2026-11-30T08:07:29Z",
   "2026-11-30T10:07:27Z",
-  "2026-11-30T12:07:27Z"
+  "2026-11-30T12:07:27Z",
+  "2026-11-30T14:07:28Z"
  ]
 }

@@ -207,7 +207,7 @@
    "airline": "UTAir",
    "to": "SGC",
    "to_name": "Surgut",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-11-30T09:50:00Z",
    "actual": "2026-11-30T10:35:00Z"
@@ -318,7 +318,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T11:10:00Z",
    "actual": "2026-11-30T11:37:00Z"
   },
@@ -341,6 +341,56 @@
    "status": "Expected",
    "scheduled": "2026-11-30T13:05:00Z",
    "actual": "2026-11-30T13:05:00Z"
+  },
+  "FV 6570|2026-11-30T12:28:00Z": {
+   "number": "FV 6570",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-11-30T12:28:00Z",
+   "actual": "2026-11-30T12:28:00Z"
+  },
+  "SU 1151|2026-11-30T13:04:00Z": {
+   "number": "SU 1151",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-11-30T13:04:00Z",
+   "actual": "2026-11-30T13:04:00Z"
+  },
+  "SU 1125|2026-11-30T14:05:00Z": {
+   "number": "SU 1125",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T14:05:00Z",
+   "actual": "2026-11-30T14:05:00Z"
+  },
+  "FV 6129|2026-11-30T14:55:00Z": {
+   "number": "FV 6129",
+   "airline": "Rossiya",
+   "to": "PEE",
+   "to_name": "Perm",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-11-30T14:55:00Z",
+   "actual": "2026-11-30T14:55:00Z"
+  },
+  "3F 3350|2026-11-30T15:00:00Z": {
+   "number": "3F 3350",
+   "airline": "FlyOne Armenia",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-11-30T15:00:00Z",
+   "actual": "2026-11-30T15:00:00Z"
   }
  },
  "fetched": [
@@ -351,6 +401,7 @@
   "2026-11-30T06:07:25Z",
   "2026-11-30T08:07:29Z",
   "2026-11-30T10:07:27Z",
-  "2026-11-30T12:07:27Z"
+  "2026-11-30T12:07:27Z",
+  "2026-11-30T14:07:28Z"
  ]
 }
