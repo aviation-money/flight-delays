@@ -18,13 +18,44 @@
    "to": "Utapao",
    "to_name": "Utapao",
    "model": "Airbus A330-200",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T20:00:00Z",
    "actual": "2026-11-30T20:00:00Z"
+  },
+  "S7 5310|2026-11-30T21:15:00Z": {
+   "number": "S7 5310",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-11-30T21:15:00Z",
+   "actual": "2026-11-30T21:15:00Z"
+  },
+  "SZ 214|2026-11-30T21:45:00Z": {
+   "number": "SZ 214",
+   "airline": "Somon Air",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-11-30T21:45:00Z",
+   "actual": "2026-11-30T21:45:00Z"
+  },
+  "KV 129|2026-11-30T22:25:00Z": {
+   "number": "KV 129",
+   "airline": "KrasAvia",
+   "to": "TOF",
+   "to_name": "Tomsk",
+   "model": "ATR 42-500",
+   "status": "Expected",
+   "scheduled": "2026-11-30T22:25:00Z",
+   "actual": "2026-11-30T22:25:00Z"
   }
  },
  "fetched": [
   "2026-11-30T18:07:29Z",
-  "2026-11-30T20:07:28Z"
+  "2026-11-30T20:07:28Z",
+  "2026-11-30T22:07:34Z"
  ]
 }

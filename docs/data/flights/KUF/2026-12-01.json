@@ -8,12 +8,33 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T20:40:00Z",
-   "actual": "2026-11-30T20:40:00Z"
+   "actual": "2026-11-30T21:23:00Z"
+  },
+  "NE 447|2026-11-30T21:30:00Z": {
+   "number": "NE 447",
+   "airline": "Nesma",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T21:30:00Z",
+   "actual": "2026-11-30T21:30:00Z"
+  },
+  "UT 478|2026-11-30T21:35:00Z": {
+   "number": "UT 478",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-11-30T21:35:00Z",
+   "actual": "2026-11-30T21:47:00Z"
   }
  },
  "fetched": [
-  "2026-11-30T20:07:28Z"
+  "2026-11-30T20:07:28Z",
+  "2026-11-30T22:07:34Z"
  ]
 }
