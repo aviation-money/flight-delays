@@ -45,7 +45,7 @@
   "DP 624|2026-12-01T10:50:00Z": {
    "number": "DP 624",
    "airline": "Pobeda",
-   "to": "Saint-Petersburg",
+   "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
    "status": "Departed",
@@ -68,7 +68,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A319",
-   "status": "Unknown",
+   "status": "Expected",
    "scheduled": "2026-12-01T14:55:00Z",
    "actual": null
   },
@@ -77,19 +77,39 @@
    "airline": "Rossiya",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-900",
-   "status": "Expected",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-01T15:55:00Z",
-   "actual": null
+   "actual": "2026-12-01T16:21:00Z"
   },
   "I8 307|2026-12-01T16:30:00Z": {
    "number": "I8 307",
    "airline": "Izhavia",
-   "to": "DME",
+   "to": "Moscow",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
    "status": "Unknown",
    "scheduled": "2026-12-01T16:30:00Z",
+   "actual": null
+  },
+  "N4 354|2026-12-01T17:25:00Z": {
+   "number": "N4 354",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-01T17:25:00Z",
+   "actual": null
+  },
+  "FV 6886|2026-12-01T18:30:00Z": {
+   "number": "FV 6886",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-01T18:30:00Z",
    "actual": null
   }
  },
@@ -104,6 +124,7 @@
   "2026-12-01T10:07:35Z",
   "2026-12-01T12:07:28Z",
   "2026-12-01T14:07:30Z",
-  "2026-12-01T16:07:28Z"
+  "2026-12-01T16:07:28Z",
+  "2026-12-01T18:07:27Z"
  ]
 }
