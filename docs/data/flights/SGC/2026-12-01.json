@@ -148,9 +148,9 @@
    "to": "Beloyarskiy",
    "to_name": "Beloyarskiy",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T07:10:00Z",
-   "actual": "2026-12-01T07:40:00Z"
+   "actual": "2026-12-01T08:09:00Z"
   },
   "UT 139|2026-12-01T08:25:00Z": {
    "number": "UT 139",
@@ -158,9 +158,29 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-01T08:25:00Z",
-   "actual": "2026-12-01T08:25:00Z"
+   "actual": "2026-12-01T08:53:00Z"
+  },
+  "UT 709|2026-12-01T09:45:00Z": {
+   "number": "UT 709",
+   "airline": "UTAir",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-01T09:45:00Z",
+   "actual": "2026-12-01T09:45:00Z"
+  },
+  "UT 111|2026-12-01T10:00:00Z": {
+   "number": "UT 111",
+   "airline": "UTAir",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T10:00:00Z",
+   "actual": "2026-12-01T10:00:00Z"
   }
  },
  "fetched": [
@@ -170,6 +190,7 @@
   "2026-12-01T02:07:27Z",
   "2026-12-01T04:07:29Z",
   "2026-12-01T06:07:27Z",
-  "2026-12-01T08:07:26Z"
+  "2026-12-01T08:07:26Z",
+  "2026-12-01T10:07:35Z"
  ]
 }

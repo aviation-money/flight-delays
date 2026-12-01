@@ -198,9 +198,9 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus Industrie А320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T08:30:00Z",
-   "actual": "2026-12-01T08:30:00Z"
+   "actual": "2026-12-01T08:39:00Z"
   },
   "HZ 5601|2026-12-01T09:00:00Z": {
    "number": "HZ 5601",
@@ -208,9 +208,49 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T09:00:00Z",
-   "actual": "2026-12-01T09:00:00Z"
+   "actual": "2026-12-01T09:05:00Z"
+  },
+  "EU 2926|2026-12-01T09:15:00Z": {
+   "number": "EU 2926",
+   "airline": "Chengdu",
+   "to": "HRB",
+   "to_name": "Harbin",
+   "model": "Comac C909/ARJ21-700",
+   "status": "Departed",
+   "scheduled": "2026-12-01T09:15:00Z",
+   "actual": "2026-12-01T09:23:00Z"
+  },
+  "HZ 5642|2026-12-01T09:25:00Z": {
+   "number": "HZ 5642",
+   "airline": "Aurora",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-01T09:25:00Z",
+   "actual": "2026-12-01T09:40:00Z"
+  },
+  "HZ 5624|2026-12-01T10:00:00Z": {
+   "number": "HZ 5624",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-01T10:00:00Z",
+   "actual": "2026-12-01T10:00:00Z"
+  },
+  "HZ 5640|2026-12-01T10:40:00Z": {
+   "number": "HZ 5640",
+   "airline": "Aurora",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-01T10:40:00Z",
+   "actual": "2026-12-01T10:40:00Z"
   }
  },
  "fetched": [
@@ -223,6 +263,7 @@
   "2026-12-01T02:07:27Z",
   "2026-12-01T04:07:29Z",
   "2026-12-01T06:07:27Z",
-  "2026-12-01T08:07:26Z"
+  "2026-12-01T08:07:26Z",
+  "2026-12-01T10:07:35Z"
  ]
 }
