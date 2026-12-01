@@ -1,9 +1,21 @@
 {
  "airport": "YKS",
  "date": "2026-12-02",
- "flights": {},
+ "flights": {
+  "R3 491|2026-12-01T20:30:00Z": {
+   "number": "R3 491",
+   "airline": "Yakutia",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-01T20:30:00Z",
+   "actual": "2026-12-01T20:30:00Z"
+  }
+ },
  "fetched": [
   "2026-12-01T16:07:28Z",
-  "2026-12-01T18:07:27Z"
+  "2026-12-01T18:07:27Z",
+  "2026-12-01T20:07:28Z"
  ]
 }

@@ -338,14 +338,14 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-01T16:35:00Z",
-   "actual": "2026-12-01T17:40:00Z"
+   "actual": "2026-12-01T18:23:00Z"
   },
   "A4 6011|2026-12-01T17:00:00Z": {
    "number": "A4 6011",
    "airline": "Azimuth",
-   "to": "Makhachkala",
+   "to": "MCX",
    "to_name": "Makhachkala",
    "model": "Sukhoi Superjet 100",
    "status": "Departed",
@@ -357,10 +357,10 @@
    "airline": "Al Masria",
    "to": "Sharm el Sheikh",
    "to_name": "Sharm el Sheikh",
-   "model": null,
-   "status": "GateClosed",
+   "model": "Boeing 737-400",
+   "status": "Departed",
    "scheduled": "2026-12-01T18:00:00Z",
-   "actual": "2026-12-01T18:00:00Z"
+   "actual": "2026-12-01T18:03:00Z"
   },
   "A4 6021|2026-12-01T18:20:00Z": {
    "number": "A4 6021",
@@ -368,9 +368,19 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-01T18:20:00Z",
-   "actual": "2026-12-01T18:20:00Z"
+   "actual": "2026-12-01T19:25:00Z"
+  },
+  "A4 6287|2026-12-01T19:20:00Z": {
+   "number": "A4 6287",
+   "airline": "Azimuth",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T19:20:00Z",
+   "actual": "2026-12-01T19:20:00Z"
   }
  },
  "fetched": [
@@ -384,6 +394,7 @@
   "2026-12-01T12:07:28Z",
   "2026-12-01T14:07:30Z",
   "2026-12-01T16:07:28Z",
-  "2026-12-01T18:07:27Z"
+  "2026-12-01T18:07:27Z",
+  "2026-12-01T20:07:28Z"
  ]
 }

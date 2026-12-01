@@ -1,0 +1,39 @@
+{
+ "airport": "UFA",
+ "date": "2026-12-02",
+ "flights": {
+  "FV 5975|2026-12-01T19:05:00Z": {
+   "number": "FV 5975",
+   "airline": "Rossiya",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T19:05:00Z",
+   "actual": "2026-12-01T19:20:00Z"
+  },
+  "FZ 986|2026-12-01T20:05:00Z": {
+   "number": "FZ 986",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-01T20:05:00Z",
+   "actual": "2026-12-01T20:05:00Z"
+  },
+  "NE 457|2026-12-01T19:55:00Z": {
+   "number": "NE 457",
+   "airline": "Nesma",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T19:55:00Z",
+   "actual": "2026-12-01T20:35:00Z"
+  }
+ },
+ "fetched": [
+  "2026-12-01T20:07:28Z"
+ ]
+}
