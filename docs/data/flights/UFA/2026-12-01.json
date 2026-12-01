@@ -28,9 +28,9 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Boeing 737-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T22:10:00Z",
-   "actual": "2026-11-30T22:10:00Z"
+   "actual": "2026-11-30T22:29:00Z"
   },
   "Y7 4011|2026-11-30T22:55:00Z": {
    "number": "Y7 4011",
@@ -38,9 +38,9 @@
    "to": "NSK",
    "to_name": "Norilsk",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T22:55:00Z",
-   "actual": "2026-11-30T22:55:00Z"
+   "actual": "2026-11-30T23:26:00Z"
   },
   "FV 5973|2026-11-30T22:30:00Z": {
    "number": "FV 5973",
@@ -48,13 +48,44 @@
    "to": "HRG",
    "to_name": "Hurghada",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T22:30:00Z",
-   "actual": "2026-11-30T23:00:00Z"
+   "actual": "2026-11-30T23:41:00Z"
+  },
+  "UT 6107|2026-11-30T23:40:00Z": {
+   "number": "UT 6107",
+   "airline": "UTAir",
+   "to": "IAA",
+   "to_name": "Igarka",
+   "model": "Boeing 737-400",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T23:40:00Z",
+   "actual": "2026-11-30T23:40:00Z"
+  },
+  "FV 6412|2026-12-01T00:30:00Z": {
+   "number": "FV 6412",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-01T00:30:00Z",
+   "actual": "2026-12-01T00:30:00Z"
+  },
+  "DP 977|2026-12-01T00:55:00Z": {
+   "number": "DP 977",
+   "airline": "Pobeda",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T00:55:00Z",
+   "actual": "2026-12-01T00:55:00Z"
   }
  },
  "fetched": [
   "2026-11-30T20:07:28Z",
-  "2026-11-30T22:07:34Z"
+  "2026-11-30T22:07:34Z",
+  "2026-12-01T00:07:35Z"
  ]
 }

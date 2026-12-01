@@ -8,12 +8,43 @@
    "to": "Chelyabinsk",
    "to_name": "Chelyabinsk",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-11-30T21:10:00Z",
-   "actual": "2026-11-30T21:10:00Z"
+   "actual": "2026-11-30T22:24:00Z"
+  },
+  "N4 806|2026-11-30T22:45:00Z": {
+   "number": "N4 806",
+   "airline": "Nordwind",
+   "to": "GOJ",
+   "to_name": "Nizhniy Novgorod",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-11-30T22:45:00Z",
+   "actual": "2026-12-01T00:05:00Z"
+  },
+  "FZ 978|2026-12-01T00:30:00Z": {
+   "number": "FZ 978",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T00:30:00Z",
+   "actual": "2026-12-01T00:30:00Z"
+  },
+  "A4 6287|2026-12-01T00:50:00Z": {
+   "number": "A4 6287",
+   "airline": "Azimuth",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-01T00:50:00Z",
+   "actual": "2026-12-01T00:50:00Z"
   }
  },
  "fetched": [
-  "2026-11-30T22:07:34Z"
+  "2026-11-30T22:07:34Z",
+  "2026-12-01T00:07:35Z"
  ]
 }

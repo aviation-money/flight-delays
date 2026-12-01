@@ -47,14 +47,55 @@
    "airline": "flydubai",
    "to": "DXB",
    "to_name": "Dubai",
+   "model": "Boeing 737 MAX 8",
+   "status": "Departed",
+   "scheduled": "2026-11-30T21:20:00Z",
+   "actual": "2026-11-30T22:04:00Z"
+  },
+  "FV 6122|2026-12-01T00:05:00Z": {
+   "number": "FV 6122",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
    "model": "Boeing 737-800",
    "status": "GateClosed",
-   "scheduled": "2026-11-30T21:20:00Z",
-   "actual": "2026-11-30T21:45:00Z"
+   "scheduled": "2026-12-01T00:05:00Z",
+   "actual": "2026-12-01T00:05:00Z"
+  },
+  "DP 6542|2026-12-01T01:00:00Z": {
+   "number": "DP 6542",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T01:00:00Z",
+   "actual": "2026-12-01T01:00:00Z"
+  },
+  "FV 6402|2026-12-01T01:00:00Z": {
+   "number": "FV 6402",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T01:00:00Z",
+   "actual": "2026-12-01T01:00:00Z"
+  },
+  "U6 2007|2026-12-01T01:05:00Z": {
+   "number": "U6 2007",
+   "airline": "Ural",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T01:05:00Z",
+   "actual": "2026-12-01T01:05:00Z"
   }
  },
  "fetched": [
   "2026-11-30T20:07:28Z",
-  "2026-11-30T22:07:34Z"
+  "2026-11-30T22:07:34Z",
+  "2026-12-01T00:07:35Z"
  ]
 }

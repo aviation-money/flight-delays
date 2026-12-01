@@ -1,8 +1,20 @@
 {
  "airport": "GOJ",
  "date": "2026-12-01",
- "flights": {},
+ "flights": {
+  "Y7 3241|2026-11-30T23:50:00Z": {
+   "number": "Y7 3241",
+   "airline": "NordStar",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-11-30T23:50:00Z",
+   "actual": "2026-11-30T23:50:00Z"
+  }
+ },
  "fetched": [
-  "2026-11-30T22:07:34Z"
+  "2026-11-30T22:07:34Z",
+  "2026-12-01T00:07:35Z"
  ]
 }

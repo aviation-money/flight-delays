@@ -8,7 +8,7 @@
    "to": "NQZ",
    "to_name": "Astana",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-30T21:45:00Z",
    "actual": "2026-11-30T21:39:00Z"
   },
@@ -18,9 +18,9 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Airbus A321",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-30T22:00:00Z",
-   "actual": "2026-11-30T22:00:00Z"
+   "actual": "2026-11-30T22:04:00Z"
   },
   "FZ 974|2026-11-30T22:10:00Z": {
    "number": "FZ 974",
@@ -28,12 +28,33 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737 MAX 8",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-11-30T22:10:00Z",
-   "actual": "2026-11-30T22:10:00Z"
+   "actual": "2026-11-30T22:38:00Z"
+  },
+  "RT 547|2026-12-01T00:20:00Z": {
+   "number": "RT 547",
+   "airline": "UVT Aero",
+   "to": "TOF",
+   "to_name": "Tomsk",
+   "model": "Canadair CRJ 200",
+   "status": "Boarding",
+   "scheduled": "2026-12-01T00:20:00Z",
+   "actual": "2026-12-01T00:20:00Z"
+  },
+  "NE 659|2026-12-01T00:20:00Z": {
+   "number": "NE 659",
+   "airline": "Nesma",
+   "to": "Sharm El Sheikh",
+   "to_name": "Sharm El Sheikh",
+   "model": "Airbus A320",
+   "status": "Canceled",
+   "scheduled": "2026-12-01T00:20:00Z",
+   "actual": "2026-12-01T00:20:00Z"
   }
  },
  "fetched": [
-  "2026-11-30T22:07:34Z"
+  "2026-11-30T22:07:34Z",
+  "2026-12-01T00:07:35Z"
  ]
 }

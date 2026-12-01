@@ -8,9 +8,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T22:45:00Z",
-   "actual": "2026-11-30T22:45:00Z"
+   "actual": "2026-11-30T22:41:00Z"
   },
   "HZ 5625|2026-11-30T22:45:00Z": {
    "number": "HZ 5625",
@@ -18,9 +18,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T22:45:00Z",
-   "actual": "2026-11-30T22:45:00Z"
+   "actual": "2026-11-30T22:34:00Z"
   },
   "TG 2651|2026-11-30T23:00:00Z": {
    "number": "TG 2651",
@@ -28,9 +28,39 @@
    "to": "GVN",
    "to_name": "Sovetskaya Gavan",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-11-30T23:00:00Z",
    "actual": "2026-11-30T23:00:00Z"
+  },
+  "ATI 6501|2026-12-01T00:00:00Z": {
+   "number": "ATI 6501",
+   "airline": "ATI",
+   "to": "NGK",
+   "to_name": "Nogliki-Sakhalin Island",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-01T00:00:00Z",
+   "actual": "2026-12-01T00:00:00Z"
+  },
+  "HZ 5627|2026-12-01T00:40:00Z": {
+   "number": "HZ 5627",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T00:40:00Z",
+   "actual": "2026-12-01T00:40:00Z"
+  },
+  "HZ 3006|2026-12-01T00:15:00Z": {
+   "number": "HZ 3006",
+   "airline": "Aurora",
+   "to": "OHH",
+   "to_name": "Okha",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T00:15:00Z",
+   "actual": "2026-12-01T01:00:00Z"
   }
  },
  "fetched": [
@@ -38,6 +68,7 @@
   "2026-11-30T16:07:31Z",
   "2026-11-30T18:07:29Z",
   "2026-11-30T20:07:28Z",
-  "2026-11-30T22:07:34Z"
+  "2026-11-30T22:07:34Z",
+  "2026-12-01T00:07:35Z"
  ]
 }
