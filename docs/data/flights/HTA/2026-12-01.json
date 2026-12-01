@@ -71,6 +71,26 @@
    "status": "Expected",
    "scheduled": "2026-12-01T02:40:00Z",
    "actual": "2026-12-01T02:40:00Z"
+  },
+  "WZ 5060|2026-12-01T03:00:00Z": {
+   "number": "WZ 5060",
+   "airline": "Red Wings",
+   "to": "TOF",
+   "to_name": "Tomsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-01T03:00:00Z",
+   "actual": "2026-12-01T03:32:00Z"
+  },
+  "IO 176|2026-12-01T04:15:00Z": {
+   "number": "IO 176",
+   "airline": "IrAero",
+   "to": "Chara",
+   "to_name": "Chara",
+   "model": "An-24",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T04:15:00Z",
+   "actual": "2026-12-01T04:15:00Z"
   }
  },
  "fetched": [
@@ -79,6 +99,7 @@
   "2026-11-30T20:07:28Z",
   "2026-11-30T22:07:34Z",
   "2026-12-01T00:07:35Z",
-  "2026-12-01T02:07:27Z"
+  "2026-12-01T02:07:27Z",
+  "2026-12-01T04:07:29Z"
  ]
 }

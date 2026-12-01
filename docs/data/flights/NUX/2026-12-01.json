@@ -8,9 +8,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-01T02:50:00Z",
-   "actual": "2026-12-01T02:50:00Z"
+   "actual": "2026-12-01T02:59:00Z"
   },
   "YC 189|2026-12-01T03:05:00Z": {
    "number": "YC 189",
@@ -18,15 +18,86 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-01T03:05:00Z",
-   "actual": "2026-12-01T03:05:00Z"
+   "actual": "2026-12-01T03:16:00Z"
+  },
+  "S7 2572|2026-12-01T03:20:00Z": {
+   "number": "S7 2572",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-01T03:20:00Z",
+   "actual": "2026-12-01T03:37:00Z"
+  },
+  "4G 9814|2026-12-01T03:30:00Z": {
+   "number": "4G 9814",
+   "airline": "Gazpromavia",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-01T03:30:00Z",
+   "actual": "2026-12-01T03:44:00Z"
+  },
+  "UTH 8906|2026-12-01T04:00:00Z": {
+   "number": "UTH 8906",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Vankor",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T04:00:00Z",
+   "actual": "2026-12-01T04:00:00Z"
+  },
+  "UTH 8925|2026-12-01T04:20:00Z": {
+   "number": "UTH 8925",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-01T04:20:00Z",
+   "actual": "2026-12-01T04:20:00Z"
+  },
+  "UTH 9928|2026-12-01T04:30:00Z": {
+   "number": "UTH 9928",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Vankor",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T04:30:00Z",
+   "actual": "2026-12-01T04:30:00Z"
+  },
+  "UTH 8910|2026-12-01T04:40:00Z": {
+   "number": "UTH 8910",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Vankor",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T04:40:00Z",
+   "actual": "2026-12-01T04:40:00Z"
+  },
+  "UTH 8920|2026-12-01T04:50:00Z": {
+   "number": "UTH 8920",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Vankor",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T04:50:00Z",
+   "actual": "2026-12-01T04:50:00Z"
   }
  },
  "fetched": [
   "2026-11-30T20:07:28Z",
   "2026-11-30T22:07:34Z",
   "2026-12-01T00:07:35Z",
-  "2026-12-01T02:07:27Z"
+  "2026-12-01T02:07:27Z",
+  "2026-12-01T04:07:29Z"
  ]
 }
