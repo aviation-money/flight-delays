@@ -171,6 +171,26 @@
    "status": "Expected",
    "scheduled": "2026-12-01T13:00:00Z",
    "actual": null
+  },
+  "FV 6066|2026-12-01T13:40:00Z": {
+   "number": "FV 6066",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-01T13:40:00Z",
+   "actual": null
+  },
+  "N4 228|2026-12-01T15:00:00Z": {
+   "number": "N4 228",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-01T15:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -181,6 +201,7 @@
   "2026-12-01T06:07:27Z",
   "2026-12-01T08:07:26Z",
   "2026-12-01T10:07:35Z",
-  "2026-12-01T12:07:28Z"
+  "2026-12-01T12:07:28Z",
+  "2026-12-01T14:07:30Z"
  ]
 }

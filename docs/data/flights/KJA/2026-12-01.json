@@ -317,7 +317,7 @@
    "airline": "Rossiya",
    "to": "SVX",
    "to_name": "Ekaterinburg",
-   "model": "Sukhoi Superjet 100-95",
+   "model": "Sukhoi Superjet 100",
    "status": "Departed",
    "scheduled": "2026-12-01T07:55:00Z",
    "actual": "2026-12-01T11:55:00Z"
@@ -328,7 +328,7 @@
    "to": "Kharbin",
    "to_name": "Kharbin",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T12:25:00Z",
    "actual": "2026-12-01T12:25:00Z"
   },
@@ -338,7 +338,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T12:25:00Z",
    "actual": "2026-12-01T12:25:00Z"
   },
@@ -348,7 +348,7 @@
    "to": "CAN",
    "to_name": "Guangzhou",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T12:35:00Z",
    "actual": "2026-12-01T12:35:00Z"
   },
@@ -358,7 +358,7 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Sukhoi Superjet 100-95",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-01T12:50:00Z",
    "actual": "2026-12-01T12:50:00Z"
   },
@@ -368,9 +368,49 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-01T13:05:00Z",
    "actual": "2026-12-01T13:05:00Z"
+  },
+  "FV 6621|2026-12-01T13:15:00Z": {
+   "number": "FV 6621",
+   "airline": "Rossiya",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-01T13:15:00Z",
+   "actual": "2026-12-01T13:15:00Z"
+  },
+  "FV 6725|2026-12-01T13:25:00Z": {
+   "number": "FV 6725",
+   "airline": "Rossiya",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-01T13:25:00Z",
+   "actual": "2026-12-01T13:25:00Z"
+  },
+  "FV 6685|2026-12-01T14:25:00Z": {
+   "number": "FV 6685",
+   "airline": "Rossiya",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Expected",
+   "scheduled": "2026-12-01T14:25:00Z",
+   "actual": "2026-12-01T14:25:00Z"
+  },
+  "S7 5320|2026-12-01T15:00:00Z": {
+   "number": "S7 5320",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-01T15:00:00Z",
+   "actual": "2026-12-01T15:00:00Z"
   }
  },
  "fetched": [
@@ -383,6 +423,7 @@
   "2026-12-01T06:07:27Z",
   "2026-12-01T08:07:26Z",
   "2026-12-01T10:07:35Z",
-  "2026-12-01T12:07:28Z"
+  "2026-12-01T12:07:28Z",
+  "2026-12-01T14:07:30Z"
  ]
 }

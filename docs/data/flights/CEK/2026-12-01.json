@@ -97,10 +97,10 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus",
-   "status": "Expected",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-12-01T12:30:00Z",
-   "actual": "2026-12-01T12:30:00Z"
+   "actual": "2026-12-01T12:38:00Z"
   },
   "S7 5028|2026-12-01T12:00:00Z": {
    "number": "S7 5028",
@@ -108,9 +108,19 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-01T12:00:00Z",
-   "actual": "2026-12-01T12:50:00Z"
+   "actual": "2026-12-01T13:24:00Z"
+  },
+  "SU 1423|2026-12-01T14:30:00Z": {
+   "number": "SU 1423",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Expected",
+   "scheduled": "2026-12-01T14:30:00Z",
+   "actual": "2026-12-01T14:30:00Z"
   }
  },
  "fetched": [
@@ -122,6 +132,7 @@
   "2026-12-01T06:07:27Z",
   "2026-12-01T08:07:26Z",
   "2026-12-01T10:07:35Z",
-  "2026-12-01T12:07:28Z"
+  "2026-12-01T12:07:28Z",
+  "2026-12-01T14:07:30Z"
  ]
 }
