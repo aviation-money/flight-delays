@@ -88,9 +88,9 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "EMB170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-01T07:25:00Z",
-   "actual": "2026-12-01T07:25:00Z"
+   "actual": "2026-12-01T10:16:00Z"
   },
   "YC 318|2026-12-01T08:20:00Z": {
    "number": "YC 318",
@@ -128,9 +128,19 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T10:55:00Z",
-   "actual": "2026-12-01T10:55:00Z"
+   "actual": "2026-12-01T11:27:00Z"
+  },
+  "S7 5346|2026-12-01T13:05:00Z": {
+   "number": "S7 5346",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "EMB170",
+   "status": "Expected",
+   "scheduled": "2026-12-01T13:05:00Z",
+   "actual": "2026-12-01T13:05:00Z"
   }
  },
  "fetched": [
@@ -142,6 +152,7 @@
   "2026-12-01T04:07:29Z",
   "2026-12-01T06:07:27Z",
   "2026-12-01T08:07:26Z",
-  "2026-12-01T10:07:35Z"
+  "2026-12-01T10:07:35Z",
+  "2026-12-01T12:07:28Z"
  ]
 }

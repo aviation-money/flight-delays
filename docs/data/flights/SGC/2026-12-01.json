@@ -168,9 +168,9 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T09:45:00Z",
-   "actual": "2026-12-01T09:45:00Z"
+   "actual": "2026-12-01T10:06:00Z"
   },
   "UT 111|2026-12-01T10:00:00Z": {
    "number": "UT 111",
@@ -178,9 +178,29 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-01T10:00:00Z",
-   "actual": "2026-12-01T10:00:00Z"
+   "actual": "2026-12-01T10:14:00Z"
+  },
+  "FV 6842|2026-12-01T11:15:00Z": {
+   "number": "FV 6842",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-01T11:15:00Z",
+   "actual": "2026-12-01T11:51:00Z"
+  },
+  "UT 296|2026-12-01T13:00:00Z": {
+   "number": "UT 296",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T13:00:00Z",
+   "actual": "2026-12-01T13:00:00Z"
   }
  },
  "fetched": [
@@ -191,6 +211,7 @@
   "2026-12-01T04:07:29Z",
   "2026-12-01T06:07:27Z",
   "2026-12-01T08:07:26Z",
-  "2026-12-01T10:07:35Z"
+  "2026-12-01T10:07:35Z",
+  "2026-12-01T12:07:28Z"
  ]
 }

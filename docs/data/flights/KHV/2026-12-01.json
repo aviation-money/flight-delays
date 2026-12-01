@@ -238,9 +238,9 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T10:00:00Z",
-   "actual": "2026-12-01T10:00:00Z"
+   "actual": "2026-12-01T10:14:00Z"
   },
   "HZ 5640|2026-12-01T10:40:00Z": {
    "number": "HZ 5640",
@@ -248,9 +248,19 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T10:40:00Z",
-   "actual": "2026-12-01T10:40:00Z"
+   "actual": "2026-12-01T11:08:00Z"
+  },
+  "FV 5702|2026-12-01T11:55:00Z": {
+   "number": "FV 5702",
+   "airline": "Rossiya",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-01T11:55:00Z",
+   "actual": "2026-12-01T11:55:00Z"
   }
  },
  "fetched": [
@@ -264,6 +274,7 @@
   "2026-12-01T04:07:29Z",
   "2026-12-01T06:07:27Z",
   "2026-12-01T08:07:26Z",
-  "2026-12-01T10:07:35Z"
+  "2026-12-01T10:07:35Z",
+  "2026-12-01T12:07:28Z"
  ]
 }
