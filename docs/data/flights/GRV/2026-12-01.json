@@ -1,9 +1,21 @@
 {
  "airport": "GRV",
  "date": "2026-12-01",
- "flights": {},
+ "flights": {
+  "UT 356|2026-12-01T02:45:00Z": {
+   "number": "UT 356",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-01T02:45:00Z",
+   "actual": null
+  }
+ },
  "fetched": [
   "2026-11-30T22:07:34Z",
-  "2026-12-01T00:07:35Z"
+  "2026-12-01T00:07:35Z",
+  "2026-12-01T02:07:27Z"
  ]
 }

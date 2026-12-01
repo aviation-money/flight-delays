@@ -251,6 +251,56 @@
    "status": "Unknown",
    "scheduled": "2026-12-01T01:00:00Z",
    "actual": null
+  },
+  "S7 3018|2026-12-01T01:25:00Z": {
+   "number": "S7 3018",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Unknown",
+   "scheduled": "2026-12-01T01:25:00Z",
+   "actual": null
+  },
+  "S7 6409|2026-12-01T01:50:00Z": {
+   "number": "S7 6409",
+   "airline": "S7",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-01T01:50:00Z",
+   "actual": null
+  },
+  "S7 6309|2026-12-01T02:05:00Z": {
+   "number": "S7 6309",
+   "airline": "S7",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-01T02:05:00Z",
+   "actual": null
+  },
+  "N4 744|2026-12-01T02:50:00Z": {
+   "number": "N4 744",
+   "airline": "Nordwind",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-01T02:50:00Z",
+   "actual": null
+  },
+  "FV 6732|2026-12-01T03:05:00Z": {
+   "number": "FV 6732",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-01T03:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -258,6 +308,7 @@
   "2026-11-30T18:07:29Z",
   "2026-11-30T20:07:28Z",
   "2026-11-30T22:07:34Z",
-  "2026-12-01T00:07:35Z"
+  "2026-12-01T00:07:35Z",
+  "2026-12-01T02:07:27Z"
  ]
 }

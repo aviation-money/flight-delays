@@ -78,9 +78,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-11-30T23:55:00Z",
-   "actual": "2026-11-30T23:55:00Z"
+   "actual": "2026-12-01T00:49:00Z"
   },
   "PI 237|2026-12-01T00:20:00Z": {
    "number": "PI 237",
@@ -88,9 +88,9 @@
    "to": "SUY",
    "to_name": "Suntar",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T00:20:00Z",
-   "actual": "2026-12-01T00:20:00Z"
+   "actual": "2026-12-01T00:31:00Z"
   },
   "6R 9657|2026-12-01T00:40:00Z": {
    "number": "6R 9657",
@@ -98,9 +98,9 @@
    "to": "Saskylakh",
    "to_name": "Saskylakh",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T00:40:00Z",
-   "actual": "2026-12-01T00:40:00Z"
+   "actual": "2026-12-01T00:57:00Z"
   },
   "IO 8245|2026-12-01T00:50:00Z": {
    "number": "IO 8245",
@@ -108,9 +108,9 @@
    "to": "Ust-Nera",
    "to_name": "Ust-Nera",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-12-01T00:50:00Z",
-   "actual": "2026-12-01T00:50:00Z"
+   "actual": "2026-12-01T01:50:00Z"
   },
   "R3 487|2026-12-01T01:00:00Z": {
    "number": "R3 487",
@@ -121,6 +121,16 @@
    "status": "Canceled",
    "scheduled": "2026-12-01T01:00:00Z",
    "actual": "2026-12-01T01:00:00Z"
+  },
+  "PI 9921|2026-12-01T02:30:00Z": {
+   "number": "PI 9921",
+   "airline": "Polar",
+   "to": "Khandyga",
+   "to_name": "Khandyga",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-01T02:30:00Z",
+   "actual": "2026-12-01T02:30:00Z"
   }
  },
  "fetched": [
@@ -128,6 +138,7 @@
   "2026-11-30T18:07:29Z",
   "2026-11-30T20:07:28Z",
   "2026-11-30T22:07:34Z",
-  "2026-12-01T00:07:35Z"
+  "2026-12-01T00:07:35Z",
+  "2026-12-01T02:07:27Z"
  ]
 }

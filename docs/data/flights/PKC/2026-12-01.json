@@ -21,6 +21,36 @@
    "status": "Departed",
    "scheduled": "2026-11-30T23:30:00Z",
    "actual": "2026-11-30T23:43:00Z"
+  },
+  "SU 1731|2026-12-01T01:25:00Z": {
+   "number": "SU 1731",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Departed",
+   "scheduled": "2026-12-01T01:25:00Z",
+   "actual": "2026-12-01T01:45:00Z"
+  },
+  "PTK 251|2026-11-30T23:15:00Z": {
+   "number": "PTK 251",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Yak 40",
+   "status": "Delayed",
+   "scheduled": "2026-11-30T23:15:00Z",
+   "actual": "2026-12-01T03:00:00Z"
+  },
+  "PTK 107|2026-11-30T22:00:00Z": {
+   "number": "PTK 107",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "An-26",
+   "status": "Delayed",
+   "scheduled": "2026-11-30T22:00:00Z",
+   "actual": "2026-12-01T03:00:00Z"
   }
  },
  "fetched": [
@@ -30,6 +60,7 @@
   "2026-11-30T18:07:29Z",
   "2026-11-30T20:07:28Z",
   "2026-11-30T22:07:34Z",
-  "2026-12-01T00:07:35Z"
+  "2026-12-01T00:07:35Z",
+  "2026-12-01T02:07:27Z"
  ]
 }
