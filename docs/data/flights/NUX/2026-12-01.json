@@ -58,9 +58,9 @@
    "to": "WNR",
    "to_name": "Novyy Urengoy",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T04:20:00Z",
-   "actual": "2026-12-01T04:20:00Z"
+   "actual": "2026-12-01T04:24:00Z"
   },
   "UTH 9928|2026-12-01T04:30:00Z": {
    "number": "UTH 9928",
@@ -88,9 +88,69 @@
    "to": "WNR",
    "to_name": "Vankor",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-01T04:50:00Z",
-   "actual": "2026-12-01T04:50:00Z"
+   "actual": "2026-12-01T04:51:00Z"
+  },
+  "UTH 8906|2026-12-01T04:40:00Z": {
+   "number": "UTH 8906",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Vankor",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-01T04:40:00Z",
+   "actual": "2026-12-01T04:43:00Z"
+  },
+  "UTH 9928|2026-12-01T05:10:00Z": {
+   "number": "UTH 9928",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Vankor",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-01T05:10:00Z",
+   "actual": "2026-12-01T05:14:00Z"
+  },
+  "UTH 8922|2026-12-01T05:20:00Z": {
+   "number": "UTH 8922",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Vankor",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-01T05:20:00Z",
+   "actual": "2026-12-01T05:21:00Z"
+  },
+  "UTH 8910|2026-12-01T05:20:00Z": {
+   "number": "UTH 8910",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Vankor",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-01T05:20:00Z",
+   "actual": "2026-12-01T05:22:00Z"
+  },
+  "YC 317|2026-12-01T05:25:00Z": {
+   "number": "YC 317",
+   "airline": "Yamal",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-01T05:25:00Z",
+   "actual": "2026-12-01T05:26:00Z"
+  },
+  "ЯЛ 41|2026-12-01T07:00:00Z": {
+   "number": "ЯЛ 41",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "KKQ",
+   "to_name": "Krasnoselkup",
+   "model": "Mil Mi-8",
+   "status": "Expected",
+   "scheduled": "2026-12-01T07:00:00Z",
+   "actual": "2026-12-01T07:00:00Z"
   }
  },
  "fetched": [
@@ -98,6 +158,7 @@
   "2026-11-30T22:07:34Z",
   "2026-12-01T00:07:35Z",
   "2026-12-01T02:07:27Z",
-  "2026-12-01T04:07:29Z"
+  "2026-12-01T04:07:29Z",
+  "2026-12-01T06:07:27Z"
  ]
 }

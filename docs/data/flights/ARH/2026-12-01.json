@@ -8,9 +8,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-01T03:50:00Z",
-   "actual": "2026-12-01T03:50:00Z"
+   "actual": "2026-12-01T04:06:00Z"
   },
   "А2 9713|2026-12-01T04:30:00Z": {
    "number": "А2 9713",
@@ -21,12 +21,23 @@
    "status": "Canceled",
    "scheduled": "2026-12-01T04:30:00Z",
    "actual": "2026-12-01T04:30:00Z"
+  },
+  "D2 53|2026-12-01T06:00:00Z": {
+   "number": "D2 53",
+   "airline": "Severstal Aircompany",
+   "to": "MMK",
+   "to_name": "Murmansk",
+   "model": "CRJ200LR",
+   "status": "Departed",
+   "scheduled": "2026-12-01T06:00:00Z",
+   "actual": "2026-12-01T06:00:00Z"
   }
  },
  "fetched": [
   "2026-11-30T22:07:34Z",
   "2026-12-01T00:07:35Z",
   "2026-12-01T02:07:27Z",
-  "2026-12-01T04:07:29Z"
+  "2026-12-01T04:07:29Z",
+  "2026-12-01T06:07:27Z"
  ]
 }

@@ -138,9 +138,39 @@
    "to": "ULK",
    "to_name": "Lensk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T05:00:00Z",
-   "actual": "2026-12-01T05:00:00Z"
+   "actual": "2026-12-01T05:16:00Z"
+  },
+  "R3 735|2026-11-30T22:40:00Z": {
+   "number": "R3 735",
+   "airline": "Yakutia",
+   "to": "Pevek",
+   "to_name": "Pevek",
+   "model": "Boeing 737-700",
+   "status": "Delayed",
+   "scheduled": "2026-11-30T22:40:00Z",
+   "actual": "2026-12-01T05:15:00Z"
+  },
+  "R3 415|2026-12-01T05:30:00Z": {
+   "number": "R3 415",
+   "airline": "Yakutia",
+   "to": "Deputatskiy",
+   "to_name": "Deputatskiy",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-01T05:30:00Z",
+   "actual": "2026-12-01T05:30:00Z"
+  },
+  "PI 287|2026-12-01T06:20:00Z": {
+   "number": "PI 287",
+   "airline": "Polar",
+   "to": "Olekminsk",
+   "to_name": "Olekminsk",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-01T06:20:00Z",
+   "actual": "2026-12-01T06:20:00Z"
   }
  },
  "fetched": [
@@ -150,6 +180,7 @@
   "2026-11-30T22:07:34Z",
   "2026-12-01T00:07:35Z",
   "2026-12-01T02:07:27Z",
-  "2026-12-01T04:07:29Z"
+  "2026-12-01T04:07:29Z",
+  "2026-12-01T06:07:27Z"
  ]
 }

@@ -48,19 +48,39 @@
    "to": "LBD",
    "to_name": "Khudzhand",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-01T03:40:00Z",
-   "actual": "2026-12-01T04:00:00Z"
+   "actual": "2026-12-01T04:31:00Z"
   },
   "WZ 1034|2026-12-01T04:00:00Z": {
    "number": "WZ 1034",
    "airline": "Red Wings",
    "to": "SVX",
    "to_name": "Ekaterinburg",
-   "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Departed",
    "scheduled": "2026-12-01T04:00:00Z",
-   "actual": "2026-12-01T04:00:00Z"
+   "actual": "2026-12-01T04:12:00Z"
+  },
+  "SU 1603|2026-12-01T06:25:00Z": {
+   "number": "SU 1603",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-01T06:25:00Z",
+   "actual": "2026-12-01T06:25:00Z"
+  },
+  "DP 332|2026-12-01T07:00:00Z": {
+   "number": "DP 332",
+   "airline": "Pobeda",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T07:00:00Z",
+   "actual": "2026-12-01T07:00:00Z"
   }
  },
  "fetched": [
@@ -68,6 +88,7 @@
   "2026-11-30T22:07:34Z",
   "2026-12-01T00:07:35Z",
   "2026-12-01T02:07:27Z",
-  "2026-12-01T04:07:29Z"
+  "2026-12-01T04:07:29Z",
+  "2026-12-01T06:07:27Z"
  ]
 }
