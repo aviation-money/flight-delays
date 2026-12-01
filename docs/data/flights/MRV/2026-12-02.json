@@ -1,0 +1,49 @@
+{
+ "airport": "MRV",
+ "date": "2026-12-02",
+ "flights": {
+  "A4 6045|2026-12-01T21:10:00Z": {
+   "number": "A4 6045",
+   "airline": "Azimuth",
+   "to": "Syktyvkar",
+   "to_name": "Syktyvkar",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T21:10:00Z",
+   "actual": "2026-12-01T22:00:00Z"
+  },
+  "ZF 4055|2026-12-01T22:10:00Z": {
+   "number": "ZF 4055",
+   "airline": "AZUR Air",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 767-300",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T22:10:00Z",
+   "actual": "2026-12-01T22:10:00Z"
+  },
+  "A4 6203|2026-12-01T22:35:00Z": {
+   "number": "A4 6203",
+   "airline": "Azimuth",
+   "to": "MQF",
+   "to_name": "Magnitogorsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-01T22:35:00Z",
+   "actual": "2026-12-01T22:35:00Z"
+  },
+  "A4 6307|2026-12-01T22:45:00Z": {
+   "number": "A4 6307",
+   "airline": "Azimuth",
+   "to": "Samara",
+   "to_name": "Samara",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-01T22:45:00Z",
+   "actual": null
+  }
+ },
+ "fetched": [
+  "2026-12-01T22:07:28Z"
+ ]
+}

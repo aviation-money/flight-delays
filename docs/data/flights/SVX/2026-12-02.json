@@ -8,9 +8,9 @@
    "to": "NQZ",
    "to_name": "Astana",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-01T19:15:00Z",
-   "actual": "2026-12-01T19:35:00Z"
+   "actual": "2026-12-01T20:10:00Z"
   },
   "U6 775|2026-12-01T19:50:00Z": {
    "number": "U6 775",
@@ -18,9 +18,9 @@
    "to": "PKX",
    "to_name": "Beijing",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-01T19:50:00Z",
-   "actual": "2026-12-01T19:50:00Z"
+   "actual": "2026-12-01T20:19:00Z"
   },
   "FV 6212|2026-12-01T19:45:00Z": {
    "number": "FV 6212",
@@ -28,9 +28,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-01T19:45:00Z",
-   "actual": "2026-12-01T19:55:00Z"
+   "actual": "2026-12-01T20:13:00Z"
   },
   "HY 9662|2026-12-01T19:30:00Z": {
    "number": "HY 9662",
@@ -38,12 +38,43 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-01T19:30:00Z",
-   "actual": "2026-12-01T20:20:00Z"
+   "actual": "2026-12-01T20:24:00Z"
+  },
+  "FZ 980|2026-12-01T21:20:00Z": {
+   "number": "FZ 980",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-01T21:20:00Z",
+   "actual": "2026-12-01T21:40:00Z"
+  },
+  "J2 646|2026-12-01T21:50:00Z": {
+   "number": "J2 646",
+   "airline": "AZAL Azerbaijan",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T21:50:00Z",
+   "actual": "2026-12-01T21:50:00Z"
+  },
+  "7R 815|2026-12-01T22:25:00Z": {
+   "number": "7R 815",
+   "airline": "RusLine",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Bombardier CRJ",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T22:25:00Z",
+   "actual": "2026-12-01T22:25:00Z"
   }
  },
  "fetched": [
-  "2026-12-01T20:07:28Z"
+  "2026-12-01T20:07:28Z",
+  "2026-12-01T22:07:28Z"
  ]
 }

@@ -11,9 +11,30 @@
    "status": "Expected",
    "scheduled": "2026-12-01T20:00:00Z",
    "actual": "2026-12-01T20:00:00Z"
+  },
+  "UJ 642|2026-12-01T21:30:00Z": {
+   "number": "UJ 642",
+   "airline": "AlMasria",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T21:30:00Z",
+   "actual": "2026-12-01T21:30:00Z"
+  },
+  "UT 478|2026-12-01T21:35:00Z": {
+   "number": "UT 478",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-01T21:35:00Z",
+   "actual": "2026-12-01T21:55:00Z"
   }
  },
  "fetched": [
-  "2026-12-01T20:07:28Z"
+  "2026-12-01T20:07:28Z",
+  "2026-12-01T22:07:28Z"
  ]
 }
