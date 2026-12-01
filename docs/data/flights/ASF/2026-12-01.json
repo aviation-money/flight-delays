@@ -41,6 +41,36 @@
    "status": "Expected",
    "scheduled": "2026-12-01T06:00:00Z",
    "actual": "2026-12-01T06:00:00Z"
+  },
+  "ЛЩ 9675|2026-12-01T07:00:00Z": {
+   "number": "ЛЩ 9675",
+   "airline": "Mars Avia",
+   "to": "Filanovskogo-1",
+   "to_name": "Filanovskogo-1",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-01T07:00:00Z",
+   "actual": "2026-12-01T07:06:00Z"
+  },
+  "DP 6962|2026-12-01T07:40:00Z": {
+   "number": "DP 6962",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T07:40:00Z",
+   "actual": "2026-12-01T07:50:00Z"
+  },
+  "ЛЩ 9677|2026-12-01T08:30:00Z": {
+   "number": "ЛЩ 9677",
+   "airline": "Mars Avia",
+   "to": "Filanovskogo-1",
+   "to_name": "Filanovskogo-1",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-01T08:30:00Z",
+   "actual": "2026-12-01T08:30:00Z"
   }
  },
  "fetched": [
@@ -49,6 +79,7 @@
   "2026-12-01T00:07:35Z",
   "2026-12-01T02:07:27Z",
   "2026-12-01T04:07:29Z",
-  "2026-12-01T06:07:27Z"
+  "2026-12-01T06:07:27Z",
+  "2026-12-01T08:07:26Z"
  ]
 }

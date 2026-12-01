@@ -77,7 +77,7 @@
    "airline": "Centrum Air",
    "to": "UGC",
    "to_name": "Urgench",
-   "model": "Airbus A320-200",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-01T05:35:00Z",
    "actual": "2026-12-01T05:53:00Z"
@@ -88,9 +88,9 @@
    "to": "KGD",
    "to_name": "Kaliningrad",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-01T06:00:00Z",
-   "actual": "2026-12-01T06:00:00Z"
+   "actual": "2026-12-01T06:49:00Z"
   },
   "S7 2041|2026-12-01T06:15:00Z": {
    "number": "S7 2041",
@@ -98,9 +98,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Airbus A320-200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-01T06:15:00Z",
-   "actual": "2026-12-01T06:15:00Z"
+   "actual": "2026-12-01T06:27:00Z"
   },
   "S7 3235|2026-12-01T06:55:00Z": {
    "number": "S7 3235",
@@ -108,9 +108,9 @@
    "to": "ASB",
    "to_name": "Ashgabat",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-01T06:55:00Z",
-   "actual": "2026-12-01T06:55:00Z"
+   "actual": "2026-12-01T07:05:00Z"
   },
   "EK 130|2026-12-01T06:55:00Z": {
    "number": "EK 130",
@@ -118,7 +118,7 @@
    "to": "Dubai",
    "to_name": "Dubai",
    "model": "Boeing 777-300",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-01T06:55:00Z",
    "actual": "2026-12-01T06:55:00Z"
   },
@@ -128,9 +128,99 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320-200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-01T07:00:00Z",
-   "actual": "2026-12-01T07:00:00Z"
+   "actual": "2026-12-01T07:07:00Z"
+  },
+  "YK 884|2026-12-01T07:25:00Z": {
+   "number": "YK 884",
+   "airline": "Avia Traffic Company",
+   "to": "BSZ",
+   "to_name": "Bishkek",
+   "model": "Airbus A320-200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T07:25:00Z",
+   "actual": "2026-12-01T07:25:00Z"
+  },
+  "YK 966|2026-12-01T07:45:00Z": {
+   "number": "YK 966",
+   "airline": "Avia Traffic Company",
+   "to": "OSS",
+   "to_name": "Osh",
+   "model": "Boeing 737-300",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T07:45:00Z",
+   "actual": "2026-12-01T07:45:00Z"
+  },
+  "S7 1135|2026-12-01T08:00:00Z": {
+   "number": "S7 1135",
+   "airline": "S7",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Airbus A320-200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T08:00:00Z",
+   "actual": "2026-12-01T08:00:00Z"
+  },
+  "S7 2143|2026-12-01T08:05:00Z": {
+   "number": "S7 2143",
+   "airline": "S7",
+   "to": "VOG",
+   "to_name": "Volgograd",
+   "model": "Airbus A320-200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T08:05:00Z",
+   "actual": "2026-12-01T08:05:00Z"
+  },
+  "S7 2505|2026-12-01T08:15:00Z": {
+   "number": "S7 2505",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-01T08:15:00Z",
+   "actual": "2026-12-01T08:15:00Z"
+  },
+  "HY 604|2026-12-01T08:20:00Z": {
+   "number": "HY 604",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Boeing 767-300",
+   "status": "Boarding",
+   "scheduled": "2026-12-01T08:20:00Z",
+   "actual": "2026-12-01T08:20:00Z"
+  },
+  "U6 1343|2026-12-01T08:20:00Z": {
+   "number": "U6 1343",
+   "airline": "Ural",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-01T08:20:00Z",
+   "actual": "2026-12-01T08:20:00Z"
+  },
+  "S7 2153|2026-12-01T09:05:00Z": {
+   "number": "S7 2153",
+   "airline": "S7",
+   "to": "OGZ",
+   "to_name": "Vladikavkaz",
+   "model": "Airbus A320-200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T09:05:00Z",
+   "actual": "2026-12-01T09:05:00Z"
+  },
+  "S7 3021|2026-12-01T09:05:00Z": {
+   "number": "S7 3021",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T09:05:00Z",
+   "actual": "2026-12-01T09:05:00Z"
   }
  },
  "fetched": [
@@ -138,6 +228,7 @@
   "2026-12-01T00:07:35Z",
   "2026-12-01T02:07:27Z",
   "2026-12-01T04:07:29Z",
-  "2026-12-01T06:07:27Z"
+  "2026-12-01T06:07:27Z",
+  "2026-12-01T08:07:26Z"
  ]
 }

@@ -141,6 +141,26 @@
    "status": "Departed",
    "scheduled": "2026-12-01T02:40:00Z",
    "actual": "2026-12-01T05:36:00Z"
+  },
+  "UT 153|2026-12-01T07:10:00Z": {
+   "number": "UT 153",
+   "airline": "UTAir",
+   "to": "Beloyarskiy",
+   "to_name": "Beloyarskiy",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-01T07:10:00Z",
+   "actual": "2026-12-01T07:40:00Z"
+  },
+  "UT 139|2026-12-01T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T08:25:00Z",
+   "actual": "2026-12-01T08:25:00Z"
   }
  },
  "fetched": [
@@ -149,6 +169,7 @@
   "2026-12-01T00:07:35Z",
   "2026-12-01T02:07:27Z",
   "2026-12-01T04:07:29Z",
-  "2026-12-01T06:07:27Z"
+  "2026-12-01T06:07:27Z",
+  "2026-12-01T08:07:26Z"
  ]
 }

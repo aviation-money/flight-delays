@@ -71,6 +71,26 @@
    "status": "Departed",
    "scheduled": "2026-12-01T02:10:00Z",
    "actual": "2026-12-01T03:48:00Z"
+  },
+  "FV 6434|2026-12-01T07:50:00Z": {
+   "number": "FV 6434",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-01T07:50:00Z",
+   "actual": "2026-12-01T07:50:00Z"
+  },
+  "DP 570|2026-12-01T00:20:00Z": {
+   "number": "DP 570",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-01T00:20:00Z",
+   "actual": "2026-12-01T08:35:00Z"
   }
  },
  "fetched": [
@@ -79,6 +99,7 @@
   "2026-12-01T00:07:35Z",
   "2026-12-01T02:07:27Z",
   "2026-12-01T04:07:29Z",
-  "2026-12-01T06:07:27Z"
+  "2026-12-01T06:07:27Z",
+  "2026-12-01T08:07:26Z"
  ]
 }

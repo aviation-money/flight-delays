@@ -268,9 +268,29 @@
    "to": "IAA",
    "to_name": "Igarka",
    "model": "Yak 42",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T06:20:00Z",
    "actual": "2026-12-01T06:20:00Z"
+  },
+  "S7 5308|2026-12-01T07:50:00Z": {
+   "number": "S7 5308",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-01T07:50:00Z",
+   "actual": "2026-12-01T07:50:00Z"
+  },
+  "FV 6841|2026-12-01T08:05:00Z": {
+   "number": "FV 6841",
+   "airline": "Rossiya",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T08:05:00Z",
+   "actual": "2026-12-01T08:40:00Z"
   }
  },
  "fetched": [
@@ -280,6 +300,7 @@
   "2026-12-01T00:07:35Z",
   "2026-12-01T02:07:27Z",
   "2026-12-01T04:07:29Z",
-  "2026-12-01T06:07:27Z"
+  "2026-12-01T06:07:27Z",
+  "2026-12-01T08:07:26Z"
  ]
 }

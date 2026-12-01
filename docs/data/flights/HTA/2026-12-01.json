@@ -70,7 +70,7 @@
    "model": null,
    "status": "Delayed",
    "scheduled": "2026-12-01T02:40:00Z",
-   "actual": "2026-12-01T06:25:00Z"
+   "actual": "2026-12-01T09:00:00Z"
   },
   "WZ 5060|2026-12-01T03:00:00Z": {
    "number": "WZ 5060",
@@ -98,9 +98,29 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T06:35:00Z",
-   "actual": "2026-12-01T06:35:00Z"
+   "actual": "2026-12-01T07:11:00Z"
+  },
+  "FV 6820|2026-12-01T07:15:00Z": {
+   "number": "FV 6820",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-01T07:15:00Z",
+   "actual": "2026-12-01T07:18:00Z"
+  },
+  "R3 9936|2026-12-01T07:20:00Z": {
+   "number": "R3 9936",
+   "airline": "Yakutia",
+   "to": "Elga (Neryungri)",
+   "to_name": "Elga (Neryungri)",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-01T07:20:00Z",
+   "actual": "2026-12-01T07:35:00Z"
   }
  },
  "fetched": [
@@ -111,6 +131,7 @@
   "2026-12-01T00:07:35Z",
   "2026-12-01T02:07:27Z",
   "2026-12-01T04:07:29Z",
-  "2026-12-01T06:07:27Z"
+  "2026-12-01T06:07:27Z",
+  "2026-12-01T08:07:26Z"
  ]
 }
