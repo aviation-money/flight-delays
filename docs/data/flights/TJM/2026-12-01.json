@@ -211,6 +211,36 @@
    "status": "Departed",
    "scheduled": "2026-12-01T13:00:00Z",
    "actual": "2026-12-01T13:15:00Z"
+  },
+  "FV 6764|2026-12-01T15:05:00Z": {
+   "number": "FV 6764",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-01T15:05:00Z",
+   "actual": "2026-12-01T15:29:00Z"
+  },
+  "UT 102|2026-12-01T16:30:00Z": {
+   "number": "UT 102",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "Boarding",
+   "scheduled": "2026-12-01T16:30:00Z",
+   "actual": "2026-12-01T16:30:00Z"
+  },
+  "UT 867|2026-12-01T16:45:00Z": {
+   "number": "UT 867",
+   "airline": "UTAir",
+   "to": "BSZ",
+   "to_name": "Bishkek",
+   "model": "Boeing 737-800",
+   "status": "Canceled",
+   "scheduled": "2026-12-01T16:45:00Z",
+   "actual": "2026-12-01T16:45:00Z"
   }
  },
  "fetched": [
@@ -223,6 +253,7 @@
   "2026-12-01T08:07:26Z",
   "2026-12-01T10:07:35Z",
   "2026-12-01T12:07:28Z",
-  "2026-12-01T14:07:30Z"
+  "2026-12-01T14:07:30Z",
+  "2026-12-01T16:07:28Z"
  ]
 }

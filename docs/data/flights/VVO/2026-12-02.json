@@ -1,8 +1,20 @@
 {
  "airport": "VVO",
  "date": "2026-12-02",
- "flights": {},
+ "flights": {
+  "HZ 5472|2026-12-01T15:50:00Z": {
+   "number": "HZ 5472",
+   "airline": "Aurora",
+   "to": "HRB",
+   "to_name": "Harbin",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-01T15:50:00Z",
+   "actual": "2026-12-01T15:50:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-01T14:07:30Z"
+  "2026-12-01T14:07:30Z",
+  "2026-12-01T16:07:28Z"
  ]
 }

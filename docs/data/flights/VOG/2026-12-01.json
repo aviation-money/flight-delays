@@ -48,9 +48,19 @@
    "to": "Minsk",
    "to_name": "Minsk",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-01T13:45:00Z",
-   "actual": "2026-12-01T13:45:00Z"
+   "actual": "2026-12-01T14:32:00Z"
+  },
+  "SU 1187|2026-12-01T15:10:00Z": {
+   "number": "SU 1187",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-01T15:10:00Z",
+   "actual": "2026-12-01T16:40:00Z"
   }
  },
  "fetched": [
@@ -62,6 +72,7 @@
   "2026-12-01T08:07:26Z",
   "2026-12-01T10:07:35Z",
   "2026-12-01T12:07:28Z",
-  "2026-12-01T14:07:30Z"
+  "2026-12-01T14:07:30Z",
+  "2026-12-01T16:07:28Z"
  ]
 }
