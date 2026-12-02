@@ -208,7 +208,7 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T03:55:00Z",
    "actual": "2026-12-02T05:49:00Z"
   },
@@ -271,6 +271,16 @@
    "status": "Expected",
    "scheduled": "2026-12-02T09:05:00Z",
    "actual": "2026-12-02T09:05:00Z"
+  },
+  "HZ 5600|2026-12-01T22:00:00Z": {
+   "number": "HZ 5600",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-01T22:00:00Z",
+   "actual": "2026-12-02T11:05:00Z"
   }
  },
  "fetched": [
@@ -283,6 +293,7 @@
   "2026-12-02T02:07:24Z",
   "2026-12-02T04:07:25Z",
   "2026-12-02T06:07:25Z",
-  "2026-12-02T08:07:27Z"
+  "2026-12-02T08:07:27Z",
+  "2026-12-02T10:07:29Z"
  ]
 }

@@ -47,10 +47,20 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
-   "status": "CheckIn",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Departed",
    "scheduled": "2026-12-02T08:40:00Z",
-   "actual": "2026-12-02T08:40:00Z"
+   "actual": "2026-12-02T09:20:00Z"
+  },
+  "N4 266|2026-12-02T10:05:00Z": {
+   "number": "N4 266",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-900",
+   "status": "Boarding",
+   "scheduled": "2026-12-02T10:05:00Z",
+   "actual": "2026-12-02T10:25:00Z"
   }
  },
  "fetched": [
@@ -60,6 +70,7 @@
   "2026-12-02T02:07:24Z",
   "2026-12-02T04:07:25Z",
   "2026-12-02T06:07:25Z",
-  "2026-12-02T08:07:27Z"
+  "2026-12-02T08:07:27Z",
+  "2026-12-02T10:07:29Z"
  ]
 }

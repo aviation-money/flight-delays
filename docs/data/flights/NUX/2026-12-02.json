@@ -118,9 +118,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T07:45:00Z",
-   "actual": "2026-12-02T08:15:00Z"
+   "actual": "2026-12-02T08:25:00Z"
   },
   "UTH 9999|2026-12-02T08:30:00Z": {
    "number": "UTH 9999",
@@ -131,6 +131,16 @@
    "status": "Expected",
    "scheduled": "2026-12-02T08:30:00Z",
    "actual": "2026-12-02T08:30:00Z"
+  },
+  "UTH 9999|2026-12-02T09:00:00Z": {
+   "number": "UTH 9999",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-02T09:00:00Z",
+   "actual": "2026-12-02T09:00:00Z"
   }
  },
  "fetched": [
@@ -140,6 +150,7 @@
   "2026-12-02T02:07:24Z",
   "2026-12-02T04:07:25Z",
   "2026-12-02T06:07:25Z",
-  "2026-12-02T08:07:27Z"
+  "2026-12-02T08:07:27Z",
+  "2026-12-02T10:07:29Z"
  ]
 }

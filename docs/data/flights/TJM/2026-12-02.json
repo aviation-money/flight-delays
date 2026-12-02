@@ -238,9 +238,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T08:25:00Z",
-   "actual": "2026-12-02T08:25:00Z"
+   "actual": "2026-12-02T08:54:00Z"
+  },
+  "YC 185|2026-12-02T09:10:00Z": {
+   "number": "YC 185",
+   "airline": "Yamal",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T09:10:00Z",
+   "actual": "2026-12-02T09:40:00Z"
+  },
+  "YC 956|2026-12-02T10:10:00Z": {
+   "number": "YC 956",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T10:10:00Z",
+   "actual": "2026-12-02T10:10:00Z"
+  },
+  "S7 5356|2026-12-02T10:15:00Z": {
+   "number": "S7 5356",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Boarding",
+   "scheduled": "2026-12-02T10:15:00Z",
+   "actual": "2026-12-02T10:15:00Z"
   }
  },
  "fetched": [
@@ -250,6 +280,7 @@
   "2026-12-02T02:07:24Z",
   "2026-12-02T04:07:25Z",
   "2026-12-02T06:07:25Z",
-  "2026-12-02T08:07:27Z"
+  "2026-12-02T08:07:27Z",
+  "2026-12-02T10:07:29Z"
  ]
 }
