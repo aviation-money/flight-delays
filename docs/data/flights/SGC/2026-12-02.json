@@ -158,9 +158,29 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T13:00:00Z",
-   "actual": "2026-12-02T13:00:00Z"
+   "actual": "2026-12-02T13:29:00Z"
+  },
+  "WZ 1018|2026-12-02T10:25:00Z": {
+   "number": "WZ 1018",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-02T10:25:00Z",
+   "actual": "2026-12-02T13:34:00Z"
+  },
+  "UT 119|2026-12-02T13:45:00Z": {
+   "number": "UT 119",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T13:45:00Z",
+   "actual": "2026-12-02T13:45:00Z"
   }
  },
  "fetched": [
@@ -172,6 +192,7 @@
   "2026-12-02T06:07:25Z",
   "2026-12-02T08:07:27Z",
   "2026-12-02T10:07:29Z",
-  "2026-12-02T12:07:28Z"
+  "2026-12-02T12:07:28Z",
+  "2026-12-02T14:07:28Z"
  ]
 }

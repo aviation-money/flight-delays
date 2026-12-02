@@ -98,7 +98,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T12:00:00Z",
    "actual": "2026-12-02T12:00:00Z"
   },
@@ -107,10 +107,20 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus",
-   "status": "Expected",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-12-02T12:30:00Z",
-   "actual": "2026-12-02T12:30:00Z"
+   "actual": "2026-12-02T12:39:00Z"
+  },
+  "SU 1423|2026-12-02T14:30:00Z": {
+   "number": "SU 1423",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Boarding",
+   "scheduled": "2026-12-02T14:30:00Z",
+   "actual": "2026-12-02T14:30:00Z"
   }
  },
  "fetched": [
@@ -122,6 +132,7 @@
   "2026-12-02T06:07:25Z",
   "2026-12-02T08:07:27Z",
   "2026-12-02T10:07:29Z",
-  "2026-12-02T12:07:28Z"
+  "2026-12-02T12:07:28Z",
+  "2026-12-02T14:07:28Z"
  ]
 }

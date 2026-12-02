@@ -107,7 +107,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-02T09:10:00Z",
    "actual": "2026-12-02T09:19:00Z"
@@ -178,9 +178,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T12:00:00Z",
-   "actual": "2026-12-02T12:00:00Z"
+   "actual": "2026-12-02T12:10:00Z"
   },
   "A4 6121|2026-12-02T12:05:00Z": {
    "number": "A4 6121",
@@ -188,14 +188,14 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T12:05:00Z",
-   "actual": "2026-12-02T12:05:00Z"
+   "actual": "2026-12-02T13:22:00Z"
   },
   "SU 1313|2026-12-02T12:35:00Z": {
    "number": "SU 1313",
    "airline": "Aeroflot",
-   "to": "SVO",
+   "to": "Moscow",
    "to_name": "Moscow",
    "model": "Airbus A321",
    "status": "Canceled",
@@ -208,9 +208,29 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T12:55:00Z",
-   "actual": "2026-12-02T12:55:00Z"
+   "actual": "2026-12-02T13:00:00Z"
+  },
+  "SU 1301|2026-12-02T14:05:00Z": {
+   "number": "SU 1301",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T14:05:00Z",
+   "actual": "2026-12-02T14:05:00Z"
+  },
+  "A4 6031|2026-12-02T14:10:00Z": {
+   "number": "A4 6031",
+   "airline": "Azimuth",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T14:10:00Z",
+   "actual": "2026-12-02T14:10:00Z"
   }
  },
  "fetched": [
@@ -221,6 +241,7 @@
   "2026-12-02T06:07:25Z",
   "2026-12-02T08:07:27Z",
   "2026-12-02T10:07:29Z",
-  "2026-12-02T12:07:28Z"
+  "2026-12-02T12:07:28Z",
+  "2026-12-02T14:07:28Z"
  ]
 }
