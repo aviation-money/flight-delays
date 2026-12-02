@@ -138,9 +138,19 @@
    "to": "Irkutsk",
    "to_name": "Irkutsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T09:50:00Z",
-   "actual": "2026-12-02T11:05:00Z"
+   "actual": "2026-12-02T11:32:00Z"
+  },
+  "IO 168|2026-12-02T12:50:00Z": {
+   "number": "IO 168",
+   "airline": "IrAero",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Bombardier CRJ",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T12:50:00Z",
+   "actual": "2026-12-02T12:50:00Z"
   }
  },
  "fetched": [
@@ -153,6 +163,7 @@
   "2026-12-02T04:07:25Z",
   "2026-12-02T06:07:25Z",
   "2026-12-02T08:07:27Z",
-  "2026-12-02T10:07:29Z"
+  "2026-12-02T10:07:29Z",
+  "2026-12-02T12:07:28Z"
  ]
 }

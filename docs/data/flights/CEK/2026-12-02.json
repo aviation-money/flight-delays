@@ -78,19 +78,39 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T09:30:00Z",
-   "actual": "2026-12-02T09:50:00Z"
+   "actual": "2026-12-02T09:56:00Z"
   },
   "SU 1095|2026-12-02T09:55:00Z": {
    "number": "SU 1095",
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus",
-   "status": "GateClosed",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-12-02T09:55:00Z",
-   "actual": "2026-12-02T09:55:00Z"
+   "actual": "2026-12-02T10:03:00Z"
+  },
+  "S7 5028|2026-12-02T12:00:00Z": {
+   "number": "S7 5028",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T12:00:00Z",
+   "actual": "2026-12-02T12:00:00Z"
+  },
+  "SU 1421|2026-12-02T12:30:00Z": {
+   "number": "SU 1421",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Expected",
+   "scheduled": "2026-12-02T12:30:00Z",
+   "actual": "2026-12-02T12:30:00Z"
   }
  },
  "fetched": [
@@ -101,6 +121,7 @@
   "2026-12-02T04:07:25Z",
   "2026-12-02T06:07:25Z",
   "2026-12-02T08:07:27Z",
-  "2026-12-02T10:07:29Z"
+  "2026-12-02T10:07:29Z",
+  "2026-12-02T12:07:28Z"
  ]
 }

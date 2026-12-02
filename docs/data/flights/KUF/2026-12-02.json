@@ -108,9 +108,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-02T09:50:00Z",
-   "actual": "2026-12-02T10:10:00Z"
+   "actual": "2026-12-02T10:34:00Z"
   },
   "SU 1605|2026-12-02T09:55:00Z": {
    "number": "SU 1605",
@@ -118,9 +118,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-02T09:55:00Z",
-   "actual": "2026-12-02T10:20:00Z"
+   "actual": "2026-12-02T10:43:00Z"
   },
   "FV 6949|2026-12-02T10:40:00Z": {
    "number": "FV 6949",
@@ -128,9 +128,19 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T10:40:00Z",
-   "actual": "2026-12-02T10:40:00Z"
+   "actual": "2026-12-02T10:51:00Z"
+  },
+  "S7 5032|2026-12-02T11:25:00Z": {
+   "number": "S7 5032",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-02T11:25:00Z",
+   "actual": "2026-12-02T11:37:00Z"
   }
  },
  "fetched": [
@@ -141,6 +151,7 @@
   "2026-12-02T04:07:25Z",
   "2026-12-02T06:07:25Z",
   "2026-12-02T08:07:27Z",
-  "2026-12-02T10:07:29Z"
+  "2026-12-02T10:07:29Z",
+  "2026-12-02T12:07:28Z"
  ]
 }

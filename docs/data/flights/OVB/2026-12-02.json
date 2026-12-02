@@ -807,10 +807,10 @@
    "airline": "Belavia",
    "to": "Minsk",
    "to_name": "Minsk",
-   "model": null,
-   "status": "GateClosed",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-12-02T09:00:00Z",
-   "actual": "2026-12-02T09:45:00Z"
+   "actual": "2026-12-02T11:52:00Z"
   },
   "S7 5027|2026-12-02T09:00:00Z": {
    "number": "S7 5027",
@@ -838,9 +838,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Embraer 170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T10:20:00Z",
-   "actual": "2026-12-02T10:20:00Z"
+   "actual": "2026-12-02T10:30:00Z"
   },
   "S7 5311|2026-12-02T10:30:00Z": {
    "number": "S7 5311",
@@ -848,9 +848,69 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Embraer 170",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-02T10:30:00Z",
-   "actual": "2026-12-02T10:30:00Z"
+   "actual": "2026-12-02T10:32:00Z"
+  },
+  "S7 5345|2026-12-02T11:10:00Z": {
+   "number": "S7 5345",
+   "airline": "S7",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-02T11:10:00Z",
+   "actual": "2026-12-02T11:29:00Z"
+  },
+  "S7 5047|2026-12-02T11:20:00Z": {
+   "number": "S7 5047",
+   "airline": "S7",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-02T11:20:00Z",
+   "actual": "2026-12-02T11:31:00Z"
+  },
+  "SU 1461|2026-12-02T11:55:00Z": {
+   "number": "SU 1461",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T11:55:00Z",
+   "actual": "2026-12-02T12:10:00Z"
+  },
+  "S7 5239|2026-12-02T12:50:00Z": {
+   "number": "S7 5239",
+   "airline": "S7",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T12:50:00Z",
+   "actual": "2026-12-02T12:50:00Z"
+  },
+  "VJ 5201|2026-12-02T12:55:00Z": {
+   "number": "VJ 5201",
+   "airline": "VietJetAir",
+   "to": "Cam Ranh",
+   "to_name": "Cam Ranh",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T12:55:00Z",
+   "actual": "2026-12-02T12:55:00Z"
+  },
+  "S7 5319|2026-12-02T13:05:00Z": {
+   "number": "S7 5319",
+   "airline": "S7",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T13:05:00Z",
+   "actual": "2026-12-02T13:05:00Z"
   }
  },
  "fetched": [
@@ -862,6 +922,7 @@
   "2026-12-02T04:07:25Z",
   "2026-12-02T06:07:25Z",
   "2026-12-02T08:07:27Z",
-  "2026-12-02T10:07:29Z"
+  "2026-12-02T10:07:29Z",
+  "2026-12-02T12:07:28Z"
  ]
 }

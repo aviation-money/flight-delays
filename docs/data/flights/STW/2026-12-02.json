@@ -18,9 +18,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T10:55:00Z",
-   "actual": "2026-12-02T10:55:00Z"
+   "actual": "2026-12-02T11:09:00Z"
+  },
+  "DP 538|2026-12-02T09:15:00Z": {
+   "number": "DP 538",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T09:15:00Z",
+   "actual": "2026-12-02T12:10:00Z"
   }
  },
  "fetched": [
@@ -30,6 +40,7 @@
   "2026-12-02T04:07:25Z",
   "2026-12-02T06:07:25Z",
   "2026-12-02T08:07:27Z",
-  "2026-12-02T10:07:29Z"
+  "2026-12-02T10:07:29Z",
+  "2026-12-02T12:07:28Z"
  ]
 }
