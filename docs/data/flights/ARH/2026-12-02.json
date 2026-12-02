@@ -81,6 +81,26 @@
    "status": "Departed",
    "scheduled": "2026-12-02T13:00:00Z",
    "actual": "2026-12-02T13:10:00Z"
+  },
+  "SU 1341|2026-12-02T15:55:00Z": {
+   "number": "SU 1341",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T15:55:00Z",
+   "actual": "2026-12-02T15:55:00Z"
+  },
+  "5N 218|2026-12-02T16:55:00Z": {
+   "number": "5N 218",
+   "airline": "Smartavia",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Canceled",
+   "scheduled": "2026-12-02T16:55:00Z",
+   "actual": "2026-12-02T16:55:00Z"
   }
  },
  "fetched": [
@@ -92,6 +112,7 @@
   "2026-12-02T08:07:27Z",
   "2026-12-02T10:07:29Z",
   "2026-12-02T12:07:28Z",
-  "2026-12-02T14:07:28Z"
+  "2026-12-02T14:07:28Z",
+  "2026-12-02T16:07:32Z"
  ]
 }

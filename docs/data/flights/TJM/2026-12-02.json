@@ -308,19 +308,19 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T14:00:00Z",
-   "actual": "2026-12-02T14:00:00Z"
+   "actual": "2026-12-02T14:19:00Z"
   },
   "UT 543|2026-12-02T14:05:00Z": {
    "number": "UT 543",
    "airline": "UTAir",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-02T14:05:00Z",
-   "actual": "2026-12-02T14:05:00Z"
+   "actual": "2026-12-02T14:34:00Z"
   },
   "UT 749|2026-12-02T13:05:00Z": {
    "number": "UT 749",
@@ -328,9 +328,39 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Boeing 737-500",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T13:05:00Z",
-   "actual": "2026-12-02T14:25:00Z"
+   "actual": "2026-12-02T15:12:00Z"
+  },
+  "UT 751|2026-12-02T15:40:00Z": {
+   "number": "UT 751",
+   "airline": "UTAir",
+   "to": "LBD",
+   "to_name": "Khudzhand",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-02T15:40:00Z",
+   "actual": "2026-12-02T15:40:00Z"
+  },
+  "FV 6764|2026-12-02T15:05:00Z": {
+   "number": "FV 6764",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T15:05:00Z",
+   "actual": "2026-12-02T16:25:00Z"
+  },
+  "UT 102|2026-12-02T16:30:00Z": {
+   "number": "UT 102",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T16:30:00Z",
+   "actual": "2026-12-02T16:30:00Z"
   }
  },
  "fetched": [
@@ -343,6 +373,7 @@
   "2026-12-02T08:07:27Z",
   "2026-12-02T10:07:29Z",
   "2026-12-02T12:07:28Z",
-  "2026-12-02T14:07:28Z"
+  "2026-12-02T14:07:28Z",
+  "2026-12-02T16:07:32Z"
  ]
 }

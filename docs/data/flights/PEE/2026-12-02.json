@@ -127,7 +127,7 @@
    "airline": "Nordwind",
    "to": "KGD",
    "to_name": "Kaliningrad",
-   "model": "Boeing 737",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-02T13:25:00Z",
    "actual": "2026-12-02T13:25:00Z"
@@ -138,9 +138,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T13:15:00Z",
-   "actual": "2026-12-02T14:00:00Z"
+   "actual": "2026-12-02T14:27:00Z"
   },
   "RT 245|2026-12-02T15:00:00Z": {
    "number": "RT 245",
@@ -148,9 +148,19 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Bombardier",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T15:00:00Z",
    "actual": "2026-12-02T15:00:00Z"
+  },
+  "SU 1769|2026-12-02T15:25:00Z": {
+   "number": "SU 1769",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T15:25:00Z",
+   "actual": "2026-12-02T15:25:00Z"
   }
  },
  "fetched": [
@@ -163,6 +173,7 @@
   "2026-12-02T08:07:27Z",
   "2026-12-02T10:07:29Z",
   "2026-12-02T12:07:28Z",
-  "2026-12-02T14:07:28Z"
+  "2026-12-02T14:07:28Z",
+  "2026-12-02T16:07:32Z"
  ]
 }
