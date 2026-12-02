@@ -57,10 +57,10 @@
    "airline": "AZAL Azerbaijan",
    "to": "GYD",
    "to_name": "Baku",
-   "model": "Airbus A320",
-   "status": "GateClosed",
+   "model": "Embraer 190",
+   "status": "Departed",
    "scheduled": "2026-12-01T21:50:00Z",
-   "actual": "2026-12-01T21:50:00Z"
+   "actual": "2026-12-01T22:23:00Z"
   },
   "7R 815|2026-12-01T22:25:00Z": {
    "number": "7R 815",
@@ -68,13 +68,74 @@
    "to": "NJC",
    "to_name": "Nizhnevartovsk",
    "model": "Bombardier CRJ",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-01T22:25:00Z",
-   "actual": "2026-12-01T22:25:00Z"
+   "actual": "2026-12-01T22:32:00Z"
+  },
+  "4S 332|2026-12-01T23:50:00Z": {
+   "number": "4S 332",
+   "airline": "Solar Cargo",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-01T23:50:00Z",
+   "actual": "2026-12-01T23:45:00Z"
+  },
+  "FV 6122|2026-12-02T00:05:00Z": {
+   "number": "FV 6122",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T00:05:00Z",
+   "actual": "2026-12-02T00:05:00Z"
+  },
+  "UJ 668|2026-12-02T00:40:00Z": {
+   "number": "UJ 668",
+   "airline": "AlMasria",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T00:40:00Z",
+   "actual": "2026-12-02T00:40:00Z"
+  },
+  "SU 674|2026-12-02T00:45:00Z": {
+   "number": "SU 674",
+   "airline": "Aeroflot",
+   "to": "GOI",
+   "to_name": "Vasco da Gama",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T00:45:00Z",
+   "actual": "2026-12-02T00:45:00Z"
+  },
+  "DP 563|2026-12-02T00:50:00Z": {
+   "number": "DP 563",
+   "airline": "Pobeda",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T00:50:00Z",
+   "actual": "2026-12-02T00:50:00Z"
+  },
+  "DP 6542|2026-12-02T01:00:00Z": {
+   "number": "DP 6542",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T01:00:00Z",
+   "actual": "2026-12-02T01:00:00Z"
   }
  },
  "fetched": [
   "2026-12-01T20:07:28Z",
-  "2026-12-01T22:07:28Z"
+  "2026-12-01T22:07:28Z",
+  "2026-12-02T00:07:28Z"
  ]
 }

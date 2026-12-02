@@ -1,9 +1,21 @@
 {
  "airport": "CEK",
  "date": "2026-12-02",
- "flights": {},
+ "flights": {
+  "DP 6568|2026-12-02T00:30:00Z": {
+   "number": "DP 6568",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-02T00:30:00Z",
+   "actual": "2026-12-02T00:30:00Z"
+  }
+ },
  "fetched": [
   "2026-12-01T20:07:28Z",
-  "2026-12-01T22:07:28Z"
+  "2026-12-01T22:07:28Z",
+  "2026-12-02T00:07:28Z"
  ]
 }

@@ -7,7 +7,7 @@
    "airline": "S7",
    "to": "OVB",
    "to_name": "Novosibirsk",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-01T20:55:00Z",
    "actual": "2026-12-01T21:03:00Z"
@@ -28,15 +28,26 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-01T23:00:00Z",
-   "actual": "2026-12-01T23:00:00Z"
+   "actual": "2026-12-01T23:02:00Z"
+  },
+  "IO 117|2026-12-02T00:45:00Z": {
+   "number": "IO 117",
+   "airline": "IrAero",
+   "to": "GDX",
+   "to_name": "Magadan",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T00:45:00Z",
+   "actual": "2026-12-02T00:45:00Z"
   }
  },
  "fetched": [
   "2026-12-01T16:07:28Z",
   "2026-12-01T18:07:27Z",
   "2026-12-01T20:07:28Z",
-  "2026-12-01T22:07:28Z"
+  "2026-12-01T22:07:28Z",
+  "2026-12-02T00:07:28Z"
  ]
 }

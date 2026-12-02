@@ -1,9 +1,21 @@
 {
  "airport": "REN",
  "date": "2026-12-02",
- "flights": {},
+ "flights": {
+  "SU 1245|2026-12-02T01:05:00Z": {
+   "number": "SU 1245",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T01:05:00Z",
+   "actual": "2026-12-02T01:05:00Z"
+  }
+ },
  "fetched": [
   "2026-12-01T20:07:28Z",
-  "2026-12-01T22:07:28Z"
+  "2026-12-01T22:07:28Z",
+  "2026-12-02T00:07:28Z"
  ]
 }

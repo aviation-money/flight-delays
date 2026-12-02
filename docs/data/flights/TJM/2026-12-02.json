@@ -7,14 +7,25 @@
    "airline": "Almastria Airlines",
    "to": "Sharm el Sheikh",
    "to_name": "Sharm el Sheikh",
-   "model": null,
-   "status": "CheckIn",
+   "model": "Airbus A321",
+   "status": "Departed",
    "scheduled": "2026-12-01T23:00:00Z",
-   "actual": "2026-12-01T23:00:00Z"
+   "actual": "2026-12-01T23:37:00Z"
+  },
+  "FV 6452|2026-12-02T00:45:00Z": {
+   "number": "FV 6452",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T00:45:00Z",
+   "actual": "2026-12-02T00:45:00Z"
   }
  },
  "fetched": [
   "2026-12-01T20:07:28Z",
-  "2026-12-01T22:07:28Z"
+  "2026-12-01T22:07:28Z",
+  "2026-12-02T00:07:28Z"
  ]
 }

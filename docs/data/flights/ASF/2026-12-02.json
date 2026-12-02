@@ -1,9 +1,31 @@
 {
  "airport": "ASF",
  "date": "2026-12-02",
- "flights": {},
+ "flights": {
+  "DP 6922|2026-12-01T23:35:00Z": {
+   "number": "DP 6922",
+   "airline": "Pobeda",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-01T23:35:00Z",
+   "actual": "2026-12-01T23:37:00Z"
+  },
+  "SU 1869|2026-12-01T23:50:00Z": {
+   "number": "SU 1869",
+   "airline": "Aeroflot",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-01T23:50:00Z",
+   "actual": "2026-12-01T23:50:00Z"
+  }
+ },
  "fetched": [
   "2026-12-01T20:07:28Z",
-  "2026-12-01T22:07:28Z"
+  "2026-12-01T22:07:28Z",
+  "2026-12-02T00:07:28Z"
  ]
 }

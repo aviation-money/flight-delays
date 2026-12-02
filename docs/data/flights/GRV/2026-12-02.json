@@ -1,8 +1,20 @@
 {
  "airport": "GRV",
  "date": "2026-12-02",
- "flights": {},
+ "flights": {
+  "UT 733|2026-12-02T00:05:00Z": {
+   "number": "UT 733",
+   "airline": "UTAir",
+   "to": "Dubai",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-02T00:05:00Z",
+   "actual": null
+  }
+ },
  "fetched": [
-  "2026-12-01T22:07:28Z"
+  "2026-12-01T22:07:28Z",
+  "2026-12-02T00:07:28Z"
  ]
 }

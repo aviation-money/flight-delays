@@ -38,23 +38,64 @@
    "to": "NSK",
    "to_name": "Norilsk",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-01T22:15:00Z",
-   "actual": "2026-12-01T22:15:00Z"
+   "actual": "2026-12-01T22:53:00Z"
   },
   "UT 426|2026-12-01T22:55:00Z": {
    "number": "UT 426",
    "airline": "UTAir",
    "to": "SGC",
    "to_name": "Surgut",
+   "model": "Boeing 737-500 (winglets)",
+   "status": "Departed",
+   "scheduled": "2026-12-01T22:55:00Z",
+   "actual": "2026-12-01T23:47:00Z"
+  },
+  "A4 4041|2026-12-02T00:20:00Z": {
+   "number": "A4 4041",
+   "airline": "Azimuth",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T00:20:00Z",
+   "actual": "2026-12-02T00:20:00Z"
+  },
+  "UT 6109|2026-12-01T23:40:00Z": {
+   "number": "UT 6109",
+   "airline": "UTAir",
+   "to": "IAA",
+   "to_name": "Igarka",
+   "model": "Boeing 737-400",
+   "status": "Boarding",
+   "scheduled": "2026-12-01T23:40:00Z",
+   "actual": "2026-12-02T00:30:00Z"
+  },
+  "UT 6561|2026-12-02T00:45:00Z": {
+   "number": "UT 6561",
+   "airline": "UTAir",
+   "to": "KGP",
+   "to_name": "Kogalym",
    "model": "Boeing 737-500",
    "status": "CheckIn",
-   "scheduled": "2026-12-01T22:55:00Z",
-   "actual": "2026-12-01T22:55:00Z"
+   "scheduled": "2026-12-02T00:45:00Z",
+   "actual": "2026-12-02T00:45:00Z"
+  },
+  "FV 6412|2026-12-02T00:30:00Z": {
+   "number": "FV 6412",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T00:30:00Z",
+   "actual": "2026-12-02T01:00:00Z"
   }
  },
  "fetched": [
   "2026-12-01T20:07:28Z",
-  "2026-12-01T22:07:28Z"
+  "2026-12-01T22:07:28Z",
+  "2026-12-02T00:07:28Z"
  ]
 }
