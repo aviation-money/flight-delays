@@ -8,12 +8,23 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-02T20:40:00Z",
    "actual": "2026-12-02T21:00:00Z"
+  },
+  "ZF 4025|2026-12-02T23:05:00Z": {
+   "number": "ZF 4025",
+   "airline": "AZUR Air",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 767-300",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T23:05:00Z",
+   "actual": "2026-12-02T23:05:00Z"
   }
  },
  "fetched": [
-  "2026-12-02T20:07:28Z"
+  "2026-12-02T20:07:28Z",
+  "2026-12-02T22:07:30Z"
  ]
 }

@@ -1,10 +1,22 @@
 {
  "airport": "HTA",
  "date": "2026-12-03",
- "flights": {},
+ "flights": {
+  "U6 623|2026-12-02T23:00:00Z": {
+   "number": "U6 623",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T23:00:00Z",
+   "actual": "2026-12-02T23:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-02T16:07:32Z",
   "2026-12-02T18:07:25Z",
-  "2026-12-02T20:07:28Z"
+  "2026-12-02T20:07:28Z",
+  "2026-12-02T22:07:30Z"
  ]
 }

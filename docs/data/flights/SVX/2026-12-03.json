@@ -7,10 +7,10 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
-   "status": "GateClosed",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Departed",
    "scheduled": "2026-12-02T19:50:00Z",
-   "actual": "2026-12-02T19:50:00Z"
+   "actual": "2026-12-02T20:14:00Z"
   },
   "WZ 1439|2026-12-02T19:25:00Z": {
    "number": "WZ 1439",
@@ -28,19 +28,19 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T20:20:00Z",
-   "actual": "2026-12-02T20:20:00Z"
+   "actual": "2026-12-02T20:38:00Z"
   },
   "2S 126|2026-12-02T20:25:00Z": {
    "number": "2S 126",
    "airline": "Southwind",
    "to": "AYT",
    "to_name": "Antalya",
-   "model": null,
-   "status": "Boarding",
+   "model": "Boeing 737 MAX 8",
+   "status": "Departed",
    "scheduled": "2026-12-02T20:25:00Z",
-   "actual": "2026-12-02T20:25:00Z"
+   "actual": "2026-12-02T20:40:00Z"
   },
   "WZ 5015|2026-12-02T21:00:00Z": {
    "number": "WZ 5015",
@@ -48,9 +48,9 @@
    "to": "ABA",
    "to_name": "Abakan",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T21:00:00Z",
-   "actual": "2026-12-02T21:00:00Z"
+   "actual": "2026-12-02T22:00:00Z"
   },
   "U6 775|2026-12-02T19:50:00Z": {
    "number": "U6 775",
@@ -58,12 +58,33 @@
    "to": "PKX",
    "to_name": "Beijing",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T19:50:00Z",
-   "actual": "2026-12-02T21:05:00Z"
+   "actual": "2026-12-02T21:25:00Z"
+  },
+  "FZ 980|2026-12-02T21:20:00Z": {
+   "number": "FZ 980",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-02T21:20:00Z",
+   "actual": "2026-12-02T21:54:00Z"
+  },
+  "7R 815|2026-12-02T22:25:00Z": {
+   "number": "7R 815",
+   "airline": "RusLine",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Bombardier CRJ",
+   "status": "Boarding",
+   "scheduled": "2026-12-02T22:25:00Z",
+   "actual": "2026-12-02T22:25:00Z"
   }
  },
  "fetched": [
-  "2026-12-02T20:07:28Z"
+  "2026-12-02T20:07:28Z",
+  "2026-12-02T22:07:30Z"
  ]
 }

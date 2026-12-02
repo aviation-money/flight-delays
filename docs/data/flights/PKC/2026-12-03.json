@@ -1,12 +1,64 @@
 {
  "airport": "PKC",
  "date": "2026-12-03",
- "flights": {},
+ "flights": {
+  "HZ 5617|2026-12-02T21:30:00Z": {
+   "number": "HZ 5617",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-02T21:30:00Z",
+   "actual": "2026-12-02T21:30:00Z"
+  },
+  "S7 6216|2026-12-02T21:35:00Z": {
+   "number": "S7 6216",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-02T21:35:00Z",
+   "actual": "2026-12-02T21:39:00Z"
+  },
+  "PTK 173|2026-12-02T22:00:00Z": {
+   "number": "PTK 173",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Yak 40",
+   "status": "Canceled",
+   "scheduled": "2026-12-02T22:00:00Z",
+   "actual": "2026-12-02T22:00:00Z"
+  },
+  "TGA 2653|2026-12-02T22:20:00Z": {
+   "number": "TGA 2653",
+   "airline": "Taiga",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T22:20:00Z",
+   "actual": "2026-12-02T22:20:00Z"
+  },
+  "PTK 123|2026-12-02T22:30:00Z": {
+   "number": "PTK 123",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "Ossora",
+   "to_name": "Ossora",
+   "model": "Yak 40",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T22:30:00Z",
+   "actual": "2026-12-02T23:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-02T12:07:28Z",
   "2026-12-02T14:07:28Z",
   "2026-12-02T16:07:32Z",
   "2026-12-02T18:07:25Z",
-  "2026-12-02T20:07:28Z"
+  "2026-12-02T20:07:28Z",
+  "2026-12-02T22:07:30Z"
  ]
 }

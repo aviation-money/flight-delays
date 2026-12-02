@@ -1,8 +1,20 @@
 {
  "airport": "REN",
  "date": "2026-12-03",
- "flights": {},
+ "flights": {
+  "A4 6150|2026-12-02T23:00:00Z": {
+   "number": "A4 6150",
+   "airline": "Azimuth",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T23:00:00Z",
+   "actual": "2026-12-02T23:00:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-02T20:07:28Z"
+  "2026-12-02T20:07:28Z",
+  "2026-12-02T22:07:30Z"
  ]
 }
