@@ -168,9 +168,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T16:20:00Z",
-   "actual": "2026-12-02T16:20:00Z"
+   "actual": "2026-12-02T16:59:00Z"
   },
   "AZV 4356|2026-12-02T16:30:00Z": {
    "number": "AZV 4356",
@@ -181,6 +181,16 @@
    "status": "Expected",
    "scheduled": "2026-12-02T16:30:00Z",
    "actual": "2026-12-02T16:30:00Z"
+  },
+  "AZV 4356|2026-12-02T16:50:00Z": {
+   "number": "AZV 4356",
+   "airline": "Azur Air",
+   "to": "Mineralnyye Vody",
+   "to_name": "Mineralnyye Vody",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-02T16:50:00Z",
+   "actual": "2026-12-02T16:50:00Z"
   }
  },
  "fetched": [
@@ -194,6 +204,7 @@
   "2026-12-02T10:07:29Z",
   "2026-12-02T12:07:28Z",
   "2026-12-02T14:07:28Z",
-  "2026-12-02T16:07:32Z"
+  "2026-12-02T16:07:32Z",
+  "2026-12-02T18:07:25Z"
  ]
 }

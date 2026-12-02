@@ -258,9 +258,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T15:40:00Z",
-   "actual": "2026-12-02T15:40:00Z"
+   "actual": "2026-12-02T16:18:00Z"
   },
   "R3 480|2026-12-02T16:00:00Z": {
    "number": "R3 480",
@@ -278,7 +278,7 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Airbus A321",
-   "status": "Boarding",
+   "status": "Canceled",
    "scheduled": "2026-12-02T16:25:00Z",
    "actual": "2026-12-02T16:25:00Z"
   },
@@ -288,9 +288,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-02T16:55:00Z",
    "actual": "2026-12-02T16:55:00Z"
+  },
+  "A4 6153|2026-12-02T17:30:00Z": {
+   "number": "A4 6153",
+   "airline": "Azimuth",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T17:30:00Z",
+   "actual": "2026-12-02T17:30:00Z"
+  },
+  "A4 6111|2026-12-02T17:45:00Z": {
+   "number": "A4 6111",
+   "airline": "Azimuth",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T17:45:00Z",
+   "actual": "2026-12-02T17:45:00Z"
+  },
+  "HY 646|2026-12-02T18:30:00Z": {
+   "number": "HY 646",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T18:30:00Z",
+   "actual": "2026-12-02T18:30:00Z"
   }
  },
  "fetched": [
@@ -303,6 +333,7 @@
   "2026-12-02T10:07:29Z",
   "2026-12-02T12:07:28Z",
   "2026-12-02T14:07:28Z",
-  "2026-12-02T16:07:32Z"
+  "2026-12-02T16:07:32Z",
+  "2026-12-02T18:07:25Z"
  ]
 }

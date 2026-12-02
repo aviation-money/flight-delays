@@ -88,19 +88,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T15:55:00Z",
-   "actual": "2026-12-02T15:55:00Z"
+   "actual": "2026-12-02T16:18:00Z"
   },
   "5N 218|2026-12-02T16:55:00Z": {
    "number": "5N 218",
    "airline": "Smartavia",
-   "to": "SVO",
-   "to_name": "Moscow",
+   "to": "Moskva Shrm",
+   "to_name": "Moskva Shrm",
    "model": "Boeing 737",
    "status": "Canceled",
    "scheduled": "2026-12-02T16:55:00Z",
    "actual": "2026-12-02T16:55:00Z"
+  },
+  "FV 6308|2026-12-02T18:00:00Z": {
+   "number": "FV 6308",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Boarding",
+   "scheduled": "2026-12-02T18:00:00Z",
+   "actual": "2026-12-02T18:00:00Z"
   }
  },
  "fetched": [
@@ -113,6 +123,7 @@
   "2026-12-02T10:07:29Z",
   "2026-12-02T12:07:28Z",
   "2026-12-02T14:07:28Z",
-  "2026-12-02T16:07:32Z"
+  "2026-12-02T16:07:32Z",
+  "2026-12-02T18:07:25Z"
  ]
 }

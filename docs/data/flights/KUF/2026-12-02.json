@@ -188,9 +188,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T16:50:00Z",
-   "actual": "2026-12-02T16:50:00Z"
+   "actual": "2026-12-02T17:10:00Z"
   },
   "SU 1215|2026-12-02T16:55:00Z": {
    "number": "SU 1215",
@@ -198,9 +198,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T16:55:00Z",
-   "actual": "2026-12-02T16:55:00Z"
+   "actual": "2026-12-02T17:31:00Z"
   },
   "RT 246|2026-12-02T17:05:00Z": {
    "number": "RT 246",
@@ -208,9 +208,29 @@
    "to": "PEE",
    "to_name": "Perm",
    "model": "Bombardier CRJ200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T17:05:00Z",
-   "actual": "2026-12-02T17:05:00Z"
+   "actual": "2026-12-02T17:06:00Z"
+  },
+  "FV 6234|2026-12-02T18:25:00Z": {
+   "number": "FV 6234",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-02T18:25:00Z",
+   "actual": "2026-12-02T18:25:00Z"
+  },
+  "SU 1217|2026-12-02T18:55:00Z": {
+   "number": "SU 1217",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T18:55:00Z",
+   "actual": "2026-12-02T18:55:00Z"
   }
  },
  "fetched": [
@@ -224,6 +244,7 @@
   "2026-12-02T10:07:29Z",
   "2026-12-02T12:07:28Z",
   "2026-12-02T14:07:28Z",
-  "2026-12-02T16:07:32Z"
+  "2026-12-02T16:07:32Z",
+  "2026-12-02T18:07:25Z"
  ]
 }

@@ -338,9 +338,9 @@
    "to": "LBD",
    "to_name": "Khudzhand",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T15:40:00Z",
-   "actual": "2026-12-02T15:40:00Z"
+   "actual": "2026-12-02T16:28:00Z"
   },
   "FV 6764|2026-12-02T15:05:00Z": {
    "number": "FV 6764",
@@ -348,9 +348,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T15:05:00Z",
-   "actual": "2026-12-02T16:25:00Z"
+   "actual": "2026-12-02T17:06:00Z"
   },
   "UT 102|2026-12-02T16:30:00Z": {
    "number": "UT 102",
@@ -358,9 +358,29 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T16:30:00Z",
-   "actual": "2026-12-02T16:30:00Z"
+   "actual": "2026-12-02T16:39:00Z"
+  },
+  "S7 5354|2026-12-02T17:30:00Z": {
+   "number": "S7 5354",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-02T17:30:00Z",
+   "actual": "2026-12-02T17:36:00Z"
+  },
+  "UT 299|2026-12-02T17:35:00Z": {
+   "number": "UT 299",
+   "airline": "UTAir",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-12-02T17:35:00Z",
+   "actual": "2026-12-02T17:38:00Z"
   }
  },
  "fetched": [
@@ -374,6 +394,7 @@
   "2026-12-02T10:07:29Z",
   "2026-12-02T12:07:28Z",
   "2026-12-02T14:07:28Z",
-  "2026-12-02T16:07:32Z"
+  "2026-12-02T16:07:32Z",
+  "2026-12-02T18:07:25Z"
  ]
 }

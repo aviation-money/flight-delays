@@ -378,9 +378,9 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Boeing 737-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T15:45:00Z",
-   "actual": "2026-12-02T15:45:00Z"
+   "actual": "2026-12-02T16:06:00Z"
   },
   "UT 151|2026-12-02T16:00:00Z": {
    "number": "UT 151",
@@ -388,9 +388,9 @@
    "to": "NJC",
    "to_name": "Nizhnevartovsk",
    "model": "Boeing 737-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T16:00:00Z",
-   "actual": "2026-12-02T16:00:00Z"
+   "actual": "2026-12-02T16:41:00Z"
   },
   "SU 1259|2026-12-02T16:40:00Z": {
    "number": "SU 1259",
@@ -398,9 +398,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T16:40:00Z",
-   "actual": "2026-12-02T16:40:00Z"
+   "actual": "2026-12-02T17:01:00Z"
+  },
+  "FV 6414|2026-12-02T17:20:00Z": {
+   "number": "FV 6414",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-02T17:20:00Z",
+   "actual": "2026-12-02T17:35:00Z"
+  },
+  "A4 4065|2026-12-02T17:10:00Z": {
+   "number": "A4 4065",
+   "airline": "Azimuth",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-02T17:10:00Z",
+   "actual": "2026-12-02T17:50:00Z"
+  },
+  "NE 455|2026-12-02T18:45:00Z": {
+   "number": "NE 455",
+   "airline": "Nesma",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T18:45:00Z",
+   "actual": "2026-12-02T18:45:00Z"
   }
  },
  "fetched": [
@@ -414,6 +444,7 @@
   "2026-12-02T10:07:29Z",
   "2026-12-02T12:07:28Z",
   "2026-12-02T14:07:28Z",
-  "2026-12-02T16:07:32Z"
+  "2026-12-02T16:07:32Z",
+  "2026-12-02T18:07:25Z"
  ]
 }

@@ -28,9 +28,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T15:55:00Z",
-   "actual": "2026-12-02T15:55:00Z"
+   "actual": "2026-12-02T16:38:00Z"
   },
   "DP 6864|2026-12-02T13:30:00Z": {
    "number": "DP 6864",
@@ -38,9 +38,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-02T13:30:00Z",
-   "actual": "2026-12-02T16:05:00Z"
+   "actual": "2026-12-02T16:25:00Z"
+  },
+  "WZ 5048|2026-12-02T16:10:00Z": {
+   "number": "WZ 5048",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T16:10:00Z",
+   "actual": "2026-12-02T18:35:00Z"
   }
  },
  "fetched": [
@@ -54,6 +64,7 @@
   "2026-12-02T10:07:29Z",
   "2026-12-02T12:07:28Z",
   "2026-12-02T14:07:28Z",
-  "2026-12-02T16:07:32Z"
+  "2026-12-02T16:07:32Z",
+  "2026-12-02T18:07:25Z"
  ]
 }
