@@ -55,7 +55,7 @@
   "SU 812|2026-12-02T04:30:00Z": {
    "number": "SU 812",
    "airline": "Aeroflot",
-   "to": "IST",
+   "to": "Istanbul",
    "to_name": "Istanbul",
    "model": "Airbus A320",
    "status": "Departed",
@@ -78,9 +78,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Sukhoi Superjet 100",
-   "status": "Boarding",
+   "status": "GateClosed",
    "scheduled": "2026-12-02T06:50:00Z",
-   "actual": "2026-12-02T06:30:00Z"
+   "actual": "2026-12-02T08:00:00Z"
   },
   "SU 1315|2026-12-02T06:45:00Z": {
    "number": "SU 1315",
@@ -88,9 +88,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T06:45:00Z",
-   "actual": "2026-12-02T06:45:00Z"
+   "actual": "2026-12-02T06:58:00Z"
+  },
+  "DP 6914|2026-12-02T09:05:00Z": {
+   "number": "DP 6914",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T09:05:00Z",
+   "actual": "2026-12-02T09:05:00Z"
   }
  },
  "fetched": [
@@ -98,6 +108,7 @@
   "2026-12-02T00:07:28Z",
   "2026-12-02T02:07:24Z",
   "2026-12-02T04:07:25Z",
-  "2026-12-02T06:07:25Z"
+  "2026-12-02T06:07:25Z",
+  "2026-12-02T08:07:27Z"
  ]
 }

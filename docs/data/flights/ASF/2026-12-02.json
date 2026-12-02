@@ -78,9 +78,49 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Embraer 190",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-02T06:30:00Z",
-   "actual": "2026-12-02T06:30:00Z"
+   "actual": "2026-12-02T06:48:00Z"
+  },
+  "ЛЩ 9655|2026-12-02T07:30:00Z": {
+   "number": "ЛЩ 9655",
+   "airline": "Mars Avia",
+   "to": "Korchagina-MLSP",
+   "to_name": "Korchagina-MLSP",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-02T07:30:00Z",
+   "actual": "2026-12-02T07:45:00Z"
+  },
+  "DP 6962|2026-12-02T07:25:00Z": {
+   "number": "DP 6962",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-02T07:25:00Z",
+   "actual": "2026-12-02T07:49:00Z"
+  },
+  "A4 5048|2026-12-02T08:10:00Z": {
+   "number": "A4 5048",
+   "airline": "Azimuth",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T08:10:00Z",
+   "actual": "2026-12-02T08:10:00Z"
+  },
+  "ЛЩ 9657|2026-12-02T08:30:00Z": {
+   "number": "ЛЩ 9657",
+   "airline": "Mars Avia",
+   "to": "Korchagina-MLSP",
+   "to_name": "Korchagina-MLSP",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-02T08:30:00Z",
+   "actual": "2026-12-02T08:30:00Z"
   }
  },
  "fetched": [
@@ -89,6 +129,7 @@
   "2026-12-02T00:07:28Z",
   "2026-12-02T02:07:24Z",
   "2026-12-02T04:07:25Z",
-  "2026-12-02T06:07:25Z"
+  "2026-12-02T06:07:25Z",
+  "2026-12-02T08:07:27Z"
  ]
 }

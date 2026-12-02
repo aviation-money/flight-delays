@@ -78,9 +78,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T05:40:00Z",
-   "actual": "2026-12-02T05:40:00Z"
+   "actual": "2026-12-02T06:09:00Z"
   },
   "YC 845|2026-12-02T04:40:00Z": {
    "number": "YC 845",
@@ -98,9 +98,39 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T06:40:00Z",
-   "actual": "2026-12-02T06:40:00Z"
+   "actual": "2026-12-02T06:56:00Z"
+  },
+  "UT 542|2026-12-02T07:30:00Z": {
+   "number": "UT 542",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-02T07:30:00Z",
+   "actual": "2026-12-02T07:30:00Z"
+  },
+  "4G 260|2026-12-02T07:45:00Z": {
+   "number": "4G 260",
+   "airline": "Gazpromavia",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T07:45:00Z",
+   "actual": "2026-12-02T08:15:00Z"
+  },
+  "UTH 9999|2026-12-02T08:30:00Z": {
+   "number": "UTH 9999",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-02T08:30:00Z",
+   "actual": "2026-12-02T08:30:00Z"
   }
  },
  "fetched": [
@@ -109,6 +139,7 @@
   "2026-12-02T00:07:28Z",
   "2026-12-02T02:07:24Z",
   "2026-12-02T04:07:25Z",
-  "2026-12-02T06:07:25Z"
+  "2026-12-02T06:07:25Z",
+  "2026-12-02T08:07:27Z"
  ]
 }

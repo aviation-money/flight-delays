@@ -141,6 +141,26 @@
    "status": "Expected",
    "scheduled": "2026-12-02T07:00:00Z",
    "actual": "2026-12-02T07:00:00Z"
+  },
+  "R3 479|2026-12-02T03:30:00Z": {
+   "number": "R3 479",
+   "airline": "Yakutia",
+   "to": "Moskva Vnk",
+   "to_name": "Moskva Vnk",
+   "model": "Boeing 737-700",
+   "status": "Delayed",
+   "scheduled": "2026-12-02T03:30:00Z",
+   "actual": "2026-12-02T07:15:00Z"
+  },
+  "R3 443|2026-12-02T07:30:00Z": {
+   "number": "R3 443",
+   "airline": "Yakutia",
+   "to": "CKH",
+   "to_name": "Chokurdah",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-02T07:30:00Z",
+   "actual": "2026-12-02T07:30:00Z"
   }
  },
  "fetched": [
@@ -151,6 +171,7 @@
   "2026-12-02T00:07:28Z",
   "2026-12-02T02:07:24Z",
   "2026-12-02T04:07:25Z",
-  "2026-12-02T06:07:25Z"
+  "2026-12-02T06:07:25Z",
+  "2026-12-02T08:07:27Z"
  ]
 }

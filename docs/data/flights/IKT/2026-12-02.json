@@ -277,7 +277,7 @@
    "airline": "S7",
    "to": "DME",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A319",
    "status": "Unknown",
    "scheduled": "2026-12-02T03:40:00Z",
    "actual": null
@@ -381,6 +381,16 @@
    "status": "Expected",
    "scheduled": "2026-12-02T06:25:00Z",
    "actual": null
+  },
+  "HY 9822|2026-12-02T08:00:00Z": {
+   "number": "HY 9822",
+   "airline": "Uzbekistan",
+   "to": "NMA",
+   "to_name": "Namangan",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-02T08:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -391,6 +401,7 @@
   "2026-12-02T00:07:28Z",
   "2026-12-02T02:07:24Z",
   "2026-12-02T04:07:25Z",
-  "2026-12-02T06:07:25Z"
+  "2026-12-02T06:07:25Z",
+  "2026-12-02T08:07:27Z"
  ]
 }
