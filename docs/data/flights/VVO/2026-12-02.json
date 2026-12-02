@@ -118,7 +118,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T00:40:00Z",
    "actual": "2026-12-02T00:45:00Z"
   },
@@ -128,7 +128,7 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T01:00:00Z",
    "actual": "2026-12-02T01:08:00Z"
   },
@@ -138,9 +138,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T01:50:00Z",
-   "actual": "2026-12-02T01:50:00Z"
+   "actual": "2026-12-02T01:57:00Z"
   },
   "FV 6256|2026-12-02T02:05:00Z": {
    "number": "FV 6256",
@@ -150,7 +150,7 @@
    "model": "Boeing 747-400",
    "status": "Expected",
    "scheduled": "2026-12-02T02:05:00Z",
-   "actual": "2026-12-02T02:05:00Z"
+   "actual": "2026-12-02T02:34:00Z"
   },
   "JS 472|2026-12-02T02:30:00Z": {
    "number": "JS 472",
@@ -160,7 +160,37 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-02T02:30:00Z",
-   "actual": "2026-12-02T02:30:00Z"
+   "actual": "2026-12-02T03:21:00Z"
+  },
+  "SU 1703|2026-12-02T03:40:00Z": {
+   "number": "SU 1703",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-02T03:40:00Z",
+   "actual": "2026-12-02T03:49:00Z"
+  },
+  "JS 272|2026-12-02T04:05:00Z": {
+   "number": "JS 272",
+   "airline": "Air Koryo",
+   "to": "FNJ",
+   "to_name": "Pyongyang-si",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-02T04:05:00Z",
+   "actual": "2026-12-02T04:05:00Z"
+  },
+  "JS 372|2026-12-02T04:40:00Z": {
+   "number": "JS 372",
+   "airline": "Air Koryo",
+   "to": "FNJ",
+   "to_name": "Pyongyang-si",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-02T04:40:00Z",
+   "actual": "2026-12-02T04:40:00Z"
   }
  },
  "fetched": [
@@ -170,6 +200,7 @@
   "2026-12-01T20:07:28Z",
   "2026-12-01T22:07:28Z",
   "2026-12-02T00:07:28Z",
-  "2026-12-02T02:07:24Z"
+  "2026-12-02T02:07:24Z",
+  "2026-12-02T04:07:25Z"
  ]
 }

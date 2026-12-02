@@ -1,10 +1,52 @@
 {
  "airport": "ARH",
  "date": "2026-12-02",
- "flights": {},
+ "flights": {
+  "SU 1335|2026-12-02T03:50:00Z": {
+   "number": "SU 1335",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-02T03:50:00Z",
+   "actual": "2026-12-02T03:50:00Z"
+  },
+  "D2 53|2026-12-02T04:00:00Z": {
+   "number": "D2 53",
+   "airline": "Severstal Aircompany",
+   "to": "MMK",
+   "to_name": "Murmansk",
+   "model": "CRJ200LR",
+   "status": "Boarding",
+   "scheduled": "2026-12-02T04:00:00Z",
+   "actual": "2026-12-02T04:00:00Z"
+  },
+  "А2 9713|2026-12-02T04:30:00Z": {
+   "number": "А2 9713",
+   "airline": "A247",
+   "to": "Varandey",
+   "to_name": "Varandey",
+   "model": "An-24",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T04:30:00Z",
+   "actual": "2026-12-02T04:30:00Z"
+  },
+  "А2 9715|2026-12-02T05:00:00Z": {
+   "number": "А2 9715",
+   "airline": "A247",
+   "to": "Naryan-Mar",
+   "to_name": "Naryan-Mar",
+   "model": "An-24",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T05:00:00Z",
+   "actual": "2026-12-02T05:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-01T22:07:28Z",
   "2026-12-02T00:07:28Z",
-  "2026-12-02T02:07:24Z"
+  "2026-12-02T02:07:24Z",
+  "2026-12-02T04:07:25Z"
  ]
 }

@@ -88,9 +88,9 @@
    "to": "Baimskaya",
    "to_name": "Baimskaya",
    "model": null,
-   "status": "Expected",
+   "status": "Canceled",
    "scheduled": "2026-12-02T00:30:00Z",
-   "actual": "2026-12-02T02:00:00Z"
+   "actual": "2026-12-02T02:30:00Z"
   },
   "IO 9703|2026-12-02T01:00:00Z": {
    "number": "IO 9703",
@@ -128,9 +128,9 @@
    "to": "Baimskaya",
    "to_name": "Baimskaya",
    "model": null,
-   "status": "Expected",
+   "status": "Canceled",
    "scheduled": "2026-12-02T01:30:00Z",
-   "actual": "2026-12-02T02:00:00Z"
+   "actual": "2026-12-02T02:30:00Z"
   },
   "IO 9601|2026-12-02T01:15:00Z": {
    "number": "IO 9601",
@@ -148,9 +148,29 @@
    "to": "Baimskaya",
    "to_name": "Baimskaya",
    "model": null,
-   "status": "Expected",
+   "status": "Canceled",
    "scheduled": "2026-12-02T02:30:00Z",
    "actual": "2026-12-02T02:30:00Z"
+  },
+  "FV 6290|2026-12-02T03:35:00Z": {
+   "number": "FV 6290",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300",
+   "status": "Expected",
+   "scheduled": "2026-12-02T03:35:00Z",
+   "actual": "2026-12-02T04:35:00Z"
+  },
+  "HZ 5613|2026-12-02T04:50:00Z": {
+   "number": "HZ 5613",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T04:50:00Z",
+   "actual": "2026-12-02T04:50:00Z"
   }
  },
  "fetched": [
@@ -160,6 +180,7 @@
   "2026-12-01T20:07:28Z",
   "2026-12-01T22:07:28Z",
   "2026-12-02T00:07:28Z",
-  "2026-12-02T02:07:24Z"
+  "2026-12-02T02:07:24Z",
+  "2026-12-02T04:07:25Z"
  ]
 }

@@ -28,15 +28,56 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T01:50:00Z",
-   "actual": "2026-12-02T01:52:00Z"
+   "actual": "2026-12-02T02:15:00Z"
+  },
+  "UT 301|2026-12-02T03:30:00Z": {
+   "number": "UT 301",
+   "airline": "UTAir",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-12-02T03:30:00Z",
+   "actual": "2026-12-02T03:37:00Z"
+  },
+  "NF 969|2026-12-02T03:30:00Z": {
+   "number": "NF 969",
+   "airline": "Air Vanuatu",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Mil Mi",
+   "status": "Departed",
+   "scheduled": "2026-12-02T03:30:00Z",
+   "actual": "2026-12-02T03:58:00Z"
+  },
+  "NF 963|2026-12-02T04:30:00Z": {
+   "number": "NF 963",
+   "airline": "Air Vanuatu",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Mil Mi",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T04:30:00Z",
+   "actual": "2026-12-02T04:30:00Z"
+  },
+  "UT 309|2026-12-02T05:00:00Z": {
+   "number": "UT 309",
+   "airline": "UTAir",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T05:00:00Z",
+   "actual": "2026-12-02T05:00:00Z"
   }
  },
  "fetched": [
   "2026-12-01T20:07:28Z",
   "2026-12-01T22:07:28Z",
   "2026-12-02T00:07:28Z",
-  "2026-12-02T02:07:24Z"
+  "2026-12-02T02:07:24Z",
+  "2026-12-02T04:07:25Z"
  ]
 }
