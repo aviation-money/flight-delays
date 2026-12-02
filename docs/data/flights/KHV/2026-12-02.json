@@ -27,7 +27,7 @@
    "airline": "S7",
    "to": "OVB",
    "to_name": "Novosibirsk",
-   "model": "Airbus Industrie А320",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-01T20:45:00Z",
    "actual": "2026-12-01T21:14:00Z"
@@ -35,7 +35,7 @@
   "R3 2105|2026-12-01T20:10:00Z": {
    "number": "R3 2105",
    "airline": "Yakutia",
-   "to": "Anadyr",
+   "to": "DYR",
    "to_name": "Anadyr",
    "model": "Sukhoi Superjet 100",
    "status": "Departed",
@@ -118,9 +118,29 @@
    "to": "GDX",
    "to_name": "Magadan",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T00:55:00Z",
-   "actual": "2026-12-02T00:55:00Z"
+   "actual": "2026-12-02T01:13:00Z"
+  },
+  "ТГ 2657|2026-12-02T01:10:00Z": {
+   "number": "ТГ 2657",
+   "airline": "Taiga",
+   "to": "Amurzet",
+   "to_name": "Amurzet",
+   "model": "Mil Mi-8",
+   "status": "Departed",
+   "scheduled": "2026-12-02T01:10:00Z",
+   "actual": "2026-12-02T01:49:00Z"
+  },
+  "HZ 5684|2026-12-02T00:30:00Z": {
+   "number": "HZ 5684",
+   "airline": "Aurora",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Airbus A319",
+   "status": "Delayed",
+   "scheduled": "2026-12-02T00:30:00Z",
+   "actual": "2026-12-02T02:30:00Z"
   }
  },
  "fetched": [
@@ -129,6 +149,7 @@
   "2026-12-01T18:07:27Z",
   "2026-12-01T20:07:28Z",
   "2026-12-01T22:07:28Z",
-  "2026-12-02T00:07:28Z"
+  "2026-12-02T00:07:28Z",
+  "2026-12-02T02:07:24Z"
  ]
 }

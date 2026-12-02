@@ -58,7 +58,7 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-01T21:10:00Z",
    "actual": "2026-12-01T21:23:00Z"
   },
@@ -120,7 +120,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-02T00:40:00Z",
-   "actual": "2026-12-02T00:40:00Z"
+   "actual": "2026-12-02T00:45:00Z"
   },
   "FV 5701|2026-12-02T01:00:00Z": {
    "number": "FV 5701",
@@ -130,7 +130,37 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-02T01:00:00Z",
-   "actual": "2026-12-02T01:00:00Z"
+   "actual": "2026-12-02T01:08:00Z"
+  },
+  "S7 6219|2026-12-02T01:50:00Z": {
+   "number": "S7 6219",
+   "airline": "S7",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-02T01:50:00Z",
+   "actual": "2026-12-02T01:50:00Z"
+  },
+  "FV 6256|2026-12-02T02:05:00Z": {
+   "number": "FV 6256",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 747-400",
+   "status": "Expected",
+   "scheduled": "2026-12-02T02:05:00Z",
+   "actual": "2026-12-02T02:05:00Z"
+  },
+  "JS 472|2026-12-02T02:30:00Z": {
+   "number": "JS 472",
+   "airline": "Air Koryo",
+   "to": "FNJ",
+   "to_name": "Pyongyang-si",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-02T02:30:00Z",
+   "actual": "2026-12-02T02:30:00Z"
   }
  },
  "fetched": [
@@ -139,6 +169,7 @@
   "2026-12-01T18:07:27Z",
   "2026-12-01T20:07:28Z",
   "2026-12-01T22:07:28Z",
-  "2026-12-02T00:07:28Z"
+  "2026-12-02T00:07:28Z",
+  "2026-12-02T02:07:24Z"
  ]
 }

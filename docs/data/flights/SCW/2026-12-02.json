@@ -1,9 +1,21 @@
 {
  "airport": "SCW",
  "date": "2026-12-02",
- "flights": {},
+ "flights": {
+  "A4 6046|2026-12-02T02:20:00Z": {
+   "number": "A4 6046",
+   "airline": "Azimuth",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "SSJ 100-95",
+   "status": "Delayed",
+   "scheduled": "2026-12-02T02:20:00Z",
+   "actual": "2026-12-02T02:50:00Z"
+  }
+ },
  "fetched": [
   "2026-12-01T22:07:28Z",
-  "2026-12-02T00:07:28Z"
+  "2026-12-02T00:07:28Z",
+  "2026-12-02T02:07:24Z"
  ]
 }

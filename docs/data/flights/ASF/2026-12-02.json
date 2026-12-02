@@ -5,9 +5,9 @@
   "DP 6922|2026-12-01T23:35:00Z": {
    "number": "DP 6922",
    "airline": "Pobeda",
-   "to": "Moscow",
+   "to": "SVO",
    "to_name": "Moscow",
-   "model": null,
+   "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-12-01T23:35:00Z",
    "actual": "2026-12-01T23:37:00Z"
@@ -21,11 +21,42 @@
    "status": "Expected",
    "scheduled": "2026-12-01T23:50:00Z",
    "actual": "2026-12-01T23:50:00Z"
+  },
+  "SU 1869|2026-12-02T00:05:00Z": {
+   "number": "SU 1869",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-02T00:05:00Z",
+   "actual": "2026-12-02T00:09:00Z"
+  },
+  "A4 4063|2026-12-02T01:40:00Z": {
+   "number": "A4 4063",
+   "airline": "Azimuth",
+   "to": "Baku",
+   "to_name": "Baku",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T01:40:00Z",
+   "actual": "2026-12-02T01:40:00Z"
+  },
+  "SU 1173|2026-12-02T03:00:00Z": {
+   "number": "SU 1173",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T03:00:00Z",
+   "actual": "2026-12-02T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-01T20:07:28Z",
   "2026-12-01T22:07:28Z",
-  "2026-12-02T00:07:28Z"
+  "2026-12-02T00:07:28Z",
+  "2026-12-02T02:07:24Z"
  ]
 }
