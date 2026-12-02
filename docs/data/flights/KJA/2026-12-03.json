@@ -1,8 +1,30 @@
 {
  "airport": "KJA",
  "date": "2026-12-03",
- "flights": {},
+ "flights": {
+  "HY 9684|2026-12-02T20:00:00Z": {
+   "number": "HY 9684",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-02T20:00:00Z",
+   "actual": "2026-12-02T20:00:00Z"
+  },
+  "KV 103|2026-12-02T20:30:00Z": {
+   "number": "KV 103",
+   "airline": "KrasAvia",
+   "to": "BAX",
+   "to_name": "Barnaul",
+   "model": "ATR 42-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T20:30:00Z",
+   "actual": "2026-12-02T20:30:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-02T18:07:25Z"
+  "2026-12-02T18:07:25Z",
+  "2026-12-02T20:07:28Z"
  ]
 }

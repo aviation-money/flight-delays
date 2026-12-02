@@ -275,7 +275,7 @@
   "N4 702|2026-12-02T16:25:00Z": {
    "number": "N4 702",
    "airline": "Nordwind",
-   "to": "KZN",
+   "to": "Kazan",
    "to_name": "Kazan",
    "model": "Airbus A321",
    "status": "Canceled",
@@ -288,9 +288,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T16:55:00Z",
-   "actual": "2026-12-02T16:55:00Z"
+   "actual": "2026-12-02T17:46:00Z"
   },
   "A4 6153|2026-12-02T17:30:00Z": {
    "number": "A4 6153",
@@ -298,9 +298,9 @@
    "to": "TBS",
    "to_name": "Tbilisi",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T17:30:00Z",
-   "actual": "2026-12-02T17:30:00Z"
+   "actual": "2026-12-02T18:45:00Z"
   },
   "A4 6111|2026-12-02T17:45:00Z": {
    "number": "A4 6111",
@@ -310,7 +310,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "GateClosed",
    "scheduled": "2026-12-02T17:45:00Z",
-   "actual": "2026-12-02T17:45:00Z"
+   "actual": "2026-12-02T19:30:00Z"
   },
   "HY 646|2026-12-02T18:30:00Z": {
    "number": "HY 646",
@@ -321,6 +321,16 @@
    "status": "CheckIn",
    "scheduled": "2026-12-02T18:30:00Z",
    "actual": "2026-12-02T18:30:00Z"
+  },
+  "A4 6149|2026-12-02T19:15:00Z": {
+   "number": "A4 6149",
+   "airline": "Azimuth",
+   "to": "REN",
+   "to_name": "Orenburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T19:15:00Z",
+   "actual": "2026-12-02T19:15:00Z"
   }
  },
  "fetched": [
@@ -334,6 +344,7 @@
   "2026-12-02T12:07:28Z",
   "2026-12-02T14:07:28Z",
   "2026-12-02T16:07:32Z",
-  "2026-12-02T18:07:25Z"
+  "2026-12-02T18:07:25Z",
+  "2026-12-02T20:07:28Z"
  ]
 }
