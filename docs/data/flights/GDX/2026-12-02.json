@@ -158,9 +158,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T03:35:00Z",
-   "actual": "2026-12-02T04:35:00Z"
+   "actual": "2026-12-02T05:05:00Z"
   },
   "HZ 5613|2026-12-02T04:50:00Z": {
    "number": "HZ 5613",
@@ -168,9 +168,29 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T04:50:00Z",
-   "actual": "2026-12-02T04:50:00Z"
+   "actual": "2026-12-02T05:11:00Z"
+  },
+  "IO 9711|2026-12-02T06:00:00Z": {
+   "number": "IO 9711",
+   "airline": "IrAero",
+   "to": "Baimskaya",
+   "to_name": "Baimskaya",
+   "model": null,
+   "status": "Canceled",
+   "scheduled": "2026-12-02T06:00:00Z",
+   "actual": "2026-12-02T06:00:00Z"
+  },
+  "IO 118|2026-12-02T06:50:00Z": {
+   "number": "IO 118",
+   "airline": "IrAero",
+   "to": "UUD",
+   "to_name": "Ulan-Ude",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T06:50:00Z",
+   "actual": "2026-12-02T06:50:00Z"
   }
  },
  "fetched": [
@@ -181,6 +201,7 @@
   "2026-12-01T22:07:28Z",
   "2026-12-02T00:07:28Z",
   "2026-12-02T02:07:24Z",
-  "2026-12-02T04:07:25Z"
+  "2026-12-02T04:07:25Z",
+  "2026-12-02T06:07:25Z"
  ]
 }

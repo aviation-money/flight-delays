@@ -28,9 +28,9 @@
    "to": "UUA",
    "to_name": "Bugulma",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T03:50:00Z",
-   "actual": "2026-12-02T03:50:00Z"
+   "actual": "2026-12-02T04:14:00Z"
   },
   "S7 2572|2026-12-02T03:20:00Z": {
    "number": "S7 2572",
@@ -48,9 +48,9 @@
    "to": "NYM",
    "to_name": "Nadym",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T04:00:00Z",
-   "actual": "2026-12-02T04:00:00Z"
+   "actual": "2026-12-02T04:11:00Z"
   },
   "RT 556|2026-12-02T04:05:00Z": {
    "number": "RT 556",
@@ -58,9 +58,49 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T04:05:00Z",
-   "actual": "2026-12-02T04:05:00Z"
+   "actual": "2026-12-02T04:24:00Z"
+  },
+  "YC 222|2026-12-02T05:25:00Z": {
+   "number": "YC 222",
+   "airline": "Yamal",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-02T05:25:00Z",
+   "actual": "2026-12-02T05:37:00Z"
+  },
+  "YC 187|2026-12-02T05:40:00Z": {
+   "number": "YC 187",
+   "airline": "Yamal",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-02T05:40:00Z",
+   "actual": "2026-12-02T05:40:00Z"
+  },
+  "YC 845|2026-12-02T04:40:00Z": {
+   "number": "YC 845",
+   "airline": "Yamal",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-02T04:40:00Z",
+   "actual": "2026-12-02T05:42:00Z"
+  },
+  "YC 22|2026-12-02T06:40:00Z": {
+   "number": "YC 22",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T06:40:00Z",
+   "actual": "2026-12-02T06:40:00Z"
   }
  },
  "fetched": [
@@ -68,6 +108,7 @@
   "2026-12-01T22:07:28Z",
   "2026-12-02T00:07:28Z",
   "2026-12-02T02:07:24Z",
-  "2026-12-02T04:07:25Z"
+  "2026-12-02T04:07:25Z",
+  "2026-12-02T06:07:25Z"
  ]
 }

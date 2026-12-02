@@ -77,7 +77,7 @@
    "airline": "Red Wings",
    "to": "BAX",
    "to_name": "Barnaul",
-   "model": null,
+   "model": "Sukhoi Superjet 100",
    "status": "Departed",
    "scheduled": "2026-12-02T02:05:00Z",
    "actual": "2026-12-02T02:11:00Z"
@@ -98,9 +98,29 @@
    "to": "Chara",
    "to_name": "Chara",
    "model": "An-24",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T04:15:00Z",
    "actual": "2026-12-02T04:15:00Z"
+  },
+  "CA 918|2026-12-02T05:30:00Z": {
+   "number": "CA 918",
+   "airline": "Air China",
+   "to": "HLD",
+   "to_name": "Hailar",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-02T05:30:00Z",
+   "actual": "2026-12-02T05:30:00Z"
+  },
+  "IO 167|2026-12-02T05:50:00Z": {
+   "number": "IO 167",
+   "airline": "IrAero",
+   "to": "ABA",
+   "to_name": "Abakan",
+   "model": "Bombardier CRJ",
+   "status": "Departed",
+   "scheduled": "2026-12-02T05:50:00Z",
+   "actual": "2026-12-02T05:37:00Z"
   }
  },
  "fetched": [
@@ -110,6 +130,7 @@
   "2026-12-01T22:07:28Z",
   "2026-12-02T00:07:28Z",
   "2026-12-02T02:07:24Z",
-  "2026-12-02T04:07:25Z"
+  "2026-12-02T04:07:25Z",
+  "2026-12-02T06:07:25Z"
  ]
 }

@@ -180,7 +180,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-02T04:05:00Z",
-   "actual": "2026-12-02T04:05:00Z"
+   "actual": "2026-12-02T04:28:00Z"
   },
   "JS 372|2026-12-02T04:40:00Z": {
    "number": "JS 372",
@@ -190,7 +190,77 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-02T04:40:00Z",
-   "actual": "2026-12-02T04:40:00Z"
+   "actual": "2026-12-02T04:48:00Z"
+  },
+  "S7 6201|2026-12-02T05:20:00Z": {
+   "number": "S7 6201",
+   "airline": "S7",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-02T05:20:00Z",
+   "actual": "2026-12-02T05:46:00Z"
+  },
+  "IO 106|2026-12-02T03:55:00Z": {
+   "number": "IO 106",
+   "airline": "IrAero",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-02T03:55:00Z",
+   "actual": "2026-12-02T05:49:00Z"
+  },
+  "HZ 5606|2026-12-02T06:15:00Z": {
+   "number": "HZ 5606",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-02T06:15:00Z",
+   "actual": "2026-12-02T06:15:00Z"
+  },
+  "HZ 5602|2026-12-02T06:35:00Z": {
+   "number": "HZ 5602",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-02T06:35:00Z",
+   "actual": "2026-12-02T06:35:00Z"
+  },
+  "CA 810|2026-12-02T06:50:00Z": {
+   "number": "CA 810",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-02T06:50:00Z",
+   "actual": "2026-12-02T06:50:00Z"
+  },
+  "SU 1701|2026-12-02T06:05:00Z": {
+   "number": "SU 1701",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A330-300",
+   "status": "Expected",
+   "scheduled": "2026-12-02T06:05:00Z",
+   "actual": "2026-12-02T06:55:00Z"
+  },
+  "FV 5752|2026-12-02T07:00:00Z": {
+   "number": "FV 5752",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-02T07:00:00Z",
+   "actual": "2026-12-02T07:00:00Z"
   }
  },
  "fetched": [
@@ -201,6 +271,7 @@
   "2026-12-01T22:07:28Z",
   "2026-12-02T00:07:28Z",
   "2026-12-02T02:07:24Z",
-  "2026-12-02T04:07:25Z"
+  "2026-12-02T04:07:25Z",
+  "2026-12-02T06:07:25Z"
  ]
 }

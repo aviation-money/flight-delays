@@ -78,9 +78,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-02T03:50:00Z",
-   "actual": "2026-12-02T03:50:00Z"
+   "actual": "2026-12-02T04:25:00Z"
   },
   "UT 1155|2026-12-02T03:45:00Z": {
    "number": "UT 1155",
@@ -88,9 +88,9 @@
    "to": "TOF",
    "to_name": "Tomsk",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T03:45:00Z",
-   "actual": "2026-12-02T04:15:00Z"
+   "actual": "2026-12-02T04:56:00Z"
   },
   "UT 103|2026-12-02T04:20:00Z": {
    "number": "UT 103",
@@ -98,9 +98,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-400",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-02T04:20:00Z",
-   "actual": "2026-12-02T04:20:00Z"
+   "actual": "2026-12-02T04:48:00Z"
   },
   "S7 5348|2026-12-02T03:55:00Z": {
    "number": "S7 5348",
@@ -108,9 +108,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T03:55:00Z",
-   "actual": "2026-12-02T04:25:00Z"
+   "actual": "2026-12-02T04:41:00Z"
   },
   "UT 823|2026-12-02T02:10:00Z": {
    "number": "UT 823",
@@ -118,9 +118,9 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T02:10:00Z",
-   "actual": "2026-12-02T04:30:00Z"
+   "actual": "2026-12-02T05:11:00Z"
   },
   "UT 205|2026-12-02T04:40:00Z": {
    "number": "UT 205",
@@ -128,9 +128,19 @@
    "to": "PEE",
    "to_name": "Perm",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-02T04:40:00Z",
-   "actual": "2026-12-02T04:40:00Z"
+   "actual": "2026-12-02T05:18:00Z"
+  },
+  "UT 6435|2026-12-02T07:05:00Z": {
+   "number": "UT 6435",
+   "airline": "UTAir",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-02T07:05:00Z",
+   "actual": "2026-12-02T07:05:00Z"
   }
  },
  "fetched": [
@@ -138,6 +148,7 @@
   "2026-12-01T22:07:28Z",
   "2026-12-02T00:07:28Z",
   "2026-12-02T02:07:24Z",
-  "2026-12-02T04:07:25Z"
+  "2026-12-02T04:07:25Z",
+  "2026-12-02T06:07:25Z"
  ]
 }

@@ -268,7 +268,7 @@
    "to": "HTA",
    "to_name": "Chita",
    "model": "Sukhoi Superjet 100-95",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T03:50:00Z",
    "actual": "2026-12-02T03:50:00Z"
   },
@@ -278,7 +278,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-02T04:05:00Z",
    "actual": "2026-12-02T04:05:00Z"
   },
@@ -288,7 +288,7 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Sukhoi Superjet 100-95",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-02T01:20:00Z",
    "actual": "2026-12-02T04:20:00Z"
   },
@@ -297,10 +297,20 @@
    "airline": "Azimuth",
    "to": "UFA",
    "to_name": "Ufa",
-   "model": "Sukhoi Superjet 100-95",
-   "status": "Expected",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
    "scheduled": "2026-12-02T04:30:00Z",
    "actual": "2026-12-02T04:30:00Z"
+  },
+  "KV 9283|2026-12-02T07:00:00Z": {
+   "number": "KV 9283",
+   "airline": "KrasAvia",
+   "to": "Igarka",
+   "to_name": "Igarka",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-02T07:00:00Z",
+   "actual": "2026-12-02T07:00:00Z"
   }
  },
  "fetched": [
@@ -309,6 +319,7 @@
   "2026-12-01T22:07:28Z",
   "2026-12-02T00:07:28Z",
   "2026-12-02T02:07:24Z",
-  "2026-12-02T04:07:25Z"
+  "2026-12-02T04:07:25Z",
+  "2026-12-02T06:07:25Z"
  ]
 }
