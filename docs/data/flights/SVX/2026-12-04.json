@@ -1,0 +1,49 @@
+{
+ "airport": "SVX",
+ "date": "2026-12-04",
+ "flights": {
+  "N4 3433|2026-12-03T20:00:00Z": {
+   "number": "N4 3433",
+   "airline": "Nordwind",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Airbus A330-300",
+   "status": "Boarding",
+   "scheduled": "2026-12-03T20:00:00Z",
+   "actual": "2026-12-03T20:15:00Z"
+  },
+  "UJ 722|2026-12-03T20:10:00Z": {
+   "number": "UJ 722",
+   "airline": "AlMasria",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-03T20:10:00Z",
+   "actual": "2026-12-03T20:25:00Z"
+  },
+  "ZF 4037|2026-12-03T20:40:00Z": {
+   "number": "ZF 4037",
+   "airline": "AZUR Air",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 767-300",
+   "status": "CheckIn",
+   "scheduled": "2026-12-03T20:40:00Z",
+   "actual": "2026-12-03T20:40:00Z"
+  },
+  "Y7 918|2026-12-03T20:45:00Z": {
+   "number": "Y7 918",
+   "airline": "NordStar",
+   "to": "NSK",
+   "to_name": "Norilsk",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-03T20:45:00Z",
+   "actual": "2026-12-03T20:45:00Z"
+  }
+ },
+ "fetched": [
+  "2026-12-03T20:07:43Z"
+ ]
+}

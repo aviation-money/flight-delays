@@ -1,8 +1,20 @@
 {
  "airport": "KJA",
  "date": "2026-12-04",
- "flights": {},
+ "flights": {
+  "SU 1495|2026-12-03T18:00:00Z": {
+   "number": "SU 1495",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-03T18:00:00Z",
+   "actual": "2026-12-03T20:00:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-03T18:07:27Z"
+  "2026-12-03T18:07:27Z",
+  "2026-12-03T20:07:43Z"
  ]
 }

@@ -100,7 +100,7 @@
    "model": "Bombardier CRJ200",
    "status": "Departed",
    "scheduled": "2026-12-03T18:40:00Z",
-   "actual": "2026-12-03T18:40:00Z"
+   "actual": "2026-12-03T18:42:00Z"
   },
   "HY 9672|2026-12-03T19:00:00Z": {
    "number": "HY 9672",
@@ -108,9 +108,19 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-03T19:00:00Z",
-   "actual": "2026-12-03T19:00:00Z"
+   "actual": "2026-12-03T19:03:00Z"
+  },
+  "FV 6108|2026-12-03T17:15:00Z": {
+   "number": "FV 6108",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T17:15:00Z",
+   "actual": "2026-12-03T19:35:00Z"
   }
  },
  "fetched": [
@@ -124,6 +134,7 @@
   "2026-12-03T12:07:27Z",
   "2026-12-03T14:07:29Z",
   "2026-12-03T16:07:27Z",
-  "2026-12-03T18:07:27Z"
+  "2026-12-03T18:07:27Z",
+  "2026-12-03T20:07:43Z"
  ]
 }
