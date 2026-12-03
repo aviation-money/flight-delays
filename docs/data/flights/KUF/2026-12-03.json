@@ -158,9 +158,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-900",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-03T08:25:00Z",
-   "actual": "2026-12-03T12:25:00Z"
+   "actual": "2026-12-03T13:03:00Z"
+  },
+  "DP 6582|2026-12-03T12:45:00Z": {
+   "number": "DP 6582",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-03T12:45:00Z",
+   "actual": "2026-12-03T13:23:00Z"
+  },
+  "FV 6392|2026-12-03T13:50:00Z": {
+   "number": "FV 6392",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T13:50:00Z",
+   "actual": "2026-12-03T13:50:00Z"
+  },
+  "DP 332|2026-12-03T11:25:00Z": {
+   "number": "DP 332",
+   "airline": "Pobeda",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T11:25:00Z",
+   "actual": "2026-12-03T14:00:00Z"
   }
  },
  "fetched": [
@@ -172,6 +202,7 @@
   "2026-12-03T06:07:27Z",
   "2026-12-03T08:07:27Z",
   "2026-12-03T10:07:30Z",
-  "2026-12-03T12:07:27Z"
+  "2026-12-03T12:07:27Z",
+  "2026-12-03T14:07:29Z"
  ]
 }

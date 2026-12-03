@@ -308,9 +308,9 @@
    "to": "SYX",
    "to_name": "Sanya",
    "model": "Airbus A330-300",
-   "status": "GateClosed",
+   "status": "CheckIn",
    "scheduled": "2026-12-03T11:00:00Z",
-   "actual": "2026-12-03T12:30:00Z"
+   "actual": "2026-12-03T15:00:00Z"
   },
   "SU 1235|2026-12-03T11:35:00Z": {
    "number": "SU 1235",
@@ -348,7 +348,7 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-03T12:10:00Z",
    "actual": "2026-12-03T12:10:00Z"
   },
@@ -358,9 +358,39 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-03T11:50:00Z",
-   "actual": "2026-12-03T12:30:00Z"
+   "actual": "2026-12-03T13:30:00Z"
+  },
+  "N4 254|2026-12-03T13:20:00Z": {
+   "number": "N4 254",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-8KN",
+   "status": "Departed",
+   "scheduled": "2026-12-03T13:20:00Z",
+   "actual": "2026-12-03T13:46:00Z"
+  },
+  "DP 6502|2026-12-03T12:50:00Z": {
+   "number": "DP 6502",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-03T12:50:00Z",
+   "actual": "2026-12-03T14:20:00Z"
+  },
+  "SU 1243|2026-12-03T14:40:00Z": {
+   "number": "SU 1243",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-03T14:40:00Z",
+   "actual": "2026-12-03T14:40:00Z"
   }
  },
  "fetched": [
@@ -372,6 +402,7 @@
   "2026-12-03T06:07:27Z",
   "2026-12-03T08:07:27Z",
   "2026-12-03T10:07:30Z",
-  "2026-12-03T12:07:27Z"
+  "2026-12-03T12:07:27Z",
+  "2026-12-03T14:07:29Z"
  ]
 }
