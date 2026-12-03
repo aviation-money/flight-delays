@@ -211,12 +211,53 @@
    "status": "Expected",
    "scheduled": "2026-12-02T23:00:00Z",
    "actual": null
+  },
+  "IO 779|2026-12-02T23:10:00Z": {
+   "number": "IO 779",
+   "airline": "IrAero",
+   "to": "Manchzhouli",
+   "to_name": "Manchzhouli",
+   "model": "Bombardier CRJ",
+   "status": "Unknown",
+   "scheduled": "2026-12-02T23:10:00Z",
+   "actual": null
+  },
+  "S7 6443|2026-12-02T23:30:00Z": {
+   "number": "S7 6443",
+   "airline": "S7",
+   "to": "BTK",
+   "to_name": "Bratsk",
+   "model": "Embraer 170",
+   "status": "Unknown",
+   "scheduled": "2026-12-02T23:30:00Z",
+   "actual": null
+  },
+  "UT 158|2026-12-02T23:45:00Z": {
+   "number": "UT 158",
+   "airline": "UTAir",
+   "to": "TOF",
+   "to_name": "Tomsk",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-02T23:45:00Z",
+   "actual": null
+  },
+  "S7 5232|2026-12-03T00:30:00Z": {
+   "number": "S7 5232",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-03T00:30:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-02T16:07:32Z",
   "2026-12-02T18:07:25Z",
   "2026-12-02T20:07:28Z",
-  "2026-12-02T22:07:30Z"
+  "2026-12-02T22:07:30Z",
+  "2026-12-03T00:07:27Z"
  ]
 }

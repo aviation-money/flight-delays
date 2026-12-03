@@ -38,14 +38,85 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-02T21:45:00Z",
    "actual": "2026-12-02T21:45:00Z"
+  },
+  "UT 6103|2026-12-02T23:30:00Z": {
+   "number": "UT 6103",
+   "airline": "UTAir",
+   "to": "Igarka",
+   "to_name": "Igarka",
+   "model": "Boeing 737-400",
+   "status": "Departed",
+   "scheduled": "2026-12-02T23:30:00Z",
+   "actual": "2026-12-02T23:30:00Z"
+  },
+  "FV 2457|2026-12-02T23:40:00Z": {
+   "number": "FV 2457",
+   "airline": "Rossiya",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-02T23:40:00Z",
+   "actual": "2026-12-02T23:40:00Z"
+  },
+  "SU 2859|2026-12-02T23:45:00Z": {
+   "number": "SU 2859",
+   "airline": "Aeroflot",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-02T23:45:00Z",
+   "actual": "2026-12-02T23:45:00Z"
+  },
+  "FV 6590|2026-12-02T23:50:00Z": {
+   "number": "FV 6590",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Delayed",
+   "scheduled": "2026-12-02T23:50:00Z",
+   "actual": "2026-12-02T23:50:00Z"
+  },
+  "KV 111|2026-12-03T00:30:00Z": {
+   "number": "KV 111",
+   "airline": "KrasAvia",
+   "to": "KYZ",
+   "to_name": "Kyzyl",
+   "model": "ATR 42-500",
+   "status": "Expected",
+   "scheduled": "2026-12-03T00:30:00Z",
+   "actual": "2026-12-03T00:30:00Z"
+  },
+  "UT 6101|2026-12-03T00:40:00Z": {
+   "number": "UT 6101",
+   "airline": "UTAir",
+   "to": "Igarka",
+   "to_name": "Igarka",
+   "model": "Boeing 737-400",
+   "status": "Expected",
+   "scheduled": "2026-12-03T00:40:00Z",
+   "actual": "2026-12-03T00:40:00Z"
+  },
+  "SU 1481|2026-12-03T00:15:00Z": {
+   "number": "SU 1481",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-03T00:15:00Z",
+   "actual": "2026-12-03T00:45:00Z"
   }
  },
  "fetched": [
   "2026-12-02T18:07:25Z",
   "2026-12-02T20:07:28Z",
-  "2026-12-02T22:07:30Z"
+  "2026-12-02T22:07:30Z",
+  "2026-12-03T00:07:27Z"
  ]
 }
