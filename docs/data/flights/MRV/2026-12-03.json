@@ -28,14 +28,35 @@
    "to": "LBD",
    "to_name": "Khudzhand",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-03T02:10:00Z",
-   "actual": "2026-12-03T02:10:00Z"
+   "actual": "2026-12-03T02:52:00Z"
+  },
+  "A4 6071|2026-12-03T04:00:00Z": {
+   "number": "A4 6071",
+   "airline": "Azimuth",
+   "to": "Istanbul",
+   "to_name": "Istanbul",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T04:00:00Z",
+   "actual": "2026-12-03T04:00:00Z"
+  },
+  "SU 612|2026-12-03T04:40:00Z": {
+   "number": "SU 612",
+   "airline": "Aeroflot",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-03T04:40:00Z",
+   "actual": "2026-12-03T04:40:00Z"
   }
  },
  "fetched": [
   "2026-12-02T22:07:30Z",
   "2026-12-03T00:07:27Z",
-  "2026-12-03T02:07:27Z"
+  "2026-12-03T02:07:27Z",
+  "2026-12-03T04:07:27Z"
  ]
 }
