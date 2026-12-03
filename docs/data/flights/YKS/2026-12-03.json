@@ -128,9 +128,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Boeing 737-700",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-03T04:40:00Z",
-   "actual": "2026-12-03T05:57:00Z"
+   "actual": "2026-12-03T06:14:00Z"
   },
   "PI 243|2026-12-03T06:00:00Z": {
    "number": "PI 243",
@@ -138,9 +138,9 @@
    "to": "ZIX",
    "to_name": "Zhigansk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-03T06:00:00Z",
-   "actual": "2026-12-03T06:00:00Z"
+   "actual": "2026-12-03T06:07:00Z"
   },
   "PI 287|2026-12-03T06:10:00Z": {
    "number": "PI 287",
@@ -148,9 +148,9 @@
    "to": "Olekminsk",
    "to_name": "Olekminsk",
    "model": "Dhc8-300",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-03T06:10:00Z",
-   "actual": "2026-12-03T06:10:00Z"
+   "actual": "2026-12-03T06:18:00Z"
   },
   "PI 9921|2026-12-03T06:30:00Z": {
    "number": "PI 9921",
@@ -158,9 +158,29 @@
    "to": "Khandyga",
    "to_name": "Khandyga",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-03T06:30:00Z",
-   "actual": "2026-12-03T06:30:00Z"
+   "actual": "2026-12-03T06:46:00Z"
+  },
+  "S7 6208|2026-12-03T07:45:00Z": {
+   "number": "S7 6208",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-03T07:45:00Z",
+   "actual": "2026-12-03T07:49:00Z"
+  },
+  "R3 433|2026-12-03T07:20:00Z": {
+   "number": "R3 433",
+   "airline": "Yakutia",
+   "to": "Olenek",
+   "to_name": "Olenek",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-03T07:20:00Z",
+   "actual": "2026-12-03T08:15:00Z"
   }
  },
  "fetched": [
@@ -171,6 +191,7 @@
   "2026-12-03T00:07:27Z",
   "2026-12-03T02:07:27Z",
   "2026-12-03T04:07:27Z",
-  "2026-12-03T06:07:27Z"
+  "2026-12-03T06:07:27Z",
+  "2026-12-03T08:07:27Z"
  ]
 }

@@ -21,6 +21,26 @@
    "status": "Expected",
    "scheduled": "2026-12-03T06:00:00Z",
    "actual": "2026-12-03T06:00:00Z"
+  },
+  "D2 52|2026-12-03T08:00:00Z": {
+   "number": "D2 52",
+   "airline": "Severstal Aircompany",
+   "to": "Arkhangelsk",
+   "to_name": "Arkhangelsk",
+   "model": "Bombardier CRJ200",
+   "status": "Expected",
+   "scheduled": "2026-12-03T08:00:00Z",
+   "actual": "2026-12-03T08:00:00Z"
+  },
+  "SU 1319|2026-12-03T08:40:00Z": {
+   "number": "SU 1319",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-03T08:40:00Z",
+   "actual": "2026-12-03T08:40:00Z"
   }
  },
  "fetched": [
@@ -28,6 +48,7 @@
   "2026-12-03T00:07:27Z",
   "2026-12-03T02:07:27Z",
   "2026-12-03T04:07:27Z",
-  "2026-12-03T06:07:27Z"
+  "2026-12-03T06:07:27Z",
+  "2026-12-03T08:07:27Z"
  ]
 }

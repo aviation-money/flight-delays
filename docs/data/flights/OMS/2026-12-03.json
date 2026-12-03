@@ -88,19 +88,39 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "EMB170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-03T05:45:00Z",
-   "actual": "2026-12-03T05:45:00Z"
+   "actual": "2026-12-03T06:17:00Z"
   },
   "RT 652|2026-12-03T06:05:00Z": {
    "number": "RT 652",
    "airline": "UVT Aero",
-   "to": "KZN",
-   "to_name": "Kazan",
+   "to": "RMZ",
+   "to_name": "Tobolsk",
    "model": "TsR200",
    "status": "Expected",
    "scheduled": "2026-12-03T06:05:00Z",
    "actual": "2026-12-03T06:05:00Z"
+  },
+  "YC 318|2026-12-03T08:20:00Z": {
+   "number": "YC 318",
+   "airline": "Yamal",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T08:20:00Z",
+   "actual": "2026-12-03T08:20:00Z"
+  },
+  "YC 418|2026-12-03T08:30:00Z": {
+   "number": "YC 418",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-03T08:30:00Z",
+   "actual": "2026-12-03T08:30:00Z"
   }
  },
  "fetched": [
@@ -110,6 +130,7 @@
   "2026-12-03T00:07:27Z",
   "2026-12-03T02:07:27Z",
   "2026-12-03T04:07:27Z",
-  "2026-12-03T06:07:27Z"
+  "2026-12-03T06:07:27Z",
+  "2026-12-03T08:07:27Z"
  ]
 }
