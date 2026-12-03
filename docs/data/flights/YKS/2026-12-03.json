@@ -48,9 +48,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-02T23:15:00Z",
-   "actual": "2026-12-02T23:45:00Z"
+   "actual": "2026-12-03T00:21:00Z"
   },
   "R3 501|2026-12-03T00:20:00Z": {
    "number": "R3 501",
@@ -60,7 +60,7 @@
    "model": null,
    "status": "Delayed",
    "scheduled": "2026-12-03T00:20:00Z",
-   "actual": "2026-12-03T00:30:00Z"
+   "actual": "2026-12-03T02:30:00Z"
   },
   "IO 8245|2026-12-03T00:50:00Z": {
    "number": "IO 8245",
@@ -68,9 +68,9 @@
    "to": "Ust-Nera",
    "to_name": "Ust-Nera",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-03T00:50:00Z",
-   "actual": "2026-12-03T00:50:00Z"
+   "actual": "2026-12-03T01:05:00Z"
   },
   "SU 1751|2026-12-02T23:55:00Z": {
    "number": "SU 1751",
@@ -78,9 +78,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-02T23:55:00Z",
-   "actual": "2026-12-03T00:55:00Z"
+   "actual": "2026-12-03T01:51:00Z"
   },
   "6R 9657|2026-12-03T01:00:00Z": {
    "number": "6R 9657",
@@ -88,9 +88,29 @@
    "to": "Saskylakh",
    "to_name": "Saskylakh",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-03T01:00:00Z",
-   "actual": "2026-12-03T01:00:00Z"
+   "actual": "2026-12-03T01:18:00Z"
+  },
+  "6R 9977|2026-12-03T01:30:00Z": {
+   "number": "6R 9977",
+   "airline": "Alrosa",
+   "to": "Molodo",
+   "to_name": "Molodo",
+   "model": "An-38",
+   "status": "Departed",
+   "scheduled": "2026-12-03T01:30:00Z",
+   "actual": "2026-12-03T01:31:00Z"
+  },
+  "PI 215|2026-12-03T01:40:00Z": {
+   "number": "PI 215",
+   "airline": "Polar",
+   "to": "SUK",
+   "to_name": "Batagay-Alyta",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-03T01:40:00Z",
+   "actual": "2026-12-03T01:40:00Z"
   }
  },
  "fetched": [
@@ -98,6 +118,7 @@
   "2026-12-02T18:07:25Z",
   "2026-12-02T20:07:28Z",
   "2026-12-02T22:07:30Z",
-  "2026-12-03T00:07:27Z"
+  "2026-12-03T00:07:27Z",
+  "2026-12-03T02:07:27Z"
  ]
 }
