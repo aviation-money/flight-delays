@@ -88,9 +88,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-03T08:00:00Z",
-   "actual": "2026-12-03T08:00:00Z"
+   "actual": "2026-12-03T08:05:00Z"
   },
   "FV 6434|2026-12-03T08:00:00Z": {
    "number": "FV 6434",
@@ -101,6 +101,26 @@
    "status": "Canceled",
    "scheduled": "2026-12-03T08:00:00Z",
    "actual": "2026-12-03T08:00:00Z"
+  },
+  "FV 6130|2026-12-03T10:45:00Z": {
+   "number": "FV 6130",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-03T10:45:00Z",
+   "actual": "2026-12-03T10:45:00Z"
+  },
+  "SU 1203|2026-12-03T11:00:00Z": {
+   "number": "SU 1203",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "CheckIn",
+   "scheduled": "2026-12-03T11:00:00Z",
+   "actual": "2026-12-03T11:00:00Z"
   }
  },
  "fetched": [
@@ -110,6 +130,7 @@
   "2026-12-03T02:07:27Z",
   "2026-12-03T04:07:27Z",
   "2026-12-03T06:07:27Z",
-  "2026-12-03T08:07:27Z"
+  "2026-12-03T08:07:27Z",
+  "2026-12-03T10:07:30Z"
  ]
 }

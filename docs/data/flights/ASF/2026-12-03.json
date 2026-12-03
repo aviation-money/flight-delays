@@ -68,9 +68,39 @@
    "to": "Filanovskogo-2",
    "to_name": "Filanovskogo-2",
    "model": null,
-   "status": "Boarding",
+   "status": "GateClosed",
    "scheduled": "2026-12-03T08:30:00Z",
    "actual": "2026-12-03T08:30:00Z"
+  },
+  "AZV 4356|2026-12-03T09:00:00Z": {
+   "number": "AZV 4356",
+   "airline": "Azur Air",
+   "to": "Mineralnyye Vody",
+   "to_name": "Mineralnyye Vody",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-03T09:00:00Z",
+   "actual": "2026-12-03T09:03:00Z"
+  },
+  "SU 1679|2026-12-03T09:40:00Z": {
+   "number": "SU 1679",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-03T09:40:00Z",
+   "actual": "2026-12-03T09:52:00Z"
+  },
+  "ЛЩ 9689|2026-12-03T10:00:00Z": {
+   "number": "ЛЩ 9689",
+   "airline": "Mars Avia",
+   "to": "Filanovskogo-2",
+   "to_name": "Filanovskogo-2",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T10:00:00Z",
+   "actual": "2026-12-03T10:00:00Z"
   }
  },
  "fetched": [
@@ -80,6 +110,7 @@
   "2026-12-03T02:07:27Z",
   "2026-12-03T04:07:27Z",
   "2026-12-03T06:07:27Z",
-  "2026-12-03T08:07:27Z"
+  "2026-12-03T08:07:27Z",
+  "2026-12-03T10:07:30Z"
  ]
 }

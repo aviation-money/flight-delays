@@ -98,9 +98,9 @@
    "to": "RMZ",
    "to_name": "Tobolsk",
    "model": "TsR200",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-03T06:05:00Z",
-   "actual": "2026-12-03T06:05:00Z"
+   "actual": "2026-12-03T08:59:00Z"
   },
   "YC 318|2026-12-03T08:20:00Z": {
    "number": "YC 318",
@@ -108,9 +108,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-03T08:20:00Z",
-   "actual": "2026-12-03T08:20:00Z"
+   "actual": "2026-12-03T08:24:00Z"
   },
   "YC 418|2026-12-03T08:30:00Z": {
    "number": "YC 418",
@@ -118,9 +118,29 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-03T08:30:00Z",
-   "actual": "2026-12-03T08:30:00Z"
+   "actual": "2026-12-03T08:40:00Z"
+  },
+  "S7 5342|2026-12-03T09:10:00Z": {
+   "number": "S7 5342",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "EMB170",
+   "status": "Departed",
+   "scheduled": "2026-12-03T09:10:00Z",
+   "actual": "2026-12-03T09:18:00Z"
+  },
+  "UT 140|2026-12-03T10:55:00Z": {
+   "number": "UT 140",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-03T10:55:00Z",
+   "actual": "2026-12-03T10:55:00Z"
   }
  },
  "fetched": [
@@ -131,6 +151,7 @@
   "2026-12-03T02:07:27Z",
   "2026-12-03T04:07:27Z",
   "2026-12-03T06:07:27Z",
-  "2026-12-03T08:07:27Z"
+  "2026-12-03T08:07:27Z",
+  "2026-12-03T10:07:30Z"
  ]
 }
