@@ -18,9 +18,9 @@
    "to": "HKT",
    "to_name": "Phuket",
    "model": "Boeing 767-300",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-02T23:05:00Z",
-   "actual": "2026-12-03T04:00:00Z"
+   "actual": "2026-12-03T05:24:00Z"
   },
   "DP 840|2026-12-02T23:00:00Z": {
    "number": "DP 840",
@@ -37,8 +37,8 @@
    "airline": "UTAir",
    "to": "VKO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
-   "status": "Boarding",
+   "model": null,
+   "status": "Delayed",
    "scheduled": "2026-12-02T22:40:00Z",
    "actual": "2026-12-03T04:00:00Z"
   },
@@ -48,9 +48,9 @@
    "to": "HRG",
    "to_name": "Hurghada",
    "model": null,
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-03T02:50:00Z",
-   "actual": "2026-12-03T04:10:00Z"
+   "actual": "2026-12-03T06:00:00Z"
   },
   "WZ 1369|2026-12-03T04:00:00Z": {
    "number": "WZ 1369",
@@ -58,9 +58,9 @@
    "to": "TBS",
    "to_name": "Tbilisi",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-03T04:00:00Z",
-   "actual": "2026-12-03T04:30:00Z"
+   "actual": "2026-12-03T05:31:00Z"
   },
   "WZ 910|2026-12-03T05:00:00Z": {
    "number": "WZ 910",
@@ -68,9 +68,9 @@
    "to": "GOJ",
    "to_name": "Nizhniy Novgorod",
    "model": null,
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-03T05:00:00Z",
-   "actual": "2026-12-03T05:00:00Z"
+   "actual": "2026-12-03T05:30:00Z"
   }
  },
  "fetched": [
@@ -78,6 +78,7 @@
   "2026-12-02T22:07:30Z",
   "2026-12-03T00:07:27Z",
   "2026-12-03T02:07:27Z",
-  "2026-12-03T04:07:27Z"
+  "2026-12-03T04:07:27Z",
+  "2026-12-03T06:07:27Z"
  ]
 }

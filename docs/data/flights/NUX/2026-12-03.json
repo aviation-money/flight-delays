@@ -20,7 +20,7 @@
    "model": null,
    "status": "Delayed",
    "scheduled": "2026-12-03T03:30:00Z",
-   "actual": "2026-12-03T04:30:00Z"
+   "actual": "2026-12-03T06:30:00Z"
   },
   "S7 2572|2026-12-03T03:20:00Z": {
    "number": "S7 2572",
@@ -28,9 +28,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A319",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-03T03:20:00Z",
-   "actual": "2026-12-03T04:35:00Z"
+   "actual": "2026-12-03T05:25:00Z"
   },
   "YC 845|2026-12-03T04:45:00Z": {
    "number": "YC 845",
@@ -38,9 +38,59 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-03T04:45:00Z",
-   "actual": "2026-12-03T04:45:00Z"
+   "actual": "2026-12-03T05:22:00Z"
+  },
+  "YC 189|2026-12-03T03:05:00Z": {
+   "number": "YC 189",
+   "airline": "Yamal",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Canceled",
+   "scheduled": "2026-12-03T03:05:00Z",
+   "actual": "2026-12-03T03:05:00Z"
+  },
+  "YC 317|2026-12-03T05:25:00Z": {
+   "number": "YC 317",
+   "airline": "Yamal",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-03T05:25:00Z",
+   "actual": "2026-12-03T05:41:00Z"
+  },
+  "YAL 22624|2026-12-03T05:45:00Z": {
+   "number": "YAL 22624",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-03T05:45:00Z",
+   "actual": "2026-12-03T05:59:00Z"
+  },
+  "FV 6818|2026-12-03T06:10:00Z": {
+   "number": "FV 6818",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T06:10:00Z",
+   "actual": "2026-12-03T06:10:00Z"
+  },
+  "ЯЛ 41|2026-12-03T07:00:00Z": {
+   "number": "ЯЛ 41",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "KKQ",
+   "to_name": "Krasnoselkup",
+   "model": "Mil Mi-8",
+   "status": "CheckIn",
+   "scheduled": "2026-12-03T07:00:00Z",
+   "actual": "2026-12-03T07:00:00Z"
   }
  },
  "fetched": [
@@ -48,6 +98,7 @@
   "2026-12-02T22:07:30Z",
   "2026-12-03T00:07:27Z",
   "2026-12-03T02:07:27Z",
-  "2026-12-03T04:07:27Z"
+  "2026-12-03T04:07:27Z",
+  "2026-12-03T06:07:27Z"
  ]
 }

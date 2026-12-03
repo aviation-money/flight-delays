@@ -248,7 +248,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-03T04:05:00Z",
    "actual": "2026-12-03T04:05:00Z"
   },
@@ -261,6 +261,26 @@
    "status": "Delayed",
    "scheduled": "2026-12-03T00:05:00Z",
    "actual": "2026-12-03T04:25:00Z"
+  },
+  "KV 177|2026-12-03T06:20:00Z": {
+   "number": "KV 177",
+   "airline": "KrasAvia",
+   "to": "IAA",
+   "to_name": "Igarka",
+   "model": "Yak 42",
+   "status": "CheckIn",
+   "scheduled": "2026-12-03T06:20:00Z",
+   "actual": "2026-12-03T06:00:00Z"
+  },
+  "KV 161|2026-12-03T07:00:00Z": {
+   "number": "KV 161",
+   "airline": "KrasAvia",
+   "to": "VEO",
+   "to_name": "Severo-Yeniseysk",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-03T07:00:00Z",
+   "actual": "2026-12-03T07:00:00Z"
   }
  },
  "fetched": [
@@ -269,6 +289,7 @@
   "2026-12-02T22:07:30Z",
   "2026-12-03T00:07:27Z",
   "2026-12-03T02:07:27Z",
-  "2026-12-03T04:07:27Z"
+  "2026-12-03T04:07:27Z",
+  "2026-12-03T06:07:27Z"
  ]
 }
