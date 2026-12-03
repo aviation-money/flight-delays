@@ -310,7 +310,7 @@
    "model": "Airbus A330-300",
    "status": "CheckIn",
    "scheduled": "2026-12-03T11:00:00Z",
-   "actual": "2026-12-03T15:00:00Z"
+   "actual": "2026-12-03T17:00:00Z"
   },
   "SU 1235|2026-12-03T11:35:00Z": {
    "number": "SU 1235",
@@ -378,9 +378,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-03T12:50:00Z",
-   "actual": "2026-12-03T14:20:00Z"
+   "actual": "2026-12-03T15:17:00Z"
   },
   "SU 1243|2026-12-03T14:40:00Z": {
    "number": "SU 1243",
@@ -388,9 +388,69 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-03T14:40:00Z",
-   "actual": "2026-12-03T14:40:00Z"
+   "actual": "2026-12-03T15:02:00Z"
+  },
+  "S7 5048|2026-12-03T14:55:00Z": {
+   "number": "S7 5048",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-03T14:55:00Z",
+   "actual": "2026-12-03T15:27:00Z"
+  },
+  "Y7 3389|2026-12-03T15:50:00Z": {
+   "number": "Y7 3389",
+   "airline": "NordStar",
+   "to": "MQF",
+   "to_name": "Magnitogorsk",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T15:50:00Z",
+   "actual": "2026-12-03T15:50:00Z"
+  },
+  "UT 151|2026-12-03T16:00:00Z": {
+   "number": "UT 151",
+   "airline": "UTAir",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Boeing 737-500",
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T16:00:00Z",
+   "actual": "2026-12-03T16:00:00Z"
+  },
+  "UT 104|2026-12-03T15:45:00Z": {
+   "number": "UT 104",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-500",
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T15:45:00Z",
+   "actual": "2026-12-03T16:00:00Z"
+  },
+  "SU 1259|2026-12-03T16:40:00Z": {
+   "number": "SU 1259",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-03T16:40:00Z",
+   "actual": "2026-12-03T16:40:00Z"
+  },
+  "EO 770|2026-12-03T17:05:00Z": {
+   "number": "EO 770",
+   "airline": "Pegas Fly",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Embraer 190",
+   "status": "CheckIn",
+   "scheduled": "2026-12-03T17:05:00Z",
+   "actual": "2026-12-03T17:05:00Z"
   }
  },
  "fetched": [
@@ -403,6 +463,7 @@
   "2026-12-03T08:07:27Z",
   "2026-12-03T10:07:30Z",
   "2026-12-03T12:07:27Z",
-  "2026-12-03T14:07:29Z"
+  "2026-12-03T14:07:29Z",
+  "2026-12-03T16:07:27Z"
  ]
 }

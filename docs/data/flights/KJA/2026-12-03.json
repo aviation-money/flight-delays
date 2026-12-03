@@ -338,7 +338,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-03T12:25:00Z",
    "actual": "2026-12-03T12:25:00Z"
   },
@@ -407,7 +407,7 @@
    "airline": "Rossiya",
    "to": "CEK",
    "to_name": "Chelyabinsk",
-   "model": "Sukhoi Superjet 100-95",
+   "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-03T14:40:00Z",
    "actual": "2026-12-03T14:40:00Z"
@@ -431,6 +431,26 @@
    "status": "Expected",
    "scheduled": "2026-12-03T15:00:00Z",
    "actual": "2026-12-03T15:00:00Z"
+  },
+  "HZ 5641|2026-12-03T16:10:00Z": {
+   "number": "HZ 5641",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-03T16:10:00Z",
+   "actual": "2026-12-03T16:10:00Z"
+  },
+  "SU 1489|2026-12-03T16:25:00Z": {
+   "number": "SU 1489",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-03T16:25:00Z",
+   "actual": "2026-12-03T16:25:00Z"
   }
  },
  "fetched": [
@@ -444,6 +464,7 @@
   "2026-12-03T08:07:27Z",
   "2026-12-03T10:07:30Z",
   "2026-12-03T12:07:27Z",
-  "2026-12-03T14:07:29Z"
+  "2026-12-03T14:07:29Z",
+  "2026-12-03T16:07:27Z"
  ]
 }
