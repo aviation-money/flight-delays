@@ -80,7 +80,7 @@
    "model": "Airbus A320 NEO",
    "status": "Expected",
    "scheduled": "2026-12-02T20:15:00Z",
-   "actual": "2026-12-03T10:30:00Z"
+   "actual": "2026-12-03T10:43:00Z"
   },
   "S7 5202|2026-12-02T20:35:00Z": {
    "number": "S7 5202",
@@ -280,7 +280,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-03T10:20:00Z",
-   "actual": "2026-12-03T10:20:00Z"
+   "actual": "2026-12-03T10:31:00Z"
   },
   "S7 6219|2026-12-03T11:05:00Z": {
    "number": "S7 6219",
@@ -291,6 +291,16 @@
    "status": "Expected",
    "scheduled": "2026-12-03T11:05:00Z",
    "actual": "2026-12-03T11:05:00Z"
+  },
+  "CZ 5678|2026-12-03T13:00:00Z": {
+   "number": "CZ 5678",
+   "airline": "China Southern",
+   "to": "HRB",
+   "to_name": "Harbin",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-03T13:00:00Z",
+   "actual": "2026-12-03T13:00:00Z"
   }
  },
  "fetched": [
@@ -304,6 +314,7 @@
   "2026-12-03T04:07:27Z",
   "2026-12-03T06:07:27Z",
   "2026-12-03T08:07:27Z",
-  "2026-12-03T10:07:30Z"
+  "2026-12-03T10:07:30Z",
+  "2026-12-03T12:07:27Z"
  ]
 }

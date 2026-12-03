@@ -118,9 +118,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-03T09:55:00Z",
-   "actual": "2026-12-03T09:55:00Z"
+   "actual": "2026-12-03T10:44:00Z"
   },
   "WZ 1034|2026-12-03T10:10:00Z": {
    "number": "WZ 1034",
@@ -128,9 +128,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-03T10:10:00Z",
-   "actual": "2026-12-03T10:20:00Z"
+   "actual": "2026-12-03T11:37:00Z"
   },
   "RT 9447|2026-12-03T11:00:00Z": {
    "number": "RT 9447",
@@ -138,9 +138,29 @@
    "to": "MCX",
    "to_name": "Makhachkala",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-03T11:00:00Z",
-   "actual": "2026-12-03T11:00:00Z"
+   "actual": "2026-12-03T11:09:00Z"
+  },
+  "S7 5032|2026-12-03T11:25:00Z": {
+   "number": "S7 5032",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-03T11:25:00Z",
+   "actual": "2026-12-03T11:26:00Z"
+  },
+  "FV 6390|2026-12-03T08:25:00Z": {
+   "number": "FV 6390",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-900",
+   "status": "Delayed",
+   "scheduled": "2026-12-03T08:25:00Z",
+   "actual": "2026-12-03T12:25:00Z"
   }
  },
  "fetched": [
@@ -151,6 +171,7 @@
   "2026-12-03T04:07:27Z",
   "2026-12-03T06:07:27Z",
   "2026-12-03T08:07:27Z",
-  "2026-12-03T10:07:30Z"
+  "2026-12-03T10:07:30Z",
+  "2026-12-03T12:07:27Z"
  ]
 }
