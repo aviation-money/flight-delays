@@ -1,12 +1,54 @@
 {
  "airport": "PKC",
  "date": "2026-12-04",
- "flights": {},
+ "flights": {
+  "PTK 191|2026-12-03T22:00:00Z": {
+   "number": "PTK 191",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Yak 40",
+   "status": "Expected",
+   "scheduled": "2026-12-03T22:00:00Z",
+   "actual": "2026-12-03T22:00:00Z"
+  },
+  "TGA 2653|2026-12-03T22:20:00Z": {
+   "number": "TGA 2653",
+   "airline": "Taiga",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-03T22:20:00Z",
+   "actual": "2026-12-03T22:20:00Z"
+  },
+  "PTK 107|2026-12-03T23:30:00Z": {
+   "number": "PTK 107",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "An-26",
+   "status": "Departed",
+   "scheduled": "2026-12-03T23:30:00Z",
+   "actual": "2026-12-03T22:40:00Z"
+  },
+  "PTK 9475|2026-12-03T23:00:00Z": {
+   "number": "PTK 9475",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-03T23:00:00Z",
+   "actual": "2026-12-03T23:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-03T12:07:27Z",
   "2026-12-03T14:07:29Z",
   "2026-12-03T16:07:27Z",
   "2026-12-03T18:07:27Z",
-  "2026-12-03T20:07:43Z"
+  "2026-12-03T20:07:43Z",
+  "2026-12-03T22:07:26Z"
  ]
 }

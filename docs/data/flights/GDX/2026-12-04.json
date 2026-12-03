@@ -1,11 +1,53 @@
 {
  "airport": "GDX",
  "date": "2026-12-04",
- "flights": {},
+ "flights": {
+  "СЛ 1095|2026-12-03T22:00:00Z": {
+   "number": "СЛ 1095",
+   "airline": "Sila",
+   "to": "Susuman",
+   "to_name": "Susuman",
+   "model": "An-28",
+   "status": "Departed",
+   "scheduled": "2026-12-03T22:00:00Z",
+   "actual": "2026-12-03T22:01:00Z"
+  },
+  "IO 9228|2026-12-03T22:30:00Z": {
+   "number": "IO 9228",
+   "airline": "IrAero",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-03T22:30:00Z",
+   "actual": "2026-12-03T22:30:00Z"
+  },
+  "IO 133|2026-12-03T23:00:00Z": {
+   "number": "IO 133",
+   "airline": "IrAero",
+   "to": "KPW",
+   "to_name": "Keperveem",
+   "model": "An-24",
+   "status": "CheckIn",
+   "scheduled": "2026-12-03T23:00:00Z",
+   "actual": "2026-12-03T23:00:00Z"
+  },
+  "АЯ 54939|2026-12-03T23:00:00Z": {
+   "number": "АЯ 54939",
+   "airline": "Aeroservis",
+   "to": "Severo-Evensk",
+   "to_name": "Severo-Evensk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-03T23:00:00Z",
+   "actual": "2026-12-03T23:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-03T14:07:29Z",
   "2026-12-03T16:07:27Z",
   "2026-12-03T18:07:27Z",
-  "2026-12-03T20:07:43Z"
+  "2026-12-03T20:07:43Z",
+  "2026-12-03T22:07:26Z"
  ]
 }

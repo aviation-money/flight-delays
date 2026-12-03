@@ -7,20 +7,20 @@
    "airline": "Nordwind",
    "to": "HKT",
    "to_name": "Phuket",
-   "model": "Airbus A330-300",
-   "status": "Boarding",
+   "model": "Airbus A330",
+   "status": "Departed",
    "scheduled": "2026-12-03T20:00:00Z",
-   "actual": "2026-12-03T20:15:00Z"
+   "actual": "2026-12-03T21:25:00Z"
   },
   "UJ 722|2026-12-03T20:10:00Z": {
    "number": "UJ 722",
    "airline": "AlMasria",
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
-   "model": null,
-   "status": "Delayed",
+   "model": "Airbus A321",
+   "status": "Departed",
    "scheduled": "2026-12-03T20:10:00Z",
-   "actual": "2026-12-03T20:25:00Z"
+   "actual": "2026-12-03T21:16:00Z"
   },
   "ZF 4037|2026-12-03T20:40:00Z": {
    "number": "ZF 4037",
@@ -28,9 +28,9 @@
    "to": "HKT",
    "to_name": "Phuket",
    "model": "Boeing 767-300",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-03T20:40:00Z",
-   "actual": "2026-12-03T20:40:00Z"
+   "actual": "2026-12-03T21:56:00Z"
   },
   "Y7 918|2026-12-03T20:45:00Z": {
    "number": "Y7 918",
@@ -38,12 +38,53 @@
    "to": "NSK",
    "to_name": "Norilsk",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-03T20:45:00Z",
-   "actual": "2026-12-03T20:45:00Z"
+   "actual": "2026-12-03T20:59:00Z"
+  },
+  "FZ 980|2026-12-03T21:20:00Z": {
+   "number": "FZ 980",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T21:20:00Z",
+   "actual": "2026-12-03T21:45:00Z"
+  },
+  "J2 646|2026-12-03T21:50:00Z": {
+   "number": "J2 646",
+   "airline": "AZAL Azerbaijan",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Embraer 190",
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T21:50:00Z",
+   "actual": "2026-12-03T21:50:00Z"
+  },
+  "SU 652|2026-12-03T21:30:00Z": {
+   "number": "SU 652",
+   "airline": "Aeroflot",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Airbus A330-300",
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T21:30:00Z",
+   "actual": "2026-12-03T22:00:00Z"
+  },
+  "Y7 3320|2026-12-03T22:05:00Z": {
+   "number": "Y7 3320",
+   "airline": "NordStar",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T22:05:00Z",
+   "actual": "2026-12-03T22:05:00Z"
   }
  },
  "fetched": [
-  "2026-12-03T20:07:43Z"
+  "2026-12-03T20:07:43Z",
+  "2026-12-03T22:07:26Z"
  ]
 }
