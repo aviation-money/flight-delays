@@ -228,7 +228,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Unknown",
+   "status": "Expected",
    "scheduled": "2026-12-04T01:25:00Z",
    "actual": null
   },
@@ -267,7 +267,7 @@
    "airline": "Nordwind",
    "to": "KZN",
    "to_name": "Kazan",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-8KN",
    "status": "Expected",
    "scheduled": "2026-12-04T03:00:00Z",
    "actual": null
@@ -361,6 +361,16 @@
    "status": "Expected",
    "scheduled": "2026-12-04T05:05:00Z",
    "actual": null
+  },
+  "S7 5230|2026-12-04T05:10:00Z": {
+   "number": "S7 5230",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-04T05:10:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -370,6 +380,7 @@
   "2026-12-03T22:07:26Z",
   "2026-12-04T00:07:30Z",
   "2026-12-04T02:07:26Z",
-  "2026-12-04T04:07:25Z"
+  "2026-12-04T04:07:25Z",
+  "2026-12-04T06:07:27Z"
  ]
 }

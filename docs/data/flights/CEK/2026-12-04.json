@@ -48,9 +48,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T00:30:00Z",
-   "actual": "2026-12-04T03:50:00Z"
+   "actual": "2026-12-04T04:05:00Z"
   },
   "DP 414|2026-12-04T01:30:00Z": {
    "number": "DP 414",
@@ -67,7 +67,7 @@
    "airline": "Pobeda",
    "to": "AER",
    "to_name": "Sochi",
-   "model": "Boeing 737",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-04T00:35:00Z",
    "actual": "2026-12-04T04:02:00Z"
@@ -78,9 +78,19 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T00:40:00Z",
-   "actual": "2026-12-04T04:05:00Z"
+   "actual": "2026-12-04T04:08:00Z"
+  },
+  "7R 898|2026-12-04T05:40:00Z": {
+   "number": "7R 898",
+   "airline": "RusLine",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Bombardier",
+   "status": "Departed",
+   "scheduled": "2026-12-04T05:40:00Z",
+   "actual": "2026-12-04T05:35:00Z"
   }
  },
  "fetched": [
@@ -88,6 +98,7 @@
   "2026-12-03T22:07:26Z",
   "2026-12-04T00:07:30Z",
   "2026-12-04T02:07:26Z",
-  "2026-12-04T04:07:25Z"
+  "2026-12-04T04:07:25Z",
+  "2026-12-04T06:07:27Z"
  ]
 }

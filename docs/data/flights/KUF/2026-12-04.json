@@ -61,6 +61,36 @@
    "status": "Departed",
    "scheduled": "2026-12-04T03:00:00Z",
    "actual": "2026-12-04T03:11:00Z"
+  },
+  "0E 9161|2026-12-04T05:15:00Z": {
+   "number": "0E 9161",
+   "airline": "Aircompany North-West",
+   "to": "Sabetta",
+   "to_name": "Sabetta",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T05:15:00Z",
+   "actual": "2026-12-04T05:15:00Z"
+  },
+  "SU 1603|2026-12-04T06:25:00Z": {
+   "number": "SU 1603",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T06:25:00Z",
+   "actual": "2026-12-04T06:25:00Z"
+  },
+  "U6 1869|2026-12-04T04:20:00Z": {
+   "number": "U6 1869",
+   "airline": "Ural",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T04:20:00Z",
+   "actual": "2026-12-04T06:55:00Z"
   }
  },
  "fetched": [
@@ -68,6 +98,7 @@
   "2026-12-03T22:07:26Z",
   "2026-12-04T00:07:30Z",
   "2026-12-04T02:07:26Z",
-  "2026-12-04T04:07:25Z"
+  "2026-12-04T04:07:25Z",
+  "2026-12-04T06:07:27Z"
  ]
 }

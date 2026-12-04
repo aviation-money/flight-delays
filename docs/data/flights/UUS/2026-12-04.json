@@ -68,9 +68,9 @@
    "to": "OHH",
    "to_name": "Okha",
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T02:35:00Z",
-   "actual": "2026-12-04T03:05:00Z"
+   "actual": "2026-12-04T03:40:00Z"
   },
   "HZ 5681|2026-12-04T03:30:00Z": {
    "number": "HZ 5681",
@@ -88,9 +88,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300ER",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T03:25:00Z",
-   "actual": "2026-12-04T03:25:00Z"
+   "actual": "2026-12-04T03:20:00Z"
   },
   "TG 2661|2026-12-04T03:50:00Z": {
    "number": "TG 2661",
@@ -98,9 +98,29 @@
    "to": "GVN",
    "to_name": "Sovetskaya Gavan",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T03:50:00Z",
-   "actual": "2026-12-04T03:50:00Z"
+   "actual": "2026-12-04T03:58:00Z"
+  },
+  "FV 2472|2026-12-04T03:15:00Z": {
+   "number": "FV 2472",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-04T03:15:00Z",
+   "actual": "2026-12-04T05:45:00Z"
+  },
+  "HZ 5629|2026-12-04T06:30:00Z": {
+   "number": "HZ 5629",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-04T06:30:00Z",
+   "actual": "2026-12-04T06:30:00Z"
   }
  },
  "fetched": [
@@ -111,6 +131,7 @@
   "2026-12-03T22:07:26Z",
   "2026-12-04T00:07:30Z",
   "2026-12-04T02:07:26Z",
-  "2026-12-04T04:07:25Z"
+  "2026-12-04T04:07:25Z",
+  "2026-12-04T06:07:27Z"
  ]
 }
