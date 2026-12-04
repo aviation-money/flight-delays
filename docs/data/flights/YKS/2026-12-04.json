@@ -88,9 +88,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-03T23:55:00Z",
-   "actual": "2026-12-04T01:50:00Z"
+   "actual": "2026-12-04T02:16:00Z"
   },
   "IO 283|2026-12-04T02:00:00Z": {
    "number": "IO 283",
@@ -98,9 +98,9 @@
    "to": "ULK",
    "to_name": "Lensk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T02:00:00Z",
-   "actual": "2026-12-04T02:00:00Z"
+   "actual": "2026-12-04T02:03:00Z"
   },
   "IO 9228|2026-12-04T02:10:00Z": {
    "number": "IO 9228",
@@ -108,9 +108,9 @@
    "to": "Irkutsk",
    "to_name": "Irkutsk",
    "model": "An-26",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T02:10:00Z",
-   "actual": "2026-12-04T02:10:00Z"
+   "actual": "2026-12-04T02:46:00Z"
   },
   "PI 9921|2026-12-04T02:30:00Z": {
    "number": "PI 9921",
@@ -118,9 +118,59 @@
    "to": "Khandyga",
    "to_name": "Khandyga",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T02:30:00Z",
-   "actual": "2026-12-04T02:30:00Z"
+   "actual": "2026-12-04T02:41:00Z"
+  },
+  "PI 235|2026-12-04T04:00:00Z": {
+   "number": "PI 235",
+   "airline": "Polar",
+   "to": "Ust-Kuyga",
+   "to_name": "Ust-Kuyga",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-04T04:00:00Z",
+   "actual": "2026-12-04T04:00:00Z"
+  },
+  "R3 493|2026-12-03T20:00:00Z": {
+   "number": "R3 493",
+   "airline": "Yakutia",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-03T20:00:00Z",
+   "actual": "2026-12-04T04:10:00Z"
+  },
+  "PI 271|2026-12-04T04:20:00Z": {
+   "number": "PI 271",
+   "airline": "Polar",
+   "to": "IKS",
+   "to_name": "Tiksi",
+   "model": "Dhc8-300",
+   "status": "Expected",
+   "scheduled": "2026-12-04T04:20:00Z",
+   "actual": "2026-12-04T04:20:00Z"
+  },
+  "R3 487|2026-12-04T03:00:00Z": {
+   "number": "R3 487",
+   "airline": "Yakutia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-700",
+   "status": "Delayed",
+   "scheduled": "2026-12-04T03:00:00Z",
+   "actual": "2026-12-04T04:30:00Z"
+  },
+  "6R 520|2026-12-04T05:00:00Z": {
+   "number": "6R 520",
+   "airline": "Alrosa",
+   "to": "Mirnyy",
+   "to_name": "Mirnyy",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-04T05:00:00Z",
+   "actual": "2026-12-04T05:00:00Z"
   }
  },
  "fetched": [
@@ -129,6 +179,7 @@
   "2026-12-03T20:07:43Z",
   "2026-12-03T22:07:26Z",
   "2026-12-04T00:07:30Z",
-  "2026-12-04T02:07:26Z"
+  "2026-12-04T02:07:26Z",
+  "2026-12-04T04:07:25Z"
  ]
 }

@@ -28,7 +28,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-03T23:20:00Z",
    "actual": "2026-12-03T23:20:00Z"
   },
@@ -48,9 +48,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "B737-9",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-03T23:50:00Z",
-   "actual": "2026-12-03T23:50:00Z"
+   "actual": "2026-12-04T02:51:00Z"
   },
   "A4 6186|2026-12-04T00:00:00Z": {
    "number": "A4 6186",
@@ -88,9 +88,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T02:05:00Z",
-   "actual": "2026-12-04T02:05:00Z"
+   "actual": "2026-12-04T03:46:00Z"
   },
   "N4 308|2026-12-04T02:25:00Z": {
    "number": "N4 308",
@@ -98,9 +98,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T02:25:00Z",
-   "actual": "2026-12-04T02:25:00Z"
+   "actual": "2026-12-04T02:48:00Z"
   }
  },
  "fetched": [
@@ -108,6 +108,7 @@
   "2026-12-03T20:07:43Z",
   "2026-12-03T22:07:26Z",
   "2026-12-04T00:07:30Z",
-  "2026-12-04T02:07:26Z"
+  "2026-12-04T02:07:26Z",
+  "2026-12-04T04:07:25Z"
  ]
 }

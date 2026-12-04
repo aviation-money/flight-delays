@@ -37,7 +37,7 @@
    "airline": "Ural",
    "to": "SVX",
    "to_name": "Ekaterinburg",
-   "model": "Airbus A320",
+   "model": "Airbus A319",
    "status": "Departed",
    "scheduled": "2026-12-03T23:00:00Z",
    "actual": "2026-12-03T23:39:00Z"
@@ -71,6 +71,16 @@
    "status": "Departed",
    "scheduled": "2026-12-04T01:05:00Z",
    "actual": "2026-12-04T01:31:00Z"
+  },
+  "IO 176|2026-12-04T04:15:00Z": {
+   "number": "IO 176",
+   "airline": "IrAero",
+   "to": "Chara",
+   "to_name": "Chara",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-04T04:15:00Z",
+   "actual": "2026-12-04T04:15:00Z"
   }
  },
  "fetched": [
@@ -79,6 +89,7 @@
   "2026-12-03T20:07:43Z",
   "2026-12-03T22:07:26Z",
   "2026-12-04T00:07:30Z",
-  "2026-12-04T02:07:26Z"
+  "2026-12-04T02:07:26Z",
+  "2026-12-04T04:07:25Z"
  ]
 }

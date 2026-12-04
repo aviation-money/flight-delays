@@ -1,10 +1,22 @@
 {
  "airport": "SCW",
  "date": "2026-12-04",
- "flights": {},
+ "flights": {
+  "UT 376|2026-12-04T03:50:00Z": {
+   "number": "UT 376",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-04T03:50:00Z",
+   "actual": "2026-12-04T03:50:00Z"
+  }
+ },
  "fetched": [
   "2026-12-03T22:07:26Z",
   "2026-12-04T00:07:30Z",
-  "2026-12-04T02:07:26Z"
+  "2026-12-04T02:07:26Z",
+  "2026-12-04T04:07:25Z"
  ]
 }
