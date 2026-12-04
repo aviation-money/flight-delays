@@ -118,9 +118,9 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "An-24",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T07:40:00Z",
-   "actual": "2026-12-04T14:30:00Z"
+   "actual": "2026-12-04T14:37:00Z"
   },
   "7R 696|2026-12-04T12:00:00Z": {
    "number": "7R 696",
@@ -137,10 +137,40 @@
    "airline": "UTAir",
    "to": "VKO",
    "to_name": "Moscow",
-   "model": "Boeing 737-500",
+   "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-12-04T13:00:00Z",
    "actual": "2026-12-04T13:08:00Z"
+  },
+  "UT 320|2026-12-04T15:15:00Z": {
+   "number": "UT 320",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-12-04T15:15:00Z",
+   "actual": "2026-12-04T15:15:00Z"
+  },
+  "UT 116|2026-12-04T16:00:00Z": {
+   "number": "UT 116",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T16:00:00Z",
+   "actual": "2026-12-04T16:00:00Z"
+  },
+  "A4 9483|2026-12-04T16:00:00Z": {
+   "number": "A4 9483",
+   "airline": "Azimuth",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Expected",
+   "scheduled": "2026-12-04T16:00:00Z",
+   "actual": "2026-12-04T16:00:00Z"
   }
  },
  "fetched": [
@@ -153,6 +183,7 @@
   "2026-12-04T08:07:26Z",
   "2026-12-04T10:07:25Z",
   "2026-12-04T12:07:26Z",
-  "2026-12-04T14:07:27Z"
+  "2026-12-04T14:07:27Z",
+  "2026-12-04T16:07:27Z"
  ]
 }

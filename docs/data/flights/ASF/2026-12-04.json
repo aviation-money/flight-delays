@@ -131,6 +131,26 @@
    "status": "Expected",
    "scheduled": "2026-12-04T12:35:00Z",
    "actual": "2026-12-04T12:35:00Z"
+  },
+  "S7 3235|2026-12-04T16:30:00Z": {
+   "number": "S7 3235",
+   "airline": "S7",
+   "to": "Ashgabat",
+   "to_name": "Ashgabat",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-04T16:30:00Z",
+   "actual": "2026-12-04T16:30:00Z"
+  },
+  "SU 1175|2026-12-04T16:20:00Z": {
+   "number": "SU 1175",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T16:20:00Z",
+   "actual": "2026-12-04T16:50:00Z"
   }
  },
  "fetched": [
@@ -143,6 +163,7 @@
   "2026-12-04T08:07:26Z",
   "2026-12-04T10:07:25Z",
   "2026-12-04T12:07:26Z",
-  "2026-12-04T14:07:27Z"
+  "2026-12-04T14:07:27Z",
+  "2026-12-04T16:07:27Z"
  ]
 }

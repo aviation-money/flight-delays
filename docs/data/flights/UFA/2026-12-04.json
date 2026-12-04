@@ -338,9 +338,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T14:40:00Z",
-   "actual": "2026-12-04T15:00:00Z"
+   "actual": "2026-12-04T15:30:00Z"
   },
   "DP 6502|2026-12-04T13:20:00Z": {
    "number": "DP 6502",
@@ -348,9 +348,49 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T13:20:00Z",
    "actual": "2026-12-04T15:05:00Z"
+  },
+  "N4 1425|2026-12-04T15:35:00Z": {
+   "number": "N4 1425",
+   "airline": "Nordwind",
+   "to": "LBD",
+   "to_name": "Khudzhand",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T15:35:00Z",
+   "actual": "2026-12-04T15:45:00Z"
+  },
+  "UT 104|2026-12-04T15:45:00Z": {
+   "number": "UT 104",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-400",
+   "status": "Departed",
+   "scheduled": "2026-12-04T15:45:00Z",
+   "actual": "2026-12-04T16:00:00Z"
+  },
+  "UT 151|2026-12-04T16:00:00Z": {
+   "number": "UT 151",
+   "airline": "UTAir",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Boeing 737-500",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T16:00:00Z",
+   "actual": "2026-12-04T16:20:00Z"
+  },
+  "N4 66|2026-12-04T13:25:00Z": {
+   "number": "N4 66",
+   "airline": "Nordwind",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-900",
+   "status": "Delayed",
+   "scheduled": "2026-12-04T13:25:00Z",
+   "actual": "2026-12-04T16:35:00Z"
   }
  },
  "fetched": [
@@ -363,6 +403,7 @@
   "2026-12-04T08:07:26Z",
   "2026-12-04T10:07:25Z",
   "2026-12-04T12:07:26Z",
-  "2026-12-04T14:07:27Z"
+  "2026-12-04T14:07:27Z",
+  "2026-12-04T16:07:27Z"
  ]
 }
