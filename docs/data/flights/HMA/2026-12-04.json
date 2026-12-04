@@ -160,7 +160,7 @@
    "model": "ATR 72",
    "status": "GateClosed",
    "scheduled": "2026-12-04T16:00:00Z",
-   "actual": "2026-12-04T16:00:00Z"
+   "actual": "2026-12-04T18:00:00Z"
   },
   "A4 9483|2026-12-04T16:00:00Z": {
    "number": "A4 9483",
@@ -168,9 +168,19 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "Sukhoi Superjet 100-95",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T16:00:00Z",
-   "actual": "2026-12-04T16:00:00Z"
+   "actual": "2026-12-04T17:40:00Z"
+  },
+  "7R 298|2026-12-04T17:50:00Z": {
+   "number": "7R 298",
+   "airline": "RusLine",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Bombardier CRJ200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T17:50:00Z",
+   "actual": "2026-12-04T17:50:00Z"
   }
  },
  "fetched": [
@@ -184,6 +194,7 @@
   "2026-12-04T10:07:25Z",
   "2026-12-04T12:07:26Z",
   "2026-12-04T14:07:27Z",
-  "2026-12-04T16:07:27Z"
+  "2026-12-04T16:07:27Z",
+  "2026-12-04T18:07:27Z"
  ]
 }

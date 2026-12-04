@@ -1,8 +1,20 @@
 {
  "airport": "HTA",
  "date": "2026-12-05",
- "flights": {},
+ "flights": {
+  "S7 6426|2026-12-04T18:20:00Z": {
+   "number": "S7 6426",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-04T18:20:00Z",
+   "actual": "2026-12-04T18:50:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-04T16:07:27Z"
+  "2026-12-04T16:07:27Z",
+  "2026-12-04T18:07:27Z"
  ]
 }

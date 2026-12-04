@@ -278,7 +278,7 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T15:05:00Z",
    "actual": "2026-12-04T15:50:00Z"
   },
@@ -361,6 +361,56 @@
    "status": "Boarding",
    "scheduled": "2026-12-04T16:35:00Z",
    "actual": "2026-12-04T16:35:00Z"
+  },
+  "FV 6560|2026-12-04T16:26:00Z": {
+   "number": "FV 6560",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-04T16:26:00Z",
+   "actual": "2026-12-04T16:26:00Z"
+  },
+  "SU 1127|2026-12-04T16:30:00Z": {
+   "number": "SU 1127",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-04T16:30:00Z",
+   "actual": "2026-12-04T17:06:00Z"
+  },
+  "FV 6568|2026-12-04T17:15:00Z": {
+   "number": "FV 6568",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Canceled",
+   "scheduled": "2026-12-04T17:15:00Z",
+   "actual": "2026-12-04T17:15:00Z"
+  },
+  "FV 6121|2026-12-04T15:10:00Z": {
+   "number": "FV 6121",
+   "airline": "Rossiya",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T15:10:00Z",
+   "actual": "2026-12-04T18:10:00Z"
+  },
+  "FV 6876|2026-12-04T18:40:00Z": {
+   "number": "FV 6876",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-04T18:40:00Z",
+   "actual": "2026-12-04T18:40:00Z"
   }
  },
  "fetched": [
@@ -373,6 +423,7 @@
   "2026-12-04T10:07:25Z",
   "2026-12-04T12:07:26Z",
   "2026-12-04T14:07:27Z",
-  "2026-12-04T16:07:27Z"
+  "2026-12-04T16:07:27Z",
+  "2026-12-04T18:07:27Z"
  ]
 }
