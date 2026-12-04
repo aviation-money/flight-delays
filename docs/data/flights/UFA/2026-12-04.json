@@ -38,9 +38,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-04T00:30:00Z",
-   "actual": "2026-12-04T00:30:00Z"
+   "actual": "2026-12-04T00:55:00Z"
   },
   "UT 6109|2026-12-04T00:40:00Z": {
    "number": "UT 6109",
@@ -58,14 +58,75 @@
    "to": "KGP",
    "to_name": "Kogalym",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T00:45:00Z",
-   "actual": "2026-12-04T00:45:00Z"
+   "actual": "2026-12-04T00:50:00Z"
+  },
+  "DP 775|2026-12-04T00:35:00Z": {
+   "number": "DP 775",
+   "airline": "Pobeda",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T00:35:00Z",
+   "actual": "2026-12-04T01:40:00Z"
+  },
+  "YC 188|2026-12-04T01:45:00Z": {
+   "number": "YC 188",
+   "airline": "Yamal",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T01:45:00Z",
+   "actual": "2026-12-04T01:45:00Z"
+  },
+  "DP 436|2026-12-04T02:00:00Z": {
+   "number": "DP 436",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-04T02:00:00Z",
+   "actual": "2026-12-04T02:03:00Z"
+  },
+  "5N 592|2026-12-04T02:15:00Z": {
+   "number": "5N 592",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-700",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T02:15:00Z",
+   "actual": "2026-12-04T02:15:00Z"
+  },
+  "SU 1261|2026-12-04T02:55:00Z": {
+   "number": "SU 1261",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T02:55:00Z",
+   "actual": "2026-12-04T02:55:00Z"
+  },
+  "UT 364|2026-12-04T03:00:00Z": {
+   "number": "UT 364",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T03:00:00Z",
+   "actual": "2026-12-04T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-03T20:07:43Z",
   "2026-12-03T22:07:26Z",
-  "2026-12-04T00:07:30Z"
+  "2026-12-04T00:07:30Z",
+  "2026-12-04T02:07:26Z"
  ]
 }
