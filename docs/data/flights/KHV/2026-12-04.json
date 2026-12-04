@@ -228,9 +228,9 @@
    "to": "BQG",
    "to_name": "Bogorodskoye",
    "model": "LET L-410",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-04T04:00:00Z",
-   "actual": "2026-12-04T07:00:00Z"
+   "actual": "2026-12-04T07:46:00Z"
   },
   "HZ 3102|2026-12-04T04:40:00Z": {
    "number": "HZ 3102",
@@ -248,9 +248,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus Industrie А330-300",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-04T04:35:00Z",
-   "actual": "2026-12-04T06:00:00Z"
+   "actual": "2026-12-04T06:22:00Z"
   },
   "SU 5807|2026-12-04T07:05:00Z": {
    "number": "SU 5807",
@@ -258,9 +258,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus Industrie А330-200",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T07:05:00Z",
-   "actual": "2026-12-04T07:05:00Z"
+   "actual": "2026-12-04T07:54:00Z"
+  },
+  "FV 5756|2026-12-04T08:40:00Z": {
+   "number": "FV 5756",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-04T08:40:00Z",
+   "actual": "2026-12-04T08:40:00Z"
+  },
+  "FV 6280|2026-12-04T08:50:00Z": {
+   "number": "FV 6280",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300",
+   "status": "Expected",
+   "scheduled": "2026-12-04T08:50:00Z",
+   "actual": "2026-12-04T08:50:00Z"
+  },
+  "HZ 5601|2026-12-04T09:00:00Z": {
+   "number": "HZ 5601",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-04T09:00:00Z",
+   "actual": "2026-12-04T09:00:00Z"
   }
  },
  "fetched": [
@@ -272,6 +302,7 @@
   "2026-12-04T00:07:30Z",
   "2026-12-04T02:07:26Z",
   "2026-12-04T04:07:25Z",
-  "2026-12-04T06:07:27Z"
+  "2026-12-04T06:07:27Z",
+  "2026-12-04T08:07:26Z"
  ]
 }

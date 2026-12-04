@@ -137,7 +137,7 @@
    "airline": "UTAir",
    "to": "KRR",
    "to_name": "Krasnodar",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-800 (winglets)",
    "status": "Departed",
    "scheduled": "2026-12-04T03:40:00Z",
    "actual": "2026-12-04T04:10:00Z"
@@ -171,6 +171,26 @@
    "status": "Departed",
    "scheduled": "2026-12-04T04:50:00Z",
    "actual": "2026-12-04T04:59:00Z"
+  },
+  "UT 403|2026-12-04T07:15:00Z": {
+   "number": "UT 403",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-04T07:15:00Z",
+   "actual": "2026-12-04T07:25:00Z"
+  },
+  "UT 139|2026-12-04T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "Boarding",
+   "scheduled": "2026-12-04T08:25:00Z",
+   "actual": "2026-12-04T08:25:00Z"
   }
  },
  "fetched": [
@@ -179,6 +199,7 @@
   "2026-12-04T00:07:30Z",
   "2026-12-04T02:07:26Z",
   "2026-12-04T04:07:25Z",
-  "2026-12-04T06:07:27Z"
+  "2026-12-04T06:07:27Z",
+  "2026-12-04T08:07:26Z"
  ]
 }
