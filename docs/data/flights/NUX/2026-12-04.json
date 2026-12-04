@@ -128,9 +128,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T07:30:00Z",
-   "actual": "2026-12-04T07:40:00Z"
+   "actual": "2026-12-04T07:58:00Z"
   },
   "RT 276|2026-12-04T08:00:00Z": {
    "number": "RT 276",
@@ -138,9 +138,49 @@
    "to": "RMZ",
    "to_name": "Tobolsk",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T08:00:00Z",
-   "actual": "2026-12-04T08:00:00Z"
+   "actual": "2026-12-04T08:02:00Z"
+  },
+  "YAL 27012|2026-12-04T10:00:00Z": {
+   "number": "YAL 27012",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "TQL",
+   "to_name": "Tarko-Sale",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-04T10:00:00Z",
+   "actual": "2026-12-04T10:00:00Z"
+  },
+  "4G 205|2026-12-04T10:30:00Z": {
+   "number": "4G 205",
+   "airline": "Gazpromavia",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T10:30:00Z",
+   "actual": "2026-12-04T10:30:00Z"
+  },
+  "YC 377|2026-12-04T10:45:00Z": {
+   "number": "YC 377",
+   "airline": "Yamal",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T10:45:00Z",
+   "actual": "2026-12-04T10:45:00Z"
+  },
+  "YC 24|2026-12-04T10:15:00Z": {
+   "number": "YC 24",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T10:15:00Z",
+   "actual": "2026-12-04T11:00:00Z"
   }
  },
  "fetched": [
@@ -150,6 +190,7 @@
   "2026-12-04T02:07:26Z",
   "2026-12-04T04:07:25Z",
   "2026-12-04T06:07:27Z",
-  "2026-12-04T08:07:26Z"
+  "2026-12-04T08:07:26Z",
+  "2026-12-04T10:07:25Z"
  ]
 }

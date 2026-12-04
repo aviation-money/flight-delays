@@ -88,9 +88,9 @@
    "to": "Sharm el Sheikh",
    "to_name": "Sharm el Sheikh",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T08:30:00Z",
-   "actual": "2026-12-04T08:30:00Z"
+   "actual": "2026-12-04T09:13:00Z"
   },
   "U6 206|2026-12-04T08:20:00Z": {
    "number": "U6 206",
@@ -98,9 +98,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T08:20:00Z",
-   "actual": "2026-12-04T08:35:00Z"
+   "actual": "2026-12-04T09:07:00Z"
   },
   "A4 6093|2026-12-04T08:50:00Z": {
    "number": "A4 6093",
@@ -108,9 +108,9 @@
    "to": "Jeddah",
    "to_name": "Jeddah",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-04T08:50:00Z",
-   "actual": "2026-12-04T08:50:00Z"
+   "actual": "2026-12-04T10:20:00Z"
   },
   "DP 6914|2026-12-04T09:05:00Z": {
    "number": "DP 6914",
@@ -121,6 +121,76 @@
    "status": "Canceled",
    "scheduled": "2026-12-04T09:05:00Z",
    "actual": "2026-12-04T09:05:00Z"
+  },
+  "SU 1311|2026-12-04T09:10:00Z": {
+   "number": "SU 1311",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-04T09:10:00Z",
+   "actual": "2026-12-04T09:28:00Z"
+  },
+  "A4 6015|2026-12-04T09:45:00Z": {
+   "number": "A4 6015",
+   "airline": "Azimuth",
+   "to": "Ivanovo",
+   "to_name": "Ivanovo",
+   "model": "Sukhoi Superjet 100",
+   "status": "Canceled",
+   "scheduled": "2026-12-04T09:45:00Z",
+   "actual": "2026-12-04T09:45:00Z"
+  },
+  "SU 1781|2026-12-04T09:05:00Z": {
+   "number": "SU 1781",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T09:05:00Z",
+   "actual": "2026-12-04T09:50:00Z"
+  },
+  "A4 6071|2026-12-04T09:50:00Z": {
+   "number": "A4 6071",
+   "airline": "Azimuth",
+   "to": "Istanbul",
+   "to_name": "Istanbul",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T09:50:00Z",
+   "actual": "2026-12-04T10:10:00Z"
+  },
+  "FV 6356|2026-12-04T10:20:00Z": {
+   "number": "FV 6356",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-04T10:20:00Z",
+   "actual": "2026-12-04T10:20:00Z"
+  },
+  "A4 1128|2026-12-04T10:35:00Z": {
+   "number": "A4 1128",
+   "airline": "Azimuth",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-04T10:35:00Z",
+   "actual": "2026-12-04T10:35:00Z"
+  },
+  "SU 1345|2026-12-04T11:00:00Z": {
+   "number": "SU 1345",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T11:00:00Z",
+   "actual": "2026-12-04T11:00:00Z"
   }
  },
  "fetched": [
@@ -129,6 +199,7 @@
   "2026-12-04T02:07:26Z",
   "2026-12-04T04:07:25Z",
   "2026-12-04T06:07:27Z",
-  "2026-12-04T08:07:26Z"
+  "2026-12-04T08:07:26Z",
+  "2026-12-04T10:07:25Z"
  ]
 }

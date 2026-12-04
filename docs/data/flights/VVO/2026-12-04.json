@@ -210,7 +210,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-04T04:40:00Z",
-   "actual": "2026-12-04T07:40:00Z"
+   "actual": "2026-12-04T08:09:00Z"
   },
   "FV 6260|2026-12-04T04:10:00Z": {
    "number": "FV 6260",
@@ -248,7 +248,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T06:15:00Z",
    "actual": "2026-12-04T06:50:00Z"
   },
@@ -258,7 +258,7 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T06:35:00Z",
    "actual": "2026-12-04T06:47:00Z"
   },
@@ -268,7 +268,7 @@
    "to": "PEK",
    "to_name": "Beijing",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T06:45:00Z",
    "actual": "2026-12-04T07:16:00Z"
   },
@@ -280,7 +280,7 @@
    "model": "Boeing 777-300ER",
    "status": "Expected",
    "scheduled": "2026-12-04T08:05:00Z",
-   "actual": "2026-12-04T08:05:00Z"
+   "actual": "2026-12-04T08:18:00Z"
   },
   "CA 812|2026-12-04T08:20:00Z": {
    "number": "CA 812",
@@ -290,7 +290,7 @@
    "model": "Airbus A321",
    "status": "Expected",
    "scheduled": "2026-12-04T08:20:00Z",
-   "actual": "2026-12-04T08:20:00Z"
+   "actual": "2026-12-04T08:45:00Z"
   },
   "KN 878|2026-12-04T09:05:00Z": {
    "number": "KN 878",
@@ -300,7 +300,17 @@
    "model": "Boeing 737",
    "status": "Expected",
    "scheduled": "2026-12-04T09:05:00Z",
-   "actual": "2026-12-04T09:05:00Z"
+   "actual": "2026-12-04T09:11:00Z"
+  },
+  "EU 2718|2026-12-04T09:40:00Z": {
+   "number": "EU 2718",
+   "airline": "Chengdu",
+   "to": "HRB",
+   "to_name": "Harbin",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-04T09:40:00Z",
+   "actual": "2026-12-04T09:41:00Z"
   }
  },
  "fetched": [
@@ -313,6 +323,7 @@
   "2026-12-04T02:07:26Z",
   "2026-12-04T04:07:25Z",
   "2026-12-04T06:07:27Z",
-  "2026-12-04T08:07:26Z"
+  "2026-12-04T08:07:26Z",
+  "2026-12-04T10:07:25Z"
  ]
 }

@@ -98,9 +98,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T07:30:00Z",
-   "actual": "2026-12-04T08:00:00Z"
+   "actual": "2026-12-04T08:05:00Z"
   },
   "FV 6224|2026-12-04T01:05:00Z": {
    "number": "FV 6224",
@@ -108,9 +108,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T01:05:00Z",
-   "actual": "2026-12-04T08:45:00Z"
+   "actual": "2026-12-04T08:52:00Z"
+  },
+  "SU 1095|2026-12-04T09:55:00Z": {
+   "number": "SU 1095",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Boarding",
+   "scheduled": "2026-12-04T09:55:00Z",
+   "actual": "2026-12-04T10:25:00Z"
   }
  },
  "fetched": [
@@ -120,6 +130,7 @@
   "2026-12-04T02:07:26Z",
   "2026-12-04T04:07:25Z",
   "2026-12-04T06:07:27Z",
-  "2026-12-04T08:07:26Z"
+  "2026-12-04T08:07:26Z",
+  "2026-12-04T10:07:25Z"
  ]
 }
