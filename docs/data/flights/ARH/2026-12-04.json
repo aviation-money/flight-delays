@@ -107,7 +107,7 @@
    "airline": "Smartavia",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-04T16:55:00Z",
    "actual": "2026-12-04T16:58:00Z"
@@ -118,9 +118,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100-95",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T18:00:00Z",
-   "actual": "2026-12-04T18:00:00Z"
+   "actual": "2026-12-04T19:20:00Z"
   },
   "5N 149|2026-12-04T19:00:00Z": {
    "number": "5N 149",
@@ -128,9 +128,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T19:00:00Z",
-   "actual": "2026-12-04T19:00:00Z"
+   "actual": "2026-12-04T19:12:00Z"
   }
  },
  "fetched": [
@@ -144,6 +144,7 @@
   "2026-12-04T12:07:26Z",
   "2026-12-04T14:07:27Z",
   "2026-12-04T16:07:27Z",
-  "2026-12-04T18:07:27Z"
+  "2026-12-04T18:07:27Z",
+  "2026-12-04T20:07:25Z"
  ]
 }

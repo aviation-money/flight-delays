@@ -398,9 +398,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T15:10:00Z",
-   "actual": "2026-12-04T18:10:00Z"
+   "actual": "2026-12-04T18:15:00Z"
   },
   "FV 6876|2026-12-04T18:40:00Z": {
    "number": "FV 6876",
@@ -411,6 +411,36 @@
    "status": "Boarding",
    "scheduled": "2026-12-04T18:40:00Z",
    "actual": "2026-12-04T18:40:00Z"
+  },
+  "FV 6876|2026-12-04T18:33:00Z": {
+   "number": "FV 6876",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-04T18:33:00Z",
+   "actual": "2026-12-04T18:33:00Z"
+  },
+  "A4 5005|2026-12-04T20:00:00Z": {
+   "number": "A4 5005",
+   "airline": "Azimuth",
+   "to": "IAR",
+   "to_name": "Yaroslavl",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T20:00:00Z",
+   "actual": "2026-12-04T20:00:00Z"
+  },
+  "DP 365|2026-12-04T20:15:00Z": {
+   "number": "DP 365",
+   "airline": "Pobeda",
+   "to": "PEE",
+   "to_name": "Perm",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T20:15:00Z",
+   "actual": "2026-12-04T20:15:00Z"
   }
  },
  "fetched": [
@@ -424,6 +454,7 @@
   "2026-12-04T12:07:26Z",
   "2026-12-04T14:07:27Z",
   "2026-12-04T16:07:27Z",
-  "2026-12-04T18:07:27Z"
+  "2026-12-04T18:07:27Z",
+  "2026-12-04T20:07:25Z"
  ]
 }

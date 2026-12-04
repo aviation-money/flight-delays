@@ -1,9 +1,21 @@
 {
  "airport": "YKS",
  "date": "2026-12-05",
- "flights": {},
+ "flights": {
+  "R3 401|2026-12-04T20:30:00Z": {
+   "number": "R3 401",
+   "airline": "Yakutia",
+   "to": "CYX",
+   "to_name": "Cherskiy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-04T20:30:00Z",
+   "actual": "2026-12-04T20:30:00Z"
+  }
+ },
  "fetched": [
   "2026-12-04T16:07:27Z",
-  "2026-12-04T18:07:27Z"
+  "2026-12-04T18:07:27Z",
+  "2026-12-04T20:07:25Z"
  ]
 }

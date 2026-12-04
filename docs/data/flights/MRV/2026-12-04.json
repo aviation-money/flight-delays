@@ -368,9 +368,29 @@
    "to": "ALA",
    "to_name": "Almaty",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-04T18:45:00Z",
    "actual": "2026-12-04T18:45:00Z"
+  },
+  "U6 1877|2026-12-04T16:50:00Z": {
+   "number": "U6 1877",
+   "airline": "Ural",
+   "to": "Sharm el Sheikh",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T16:50:00Z",
+   "actual": "2026-12-04T19:35:00Z"
+  },
+  "N4 702|2026-12-04T19:40:00Z": {
+   "number": "N4 702",
+   "airline": "Nordwind",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-900",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T19:40:00Z",
+   "actual": "2026-12-04T19:40:00Z"
   }
  },
  "fetched": [
@@ -384,6 +404,7 @@
   "2026-12-04T12:07:26Z",
   "2026-12-04T14:07:27Z",
   "2026-12-04T16:07:27Z",
-  "2026-12-04T18:07:27Z"
+  "2026-12-04T18:07:27Z",
+  "2026-12-04T20:07:25Z"
  ]
 }
