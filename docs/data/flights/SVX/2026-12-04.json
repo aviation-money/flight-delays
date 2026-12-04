@@ -477,10 +477,10 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
-   "status": "Boarding",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Departed",
    "scheduled": "2026-12-04T08:55:00Z",
-   "actual": "2026-12-04T10:10:00Z"
+   "actual": "2026-12-04T10:25:00Z"
   },
   "S7 5014|2026-12-04T10:20:00Z": {
    "number": "S7 5014",
@@ -488,9 +488,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T10:20:00Z",
-   "actual": "2026-12-04T10:20:00Z"
+   "actual": "2026-12-04T10:34:00Z"
   },
   "SU 1413|2026-12-04T10:20:00Z": {
    "number": "SU 1413",
@@ -498,9 +498,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T10:20:00Z",
-   "actual": "2026-12-04T10:50:00Z"
+   "actual": "2026-12-04T11:12:00Z"
   },
   "WZ 5071|2026-12-04T11:00:00Z": {
    "number": "WZ 5071",
@@ -508,9 +508,9 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T11:00:00Z",
-   "actual": "2026-12-04T11:00:00Z"
+   "actual": "2026-12-04T11:15:00Z"
   },
   "U6 268|2026-12-04T11:00:00Z": {
    "number": "U6 268",
@@ -518,9 +518,39 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T11:00:00Z",
-   "actual": "2026-12-04T11:00:00Z"
+   "actual": "2026-12-04T11:02:00Z"
+  },
+  "WZ 1097|2026-12-04T11:00:00Z": {
+   "number": "WZ 1097",
+   "airline": "Red Wings",
+   "to": "NQZ",
+   "to_name": "Astana",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T11:00:00Z",
+   "actual": "2026-12-04T11:55:00Z"
+  },
+  "U6 403|2026-12-04T12:35:00Z": {
+   "number": "U6 403",
+   "airline": "Ural",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-04T12:35:00Z",
+   "actual": "2026-12-04T12:35:00Z"
+  },
+  "FV 6418|2026-12-04T12:40:00Z": {
+   "number": "FV 6418",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T12:40:00Z",
+   "actual": "2026-12-04T12:40:00Z"
   }
  },
  "fetched": [
@@ -531,6 +561,7 @@
   "2026-12-04T04:07:25Z",
   "2026-12-04T06:07:27Z",
   "2026-12-04T08:07:26Z",
-  "2026-12-04T10:07:25Z"
+  "2026-12-04T10:07:25Z",
+  "2026-12-04T12:07:26Z"
  ]
 }

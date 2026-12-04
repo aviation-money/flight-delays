@@ -70,7 +70,7 @@
    "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-04T10:15:00Z",
-   "actual": "2026-12-04T10:15:00Z"
+   "actual": "2026-12-04T10:20:00Z"
   },
   "5N 522|2026-12-04T10:50:00Z": {
    "number": "5N 522",
@@ -78,9 +78,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T10:50:00Z",
-   "actual": "2026-12-04T10:50:00Z"
+   "actual": "2026-12-04T11:00:00Z"
   },
   "EO 734|2026-12-04T10:50:00Z": {
    "number": "EO 734",
@@ -91,6 +91,26 @@
    "status": "GateClosed",
    "scheduled": "2026-12-04T10:50:00Z",
    "actual": "2026-12-04T10:50:00Z"
+  },
+  "WZ 5008|2026-12-04T11:40:00Z": {
+   "number": "WZ 5008",
+   "airline": "Red Wings",
+   "to": "Ekaterinburg",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T11:40:00Z",
+   "actual": "2026-12-04T11:40:00Z"
+  },
+  "FV 6342|2026-12-04T12:10:00Z": {
+   "number": "FV 6342",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T12:10:00Z",
+   "actual": "2026-12-04T12:10:00Z"
   }
  },
  "fetched": [
@@ -100,6 +120,7 @@
   "2026-12-04T04:07:25Z",
   "2026-12-04T06:07:27Z",
   "2026-12-04T08:07:26Z",
-  "2026-12-04T10:07:25Z"
+  "2026-12-04T10:07:25Z",
+  "2026-12-04T12:07:26Z"
  ]
 }

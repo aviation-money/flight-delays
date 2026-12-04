@@ -158,9 +158,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-04T10:30:00Z",
-   "actual": "2026-12-04T10:30:00Z"
+   "actual": "2026-12-04T11:00:00Z"
   },
   "YC 377|2026-12-04T10:45:00Z": {
    "number": "YC 377",
@@ -168,7 +168,7 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-04T10:45:00Z",
    "actual": "2026-12-04T10:45:00Z"
   },
@@ -178,9 +178,49 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T10:15:00Z",
    "actual": "2026-12-04T11:00:00Z"
+  },
+  "YAL 27012|2026-12-04T10:35:00Z": {
+   "number": "YAL 27012",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "TQL",
+   "to_name": "Tarko-Sale",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-04T10:35:00Z",
+   "actual": "2026-12-04T10:36:00Z"
+  },
+  "YC 146|2026-12-04T11:45:00Z": {
+   "number": "YC 146",
+   "airline": "Yamal",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T11:45:00Z",
+   "actual": "2026-12-04T11:45:00Z"
+  },
+  "UT 186|2026-12-04T11:30:00Z": {
+   "number": "UT 186",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-400",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T11:30:00Z",
+   "actual": "2026-12-04T11:55:00Z"
+  },
+  "YC 89|2026-12-04T11:55:00Z": {
+   "number": "YC 89",
+   "airline": "Yamal",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T11:55:00Z",
+   "actual": "2026-12-04T13:00:00Z"
   }
  },
  "fetched": [
@@ -191,6 +231,7 @@
   "2026-12-04T04:07:25Z",
   "2026-12-04T06:07:27Z",
   "2026-12-04T08:07:26Z",
-  "2026-12-04T10:07:25Z"
+  "2026-12-04T10:07:25Z",
+  "2026-12-04T12:07:26Z"
  ]
 }

@@ -77,7 +77,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A321",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-04T08:12:00Z",
    "actual": "2026-12-04T08:12:00Z"
@@ -97,8 +97,8 @@
    "airline": "Rossiya",
    "to": "IST",
    "to_name": "Istanbul",
-   "model": "Airbus A320",
-   "status": "GateClosed",
+   "model": "Airbus A319",
+   "status": "Departed",
    "scheduled": "2026-12-04T10:00:00Z",
    "actual": "2026-12-04T10:00:00Z"
   },
@@ -108,9 +108,9 @@
    "to": "KVX",
    "to_name": "Kirov",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T09:35:00Z",
-   "actual": "2026-12-04T10:05:00Z"
+   "actual": "2026-12-04T10:14:00Z"
   },
   "S7 5104|2026-12-04T10:10:00Z": {
    "number": "S7 5104",
@@ -128,9 +128,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T10:20:00Z",
-   "actual": "2026-12-04T10:50:00Z"
+   "actual": "2026-12-04T10:40:00Z"
   },
   "WZ 555|2026-12-04T11:00:00Z": {
    "number": "WZ 555",
@@ -141,6 +141,76 @@
    "status": "Expected",
    "scheduled": "2026-12-04T11:00:00Z",
    "actual": "2026-12-04T11:00:00Z"
+  },
+  "S7 5104|2026-12-04T10:06:00Z": {
+   "number": "S7 5104",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-04T10:06:00Z",
+   "actual": "2026-12-04T10:06:00Z"
+  },
+  "WZ 555|2026-12-04T10:59:00Z": {
+   "number": "WZ 555",
+   "airline": "Red Wings",
+   "to": "BUS",
+   "to_name": "Batumi",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-04T10:59:00Z",
+   "actual": "2026-12-04T10:59:00Z"
+  },
+  "EY 858|2026-12-04T11:16:00Z": {
+   "number": "EY 858",
+   "airline": "Etihad",
+   "to": "AUH",
+   "to_name": "Abu Dhabi",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-04T11:16:00Z",
+   "actual": "2026-12-04T11:16:00Z"
+  },
+  "S7 2042|2026-12-04T11:05:00Z": {
+   "number": "S7 2042",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-04T11:05:00Z",
+   "actual": "2026-12-04T11:31:00Z"
+  },
+  "SU 1135|2026-12-04T11:10:00Z": {
+   "number": "SU 1135",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-04T11:10:00Z",
+   "actual": "2026-12-04T11:44:00Z"
+  },
+  "JU 179|2026-12-04T12:25:00Z": {
+   "number": "JU 179",
+   "airline": "Air Serbia",
+   "to": "BEG",
+   "to_name": "Belgrade",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-04T12:25:00Z",
+   "actual": "2026-12-04T12:25:00Z"
+  },
+  "SU 1151|2026-12-04T13:05:00Z": {
+   "number": "SU 1151",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-04T13:05:00Z",
+   "actual": "2026-12-04T13:05:00Z"
   }
  },
  "fetched": [
@@ -150,6 +220,7 @@
   "2026-12-04T04:07:25Z",
   "2026-12-04T06:07:27Z",
   "2026-12-04T08:07:26Z",
-  "2026-12-04T10:07:25Z"
+  "2026-12-04T10:07:25Z",
+  "2026-12-04T12:07:26Z"
  ]
 }

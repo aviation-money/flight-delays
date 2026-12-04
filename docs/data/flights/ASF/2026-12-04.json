@@ -118,9 +118,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T07:40:00Z",
-   "actual": "2026-12-04T10:10:00Z"
+   "actual": "2026-12-04T11:25:00Z"
+  },
+  "S7 3235|2026-12-04T12:35:00Z": {
+   "number": "S7 3235",
+   "airline": "S7",
+   "to": "Ashgabat",
+   "to_name": "Ashgabat",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-04T12:35:00Z",
+   "actual": "2026-12-04T12:35:00Z"
   }
  },
  "fetched": [
@@ -131,6 +141,7 @@
   "2026-12-04T04:07:25Z",
   "2026-12-04T06:07:27Z",
   "2026-12-04T08:07:26Z",
-  "2026-12-04T10:07:25Z"
+  "2026-12-04T10:07:25Z",
+  "2026-12-04T12:07:26Z"
  ]
 }

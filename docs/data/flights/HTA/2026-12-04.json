@@ -98,9 +98,29 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T09:50:00Z",
-   "actual": "2026-12-04T09:50:00Z"
+   "actual": "2026-12-04T10:10:00Z"
+  },
+  "HZ 4217|2026-12-04T11:10:00Z": {
+   "number": "HZ 4217",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-04T11:10:00Z",
+   "actual": "2026-12-04T11:20:00Z"
+  },
+  "IO 170|2026-12-04T12:40:00Z": {
+   "number": "IO 170",
+   "airline": "IrAero",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Bombardier CRJ",
+   "status": "Boarding",
+   "scheduled": "2026-12-04T12:40:00Z",
+   "actual": "2026-12-04T12:40:00Z"
   }
  },
  "fetched": [
@@ -113,6 +133,7 @@
   "2026-12-04T04:07:25Z",
   "2026-12-04T06:07:27Z",
   "2026-12-04T08:07:26Z",
-  "2026-12-04T10:07:25Z"
+  "2026-12-04T10:07:25Z",
+  "2026-12-04T12:07:26Z"
  ]
 }
