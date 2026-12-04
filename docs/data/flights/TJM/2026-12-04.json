@@ -1,9 +1,51 @@
 {
  "airport": "TJM",
  "date": "2026-12-04",
- "flights": {},
+ "flights": {
+  "4G 493|2026-12-03T23:50:00Z": {
+   "number": "4G 493",
+   "airline": "Gazpromavia",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-700",
+   "status": "GateClosed",
+   "scheduled": "2026-12-03T23:50:00Z",
+   "actual": "2026-12-03T23:50:00Z"
+  },
+  "YC 177|2026-12-04T00:15:00Z": {
+   "number": "YC 177",
+   "airline": "Yamal",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T00:15:00Z",
+   "actual": "2026-12-04T00:15:00Z"
+  },
+  "N4 1449|2026-12-03T23:00:00Z": {
+   "number": "N4 1449",
+   "airline": "Nordwind",
+   "to": "LBD",
+   "to_name": "Khudzhand",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-03T23:00:00Z",
+   "actual": "2026-12-04T00:20:00Z"
+  },
+  "FV 6452|2026-12-04T00:45:00Z": {
+   "number": "FV 6452",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T00:45:00Z",
+   "actual": "2026-12-04T00:45:00Z"
+  }
+ },
  "fetched": [
   "2026-12-03T20:07:43Z",
-  "2026-12-03T22:07:26Z"
+  "2026-12-03T22:07:26Z",
+  "2026-12-04T00:07:30Z"
  ]
 }

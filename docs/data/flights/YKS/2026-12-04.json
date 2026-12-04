@@ -38,9 +38,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-03T22:10:00Z",
-   "actual": "2026-12-03T22:10:00Z"
+   "actual": "2026-12-03T22:29:00Z"
   },
   "PI 213|2026-12-03T22:20:00Z": {
    "number": "PI 213",
@@ -48,15 +48,36 @@
    "to": "BQJ",
    "to_name": "Batagay",
    "model": "Dhc8-300",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-03T22:20:00Z",
-   "actual": "2026-12-03T22:20:00Z"
+   "actual": "2026-12-03T22:25:00Z"
+  },
+  "PI 9967|2026-12-03T23:35:00Z": {
+   "number": "PI 9967",
+   "airline": "Polar",
+   "to": "Srednekolymsk",
+   "to_name": "Srednekolymsk",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-03T23:35:00Z",
+   "actual": "2026-12-03T23:35:00Z"
+  },
+  "PI 203|2026-12-04T00:20:00Z": {
+   "number": "PI 203",
+   "airline": "Polar",
+   "to": "BGN",
+   "to_name": "Belaya Gora",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-04T00:20:00Z",
+   "actual": "2026-12-04T00:20:00Z"
   }
  },
  "fetched": [
   "2026-12-03T16:07:27Z",
   "2026-12-03T18:07:27Z",
   "2026-12-03T20:07:43Z",
-  "2026-12-03T22:07:26Z"
+  "2026-12-03T22:07:26Z",
+  "2026-12-04T00:07:30Z"
  ]
 }

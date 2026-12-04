@@ -78,7 +78,7 @@
    "to": "HTA",
    "to_name": "Chita",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-03T19:45:00Z",
    "actual": null
   },
@@ -88,7 +88,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-03T20:05:00Z",
    "actual": null
   },
@@ -98,7 +98,7 @@
    "to": "UUD",
    "to_name": "Ulan-Ude",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-03T20:20:00Z",
    "actual": null
   },
@@ -107,7 +107,7 @@
    "airline": "S7",
    "to": "PKX",
    "to_name": "Beijing",
-   "model": "Boeing 737-800",
+   "model": "Airbus A320",
    "status": "Unknown",
    "scheduled": "2026-12-03T20:35:00Z",
    "actual": null
@@ -181,12 +181,53 @@
    "status": "Expected",
    "scheduled": "2026-12-03T23:00:00Z",
    "actual": null
+  },
+  "S7 6443|2026-12-03T23:30:00Z": {
+   "number": "S7 6443",
+   "airline": "S7",
+   "to": "BTK",
+   "to_name": "Bratsk",
+   "model": "Embraer 170",
+   "status": "Unknown",
+   "scheduled": "2026-12-03T23:30:00Z",
+   "actual": null
+  },
+  "R3 494|2026-12-04T00:20:00Z": {
+   "number": "R3 494",
+   "airline": "Yakutia",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-04T00:20:00Z",
+   "actual": null
+  },
+  "S7 5232|2026-12-04T00:30:00Z": {
+   "number": "S7 5232",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-04T00:30:00Z",
+   "actual": null
+  },
+  "IO 9151|2026-12-04T00:40:00Z": {
+   "number": "IO 9151",
+   "airline": "IrAero",
+   "to": "ODO",
+   "to_name": "Bodaybo",
+   "model": "An-26",
+   "status": "Unknown",
+   "scheduled": "2026-12-04T00:40:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-03T16:07:27Z",
   "2026-12-03T18:07:27Z",
   "2026-12-03T20:07:43Z",
-  "2026-12-03T22:07:26Z"
+  "2026-12-03T22:07:26Z",
+  "2026-12-04T00:07:30Z"
  ]
 }

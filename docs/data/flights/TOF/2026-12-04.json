@@ -1,10 +1,22 @@
 {
  "airport": "TOF",
  "date": "2026-12-04",
- "flights": {},
+ "flights": {
+  "KV 247|2026-12-04T00:45:00Z": {
+   "number": "KV 247",
+   "airline": "KrasAvia",
+   "to": "SWT",
+   "to_name": "Strezhevoy",
+   "model": "ATR 42-500",
+   "status": "Expected",
+   "scheduled": "2026-12-04T00:45:00Z",
+   "actual": "2026-12-04T00:45:00Z"
+  }
+ },
  "fetched": [
   "2026-12-03T18:07:27Z",
   "2026-12-03T20:07:43Z",
-  "2026-12-03T22:07:26Z"
+  "2026-12-03T22:07:26Z",
+  "2026-12-04T00:07:30Z"
  ]
 }

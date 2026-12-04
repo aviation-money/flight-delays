@@ -48,19 +48,19 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-03T21:20:00Z",
-   "actual": "2026-12-03T21:45:00Z"
+   "actual": "2026-12-03T22:23:00Z"
   },
   "J2 646|2026-12-03T21:50:00Z": {
    "number": "J2 646",
    "airline": "AZAL Azerbaijan",
    "to": "GYD",
    "to_name": "Baku",
-   "model": "Embraer 190",
-   "status": "GateClosed",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-12-03T21:50:00Z",
-   "actual": "2026-12-03T21:50:00Z"
+   "actual": "2026-12-03T22:28:00Z"
   },
   "SU 652|2026-12-03T21:30:00Z": {
    "number": "SU 652",
@@ -68,23 +68,34 @@
    "to": "BKK",
    "to_name": "Bangkok",
    "model": "Airbus A330-300",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-03T21:30:00Z",
-   "actual": "2026-12-03T22:00:00Z"
+   "actual": "2026-12-03T22:20:00Z"
   },
   "Y7 3320|2026-12-03T22:05:00Z": {
    "number": "Y7 3320",
    "airline": "NordStar",
    "to": "DME",
    "to_name": "Moscow",
-   "model": null,
-   "status": "GateClosed",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-12-03T22:05:00Z",
-   "actual": "2026-12-03T22:05:00Z"
+   "actual": "2026-12-03T22:31:00Z"
+  },
+  "FV 6122|2026-12-04T00:05:00Z": {
+   "number": "FV 6122",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T00:05:00Z",
+   "actual": "2026-12-04T00:05:00Z"
   }
  },
  "fetched": [
   "2026-12-03T20:07:43Z",
-  "2026-12-03T22:07:26Z"
+  "2026-12-03T22:07:26Z",
+  "2026-12-04T00:07:30Z"
  ]
 }
