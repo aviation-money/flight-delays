@@ -8,7 +8,7 @@
    "to": "PEE",
    "to_name": "Perm",
    "model": "Bombardier CRJ200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T20:20:00Z",
    "actual": "2026-12-04T20:20:00Z"
   },
@@ -18,12 +18,43 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T20:40:00Z",
-   "actual": "2026-12-04T20:40:00Z"
+   "actual": "2026-12-04T21:19:00Z"
+  },
+  "UT 478|2026-12-04T21:35:00Z": {
+   "number": "UT 478",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-04T21:35:00Z",
+   "actual": "2026-12-04T21:50:00Z"
+  },
+  "NE 441|2026-12-04T22:00:00Z": {
+   "number": "NE 441",
+   "airline": "Nesma",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T22:00:00Z",
+   "actual": "2026-12-04T22:00:00Z"
+  },
+  "WZ 1353|2026-12-04T20:50:00Z": {
+   "number": "WZ 1353",
+   "airline": "Red Wings",
+   "to": "UGC",
+   "to_name": "Urgench",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-04T20:50:00Z",
+   "actual": "2026-12-04T22:15:00Z"
   }
  },
  "fetched": [
-  "2026-12-04T20:07:25Z"
+  "2026-12-04T20:07:25Z",
+  "2026-12-04T22:07:24Z"
  ]
 }

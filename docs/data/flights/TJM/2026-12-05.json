@@ -1,8 +1,20 @@
 {
  "airport": "TJM",
  "date": "2026-12-05",
- "flights": {},
+ "flights": {
+  "NE 483|2026-12-04T22:55:00Z": {
+   "number": "NE 483",
+   "airline": "Nesma",
+   "to": "Sharm el Sheikh",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-04T22:55:00Z",
+   "actual": "2026-12-04T22:30:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-04T20:07:25Z"
+  "2026-12-04T20:07:25Z",
+  "2026-12-04T22:07:24Z"
  ]
 }

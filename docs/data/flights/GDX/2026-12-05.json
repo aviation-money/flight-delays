@@ -8,15 +8,36 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T20:35:00Z",
-   "actual": "2026-12-04T20:35:00Z"
+   "actual": "2026-12-04T20:48:00Z"
+  },
+  "АЯ 1091|2026-12-04T22:55:00Z": {
+   "number": "АЯ 1091",
+   "airline": "Aeroservis",
+   "to": "Yagodnoe",
+   "to_name": "Yagodnoe",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-04T22:55:00Z",
+   "actual": "2026-12-04T22:55:00Z"
+  },
+  "IO 9701|2026-12-04T23:00:00Z": {
+   "number": "IO 9701",
+   "airline": "IrAero",
+   "to": "Baimskaya",
+   "to_name": "Baimskaya",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T23:00:00Z",
+   "actual": "2026-12-04T23:00:00Z"
   }
  },
  "fetched": [
   "2026-12-04T14:07:27Z",
   "2026-12-04T16:07:27Z",
   "2026-12-04T18:07:27Z",
-  "2026-12-04T20:07:25Z"
+  "2026-12-04T20:07:25Z",
+  "2026-12-04T22:07:24Z"
  ]
 }

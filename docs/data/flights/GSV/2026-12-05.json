@@ -1,8 +1,20 @@
 {
  "airport": "GSV",
  "date": "2026-12-05",
- "flights": {},
+ "flights": {
+  "UT 6430|2026-12-04T20:35:00Z": {
+   "number": "UT 6430",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-04T20:35:00Z",
+   "actual": "2026-12-04T21:27:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-04T20:07:25Z"
+  "2026-12-04T20:07:25Z",
+  "2026-12-04T22:07:24Z"
  ]
 }
