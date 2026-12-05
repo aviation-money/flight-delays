@@ -7,23 +7,54 @@
    "airline": "Aeroflot",
    "to": "GOI",
    "to_name": "Vasco da Gama",
-   "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "model": "Boeing 737-8LJ",
+   "status": "Departed",
    "scheduled": "2026-12-05T19:50:00Z",
-   "actual": "2026-12-05T19:50:00Z"
+   "actual": "2026-12-05T20:02:00Z"
   },
   "2S 126|2026-12-05T20:25:00Z": {
    "number": "2S 126",
    "airline": "Southwind",
    "to": "AYT",
    "to_name": "Antalya",
-   "model": null,
-   "status": "Boarding",
+   "model": "Boeing 737 MAX 8",
+   "status": "Departed",
    "scheduled": "2026-12-05T20:25:00Z",
-   "actual": "2026-12-05T20:25:00Z"
+   "actual": "2026-12-05T20:36:00Z"
+  },
+  "SU 652|2026-12-05T21:30:00Z": {
+   "number": "SU 652",
+   "airline": "Aeroflot",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Airbus A330-300",
+   "status": "Departed",
+   "scheduled": "2026-12-05T21:30:00Z",
+   "actual": "2026-12-05T21:53:00Z"
+  },
+  "FZ 980|2026-12-05T21:20:00Z": {
+   "number": "FZ 980",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T21:20:00Z",
+   "actual": "2026-12-05T22:05:00Z"
+  },
+  "7R 815|2026-12-05T22:25:00Z": {
+   "number": "7R 815",
+   "airline": "RusLine",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Bombardier CRJ",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T22:25:00Z",
+   "actual": "2026-12-05T22:25:00Z"
   }
  },
  "fetched": [
-  "2026-12-05T20:07:25Z"
+  "2026-12-05T20:07:25Z",
+  "2026-12-05T22:07:28Z"
  ]
 }

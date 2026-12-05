@@ -1,8 +1,20 @@
 {
  "airport": "PEE",
  "date": "2026-12-06",
- "flights": {},
+ "flights": {
+  "UJ 630|2026-12-05T20:50:00Z": {
+   "number": "UJ 630",
+   "airline": "Al Masriya Yuniversal Airlaynz",
+   "to": "Hurghada",
+   "to_name": "Hurghada",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T20:50:00Z",
+   "actual": "2026-12-05T21:15:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-05T20:07:25Z"
+  "2026-12-05T20:07:25Z",
+  "2026-12-05T22:07:28Z"
  ]
 }

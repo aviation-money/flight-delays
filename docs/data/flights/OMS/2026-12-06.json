@@ -1,9 +1,21 @@
 {
  "airport": "OMS",
  "date": "2026-12-06",
- "flights": {},
+ "flights": {
+  "IQ 522|2026-12-05T22:20:00Z": {
+   "number": "IQ 522",
+   "airline": "Qazaq Air",
+   "to": "NQZ",
+   "to_name": "Astana",
+   "model": "Bombardier Dash 8 Q400 / DHC-8-400",
+   "status": "Canceled",
+   "scheduled": "2026-12-05T22:20:00Z",
+   "actual": "2026-12-05T22:20:00Z"
+  }
+ },
  "fetched": [
   "2026-12-05T18:07:23Z",
-  "2026-12-05T20:07:25Z"
+  "2026-12-05T20:07:25Z",
+  "2026-12-05T22:07:28Z"
  ]
 }
