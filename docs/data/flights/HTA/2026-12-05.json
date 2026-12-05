@@ -11,12 +11,43 @@
    "status": "Departed",
    "scheduled": "2026-12-04T18:20:00Z",
    "actual": "2026-12-04T18:56:00Z"
+  },
+  "U6 623|2026-12-04T23:00:00Z": {
+   "number": "U6 623",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T23:00:00Z",
+   "actual": "2026-12-04T23:30:00Z"
+  },
+  "S7 5224|2026-12-04T23:30:00Z": {
+   "number": "S7 5224",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-04T23:30:00Z",
+   "actual": "2026-12-04T23:40:00Z"
+  },
+  "S7|2026-12-04T23:40:00Z": {
+   "number": "S7",
+   "airline": "S7",
+   "to": "Novosibirsk",
+   "to_name": "Novosibirsk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-04T23:40:00Z",
+   "actual": "2026-12-04T23:40:00Z"
   }
  },
  "fetched": [
   "2026-12-04T16:07:27Z",
   "2026-12-04T18:07:27Z",
   "2026-12-04T20:07:25Z",
-  "2026-12-04T22:07:24Z"
+  "2026-12-04T22:07:24Z",
+  "2026-12-05T00:07:26Z"
  ]
 }

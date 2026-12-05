@@ -18,9 +18,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Airbus A320-200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T22:30:00Z",
-   "actual": "2026-12-04T22:30:00Z"
+   "actual": "2026-12-04T23:07:00Z"
   },
   "S7 2571|2026-12-04T22:40:00Z": {
    "number": "S7 2571",
@@ -31,9 +31,30 @@
    "status": "CheckIn",
    "scheduled": "2026-12-04T22:40:00Z",
    "actual": "2026-12-04T22:40:00Z"
+  },
+  "YC 32|2026-12-05T00:05:00Z": {
+   "number": "YC 32",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T00:05:00Z",
+   "actual": "2026-12-05T00:05:00Z"
+  },
+  "YC 173|2026-12-05T00:25:00Z": {
+   "number": "YC 173",
+   "airline": "Yamal",
+   "to": "NYM",
+   "to_name": "Nadym",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T00:25:00Z",
+   "actual": "2026-12-05T00:25:00Z"
   }
  },
  "fetched": [
-  "2026-12-04T22:07:24Z"
+  "2026-12-04T22:07:24Z",
+  "2026-12-05T00:07:26Z"
  ]
 }

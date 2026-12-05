@@ -18,13 +18,24 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Bombardier",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T22:35:00Z",
-   "actual": "2026-12-04T21:50:00Z"
+   "actual": "2026-12-04T21:59:00Z"
+  },
+  "DP 6512|2026-12-05T01:00:00Z": {
+   "number": "DP 6512",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T01:00:00Z",
+   "actual": "2026-12-05T01:00:00Z"
   }
  },
  "fetched": [
   "2026-12-04T20:07:25Z",
-  "2026-12-04T22:07:24Z"
+  "2026-12-04T22:07:24Z",
+  "2026-12-05T00:07:26Z"
  ]
 }

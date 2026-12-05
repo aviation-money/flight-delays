@@ -38,9 +38,9 @@
    "to": "HRG",
    "to_name": "Hurghada",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T22:00:00Z",
-   "actual": "2026-12-04T22:00:00Z"
+   "actual": "2026-12-04T22:05:00Z"
   },
   "WZ 1353|2026-12-04T20:50:00Z": {
    "number": "WZ 1353",
@@ -48,13 +48,24 @@
    "to": "UGC",
    "to_name": "Urgench",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-04T20:50:00Z",
-   "actual": "2026-12-04T22:15:00Z"
+   "actual": "2026-12-04T23:37:00Z"
+  },
+  "RT 9992|2026-12-04T23:50:00Z": {
+   "number": "RT 9992",
+   "airline": "UVT Aero",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-04T23:50:00Z",
+   "actual": "2026-12-04T23:52:00Z"
   }
  },
  "fetched": [
   "2026-12-04T20:07:25Z",
-  "2026-12-04T22:07:24Z"
+  "2026-12-04T22:07:24Z",
+  "2026-12-05T00:07:26Z"
  ]
 }

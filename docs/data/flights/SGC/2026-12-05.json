@@ -8,9 +8,9 @@
    "to": "HKT",
    "to_name": "Phuket",
    "model": "Boeing 767-300",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T20:20:00Z",
-   "actual": "2026-12-04T21:20:00Z"
+   "actual": "2026-12-04T22:11:00Z"
   },
   "UT 431|2026-12-04T21:00:00Z": {
    "number": "UT 431",
@@ -18,13 +18,34 @@
    "to": "TLK",
    "to_name": "Talakan",
    "model": "Boeing 737-500",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-04T21:00:00Z",
-   "actual": "2026-12-04T21:00:00Z"
+   "actual": "2026-12-04T22:17:00Z"
+  },
+  "SU 1511|2026-12-04T23:30:00Z": {
+   "number": "SU 1511",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-04T23:30:00Z",
+   "actual": "2026-12-04T23:30:00Z"
+  },
+  "FV 6442|2026-12-05T00:10:00Z": {
+   "number": "FV 6442",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T00:10:00Z",
+   "actual": "2026-12-05T00:10:00Z"
   }
  },
  "fetched": [
   "2026-12-04T20:07:25Z",
-  "2026-12-04T22:07:24Z"
+  "2026-12-04T22:07:24Z",
+  "2026-12-05T00:07:26Z"
  ]
 }

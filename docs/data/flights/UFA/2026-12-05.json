@@ -18,9 +18,9 @@
    "to": "NSK",
    "to_name": "Norilsk",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T22:25:00Z",
-   "actual": "2026-12-04T22:25:00Z"
+   "actual": "2026-12-04T22:52:00Z"
   },
   "UT 6127|2026-12-04T22:10:00Z": {
    "number": "UT 6127",
@@ -28,13 +28,74 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Boeing 737-400",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-04T22:10:00Z",
-   "actual": "2026-12-04T22:40:00Z"
+   "actual": "2026-12-04T23:27:00Z"
+  },
+  "UT 6107|2026-12-04T23:40:00Z": {
+   "number": "UT 6107",
+   "airline": "UTAir",
+   "to": "IAA",
+   "to_name": "Igarka",
+   "model": "Boeing 737-400",
+   "status": "Canceled",
+   "scheduled": "2026-12-04T23:40:00Z",
+   "actual": "2026-12-04T23:40:00Z"
+  },
+  "WZ 1081|2026-12-05T00:20:00Z": {
+   "number": "WZ 1081",
+   "airline": "Red Wings",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T00:20:00Z",
+   "actual": "2026-12-05T00:20:00Z"
+  },
+  "FV 6412|2026-12-05T00:30:00Z": {
+   "number": "FV 6412",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T00:30:00Z",
+   "actual": "2026-12-05T00:30:00Z"
+  },
+  "DP 560|2026-12-05T00:40:00Z": {
+   "number": "DP 560",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T00:40:00Z",
+   "actual": "2026-12-05T00:40:00Z"
+  },
+  "UT 6577|2026-12-05T00:45:00Z": {
+   "number": "UT 6577",
+   "airline": "UTAir",
+   "to": "KGP",
+   "to_name": "Kogalym",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T00:45:00Z",
+   "actual": "2026-12-05T00:45:00Z"
+  },
+  "UT 6113|2026-12-04T20:25:00Z": {
+   "number": "UT 6113",
+   "airline": "UTAir",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Boeing 737-400",
+   "status": "CheckIn",
+   "scheduled": "2026-12-04T20:25:00Z",
+   "actual": "2026-12-05T01:00:00Z"
   }
  },
  "fetched": [
   "2026-12-04T20:07:25Z",
-  "2026-12-04T22:07:24Z"
+  "2026-12-04T22:07:24Z",
+  "2026-12-05T00:07:26Z"
  ]
 }
