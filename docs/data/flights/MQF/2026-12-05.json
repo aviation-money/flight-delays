@@ -17,10 +17,20 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus",
+   "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-12-05T08:25:00Z",
    "actual": "2026-12-05T08:34:00Z"
+  },
+  "N4 342|2026-12-05T12:25:00Z": {
+   "number": "N4 342",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-05T12:25:00Z",
+   "actual": "2026-12-05T12:25:00Z"
   }
  },
  "fetched": [
@@ -31,6 +41,7 @@
   "2026-12-05T04:07:28Z",
   "2026-12-05T06:07:24Z",
   "2026-12-05T08:07:26Z",
-  "2026-12-05T10:07:27Z"
+  "2026-12-05T10:07:27Z",
+  "2026-12-05T12:07:34Z"
  ]
 }

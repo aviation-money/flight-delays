@@ -578,9 +578,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T05:30:00Z",
-   "actual": "2026-12-05T08:30:00Z"
+   "actual": "2026-12-05T08:53:00Z"
   },
   "A4 7053|2026-12-05T07:20:00Z": {
    "number": "A4 7053",
@@ -618,9 +618,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100-95",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T09:30:00Z",
-   "actual": "2026-12-05T09:35:00Z"
+   "actual": "2026-12-05T09:55:00Z"
   },
   "DV 1010|2026-12-05T09:35:00Z": {
    "number": "DV 1010",
@@ -628,9 +628,9 @@
    "to": "NQZ",
    "to_name": "Astana",
    "model": "Boeing 737 MAX 8",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T09:35:00Z",
-   "actual": "2026-12-05T09:40:00Z"
+   "actual": "2026-12-05T09:57:00Z"
   },
   "DP 157|2026-12-05T09:40:00Z": {
    "number": "DP 157",
@@ -638,9 +638,9 @@
    "to": "KRR",
    "to_name": "Krasnodar",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T09:40:00Z",
-   "actual": "2026-12-05T09:40:00Z"
+   "actual": "2026-12-05T10:28:00Z"
   },
   "DP 839|2026-12-05T08:20:00Z": {
    "number": "DP 839",
@@ -658,9 +658,9 @@
    "to": "BGW",
    "to_name": "Baghdad",
    "model": "Boeing 737 MAX 8",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-05T10:10:00Z",
-   "actual": "2026-12-05T10:10:00Z"
+   "actual": "2026-12-05T11:01:00Z"
   },
   "FV 6010|2026-12-05T10:30:00Z": {
    "number": "FV 6010",
@@ -668,9 +668,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100-95",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T10:30:00Z",
-   "actual": "2026-12-05T10:30:00Z"
+   "actual": "2026-12-05T10:44:00Z"
   },
   "RT 207|2026-12-05T10:40:00Z": {
    "number": "RT 207",
@@ -678,7 +678,7 @@
    "to": "RMZ",
    "to_name": "Tobolsk",
    "model": "Bombardier CRJ200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T10:40:00Z",
    "actual": "2026-12-05T10:40:00Z"
   },
@@ -688,9 +688,69 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Airbus A330-300",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T11:00:00Z",
-   "actual": "2026-12-05T11:00:00Z"
+   "actual": "2026-12-05T11:31:00Z"
+  },
+  "A9 925|2026-12-05T11:30:00Z": {
+   "number": "A9 925",
+   "airline": "Georgian",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-05T11:30:00Z",
+   "actual": "2026-12-05T11:40:00Z"
+  },
+  "FV 6026|2026-12-05T11:30:00Z": {
+   "number": "FV 6026",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Departed",
+   "scheduled": "2026-12-05T11:30:00Z",
+   "actual": "2026-12-05T11:54:00Z"
+  },
+  "FZ 990|2026-12-05T12:00:00Z": {
+   "number": "FZ 990",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737 MAX 8",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T12:00:00Z",
+   "actual": "2026-12-05T12:00:00Z"
+  },
+  "NE 641|2026-12-05T11:40:00Z": {
+   "number": "NE 641",
+   "airline": "Nesma",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T11:40:00Z",
+   "actual": "2026-12-05T12:15:00Z"
+  },
+  "DP 485|2026-12-05T12:25:00Z": {
+   "number": "DP 485",
+   "airline": "Pobeda",
+   "to": "ULV",
+   "to_name": "Ulyanovsk",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T12:25:00Z",
+   "actual": "2026-12-05T12:25:00Z"
+  },
+  "FV 6028|2026-12-05T12:30:00Z": {
+   "number": "FV 6028",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T12:30:00Z",
+   "actual": "2026-12-05T12:30:00Z"
   }
  },
  "fetched": [
@@ -700,6 +760,7 @@
   "2026-12-05T04:07:28Z",
   "2026-12-05T06:07:24Z",
   "2026-12-05T08:07:26Z",
-  "2026-12-05T10:07:27Z"
+  "2026-12-05T10:07:27Z",
+  "2026-12-05T12:07:34Z"
  ]
 }

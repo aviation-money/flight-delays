@@ -208,9 +208,9 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T06:30:00Z",
-   "actual": "2026-12-05T11:00:00Z"
+   "actual": "2026-12-05T11:13:00Z"
   },
   "4G 206|2026-12-05T06:55:00Z": {
    "number": "4G 206",
@@ -318,9 +318,59 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T10:55:00Z",
-   "actual": "2026-12-05T10:55:00Z"
+   "actual": "2026-12-05T11:39:00Z"
+  },
+  "S7 5046|2026-12-05T11:25:00Z": {
+   "number": "S7 5046",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-05T11:25:00Z",
+   "actual": "2026-12-05T11:34:00Z"
+  },
+  "SU 1235|2026-12-05T11:35:00Z": {
+   "number": "SU 1235",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T11:35:00Z",
+   "actual": "2026-12-05T11:45:00Z"
+  },
+  "UT 304|2026-12-05T12:10:00Z": {
+   "number": "UT 304",
+   "airline": "UTAir",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T12:10:00Z",
+   "actual": "2026-12-05T12:10:00Z"
+  },
+  "SZ 290|2026-12-05T12:15:00Z": {
+   "number": "SZ 290",
+   "airline": "Somon Air",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T12:15:00Z",
+   "actual": "2026-12-05T12:15:00Z"
+  },
+  "A4 6122|2026-12-05T10:50:00Z": {
+   "number": "A4 6122",
+   "airline": "Azimuth",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T10:50:00Z",
+   "actual": "2026-12-05T12:30:00Z"
   }
  },
  "fetched": [
@@ -331,6 +381,7 @@
   "2026-12-05T04:07:28Z",
   "2026-12-05T06:07:24Z",
   "2026-12-05T08:07:26Z",
-  "2026-12-05T10:07:27Z"
+  "2026-12-05T10:07:27Z",
+  "2026-12-05T12:07:34Z"
  ]
 }
