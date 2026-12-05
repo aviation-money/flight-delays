@@ -140,7 +140,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-05T00:05:00Z",
-   "actual": "2026-12-05T00:05:00Z"
+   "actual": "2026-12-05T00:14:00Z"
   },
   "HZ 5680|2026-12-05T00:40:00Z": {
    "number": "HZ 5680",
@@ -150,7 +150,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-05T00:40:00Z",
-   "actual": "2026-12-05T00:40:00Z"
+   "actual": "2026-12-05T00:44:00Z"
   },
   "FV 5701|2026-12-05T01:00:00Z": {
    "number": "FV 5701",
@@ -160,7 +160,27 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-05T01:00:00Z",
-   "actual": "2026-12-05T01:00:00Z"
+   "actual": "2026-12-05T01:08:00Z"
+  },
+  "HZ 5606|2026-12-05T02:20:00Z": {
+   "number": "HZ 5606",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Canceled",
+   "scheduled": "2026-12-05T02:20:00Z",
+   "actual": "2026-12-05T02:20:00Z"
+  },
+  "SU 1705|2026-12-05T02:05:00Z": {
+   "number": "SU 1705",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-05T02:05:00Z",
+   "actual": "2026-12-05T02:35:00Z"
   }
  },
  "fetched": [
@@ -169,6 +189,7 @@
   "2026-12-04T18:07:27Z",
   "2026-12-04T20:07:25Z",
   "2026-12-04T22:07:24Z",
-  "2026-12-05T00:07:26Z"
+  "2026-12-05T00:07:26Z",
+  "2026-12-05T02:07:23Z"
  ]
 }

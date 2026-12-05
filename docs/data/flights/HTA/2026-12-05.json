@@ -18,9 +18,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T23:00:00Z",
-   "actual": "2026-12-04T23:30:00Z"
+   "actual": "2026-12-04T23:59:00Z"
   },
   "S7 5224|2026-12-04T23:30:00Z": {
    "number": "S7 5224",
@@ -28,9 +28,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-04T23:30:00Z",
-   "actual": "2026-12-04T23:40:00Z"
+   "actual": "2026-12-05T00:24:00Z"
   },
   "S7|2026-12-04T23:40:00Z": {
    "number": "S7",
@@ -41,6 +41,46 @@
    "status": "Expected",
    "scheduled": "2026-12-04T23:40:00Z",
    "actual": "2026-12-04T23:40:00Z"
+  },
+  "U6 94|2026-12-05T00:20:00Z": {
+   "number": "U6 94",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T00:20:00Z",
+   "actual": "2026-12-05T01:35:00Z"
+  },
+  "S7 3046|2026-12-05T01:05:00Z": {
+   "number": "S7 3046",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320 NEO",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T01:05:00Z",
+   "actual": "2026-12-05T01:40:00Z"
+  },
+  "IO 171|2026-12-05T01:30:00Z": {
+   "number": "IO 171",
+   "airline": "IrAero",
+   "to": "RGK",
+   "to_name": "Gorno-Altaysk",
+   "model": "Bombardier CRJ",
+   "status": "Departed",
+   "scheduled": "2026-12-05T01:30:00Z",
+   "actual": "2026-12-05T01:52:00Z"
+  },
+  "WZ 5090|2026-12-05T02:05:00Z": {
+   "number": "WZ 5090",
+   "airline": "Red Wings",
+   "to": "NOZ",
+   "to_name": "Novokuznetsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T02:05:00Z",
+   "actual": "2026-12-05T02:05:00Z"
   }
  },
  "fetched": [
@@ -48,6 +88,7 @@
   "2026-12-04T18:07:27Z",
   "2026-12-04T20:07:25Z",
   "2026-12-04T22:07:24Z",
-  "2026-12-05T00:07:26Z"
+  "2026-12-05T00:07:26Z",
+  "2026-12-05T02:07:23Z"
  ]
 }
