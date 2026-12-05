@@ -8,9 +8,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Bombardier CRJ200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T02:50:00Z",
-   "actual": "2026-12-05T02:50:00Z"
+   "actual": "2026-12-05T03:09:00Z"
   },
   "YC 189|2026-12-05T03:05:00Z": {
    "number": "YC 189",
@@ -18,15 +18,86 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T03:05:00Z",
-   "actual": "2026-12-05T03:05:00Z"
+   "actual": "2026-12-05T03:18:00Z"
+  },
+  "S7 5336|2026-12-05T03:35:00Z": {
+   "number": "S7 5336",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-05T03:35:00Z",
+   "actual": "2026-12-05T03:42:00Z"
+  },
+  "UTH 9999|2026-12-05T03:50:00Z": {
+   "number": "UTH 9999",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-05T03:50:00Z",
+   "actual": "2026-12-05T03:50:00Z"
+  },
+  "WZ 1082|2026-12-05T03:55:00Z": {
+   "number": "WZ 1082",
+   "airline": "Red Wings",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T03:55:00Z",
+   "actual": "2026-12-05T03:55:00Z"
+  },
+  "YAL 9407|2026-12-05T04:00:00Z": {
+   "number": "YAL 9407",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "YMK",
+   "to_name": "Mys Kamennyi",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T04:00:00Z",
+   "actual": "2026-12-05T04:00:00Z"
+  },
+  "UTH 9913|2026-12-05T03:40:00Z": {
+   "number": "UTH 9913",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-05T03:40:00Z",
+   "actual": "2026-12-05T04:10:00Z"
+  },
+  "4G 9826|2026-12-05T03:30:00Z": {
+   "number": "4G 9826",
+   "airline": "Gazpromavia",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-05T03:30:00Z",
+   "actual": "2026-12-05T04:30:00Z"
+  },
+  "4G 9814|2026-12-05T04:30:00Z": {
+   "number": "4G 9814",
+   "airline": "Gazpromavia",
+   "to": "Novyy Port",
+   "to_name": "Novyy Port",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T04:30:00Z",
+   "actual": "2026-12-05T04:30:00Z"
   }
  },
  "fetched": [
   "2026-12-04T20:07:25Z",
   "2026-12-04T22:07:24Z",
   "2026-12-05T00:07:26Z",
-  "2026-12-05T02:07:23Z"
+  "2026-12-05T02:07:23Z",
+  "2026-12-05T04:07:28Z"
  ]
 }

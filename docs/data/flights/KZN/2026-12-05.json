@@ -78,9 +78,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Canadair CRJ 200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T02:30:00Z",
-   "actual": "2026-12-05T02:30:00Z"
+   "actual": "2026-12-05T02:24:00Z"
   },
   "WZ 1501|2026-12-05T02:50:00Z": {
    "number": "WZ 1501",
@@ -88,14 +88,35 @@
    "to": "TBS",
    "to_name": "Tbilisi",
    "model": "Sukhoi Superjet 100-95",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T02:50:00Z",
-   "actual": "2026-12-05T02:50:00Z"
+   "actual": "2026-12-05T03:20:00Z"
+  },
+  "SU 1279|2026-12-05T03:50:00Z": {
+   "number": "SU 1279",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321-211",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T03:50:00Z",
+   "actual": "2026-12-05T03:50:00Z"
+  },
+  "RT 453|2026-12-05T04:20:00Z": {
+   "number": "RT 453",
+   "airline": "UVT Aero",
+   "to": "RMZ",
+   "to_name": "Tobolsk",
+   "model": "Canadair CRJ 200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T04:20:00Z",
+   "actual": "2026-12-05T04:20:00Z"
   }
  },
  "fetched": [
   "2026-12-04T22:07:24Z",
   "2026-12-05T00:07:26Z",
-  "2026-12-05T02:07:23Z"
+  "2026-12-05T02:07:23Z",
+  "2026-12-05T04:07:28Z"
  ]
 }

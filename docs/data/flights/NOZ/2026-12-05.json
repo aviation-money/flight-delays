@@ -27,20 +27,40 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
-   "status": "GateClosed",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Departed",
    "scheduled": "2026-12-05T01:05:00Z",
-   "actual": "2026-12-05T01:05:00Z"
+   "actual": "2026-12-05T02:02:00Z"
   },
   "S7 2626|2026-12-05T02:00:00Z": {
    "number": "S7 2626",
    "airline": "S7",
    "to": "DME",
    "to_name": "Moscow",
-   "model": "Airbus A320",
-   "status": "GateClosed",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-12-05T02:00:00Z",
-   "actual": "2026-12-05T02:30:00Z"
+   "actual": "2026-12-05T02:35:00Z"
+  },
+  "N4 754|2026-12-05T03:55:00Z": {
+   "number": "N4 754",
+   "airline": "Nordwind",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T03:55:00Z",
+   "actual": "2026-12-05T03:55:00Z"
+  },
+  "S7 7010|2026-12-05T04:45:00Z": {
+   "number": "S7 7010",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T04:45:00Z",
+   "actual": "2026-12-05T04:45:00Z"
   }
  },
  "fetched": [
@@ -48,6 +68,7 @@
   "2026-12-04T20:07:25Z",
   "2026-12-04T22:07:24Z",
   "2026-12-05T00:07:26Z",
-  "2026-12-05T02:07:23Z"
+  "2026-12-05T02:07:23Z",
+  "2026-12-05T04:07:28Z"
  ]
 }

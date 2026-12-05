@@ -31,11 +31,32 @@
    "status": "Expected",
    "scheduled": "2026-12-05T03:05:00Z",
    "actual": "2026-12-05T03:05:00Z"
+  },
+  "SU 1129|2026-12-05T02:59:00Z": {
+   "number": "SU 1129",
+   "airline": "Aeroflot",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-05T02:59:00Z",
+   "actual": "2026-12-05T02:59:00Z"
+  },
+  "YC 386|2026-12-05T04:50:00Z": {
+   "number": "YC 386",
+   "airline": "Yamal",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-05T04:50:00Z",
+   "actual": "2026-12-05T04:50:00Z"
   }
  },
  "fetched": [
   "2026-12-04T22:07:24Z",
   "2026-12-05T00:07:26Z",
-  "2026-12-05T02:07:23Z"
+  "2026-12-05T02:07:23Z",
+  "2026-12-05T04:07:28Z"
  ]
 }

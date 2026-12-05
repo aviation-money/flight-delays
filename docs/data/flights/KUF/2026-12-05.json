@@ -61,12 +61,33 @@
    "status": "Departed",
    "scheduled": "2026-12-04T23:50:00Z",
    "actual": "2026-12-04T23:52:00Z"
+  },
+  "RT 275|2026-12-05T04:05:00Z": {
+   "number": "RT 275",
+   "airline": "UVT Aero",
+   "to": "RMZ",
+   "to_name": "Tobolsk",
+   "model": "Bombardier CRJ200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T04:05:00Z",
+   "actual": "2026-12-05T04:05:00Z"
+  },
+  "FV 5963|2026-12-05T04:25:00Z": {
+   "number": "FV 5963",
+   "airline": "Rossiya",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T04:25:00Z",
+   "actual": "2026-12-05T04:25:00Z"
   }
  },
  "fetched": [
   "2026-12-04T20:07:25Z",
   "2026-12-04T22:07:24Z",
   "2026-12-05T00:07:26Z",
-  "2026-12-05T02:07:23Z"
+  "2026-12-05T02:07:23Z",
+  "2026-12-05T04:07:28Z"
  ]
 }

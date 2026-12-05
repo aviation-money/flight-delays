@@ -17,7 +17,7 @@
    "airline": "Air Cairo",
    "to": "Sharm el Sheikh",
    "to_name": "Sharm el Sheikh",
-   "model": "Airbus",
+   "model": "Airbus A320 NEO",
    "status": "Departed",
    "scheduled": "2026-12-05T01:10:00Z",
    "actual": "2026-12-05T01:16:00Z"
@@ -28,9 +28,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T00:40:00Z",
-   "actual": "2026-12-05T01:20:00Z"
+   "actual": "2026-12-05T01:59:00Z"
   },
   "DP 414|2026-12-05T01:30:00Z": {
    "number": "DP 414",
@@ -48,9 +48,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T00:30:00Z",
-   "actual": "2026-12-05T01:50:00Z"
+   "actual": "2026-12-05T02:24:00Z"
   },
   "FV 6462|2026-12-05T01:25:00Z": {
    "number": "FV 6462",
@@ -58,9 +58,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T01:25:00Z",
-   "actual": "2026-12-05T01:55:00Z"
+   "actual": "2026-12-05T02:17:00Z"
   },
   "5N 528|2026-12-05T03:00:00Z": {
    "number": "5N 528",
@@ -68,15 +68,36 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T03:00:00Z",
-   "actual": "2026-12-05T03:00:00Z"
+   "actual": "2026-12-05T03:09:00Z"
+  },
+  "DP 6570|2026-12-05T01:00:00Z": {
+   "number": "DP 6570",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T01:00:00Z",
+   "actual": "2026-12-05T03:20:00Z"
+  },
+  "FV 6224|2026-12-05T01:05:00Z": {
+   "number": "FV 6224",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-05T01:05:00Z",
+   "actual": "2026-12-05T03:37:00Z"
   }
  },
  "fetched": [
   "2026-12-04T20:07:25Z",
   "2026-12-04T22:07:24Z",
   "2026-12-05T00:07:26Z",
-  "2026-12-05T02:07:23Z"
+  "2026-12-05T02:07:23Z",
+  "2026-12-05T04:07:28Z"
  ]
 }

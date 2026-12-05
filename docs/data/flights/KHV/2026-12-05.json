@@ -77,7 +77,7 @@
    "airline": "Aeroflot",
    "to": "BKK",
    "to_name": "Bangkok",
-   "model": "Airbus Industrie А330-300",
+   "model": "Airbus A330-300",
    "status": "Departed",
    "scheduled": "2026-12-04T23:10:00Z",
    "actual": "2026-12-04T23:21:00Z"
@@ -121,6 +121,56 @@
    "status": "Departed",
    "scheduled": "2026-12-05T00:55:00Z",
    "actual": "2026-12-05T01:00:00Z"
+  },
+  "FV 2477|2026-12-05T03:30:00Z": {
+   "number": "FV 2477",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-05T03:30:00Z",
+   "actual": "2026-12-05T03:39:00Z"
+  },
+  "EU 2922|2026-12-05T03:55:00Z": {
+   "number": "EU 2922",
+   "airline": "Chengdu",
+   "to": "JMU",
+   "to_name": "Jiamusi",
+   "model": "Comac C909/ARJ21-700",
+   "status": "Expected",
+   "scheduled": "2026-12-05T03:55:00Z",
+   "actual": "2026-12-05T03:55:00Z"
+  },
+  "HZ 5628|2026-12-05T04:00:00Z": {
+   "number": "HZ 5628",
+   "airline": "Aurora",
+   "to": "Yuzhno-Sakhalinsk",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Canceled",
+   "scheduled": "2026-12-05T04:00:00Z",
+   "actual": "2026-12-05T04:00:00Z"
+  },
+  "FV 5707|2026-12-05T04:00:00Z": {
+   "number": "FV 5707",
+   "airline": "Rossiya",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-05T04:00:00Z",
+   "actual": "2026-12-05T04:00:00Z"
+  },
+  "HZ 3102|2026-12-05T04:30:00Z": {
+   "number": "HZ 3102",
+   "airline": "Aurora",
+   "to": "Nikolayevsk-na-Amure Airport",
+   "to_name": "Nikolayevsk-na-Amure Airport",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Expected",
+   "scheduled": "2026-12-05T04:30:00Z",
+   "actual": "2026-12-05T04:30:00Z"
   }
  },
  "fetched": [
@@ -130,6 +180,7 @@
   "2026-12-04T20:07:25Z",
   "2026-12-04T22:07:24Z",
   "2026-12-05T00:07:26Z",
-  "2026-12-05T02:07:23Z"
+  "2026-12-05T02:07:23Z",
+  "2026-12-05T04:07:28Z"
  ]
 }
