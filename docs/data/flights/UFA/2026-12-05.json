@@ -88,9 +88,9 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "Boeing 737-400",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-04T20:25:00Z",
-   "actual": "2026-12-05T01:00:00Z"
+   "actual": "2026-12-05T06:15:00Z"
   },
   "N4 256|2026-12-05T01:25:00Z": {
    "number": "N4 256",
@@ -157,10 +157,10 @@
    "airline": "UTAir",
    "to": "NNM",
    "to_name": "Naryan Mar",
-   "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-05T03:35:00Z",
-   "actual": "2026-12-05T03:35:00Z"
+   "actual": "2026-12-05T04:05:00Z"
   },
   "UT 106|2026-12-05T04:05:00Z": {
    "number": "UT 106",
@@ -168,9 +168,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T04:05:00Z",
-   "actual": "2026-12-05T04:05:00Z"
+   "actual": "2026-12-05T04:07:00Z"
   },
   "A4 4021|2026-12-05T01:50:00Z": {
    "number": "A4 4021",
@@ -178,9 +178,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T01:50:00Z",
-   "actual": "2026-12-05T04:15:00Z"
+   "actual": "2026-12-05T04:43:00Z"
   },
   "4G 258|2026-12-05T04:15:00Z": {
    "number": "4G 258",
@@ -188,9 +188,39 @@
    "to": "Yamburg",
    "to_name": "Yamburg",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T04:15:00Z",
-   "actual": "2026-12-05T04:15:00Z"
+   "actual": "2026-12-05T04:40:00Z"
+  },
+  "ZF 4327|2026-12-05T06:15:00Z": {
+   "number": "ZF 4327",
+   "airline": "AZUR Air",
+   "to": "HRI",
+   "to_name": "Hambantota",
+   "model": "Boeing 767-300",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T06:15:00Z",
+   "actual": "2026-12-05T06:15:00Z"
+  },
+  "UT 6323|2026-12-05T06:30:00Z": {
+   "number": "UT 6323",
+   "airline": "UTAir",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T06:30:00Z",
+   "actual": "2026-12-05T06:30:00Z"
+  },
+  "4G 206|2026-12-05T06:55:00Z": {
+   "number": "4G 206",
+   "airline": "Gazpromavia",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T06:55:00Z",
+   "actual": "2026-12-05T06:55:00Z"
   }
  },
  "fetched": [
@@ -198,6 +228,7 @@
   "2026-12-04T22:07:24Z",
   "2026-12-05T00:07:26Z",
   "2026-12-05T02:07:23Z",
-  "2026-12-05T04:07:28Z"
+  "2026-12-05T04:07:28Z",
+  "2026-12-05T06:07:24Z"
  ]
 }

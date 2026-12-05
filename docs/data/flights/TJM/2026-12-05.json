@@ -128,9 +128,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T01:20:00Z",
-   "actual": "2026-12-05T03:40:00Z"
+   "actual": "2026-12-05T04:18:00Z"
   },
   "UT 6323|2026-12-05T04:00:00Z": {
    "number": "UT 6323",
@@ -138,9 +138,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T04:00:00Z",
-   "actual": "2026-12-05T04:00:00Z"
+   "actual": "2026-12-05T04:15:00Z"
   },
   "UT 541|2026-12-05T04:10:00Z": {
    "number": "UT 541",
@@ -148,9 +148,29 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T04:10:00Z",
-   "actual": "2026-12-05T04:10:00Z"
+   "actual": "2026-12-05T05:45:00Z"
+  },
+  "UT 225|2026-12-05T05:50:00Z": {
+   "number": "UT 225",
+   "airline": "UTAir",
+   "to": "URJ",
+   "to_name": "Uray",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T05:50:00Z",
+   "actual": "2026-12-05T05:50:00Z"
+  },
+  "YC 9735|2026-12-05T07:00:00Z": {
+   "number": "YC 9735",
+   "airline": "Yamal",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T07:00:00Z",
+   "actual": "2026-12-05T07:00:00Z"
   }
  },
  "fetched": [
@@ -158,6 +178,7 @@
   "2026-12-04T22:07:24Z",
   "2026-12-05T00:07:26Z",
   "2026-12-05T02:07:23Z",
-  "2026-12-05T04:07:28Z"
+  "2026-12-05T04:07:28Z",
+  "2026-12-05T06:07:24Z"
  ]
 }

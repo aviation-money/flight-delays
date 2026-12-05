@@ -48,9 +48,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Airbus A321",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-05T03:55:00Z",
-   "actual": "2026-12-05T03:55:00Z"
+   "actual": "2026-12-05T04:15:00Z"
   },
   "S7 7010|2026-12-05T04:45:00Z": {
    "number": "S7 7010",
@@ -58,9 +58,19 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T04:45:00Z",
-   "actual": "2026-12-05T04:45:00Z"
+   "actual": "2026-12-05T05:31:00Z"
+  },
+  "WZ 2092|2026-12-05T06:10:00Z": {
+   "number": "WZ 2092",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T06:10:00Z",
+   "actual": "2026-12-05T06:10:00Z"
   }
  },
  "fetched": [
@@ -69,6 +79,7 @@
   "2026-12-04T22:07:24Z",
   "2026-12-05T00:07:26Z",
   "2026-12-05T02:07:23Z",
-  "2026-12-05T04:07:28Z"
+  "2026-12-05T04:07:28Z",
+  "2026-12-05T06:07:24Z"
  ]
 }

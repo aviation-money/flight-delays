@@ -68,9 +68,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300ER",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-05T03:50:00Z",
-   "actual": "2026-12-05T03:50:00Z"
+   "actual": "2026-12-05T03:48:00Z"
   },
   "HZ 3034|2026-12-05T04:05:00Z": {
    "number": "HZ 3034",
@@ -78,9 +78,29 @@
    "to": "DEE",
    "to_name": "Kunashir Island",
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T04:05:00Z",
-   "actual": "2026-12-05T04:05:00Z"
+   "actual": "2026-12-05T04:01:00Z"
+  },
+  "HZ 5607|2026-12-05T05:10:00Z": {
+   "number": "HZ 5607",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Canceled",
+   "scheduled": "2026-12-05T05:10:00Z",
+   "actual": "2026-12-05T05:10:00Z"
+  },
+  "FV 5708|2026-12-05T06:30:00Z": {
+   "number": "FV 5708",
+   "airline": "Rossiya",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T06:30:00Z",
+   "actual": "2026-12-05T06:30:00Z"
   }
  },
  "fetched": [
@@ -91,6 +111,7 @@
   "2026-12-04T22:07:24Z",
   "2026-12-05T00:07:26Z",
   "2026-12-05T02:07:23Z",
-  "2026-12-05T04:07:28Z"
+  "2026-12-05T04:07:28Z",
+  "2026-12-05T06:07:24Z"
  ]
 }
