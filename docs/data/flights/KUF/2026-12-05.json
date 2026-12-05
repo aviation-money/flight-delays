@@ -191,6 +191,36 @@
    "status": "Expected",
    "scheduled": "2026-12-05T12:55:00Z",
    "actual": "2026-12-05T12:55:00Z"
+  },
+  "A4 6308|2026-12-05T10:40:00Z": {
+   "number": "A4 6308",
+   "airline": "Azimuth",
+   "to": "Mineralnyye Vody",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-05T10:40:00Z",
+   "actual": null
+  },
+  "N4 856|2026-12-05T13:25:00Z": {
+   "number": "N4 856",
+   "airline": "Nordwind",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-05T13:25:00Z",
+   "actual": "2026-12-05T13:32:00Z"
+  },
+  "RT 9444|2026-12-05T14:00:00Z": {
+   "number": "RT 9444",
+   "airline": "UVT Aero",
+   "to": "REN",
+   "to_name": "Orenburg",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T14:00:00Z",
+   "actual": "2026-12-05T14:00:00Z"
   }
  },
  "fetched": [
@@ -202,6 +232,7 @@
   "2026-12-05T06:07:24Z",
   "2026-12-05T08:07:26Z",
   "2026-12-05T10:07:27Z",
-  "2026-12-05T12:07:34Z"
+  "2026-12-05T12:07:34Z",
+  "2026-12-05T14:07:23Z"
  ]
 }

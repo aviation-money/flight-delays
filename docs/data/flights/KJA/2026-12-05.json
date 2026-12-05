@@ -297,7 +297,7 @@
    "airline": "Rossiya",
    "to": "AER",
    "to_name": "Sochi",
-   "model": "Boeing 737-800",
+   "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-05T11:20:00Z",
    "actual": null
@@ -341,6 +341,76 @@
    "status": "Expected",
    "scheduled": "2026-12-05T13:05:00Z",
    "actual": null
+  },
+  "FV 6621|2026-12-05T13:15:00Z": {
+   "number": "FV 6621",
+   "airline": "Rossiya",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Airbus A319",
+   "status": "Unknown",
+   "scheduled": "2026-12-05T13:15:00Z",
+   "actual": null
+  },
+  "S7 6432|2026-12-05T13:40:00Z": {
+   "number": "S7 6432",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Embraer 170",
+   "status": "Unknown",
+   "scheduled": "2026-12-05T13:40:00Z",
+   "actual": null
+  },
+  "FV 6623|2026-12-05T14:15:00Z": {
+   "number": "FV 6623",
+   "airline": "Rossiya",
+   "to": "SYX",
+   "to_name": "Sanya",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-05T14:15:00Z",
+   "actual": null
+  },
+  "FV 6685|2026-12-05T14:25:00Z": {
+   "number": "FV 6685",
+   "airline": "Rossiya",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Unknown",
+   "scheduled": "2026-12-05T14:25:00Z",
+   "actual": null
+  },
+  "SU 7164|2026-12-05T14:45:00Z": {
+   "number": "SU 7164",
+   "airline": "Aeroflot",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-05T14:45:00Z",
+   "actual": null
+  },
+  "FV 6721|2026-12-05T14:50:00Z": {
+   "number": "FV 6721",
+   "airline": "Rossiya",
+   "to": "ALA",
+   "to_name": "Almaty",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-05T14:50:00Z",
+   "actual": null
+  },
+  "S7 5320|2026-12-05T15:00:00Z": {
+   "number": "S7 5320",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-05T15:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -353,6 +423,7 @@
   "2026-12-05T06:07:24Z",
   "2026-12-05T08:07:26Z",
   "2026-12-05T10:07:27Z",
-  "2026-12-05T12:07:34Z"
+  "2026-12-05T12:07:34Z",
+  "2026-12-05T14:07:23Z"
  ]
 }

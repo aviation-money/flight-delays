@@ -198,7 +198,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-05T12:35:00Z",
    "actual": "2026-12-05T12:35:00Z"
   },
@@ -208,19 +208,29 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T12:55:00Z",
-   "actual": "2026-12-05T12:55:00Z"
+   "actual": "2026-12-05T13:25:00Z"
   },
   "UT 464|2026-12-05T13:00:00Z": {
    "number": "UT 464",
    "airline": "UTAir",
    "to": "VKO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "model": "Boeing 737-500",
+   "status": "Departed",
    "scheduled": "2026-12-05T13:00:00Z",
-   "actual": "2026-12-05T13:00:00Z"
+   "actual": "2026-12-05T13:13:00Z"
+  },
+  "UT 125|2026-12-05T14:15:00Z": {
+   "number": "UT 125",
+   "airline": "UTAir",
+   "to": "Ufa",
+   "to_name": "Ufa",
+   "model": "ATR 72",
+   "status": "Canceled",
+   "scheduled": "2026-12-05T14:15:00Z",
+   "actual": "2026-12-05T14:15:00Z"
   }
  },
  "fetched": [
@@ -232,6 +242,7 @@
   "2026-12-05T06:07:24Z",
   "2026-12-05T08:07:26Z",
   "2026-12-05T10:07:27Z",
-  "2026-12-05T12:07:34Z"
+  "2026-12-05T12:07:34Z",
+  "2026-12-05T14:07:23Z"
  ]
 }

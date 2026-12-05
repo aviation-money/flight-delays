@@ -278,9 +278,9 @@
    "to": "Istanbul (Havalimani New)",
    "to_name": "Istanbul (Havalimani New)",
    "model": "Boeing 737",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-05T12:05:00Z",
-   "actual": "2026-12-05T12:05:00Z"
+   "actual": "2026-12-05T11:55:00Z"
   },
   "HY 650|2026-12-05T12:50:00Z": {
    "number": "HY 650",
@@ -288,9 +288,39 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T12:50:00Z",
-   "actual": "2026-12-05T12:50:00Z"
+   "actual": "2026-12-05T12:45:00Z"
+  },
+  "RT 519|2026-12-05T14:00:00Z": {
+   "number": "RT 519",
+   "airline": "UVT Aero",
+   "to": "Kirov",
+   "to_name": "Kirov",
+   "model": "Bombardier CRJ200",
+   "status": "Departed",
+   "scheduled": "2026-12-05T14:00:00Z",
+   "actual": "2026-12-05T14:00:00Z"
+  },
+  "EO 6505|2026-12-05T14:00:00Z": {
+   "number": "EO 6505",
+   "airline": "Pegas Fly",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Embraer 190",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T14:00:00Z",
+   "actual": "2026-12-05T14:00:00Z"
+  },
+  "T5 736|2026-12-05T15:00:00Z": {
+   "number": "T5 736",
+   "airline": "Turkmenistan",
+   "to": "Ashgabat",
+   "to_name": "Ashgabat",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T15:00:00Z",
+   "actual": "2026-12-05T15:00:00Z"
   }
  },
  "fetched": [
@@ -301,6 +331,7 @@
   "2026-12-05T06:07:24Z",
   "2026-12-05T08:07:26Z",
   "2026-12-05T10:07:27Z",
-  "2026-12-05T12:07:34Z"
+  "2026-12-05T12:07:34Z",
+  "2026-12-05T14:07:23Z"
  ]
 }
