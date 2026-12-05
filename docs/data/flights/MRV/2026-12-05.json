@@ -268,9 +268,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T11:30:00Z",
-   "actual": "2026-12-05T13:10:00Z"
+   "actual": "2026-12-05T13:54:00Z"
   },
   "U6 154|2026-12-05T13:05:00Z": {
    "number": "U6 154",
@@ -288,9 +288,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T13:55:00Z",
-   "actual": "2026-12-05T13:55:00Z"
+   "actual": "2026-12-05T14:17:00Z"
   },
   "SU 1301|2026-12-05T14:05:00Z": {
    "number": "SU 1301",
@@ -298,9 +298,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T14:05:00Z",
-   "actual": "2026-12-05T14:05:00Z"
+   "actual": "2026-12-05T14:21:00Z"
   },
   "FV 6358|2026-12-05T14:40:00Z": {
    "number": "FV 6358",
@@ -308,9 +308,69 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-05T14:40:00Z",
-   "actual": "2026-12-05T14:40:00Z"
+   "actual": "2026-12-05T14:45:00Z"
+  },
+  "A4 6013|2026-12-05T15:20:00Z": {
+   "number": "A4 6013",
+   "airline": "Azimuth",
+   "to": "Kirov",
+   "to_name": "Kirov",
+   "model": "Sukhoi Superjet 100",
+   "status": "Canceled",
+   "scheduled": "2026-12-05T15:20:00Z",
+   "actual": "2026-12-05T15:20:00Z"
+  },
+  "A4 1170|2026-12-05T15:10:00Z": {
+   "number": "A4 1170",
+   "airline": "Azimuth",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-05T15:10:00Z",
+   "actual": "2026-12-05T15:21:00Z"
+  },
+  "S7 2168|2026-12-05T15:10:00Z": {
+   "number": "S7 2168",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-05T15:10:00Z",
+   "actual": "2026-12-05T15:21:00Z"
+  },
+  "A4 6153|2026-12-05T15:10:00Z": {
+   "number": "A4 6153",
+   "airline": "Azimuth",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T15:10:00Z",
+   "actual": "2026-12-05T15:30:00Z"
+  },
+  "A4 6021|2026-12-05T15:50:00Z": {
+   "number": "A4 6021",
+   "airline": "Azimuth",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T15:50:00Z",
+   "actual": "2026-12-05T15:50:00Z"
+  },
+  "SU 1317|2026-12-05T15:40:00Z": {
+   "number": "SU 1317",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-05T15:40:00Z",
+   "actual": "2026-12-05T15:52:00Z"
   }
  },
  "fetched": [
@@ -322,6 +382,7 @@
   "2026-12-05T08:07:26Z",
   "2026-12-05T10:07:27Z",
   "2026-12-05T12:07:34Z",
-  "2026-12-05T14:07:23Z"
+  "2026-12-05T14:07:23Z",
+  "2026-12-05T16:07:24Z"
  ]
 }

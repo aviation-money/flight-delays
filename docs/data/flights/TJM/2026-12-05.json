@@ -231,6 +231,36 @@
    "status": "Canceled",
    "scheduled": "2026-12-05T14:15:00Z",
    "actual": "2026-12-05T14:15:00Z"
+  },
+  "UT 719|2026-12-05T16:15:00Z": {
+   "number": "UT 719",
+   "airline": "UTAir",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-05T16:15:00Z",
+   "actual": "2026-12-05T16:15:00Z"
+  },
+  "UT 102|2026-12-05T16:30:00Z": {
+   "number": "UT 102",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T16:30:00Z",
+   "actual": "2026-12-05T16:30:00Z"
+  },
+  "FV 6764|2026-12-05T15:05:00Z": {
+   "number": "FV 6764",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T15:05:00Z",
+   "actual": "2026-12-05T17:05:00Z"
   }
  },
  "fetched": [
@@ -243,6 +273,7 @@
   "2026-12-05T08:07:26Z",
   "2026-12-05T10:07:27Z",
   "2026-12-05T12:07:34Z",
-  "2026-12-05T14:07:23Z"
+  "2026-12-05T14:07:23Z",
+  "2026-12-05T16:07:24Z"
  ]
 }
