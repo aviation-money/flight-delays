@@ -137,7 +137,7 @@
    "airline": "Smartavia",
    "to": "KGD",
    "to_name": "Kaliningrad",
-   "model": "Boeing 737",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-05T14:10:00Z",
    "actual": "2026-12-05T14:20:00Z"
@@ -151,6 +151,16 @@
    "status": "Departed",
    "scheduled": "2026-12-05T14:30:00Z",
    "actual": "2026-12-05T15:05:00Z"
+  },
+  "S7 7046|2026-12-05T17:55:00Z": {
+   "number": "S7 7046",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T17:55:00Z",
+   "actual": "2026-12-05T18:10:00Z"
   }
  },
  "fetched": [
@@ -164,6 +174,7 @@
   "2026-12-05T10:07:27Z",
   "2026-12-05T12:07:34Z",
   "2026-12-05T14:07:23Z",
-  "2026-12-05T16:07:24Z"
+  "2026-12-05T16:07:24Z",
+  "2026-12-05T18:07:23Z"
  ]
 }

@@ -288,9 +288,29 @@
    "to": "Moskva Vnk",
    "to_name": "Moskva Vnk",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T16:00:00Z",
-   "actual": "2026-12-05T16:30:00Z"
+   "actual": "2026-12-05T16:34:00Z"
+  },
+  "S7 7050|2026-12-05T17:40:00Z": {
+   "number": "S7 7050",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-05T17:40:00Z",
+   "actual": "2026-12-05T17:54:00Z"
+  },
+  "UT 6431|2026-12-05T18:45:00Z": {
+   "number": "UT 6431",
+   "airline": "UTAir",
+   "to": "GSV",
+   "to_name": "Saratov",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T18:45:00Z",
+   "actual": "2026-12-05T18:45:00Z"
   }
  },
  "fetched": [
@@ -304,6 +324,7 @@
   "2026-12-05T10:07:27Z",
   "2026-12-05T12:07:34Z",
   "2026-12-05T14:07:23Z",
-  "2026-12-05T16:07:24Z"
+  "2026-12-05T16:07:24Z",
+  "2026-12-05T18:07:23Z"
  ]
 }

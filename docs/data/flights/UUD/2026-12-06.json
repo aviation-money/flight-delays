@@ -1,8 +1,20 @@
 {
  "airport": "UUD",
  "date": "2026-12-06",
- "flights": {},
+ "flights": {
+  "IO 315|2026-12-05T17:30:00Z": {
+   "number": "IO 315",
+   "airline": "IrAero",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-05T17:30:00Z",
+   "actual": "2026-12-05T17:32:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-05T16:07:24Z"
+  "2026-12-05T16:07:24Z",
+  "2026-12-05T18:07:23Z"
  ]
 }
