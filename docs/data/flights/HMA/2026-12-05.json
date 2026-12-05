@@ -88,9 +88,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-05T08:00:00Z",
-   "actual": "2026-12-05T07:56:00Z"
+   "actual": "2026-12-05T08:00:00Z"
   },
   "NF 975|2026-12-05T06:40:00Z": {
    "number": "NF 975",
@@ -101,6 +101,16 @@
    "status": "CheckIn",
    "scheduled": "2026-12-05T06:40:00Z",
    "actual": "2026-12-05T08:40:00Z"
+  },
+  "UT 305|2026-12-05T09:50:00Z": {
+   "number": "UT 305",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-12-05T09:50:00Z",
+   "actual": "2026-12-05T09:50:00Z"
   }
  },
  "fetched": [
@@ -110,6 +120,7 @@
   "2026-12-05T02:07:23Z",
   "2026-12-05T04:07:28Z",
   "2026-12-05T06:07:24Z",
-  "2026-12-05T08:07:26Z"
+  "2026-12-05T08:07:26Z",
+  "2026-12-05T10:07:27Z"
  ]
 }

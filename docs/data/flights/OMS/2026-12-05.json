@@ -118,7 +118,7 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-05T08:30:00Z",
    "actual": "2026-12-05T08:30:00Z"
   },
@@ -128,9 +128,29 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Boeing 737-500",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-05T08:50:00Z",
-   "actual": "2026-12-05T08:50:00Z"
+   "actual": "2026-12-05T08:51:00Z"
+  },
+  "S7 5342|2026-12-05T09:10:00Z": {
+   "number": "S7 5342",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "EMB170",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T09:10:00Z",
+   "actual": "2026-12-05T09:10:00Z"
+  },
+  "UT 140|2026-12-05T10:55:00Z": {
+   "number": "UT 140",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-05T10:55:00Z",
+   "actual": "2026-12-05T10:55:00Z"
   }
  },
  "fetched": [
@@ -141,6 +161,7 @@
   "2026-12-05T02:07:23Z",
   "2026-12-05T04:07:28Z",
   "2026-12-05T06:07:24Z",
-  "2026-12-05T08:07:26Z"
+  "2026-12-05T08:07:26Z",
+  "2026-12-05T10:07:27Z"
  ]
 }

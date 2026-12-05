@@ -121,6 +121,26 @@
    "status": "Departed",
    "scheduled": "2026-12-05T08:00:00Z",
    "actual": "2026-12-05T07:48:00Z"
+  },
+  "HZ 4040|2026-12-05T10:50:00Z": {
+   "number": "HZ 4040",
+   "airline": "Aurora",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T10:50:00Z",
+   "actual": "2026-12-05T10:50:00Z"
+  },
+  "S7 6514|2026-12-05T10:50:00Z": {
+   "number": "S7 6514",
+   "airline": "S7",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A320",
+   "status": "Canceled",
+   "scheduled": "2026-12-05T10:50:00Z",
+   "actual": "2026-12-05T10:50:00Z"
   }
  },
  "fetched": [
@@ -133,6 +153,7 @@
   "2026-12-05T02:07:23Z",
   "2026-12-05T04:07:28Z",
   "2026-12-05T06:07:24Z",
-  "2026-12-05T08:07:26Z"
+  "2026-12-05T08:07:26Z",
+  "2026-12-05T10:07:27Z"
  ]
 }

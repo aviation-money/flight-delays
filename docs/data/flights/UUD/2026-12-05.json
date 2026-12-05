@@ -90,7 +90,7 @@
    "model": "Airbus A319",
    "status": "GateClosed",
    "scheduled": "2026-12-05T05:45:00Z",
-   "actual": "2026-12-05T08:30:00Z"
+   "actual": "2026-12-05T09:30:00Z"
   },
   "KV 250|2026-12-05T07:10:00Z": {
    "number": "KV 250",
@@ -108,9 +108,19 @@
    "to": "TOF",
    "to_name": "Tomsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T02:40:00Z",
-   "actual": "2026-12-05T08:15:00Z"
+   "actual": "2026-12-05T09:16:00Z"
+  },
+  "IO 114|2026-12-05T10:30:00Z": {
+   "number": "IO 114",
+   "airline": "IrAero",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T10:30:00Z",
+   "actual": "2026-12-05T10:30:00Z"
   }
  },
  "fetched": [
@@ -122,6 +132,7 @@
   "2026-12-05T02:07:23Z",
   "2026-12-05T04:07:28Z",
   "2026-12-05T06:07:24Z",
-  "2026-12-05T08:07:26Z"
+  "2026-12-05T08:07:26Z",
+  "2026-12-05T10:07:27Z"
  ]
 }

@@ -317,7 +317,7 @@
    "airline": "Rossiya",
    "to": "KJA",
    "to_name": "Krasnoyarsk",
-   "model": "Boeing 737-800",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-05T07:10:00Z",
    "actual": "2026-12-05T07:29:00Z"
@@ -327,7 +327,7 @@
    "airline": "Ural",
    "to": "IST",
    "to_name": "Istanbul",
-   "model": "Airbus A320",
+   "model": "Airbus",
    "status": "Departed",
    "scheduled": "2026-12-05T07:25:00Z",
    "actual": "2026-12-05T07:36:00Z"
@@ -338,9 +338,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T07:10:00Z",
-   "actual": "2026-12-05T07:40:00Z"
+   "actual": "2026-12-05T08:08:00Z"
   },
   "U6 174|2026-12-05T07:30:00Z": {
    "number": "U6 174",
@@ -358,9 +358,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T08:00:00Z",
-   "actual": "2026-12-05T08:00:00Z"
+   "actual": "2026-12-05T08:05:00Z"
   },
   "WZ 1073|2026-12-05T07:40:00Z": {
    "number": "WZ 1073",
@@ -378,7 +378,7 @@
    "to": "OSS",
    "to_name": "Osh",
    "model": "Boeing 737-300",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T08:30:00Z",
    "actual": "2026-12-05T08:30:00Z"
   },
@@ -388,9 +388,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-05T08:55:00Z",
-   "actual": "2026-12-05T08:55:00Z"
+   "actual": "2026-12-05T09:30:00Z"
   },
   "UT 262|2026-12-05T09:05:00Z": {
    "number": "UT 262",
@@ -398,9 +398,89 @@
    "to": "URJ",
    "to_name": "Uray",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T09:05:00Z",
    "actual": "2026-12-05T09:05:00Z"
+  },
+  "U6 209|2026-12-05T09:00:00Z": {
+   "number": "U6 209",
+   "airline": "Ural",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T09:00:00Z",
+   "actual": "2026-12-05T09:30:00Z"
+  },
+  "WZ 5053|2026-12-05T08:50:00Z": {
+   "number": "WZ 5053",
+   "airline": "Red Wings",
+   "to": "RGK",
+   "to_name": "Gorno-Altaysk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-05T08:50:00Z",
+   "actual": "2026-12-05T09:35:00Z"
+  },
+  "WZ 1203|2026-12-05T10:05:00Z": {
+   "number": "WZ 1203",
+   "airline": "Red Wings",
+   "to": "BUS",
+   "to_name": "Batumi",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T10:05:00Z",
+   "actual": "2026-12-05T10:05:00Z"
+  },
+  "S7 6416|2026-12-05T10:15:00Z": {
+   "number": "S7 6416",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T10:15:00Z",
+   "actual": "2026-12-05T10:15:00Z"
+  },
+  "J2 646|2026-12-04T21:50:00Z": {
+   "number": "J2 646",
+   "airline": "AZAL Azerbaijan",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Embraer 190",
+   "status": "Delayed",
+   "scheduled": "2026-12-04T21:50:00Z",
+   "actual": "2026-12-05T10:20:00Z"
+  },
+  "S7 5014|2026-12-05T10:20:00Z": {
+   "number": "S7 5014",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T10:20:00Z",
+   "actual": "2026-12-05T10:50:00Z"
+  },
+  "WZ 1097|2026-12-05T11:00:00Z": {
+   "number": "WZ 1097",
+   "airline": "Red Wings",
+   "to": "NQZ",
+   "to_name": "Astana",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T11:00:00Z",
+   "actual": "2026-12-05T11:00:00Z"
+  },
+  "U6 268|2026-12-05T11:00:00Z": {
+   "number": "U6 268",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T11:00:00Z",
+   "actual": "2026-12-05T11:00:00Z"
   }
  },
  "fetched": [
@@ -410,6 +490,7 @@
   "2026-12-05T02:07:23Z",
   "2026-12-05T04:07:28Z",
   "2026-12-05T06:07:24Z",
-  "2026-12-05T08:07:26Z"
+  "2026-12-05T08:07:26Z",
+  "2026-12-05T10:07:27Z"
  ]
 }
