@@ -158,9 +158,9 @@
    "to": "URJ",
    "to_name": "Uray",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T05:50:00Z",
-   "actual": "2026-12-05T05:50:00Z"
+   "actual": "2026-12-05T06:08:00Z"
   },
   "YC 9735|2026-12-05T07:00:00Z": {
    "number": "YC 9735",
@@ -168,9 +168,19 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T07:00:00Z",
-   "actual": "2026-12-05T07:00:00Z"
+   "actual": "2026-12-05T07:21:00Z"
+  },
+  "SU 1505|2026-12-05T08:25:00Z": {
+   "number": "SU 1505",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-05T08:25:00Z",
+   "actual": "2026-12-05T08:25:00Z"
   }
  },
  "fetched": [
@@ -179,6 +189,7 @@
   "2026-12-05T00:07:26Z",
   "2026-12-05T02:07:23Z",
   "2026-12-05T04:07:28Z",
-  "2026-12-05T06:07:24Z"
+  "2026-12-05T06:07:24Z",
+  "2026-12-05T08:07:26Z"
  ]
 }

@@ -180,7 +180,7 @@
    "model": "Airbus Industrie А330-200",
    "status": "Delayed",
    "scheduled": "2026-12-05T05:15:00Z",
-   "actual": "2026-12-05T06:15:00Z"
+   "actual": "2026-12-05T08:05:00Z"
   },
   "FV 6280|2026-12-05T07:05:00Z": {
    "number": "FV 6280",
@@ -188,9 +188,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-05T07:05:00Z",
-   "actual": "2026-12-05T07:05:00Z"
+   "actual": "2026-12-05T07:48:00Z"
+  },
+  "S7 6513|2026-12-05T08:30:00Z": {
+   "number": "S7 6513",
+   "airline": "S7",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "del2",
+   "status": "Canceled",
+   "scheduled": "2026-12-05T08:30:00Z",
+   "actual": "2026-12-05T08:30:00Z"
+  },
+  "HZ 5601|2026-12-05T09:00:00Z": {
+   "number": "HZ 5601",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-05T09:00:00Z",
+   "actual": "2026-12-05T09:00:00Z"
   }
  },
  "fetched": [
@@ -202,6 +222,7 @@
   "2026-12-05T00:07:26Z",
   "2026-12-05T02:07:23Z",
   "2026-12-05T04:07:28Z",
-  "2026-12-05T06:07:24Z"
+  "2026-12-05T06:07:24Z",
+  "2026-12-05T08:07:26Z"
  ]
 }

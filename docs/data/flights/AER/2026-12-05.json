@@ -58,9 +58,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T05:40:00Z",
-   "actual": "2026-12-05T05:55:00Z"
+   "actual": "2026-12-05T06:12:00Z"
   },
   "FV 6129|2026-12-05T06:05:00Z": {
    "number": "FV 6129",
@@ -78,9 +78,59 @@
    "to": "GOJ",
    "to_name": "Nizhniy Novgorod",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T05:10:00Z",
-   "actual": "2026-12-05T06:10:00Z"
+   "actual": "2026-12-05T07:12:00Z"
+  },
+  "FV 6129|2026-12-05T06:00:00Z": {
+   "number": "FV 6129",
+   "airline": "Rossiya",
+   "to": "PEE",
+   "to_name": "Perm",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-05T06:00:00Z",
+   "actual": "2026-12-05T06:00:00Z"
+  },
+  "UT 514|2026-12-05T08:10:00Z": {
+   "number": "UT 514",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T08:10:00Z",
+   "actual": "2026-12-05T08:10:00Z"
+  },
+  "DP 6942|2026-12-05T08:30:00Z": {
+   "number": "DP 6942",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T08:30:00Z",
+   "actual": "2026-12-05T08:55:00Z"
+  },
+  "U6 220|2026-12-05T08:55:00Z": {
+   "number": "U6 220",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-05T08:55:00Z",
+   "actual": "2026-12-05T08:55:00Z"
+  },
+  "FV 6560|2026-12-05T09:05:00Z": {
+   "number": "FV 6560",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-05T09:05:00Z",
+   "actual": "2026-12-05T09:05:00Z"
   }
  },
  "fetched": [
@@ -88,6 +138,7 @@
   "2026-12-05T00:07:26Z",
   "2026-12-05T02:07:23Z",
   "2026-12-05T04:07:28Z",
-  "2026-12-05T06:07:24Z"
+  "2026-12-05T06:07:24Z",
+  "2026-12-05T08:07:26Z"
  ]
 }

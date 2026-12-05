@@ -78,9 +78,9 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T03:30:00Z",
-   "actual": "2026-12-05T06:00:00Z"
+   "actual": "2026-12-05T06:44:00Z"
   },
   "4G 9814|2026-12-05T04:30:00Z": {
    "number": "4G 9814",
@@ -108,9 +108,39 @@
    "to": "KKQ",
    "to_name": "Krasnoselkup",
    "model": "Mil Mi-8",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T07:00:00Z",
    "actual": "2026-12-05T07:00:00Z"
+  },
+  "UTH 8906|2026-12-05T08:10:00Z": {
+   "number": "UTH 8906",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-05T08:10:00Z",
+   "actual": "2026-12-05T08:10:00Z"
+  },
+  "S7 2572|2026-12-05T03:20:00Z": {
+   "number": "S7 2572",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T03:20:00Z",
+   "actual": "2026-12-05T08:20:00Z"
+  },
+  "RT 276|2026-12-05T08:45:00Z": {
+   "number": "RT 276",
+   "airline": "UVT Aero",
+   "to": "RMZ",
+   "to_name": "Tobolsk",
+   "model": "Bombardier CRJ200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-05T08:45:00Z",
+   "actual": "2026-12-05T08:45:00Z"
   }
  },
  "fetched": [
@@ -119,6 +149,7 @@
   "2026-12-05T00:07:26Z",
   "2026-12-05T02:07:23Z",
   "2026-12-05T04:07:28Z",
-  "2026-12-05T06:07:24Z"
+  "2026-12-05T06:07:24Z",
+  "2026-12-05T08:07:26Z"
  ]
 }
