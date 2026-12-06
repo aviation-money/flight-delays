@@ -207,7 +207,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-06T12:00:00Z",
    "actual": "2026-12-06T12:27:00Z"
@@ -258,9 +258,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T14:05:00Z",
-   "actual": "2026-12-06T14:05:00Z"
+   "actual": "2026-12-06T14:11:00Z"
   },
   "DP 6919|2026-12-06T14:05:00Z": {
    "number": "DP 6919",
@@ -278,9 +278,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T14:40:00Z",
-   "actual": "2026-12-06T14:40:00Z"
+   "actual": "2026-12-06T14:41:00Z"
   },
   "U6 206|2026-12-06T15:05:00Z": {
    "number": "U6 206",
@@ -288,9 +288,69 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T15:05:00Z",
-   "actual": "2026-12-06T15:05:00Z"
+   "actual": "2026-12-06T15:20:00Z"
+  },
+  "S7 2168|2026-12-06T15:10:00Z": {
+   "number": "S7 2168",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-06T15:10:00Z",
+   "actual": "2026-12-06T15:26:00Z"
+  },
+  "A4 1170|2026-12-06T15:10:00Z": {
+   "number": "A4 1170",
+   "airline": "Azimuth",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-06T15:10:00Z",
+   "actual": "2026-12-06T15:26:00Z"
+  },
+  "SU 1317|2026-12-06T15:40:00Z": {
+   "number": "SU 1317",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-06T15:40:00Z",
+   "actual": "2026-12-06T15:40:00Z"
+  },
+  "YC 178|2026-12-06T15:50:00Z": {
+   "number": "YC 178",
+   "airline": "Yamal",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-06T15:50:00Z",
+   "actual": "2026-12-06T15:57:00Z"
+  },
+  "DP 6920|2026-12-06T14:05:00Z": {
+   "number": "DP 6920",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-06T14:05:00Z",
+   "actual": "2026-12-06T16:05:00Z"
+  },
+  "DP 540|2026-12-06T15:35:00Z": {
+   "number": "DP 540",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-06T15:35:00Z",
+   "actual": "2026-12-06T16:40:00Z"
   }
  },
  "fetched": [
@@ -302,6 +362,7 @@
   "2026-12-06T08:07:25Z",
   "2026-12-06T10:07:23Z",
   "2026-12-06T12:07:25Z",
-  "2026-12-06T14:07:24Z"
+  "2026-12-06T14:07:24Z",
+  "2026-12-06T16:07:27Z"
  ]
 }

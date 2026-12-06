@@ -88,7 +88,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-06T11:40:00Z",
    "actual": null
   },
@@ -98,7 +98,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-06T12:20:00Z",
    "actual": null
   },
@@ -108,7 +108,7 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-06T12:40:00Z",
    "actual": null
   },
@@ -131,6 +131,26 @@
    "status": "Expected",
    "scheduled": "2026-12-06T13:40:00Z",
    "actual": null
+  },
+  "A4 5008|2026-12-06T15:10:00Z": {
+   "number": "A4 5008",
+   "airline": "Azimuth",
+   "to": "Sochi",
+   "to_name": "Sochi",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-06T15:10:00Z",
+   "actual": null
+  },
+  "SU 1057|2026-12-06T15:20:00Z": {
+   "number": "SU 1057",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-06T15:20:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -142,6 +162,7 @@
   "2026-12-06T08:07:25Z",
   "2026-12-06T10:07:23Z",
   "2026-12-06T12:07:25Z",
-  "2026-12-06T14:07:24Z"
+  "2026-12-06T14:07:24Z",
+  "2026-12-06T16:07:27Z"
  ]
 }
