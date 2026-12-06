@@ -107,7 +107,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-06T09:10:00Z",
    "actual": "2026-12-06T09:24:00Z"
@@ -118,9 +118,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T10:20:00Z",
-   "actual": "2026-12-06T10:20:00Z"
+   "actual": "2026-12-06T10:49:00Z"
   },
   "A4 6153|2026-12-06T09:00:00Z": {
    "number": "A4 6153",
@@ -128,9 +128,9 @@
    "to": "TBS",
    "to_name": "Tbilisi",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T09:00:00Z",
-   "actual": "2026-12-06T10:20:00Z"
+   "actual": "2026-12-06T11:24:00Z"
   },
   "A4 1128|2026-12-06T10:35:00Z": {
    "number": "A4 1128",
@@ -148,9 +148,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T11:00:00Z",
-   "actual": "2026-12-06T11:00:00Z"
+   "actual": "2026-12-06T11:05:00Z"
   },
   "DP 6914|2026-12-06T09:20:00Z": {
    "number": "DP 6914",
@@ -158,9 +158,99 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T09:20:00Z",
-   "actual": "2026-12-06T11:05:00Z"
+   "actual": "2026-12-06T11:37:00Z"
+  },
+  "S7 5128|2026-12-06T10:35:00Z": {
+   "number": "S7 5128",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-06T10:35:00Z",
+   "actual": "2026-12-06T10:43:00Z"
+  },
+  "UT 374|2026-12-06T11:30:00Z": {
+   "number": "UT 374",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-06T11:30:00Z",
+   "actual": "2026-12-06T11:45:00Z"
+  },
+  "A4 6023|2026-12-06T11:15:00Z": {
+   "number": "A4 6023",
+   "airline": "Azimuth",
+   "to": "CEK",
+   "to_name": "Chelyabinsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-06T11:15:00Z",
+   "actual": "2026-12-06T11:49:00Z"
+  },
+  "A4 6109|2026-12-06T11:50:00Z": {
+   "number": "A4 6109",
+   "airline": "Azimuth",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-06T11:50:00Z",
+   "actual": "2026-12-06T11:50:00Z"
+  },
+  "SU 1351|2026-12-06T12:00:00Z": {
+   "number": "SU 1351",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-06T12:00:00Z",
+   "actual": "2026-12-06T12:00:00Z"
+  },
+  "SZ 324|2026-12-06T12:05:00Z": {
+   "number": "SZ 324",
+   "airline": "Somon Air",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-06T12:05:00Z",
+   "actual": "2026-12-06T12:05:00Z"
+  },
+  "SU 1313|2026-12-06T12:35:00Z": {
+   "number": "SU 1313",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-06T12:35:00Z",
+   "actual": "2026-12-06T12:35:00Z"
+  },
+  "FV 6858|2026-12-06T12:55:00Z": {
+   "number": "FV 6858",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T12:55:00Z",
+   "actual": "2026-12-06T12:55:00Z"
+  },
+  "U6 154|2026-12-06T13:05:00Z": {
+   "number": "U6 154",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T13:05:00Z",
+   "actual": "2026-12-06T13:05:00Z"
   }
  },
  "fetched": [
@@ -170,6 +260,7 @@
   "2026-12-06T04:07:32Z",
   "2026-12-06T06:07:24Z",
   "2026-12-06T08:07:25Z",
-  "2026-12-06T10:07:23Z"
+  "2026-12-06T10:07:23Z",
+  "2026-12-06T12:07:25Z"
  ]
 }

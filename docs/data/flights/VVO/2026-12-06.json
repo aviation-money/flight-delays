@@ -228,7 +228,7 @@
    "to": "PEK",
    "to_name": "Beijing",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-06T08:20:00Z",
    "actual": "2026-12-06T08:46:00Z"
   },
@@ -250,7 +250,7 @@
    "model": "Airbus A330-300",
    "status": "Expected",
    "scheduled": "2026-12-06T11:00:00Z",
-   "actual": "2026-12-06T11:00:00Z"
+   "actual": "2026-12-06T11:44:00Z"
   },
   "SU 638|2026-12-06T07:45:00Z": {
    "number": "SU 638",
@@ -260,7 +260,27 @@
    "model": "Boeing 777-300ER",
    "status": "Expected",
    "scheduled": "2026-12-06T07:45:00Z",
-   "actual": "2026-12-06T11:00:00Z"
+   "actual": "2026-12-06T11:49:00Z"
+  },
+  "IO 110|2026-12-06T11:35:00Z": {
+   "number": "IO 110",
+   "airline": "IrAero",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-06T11:35:00Z",
+   "actual": "2026-12-06T11:52:00Z"
+  },
+  "FV 6647|2026-12-06T12:25:00Z": {
+   "number": "FV 6647",
+   "airline": "Rossiya",
+   "to": "PVG",
+   "to_name": "Shanghai",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-06T12:25:00Z",
+   "actual": "2026-12-06T12:25:00Z"
   }
  },
  "fetched": [
@@ -274,6 +294,7 @@
   "2026-12-06T04:07:32Z",
   "2026-12-06T06:07:24Z",
   "2026-12-06T08:07:25Z",
-  "2026-12-06T10:07:23Z"
+  "2026-12-06T10:07:23Z",
+  "2026-12-06T12:07:25Z"
  ]
 }

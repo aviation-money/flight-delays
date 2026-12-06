@@ -248,9 +248,79 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T11:05:00Z",
-   "actual": "2026-12-06T11:05:00Z"
+   "actual": "2026-12-06T10:58:00Z"
+  },
+  "N4 62|2026-12-06T11:15:00Z": {
+   "number": "N4 62",
+   "airline": "Nordwind",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-06T11:15:00Z",
+   "actual": "2026-12-06T11:14:00Z"
+  },
+  "UT 134|2026-12-06T11:20:00Z": {
+   "number": "UT 134",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "ATR 72-500",
+   "status": "Departed",
+   "scheduled": "2026-12-06T11:20:00Z",
+   "actual": "2026-12-06T11:14:00Z"
+  },
+  "TK 430|2026-12-06T12:05:00Z": {
+   "number": "TK 430",
+   "airline": "Turkish",
+   "to": "Istanbul (Havalimani New)",
+   "to_name": "Istanbul (Havalimani New)",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-12-06T12:05:00Z",
+   "actual": "2026-12-06T12:05:00Z"
+  },
+  "EO 733|2026-12-06T12:20:00Z": {
+   "number": "EO 733",
+   "airline": "Pegas Fly",
+   "to": "MMK",
+   "to_name": "Murmansk",
+   "model": "Embraer 190",
+   "status": "Boarding",
+   "scheduled": "2026-12-06T12:20:00Z",
+   "actual": "2026-12-06T12:20:00Z"
+  },
+  "SU 1197|2026-12-06T12:35:00Z": {
+   "number": "SU 1197",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T12:35:00Z",
+   "actual": "2026-12-06T12:35:00Z"
+  },
+  "UT 210|2026-12-06T12:45:00Z": {
+   "number": "UT 210",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T12:45:00Z",
+   "actual": "2026-12-06T12:45:00Z"
+  },
+  "RT 581|2026-12-06T13:00:00Z": {
+   "number": "RT 581",
+   "airline": "UVT Aero",
+   "to": "GOJ",
+   "to_name": "Nizhniy Novgorod",
+   "model": "Canadair CRJ 200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T13:00:00Z",
+   "actual": "2026-12-06T13:00:00Z"
   }
  },
  "fetched": [
@@ -260,6 +330,7 @@
   "2026-12-06T04:07:32Z",
   "2026-12-06T06:07:24Z",
   "2026-12-06T08:07:25Z",
-  "2026-12-06T10:07:23Z"
+  "2026-12-06T10:07:23Z",
+  "2026-12-06T12:07:25Z"
  ]
 }
