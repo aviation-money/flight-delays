@@ -78,9 +78,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T07:50:00Z",
-   "actual": "2026-12-06T07:50:00Z"
+   "actual": "2026-12-06T08:23:00Z"
   },
   "UT 206|2026-12-06T09:00:00Z": {
    "number": "UT 206",
@@ -88,9 +88,39 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T09:00:00Z",
-   "actual": "2026-12-06T09:00:00Z"
+   "actual": "2026-12-06T09:02:00Z"
+  },
+  "HY 9802|2026-12-06T10:10:00Z": {
+   "number": "HY 9802",
+   "airline": "Uzbekistan",
+   "to": "NMA",
+   "to_name": "Namangan",
+   "model": "Airbus",
+   "status": "GateClosed",
+   "scheduled": "2026-12-06T10:10:00Z",
+   "actual": "2026-12-06T10:10:00Z"
+  },
+  "RT 542|2026-12-06T10:30:00Z": {
+   "number": "RT 542",
+   "airline": "UVT Aero",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Bombardier",
+   "status": "Expected",
+   "scheduled": "2026-12-06T10:30:00Z",
+   "actual": "2026-12-06T10:30:00Z"
+  },
+  "SU 1203|2026-12-06T11:00:00Z": {
+   "number": "SU 1203",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T11:00:00Z",
+   "actual": "2026-12-06T11:00:00Z"
   }
  },
  "fetched": [
@@ -100,6 +130,7 @@
   "2026-12-06T02:07:24Z",
   "2026-12-06T04:07:32Z",
   "2026-12-06T06:07:24Z",
-  "2026-12-06T08:07:25Z"
+  "2026-12-06T08:07:25Z",
+  "2026-12-06T10:07:23Z"
  ]
 }

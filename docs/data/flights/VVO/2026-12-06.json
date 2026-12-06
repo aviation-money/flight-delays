@@ -218,7 +218,7 @@
    "to": "PEK",
    "to_name": "Beijing",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-06T06:45:00Z",
    "actual": "2026-12-06T06:54:00Z"
   },
@@ -230,7 +230,7 @@
    "model": "Airbus A321",
    "status": "Expected",
    "scheduled": "2026-12-06T08:20:00Z",
-   "actual": "2026-12-06T08:20:00Z"
+   "actual": "2026-12-06T08:46:00Z"
   },
   "KN 878|2026-12-06T09:05:00Z": {
    "number": "KN 878",
@@ -241,6 +241,26 @@
    "status": "Expected",
    "scheduled": "2026-12-06T09:05:00Z",
    "actual": "2026-12-06T09:05:00Z"
+  },
+  "SU 1727|2026-12-06T11:00:00Z": {
+   "number": "SU 1727",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A330-300",
+   "status": "Expected",
+   "scheduled": "2026-12-06T11:00:00Z",
+   "actual": "2026-12-06T11:00:00Z"
+  },
+  "SU 638|2026-12-06T07:45:00Z": {
+   "number": "SU 638",
+   "airline": "Aeroflot",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-06T07:45:00Z",
+   "actual": "2026-12-06T11:00:00Z"
   }
  },
  "fetched": [
@@ -253,6 +273,7 @@
   "2026-12-06T02:07:24Z",
   "2026-12-06T04:07:32Z",
   "2026-12-06T06:07:24Z",
-  "2026-12-06T08:07:25Z"
+  "2026-12-06T08:07:25Z",
+  "2026-12-06T10:07:23Z"
  ]
 }

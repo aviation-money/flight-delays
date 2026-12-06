@@ -188,9 +188,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T05:55:00Z",
-   "actual": "2026-12-06T07:45:00Z"
+   "actual": "2026-12-06T08:08:00Z"
   },
   "UT 1126|2026-12-06T07:50:00Z": {
    "number": "UT 1126",
@@ -198,9 +198,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T07:50:00Z",
-   "actual": "2026-12-06T07:50:00Z"
+   "actual": "2026-12-06T07:59:00Z"
   },
   "SU 1237|2026-12-06T07:45:00Z": {
    "number": "SU 1237",
@@ -217,7 +217,7 @@
    "airline": "UTAir",
    "to": "NUX",
    "to_name": "Novyy Urengoy",
-   "model": "Boeing 737-500",
+   "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-12-06T07:55:00Z",
    "actual": "2026-12-06T07:57:00Z"
@@ -228,9 +228,59 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T08:55:00Z",
-   "actual": "2026-12-06T08:55:00Z"
+   "actual": "2026-12-06T09:01:00Z"
+  },
+  "SU 1231|2026-12-06T09:10:00Z": {
+   "number": "SU 1231",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-06T09:10:00Z",
+   "actual": "2026-12-06T09:11:00Z"
+  },
+  "Y7 4703|2026-12-06T09:40:00Z": {
+   "number": "Y7 4703",
+   "airline": "NordStar",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-06T09:40:00Z",
+   "actual": "2026-12-06T09:49:00Z"
+  },
+  "YC 349|2026-12-06T09:15:00Z": {
+   "number": "YC 349",
+   "airline": "Yamal",
+   "to": "NOJ",
+   "to_name": "Noyabrsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-06T09:15:00Z",
+   "actual": "2026-12-06T09:54:00Z"
+  },
+  "S7 6420|2026-12-06T09:45:00Z": {
+   "number": "S7 6420",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-06T09:45:00Z",
+   "actual": "2026-12-06T10:15:00Z"
+  },
+  "S7 1136|2026-12-06T10:55:00Z": {
+   "number": "S7 1136",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T10:55:00Z",
+   "actual": "2026-12-06T10:55:00Z"
   }
  },
  "fetched": [
@@ -240,6 +290,7 @@
   "2026-12-06T02:07:24Z",
   "2026-12-06T04:07:32Z",
   "2026-12-06T06:07:24Z",
-  "2026-12-06T08:07:25Z"
+  "2026-12-06T08:07:25Z",
+  "2026-12-06T10:07:23Z"
  ]
 }

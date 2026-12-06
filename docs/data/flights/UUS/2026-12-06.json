@@ -118,9 +118,9 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-06T08:00:00Z",
-   "actual": "2026-12-06T08:00:00Z"
+   "actual": "2026-12-06T07:51:00Z"
   },
   "FV 5716|2026-12-06T09:05:00Z": {
    "number": "FV 5716",
@@ -128,9 +128,19 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T09:05:00Z",
-   "actual": "2026-12-06T09:05:00Z"
+   "actual": "2026-12-06T08:52:00Z"
+  },
+  "HZ 5623|2026-12-06T09:10:00Z": {
+   "number": "HZ 5623",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-06T09:10:00Z",
+   "actual": "2026-12-06T09:07:00Z"
   }
  },
  "fetched": [
@@ -143,6 +153,7 @@
   "2026-12-06T02:07:24Z",
   "2026-12-06T04:07:32Z",
   "2026-12-06T06:07:24Z",
-  "2026-12-06T08:07:25Z"
+  "2026-12-06T08:07:25Z",
+  "2026-12-06T10:07:23Z"
  ]
 }
