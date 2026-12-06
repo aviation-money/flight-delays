@@ -298,9 +298,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T11:25:00Z",
-   "actual": "2026-12-06T11:25:00Z"
+   "actual": "2026-12-06T12:00:00Z"
   },
   "SU 1235|2026-12-06T11:35:00Z": {
    "number": "SU 1235",
@@ -308,9 +308,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T11:35:00Z",
-   "actual": "2026-12-06T11:35:00Z"
+   "actual": "2026-12-06T12:04:00Z"
   },
   "UT 6561|2026-12-06T11:40:00Z": {
    "number": "UT 6561",
@@ -328,9 +328,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-900",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T12:45:00Z",
-   "actual": "2026-12-06T12:45:00Z"
+   "actual": "2026-12-06T13:02:00Z"
+  },
+  "SU 864|2026-12-06T14:00:00Z": {
+   "number": "SU 864",
+   "airline": "Aeroflot",
+   "to": "SYX",
+   "to_name": "Sanya",
+   "model": "Airbus A330-300",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T14:00:00Z",
+   "actual": "2026-12-06T14:15:00Z"
+  },
+  "N4 1417|2026-12-06T14:25:00Z": {
+   "number": "N4 1417",
+   "airline": "Nordwind",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-06T14:25:00Z",
+   "actual": "2026-12-06T14:25:00Z"
+  },
+  "SU 1233|2026-12-06T14:40:00Z": {
+   "number": "SU 1233",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T14:40:00Z",
+   "actual": "2026-12-06T14:40:00Z"
   }
  },
  "fetched": [
@@ -342,6 +372,7 @@
   "2026-12-06T06:07:24Z",
   "2026-12-06T08:07:25Z",
   "2026-12-06T10:07:23Z",
-  "2026-12-06T12:07:25Z"
+  "2026-12-06T12:07:25Z",
+  "2026-12-06T14:07:24Z"
  ]
 }
