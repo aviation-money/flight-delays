@@ -128,9 +128,9 @@
    "to": "Kherpuchi",
    "to_name": "Kherpuchi",
    "model": "LET L-410",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-06T00:10:00Z",
-   "actual": "2026-12-06T01:10:00Z"
+   "actual": "2026-12-06T02:21:00Z"
   },
   "SU 5807|2026-12-06T00:10:00Z": {
    "number": "SU 5807",
@@ -191,6 +191,26 @@
    "status": "Departed",
    "scheduled": "2026-12-06T01:10:00Z",
    "actual": "2026-12-06T01:39:00Z"
+  },
+  "HZ 5628|2026-12-06T04:00:00Z": {
+   "number": "HZ 5628",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-06T04:00:00Z",
+   "actual": "2026-12-06T04:00:00Z"
+  },
+  "SU 1713|2026-12-06T04:35:00Z": {
+   "number": "SU 1713",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-06T04:35:00Z",
+   "actual": "2026-12-06T04:35:00Z"
   }
  },
  "fetched": [
@@ -200,6 +220,7 @@
   "2026-12-05T20:07:25Z",
   "2026-12-05T22:07:28Z",
   "2026-12-06T00:07:24Z",
-  "2026-12-06T02:07:24Z"
+  "2026-12-06T02:07:24Z",
+  "2026-12-06T04:07:32Z"
  ]
 }

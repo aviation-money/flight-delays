@@ -38,9 +38,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T01:30:00Z",
-   "actual": "2026-12-06T01:30:00Z"
+   "actual": "2026-12-06T02:27:00Z"
   },
   "DP 6512|2026-12-06T01:00:00Z": {
    "number": "DP 6512",
@@ -48,9 +48,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-06T01:00:00Z",
-   "actual": "2026-12-06T02:10:00Z"
+   "actual": "2026-12-06T03:30:00Z"
   },
   "SU 1395|2026-12-06T02:20:00Z": {
    "number": "SU 1395",
@@ -58,15 +58,26 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T02:20:00Z",
-   "actual": "2026-12-06T02:20:00Z"
+   "actual": "2026-12-06T02:43:00Z"
+  },
+  "RT 255|2026-12-06T03:10:00Z": {
+   "number": "RT 255",
+   "airline": "UVT Aero",
+   "to": "RGK",
+   "to_name": "Gorno-Altaysk",
+   "model": "Bombardier",
+   "status": "GateClosed",
+   "scheduled": "2026-12-06T03:10:00Z",
+   "actual": "2026-12-06T03:10:00Z"
   }
  },
  "fetched": [
   "2026-12-05T20:07:25Z",
   "2026-12-05T22:07:28Z",
   "2026-12-06T00:07:24Z",
-  "2026-12-06T02:07:24Z"
+  "2026-12-06T02:07:24Z",
+  "2026-12-06T04:07:32Z"
  ]
 }

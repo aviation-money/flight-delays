@@ -78,9 +78,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-06T01:05:00Z",
-   "actual": "2026-12-06T01:05:00Z"
+   "actual": "2026-12-06T03:11:00Z"
   },
   "SU 1639|2026-12-06T02:05:00Z": {
    "number": "SU 1639",
@@ -88,9 +88,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T02:05:00Z",
-   "actual": "2026-12-06T02:05:00Z"
+   "actual": "2026-12-06T02:11:00Z"
   },
   "EO 760|2026-12-06T02:25:00Z": {
    "number": "EO 760",
@@ -98,9 +98,19 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Embraer 190",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-06T02:25:00Z",
-   "actual": "2026-12-06T02:25:00Z"
+   "actual": "2026-12-06T02:27:00Z"
+  },
+  "IQ 522|2026-12-06T05:00:00Z": {
+   "number": "IQ 522",
+   "airline": "Qazaq Air",
+   "to": "NQZ",
+   "to_name": "Astana",
+   "model": "Bombardier Dash 8 Q400 / DHC-8-400",
+   "status": "Unknown",
+   "scheduled": "2026-12-06T05:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -108,6 +118,7 @@
   "2026-12-05T20:07:25Z",
   "2026-12-05T22:07:28Z",
   "2026-12-06T00:07:24Z",
-  "2026-12-06T02:07:24Z"
+  "2026-12-06T02:07:24Z",
+  "2026-12-06T04:07:32Z"
  ]
 }

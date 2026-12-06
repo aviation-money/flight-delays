@@ -1,11 +1,23 @@
 {
  "airport": "IJK",
  "date": "2026-12-06",
- "flights": {},
+ "flights": {
+  "I8 301|2026-12-06T04:00:00Z": {
+   "number": "I8 301",
+   "airline": "Izhavia",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-06T04:00:00Z",
+   "actual": null
+  }
+ },
  "fetched": [
   "2026-12-05T20:07:25Z",
   "2026-12-05T22:07:28Z",
   "2026-12-06T00:07:24Z",
-  "2026-12-06T02:07:24Z"
+  "2026-12-06T02:07:24Z",
+  "2026-12-06T04:07:32Z"
  ]
 }
