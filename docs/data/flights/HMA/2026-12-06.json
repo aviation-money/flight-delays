@@ -38,7 +38,7 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T05:00:00Z",
    "actual": "2026-12-06T05:00:00Z"
   },
@@ -48,9 +48,19 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "Mil Mi",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-06T04:00:00Z",
-   "actual": "2026-12-06T05:00:00Z"
+   "actual": "2026-12-06T05:42:00Z"
+  },
+  "UT 303|2026-12-06T07:00:00Z": {
+   "number": "UT 303",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T07:00:00Z",
+   "actual": "2026-12-06T07:00:00Z"
   }
  },
  "fetched": [
@@ -58,6 +68,7 @@
   "2026-12-05T22:07:28Z",
   "2026-12-06T00:07:24Z",
   "2026-12-06T02:07:24Z",
-  "2026-12-06T04:07:32Z"
+  "2026-12-06T04:07:32Z",
+  "2026-12-06T06:07:24Z"
  ]
 }

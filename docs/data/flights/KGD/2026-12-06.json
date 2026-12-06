@@ -10,13 +10,44 @@
    "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-12-06T04:10:00Z",
-   "actual": "2026-12-06T04:10:00Z"
+   "actual": "2026-12-06T04:08:00Z"
+  },
+  "DP 530|2026-12-06T06:40:00Z": {
+   "number": "DP 530",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T06:40:00Z",
+   "actual": "2026-12-06T06:40:00Z"
+  },
+  "N4 282|2026-12-06T06:45:00Z": {
+   "number": "N4 282",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T06:45:00Z",
+   "actual": "2026-12-06T06:45:00Z"
+  },
+  "LUK 9621|2026-12-06T07:00:00Z": {
+   "number": "LUK 9621",
+   "airline": "LUK",
+   "to": "Kaliningrad",
+   "to_name": "Kaliningrad",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T07:00:00Z",
+   "actual": "2026-12-06T07:00:00Z"
   }
  },
  "fetched": [
   "2026-12-05T22:07:28Z",
   "2026-12-06T00:07:24Z",
   "2026-12-06T02:07:24Z",
-  "2026-12-06T04:07:32Z"
+  "2026-12-06T04:07:32Z",
+  "2026-12-06T06:07:24Z"
  ]
 }
