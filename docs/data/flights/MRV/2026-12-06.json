@@ -58,9 +58,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T06:00:00Z",
-   "actual": "2026-12-06T06:00:00Z"
+   "actual": "2026-12-06T06:37:00Z"
   },
   "SU 1315|2026-12-06T06:45:00Z": {
    "number": "SU 1315",
@@ -68,9 +68,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T06:45:00Z",
-   "actual": "2026-12-06T06:45:00Z"
+   "actual": "2026-12-06T06:57:00Z"
+  },
+  "A4 6073|2026-12-06T07:15:00Z": {
+   "number": "A4 6073",
+   "airline": "Azimuth",
+   "to": "Istanbul",
+   "to_name": "Istanbul",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-06T07:15:00Z",
+   "actual": "2026-12-06T07:31:00Z"
+  },
+  "U6 2865|2026-12-06T04:35:00Z": {
+   "number": "U6 2865",
+   "airline": "Ural",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-06T04:35:00Z",
+   "actual": "2026-12-06T07:38:00Z"
+  },
+  "UT 510|2026-12-06T07:40:00Z": {
+   "number": "UT 510",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-06T07:40:00Z",
+   "actual": "2026-12-06T08:50:00Z"
   }
  },
  "fetched": [
@@ -78,6 +108,7 @@
   "2026-12-06T00:07:24Z",
   "2026-12-06T02:07:24Z",
   "2026-12-06T04:07:32Z",
-  "2026-12-06T06:07:24Z"
+  "2026-12-06T06:07:24Z",
+  "2026-12-06T08:07:25Z"
  ]
 }

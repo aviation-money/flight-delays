@@ -198,7 +198,7 @@
    "to": "HTA",
    "to_name": "Chita",
    "model": "Sukhoi Superjet 100-95",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-06T03:50:00Z",
    "actual": null
   },
@@ -211,6 +211,16 @@
    "status": "Expected",
    "scheduled": "2026-12-06T04:05:00Z",
    "actual": null
+  },
+  "S7 5308|2026-12-06T07:50:00Z": {
+   "number": "S7 5308",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-06T07:50:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -220,6 +230,7 @@
   "2026-12-06T00:07:24Z",
   "2026-12-06T02:07:24Z",
   "2026-12-06T04:07:32Z",
-  "2026-12-06T06:07:24Z"
+  "2026-12-06T06:07:24Z",
+  "2026-12-06T08:07:25Z"
  ]
 }

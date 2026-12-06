@@ -318,7 +318,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-06T03:55:00Z",
    "actual": null
   },
@@ -401,6 +401,16 @@
    "status": "Expected",
    "scheduled": "2026-12-06T06:25:00Z",
    "actual": null
+  },
+  "IO 232|2026-12-06T07:45:00Z": {
+   "number": "IO 232",
+   "airline": "IrAero",
+   "to": "UBN",
+   "to_name": "Ulaan Baatar",
+   "model": "Bombardier CRJ",
+   "status": "Expected",
+   "scheduled": "2026-12-06T07:45:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -411,6 +421,7 @@
   "2026-12-06T00:07:24Z",
   "2026-12-06T02:07:24Z",
   "2026-12-06T04:07:32Z",
-  "2026-12-06T06:07:24Z"
+  "2026-12-06T06:07:24Z",
+  "2026-12-06T08:07:25Z"
  ]
 }
