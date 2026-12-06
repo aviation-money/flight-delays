@@ -1,8 +1,20 @@
 {
  "airport": "YKS",
  "date": "2026-12-07",
- "flights": {},
+ "flights": {
+  "S7 6518|2026-12-06T17:00:00Z": {
+   "number": "S7 6518",
+   "airline": "S7",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A320",
+   "status": "Delayed",
+   "scheduled": "2026-12-06T17:00:00Z",
+   "actual": "2026-12-06T17:47:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-06T16:07:27Z"
+  "2026-12-06T16:07:27Z",
+  "2026-12-06T18:07:29Z"
  ]
 }

@@ -1,9 +1,21 @@
 {
  "airport": "KHV",
  "date": "2026-12-07",
- "flights": {},
+ "flights": {
+  "SU 643|2026-12-06T19:00:00Z": {
+   "number": "SU 643",
+   "airline": "Aeroflot",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-06T19:00:00Z",
+   "actual": "2026-12-06T19:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-06T14:07:24Z",
-  "2026-12-06T16:07:27Z"
+  "2026-12-06T16:07:27Z",
+  "2026-12-06T18:07:29Z"
  ]
 }
