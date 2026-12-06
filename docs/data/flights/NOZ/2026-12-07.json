@@ -1,8 +1,20 @@
 {
  "airport": "NOZ",
  "date": "2026-12-07",
- "flights": {},
+ "flights": {
+  "WZ 2092|2026-12-06T20:05:00Z": {
+   "number": "WZ 2092",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-06T20:05:00Z",
+   "actual": "2026-12-06T20:05:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-06T18:07:29Z"
+  "2026-12-06T18:07:29Z",
+  "2026-12-06T20:07:24Z"
  ]
 }

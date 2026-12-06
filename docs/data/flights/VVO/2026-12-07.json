@@ -40,12 +40,33 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-06T19:00:00Z",
-   "actual": "2026-12-06T19:00:00Z"
+   "actual": "2026-12-06T19:05:00Z"
+  },
+  "S7 5202|2026-12-06T19:50:00Z": {
+   "number": "S7 5202",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-06T19:50:00Z",
+   "actual": "2026-12-06T19:50:00Z"
+  },
+  "CZ 8326|2026-12-06T20:15:00Z": {
+   "number": "CZ 8326",
+   "airline": "China Southern",
+   "to": "HRB",
+   "to_name": "Harbin",
+   "model": "Airbus A320 NEO",
+   "status": "Expected",
+   "scheduled": "2026-12-06T20:15:00Z",
+   "actual": "2026-12-06T20:15:00Z"
   }
  },
  "fetched": [
   "2026-12-06T14:07:24Z",
   "2026-12-06T16:07:27Z",
-  "2026-12-06T18:07:29Z"
+  "2026-12-06T18:07:29Z",
+  "2026-12-06T20:07:24Z"
  ]
 }
