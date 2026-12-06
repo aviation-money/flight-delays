@@ -5,15 +5,36 @@
   "A4 6045|2026-12-05T21:15:00Z": {
    "number": "A4 6045",
    "airline": "Azimuth",
-   "to": "Syktyvkar",
+   "to": "SCW",
    "to_name": "Syktyvkar",
    "model": "Sukhoi Superjet 100",
    "status": "Departed",
    "scheduled": "2026-12-05T21:15:00Z",
    "actual": "2026-12-05T21:38:00Z"
+  },
+  "A4 6187|2026-12-05T21:10:00Z": {
+   "number": "A4 6187",
+   "airline": "Azimuth",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T21:10:00Z",
+   "actual": "2026-12-05T23:55:00Z"
+  },
+  "FZ 978|2026-12-06T00:30:00Z": {
+   "number": "FZ 978",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-12-06T00:30:00Z",
+   "actual": "2026-12-06T00:30:00Z"
   }
  },
  "fetched": [
-  "2026-12-05T22:07:28Z"
+  "2026-12-05T22:07:28Z",
+  "2026-12-06T00:07:24Z"
  ]
 }

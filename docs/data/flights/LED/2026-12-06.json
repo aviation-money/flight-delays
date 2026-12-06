@@ -58,9 +58,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T21:40:00Z",
-   "actual": "2026-12-05T21:40:00Z"
+   "actual": "2026-12-05T22:01:00Z"
   },
   "FV 6829|2026-12-05T21:35:00Z": {
    "number": "FV 6829",
@@ -78,9 +78,9 @@
    "to": "PEE",
    "to_name": "Perm",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T22:10:00Z",
-   "actual": "2026-12-05T22:10:00Z"
+   "actual": "2026-12-05T22:05:00Z"
   },
   "5N 501|2026-12-05T22:30:00Z": {
    "number": "5N 501",
@@ -88,9 +88,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-05T22:30:00Z",
-   "actual": "2026-12-05T22:30:00Z"
+   "actual": "2026-12-05T22:24:00Z"
   },
   "HY 632B|2026-12-05T22:30:00Z": {
    "number": "HY 632B",
@@ -98,7 +98,7 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A320 NEO",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-05T22:30:00Z",
    "actual": "2026-12-05T22:30:00Z"
   },
@@ -111,9 +111,60 @@
    "status": "CheckIn",
    "scheduled": "2026-12-05T22:55:00Z",
    "actual": "2026-12-05T22:55:00Z"
+  },
+  "SU 6979|2026-12-05T22:55:00Z": {
+   "number": "SU 6979",
+   "airline": "Aeroflot",
+   "to": "SKD",
+   "to_name": "Samarkand",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-05T22:55:00Z",
+   "actual": "2026-12-05T22:56:00Z"
+  },
+  "TK 404|2026-12-05T23:10:00Z": {
+   "number": "TK 404",
+   "airline": "Turkish",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A321 (Sharklets)",
+   "status": "Departed",
+   "scheduled": "2026-12-05T23:10:00Z",
+   "actual": "2026-12-05T23:13:00Z"
+  },
+  "PC 397|2026-12-05T23:30:00Z": {
+   "number": "PC 397",
+   "airline": "Pegasus",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Airbus A321 NEO",
+   "status": "GateClosed",
+   "scheduled": "2026-12-05T23:30:00Z",
+   "actual": "2026-12-06T00:10:00Z"
+  },
+  "YC 946|2026-12-06T00:20:00Z": {
+   "number": "YC 946",
+   "airline": "Yamal",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-06T00:20:00Z",
+   "actual": "2026-12-06T00:20:00Z"
+  },
+  "VF 292|2026-12-06T00:35:00Z": {
+   "number": "VF 292",
+   "airline": "AJet",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T00:35:00Z",
+   "actual": "2026-12-06T00:35:00Z"
   }
  },
  "fetched": [
-  "2026-12-05T22:07:28Z"
+  "2026-12-05T22:07:28Z",
+  "2026-12-06T00:07:24Z"
  ]
 }

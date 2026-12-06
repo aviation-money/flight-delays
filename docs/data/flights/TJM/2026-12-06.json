@@ -1,9 +1,21 @@
 {
  "airport": "TJM",
  "date": "2026-12-06",
- "flights": {},
+ "flights": {
+  "FV 6452|2026-12-06T00:45:00Z": {
+   "number": "FV 6452",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T00:45:00Z",
+   "actual": "2026-12-06T00:45:00Z"
+  }
+ },
  "fetched": [
   "2026-12-05T20:07:25Z",
-  "2026-12-05T22:07:28Z"
+  "2026-12-05T22:07:28Z",
+  "2026-12-06T00:07:24Z"
  ]
 }

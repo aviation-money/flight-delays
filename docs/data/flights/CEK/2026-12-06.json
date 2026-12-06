@@ -11,10 +11,31 @@
    "status": "Departed",
    "scheduled": "2026-12-05T20:30:00Z",
    "actual": "2026-12-05T20:30:00Z"
+  },
+  "DP 550|2026-12-06T00:40:00Z": {
+   "number": "DP 550",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T00:40:00Z",
+   "actual": "2026-12-06T00:55:00Z"
+  },
+  "FV 6224|2026-12-06T01:05:00Z": {
+   "number": "FV 6224",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T01:05:00Z",
+   "actual": "2026-12-06T01:05:00Z"
   }
  },
  "fetched": [
   "2026-12-05T20:07:25Z",
-  "2026-12-05T22:07:28Z"
+  "2026-12-05T22:07:28Z",
+  "2026-12-06T00:07:24Z"
  ]
 }

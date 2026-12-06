@@ -8,13 +8,34 @@
    "to": "Hurghada",
    "to_name": "Hurghada",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T20:50:00Z",
-   "actual": "2026-12-05T21:15:00Z"
+   "actual": "2026-12-05T21:59:00Z"
+  },
+  "DP 570|2026-12-06T00:20:00Z": {
+   "number": "DP 570",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-06T00:20:00Z",
+   "actual": "2026-12-06T00:35:00Z"
+  },
+  "DP 434|2026-12-06T00:50:00Z": {
+   "number": "DP 434",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T00:50:00Z",
+   "actual": "2026-12-06T00:50:00Z"
   }
  },
  "fetched": [
   "2026-12-05T20:07:25Z",
-  "2026-12-05T22:07:28Z"
+  "2026-12-05T22:07:28Z",
+  "2026-12-06T00:07:24Z"
  ]
 }
