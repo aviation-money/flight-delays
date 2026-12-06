@@ -21,11 +21,62 @@
    "status": "Departed",
    "scheduled": "2026-12-06T19:40:00Z",
    "actual": "2026-12-06T19:51:00Z"
+  },
+  "S7 6402|2026-12-06T21:25:00Z": {
+   "number": "S7 6402",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-06T21:25:00Z",
+   "actual": "2026-12-06T21:50:00Z"
+  },
+  "PI 213|2026-12-06T22:00:00Z": {
+   "number": "PI 213",
+   "airline": "Polar",
+   "to": "BQJ",
+   "to_name": "Batagay",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-06T22:00:00Z",
+   "actual": "2026-12-06T22:00:00Z"
+  },
+  "6R 522|2026-12-06T21:10:00Z": {
+   "number": "6R 522",
+   "airline": "Alrosa",
+   "to": "MJZ",
+   "to_name": "Mirny",
+   "model": "An-24",
+   "status": "Delayed",
+   "scheduled": "2026-12-06T21:10:00Z",
+   "actual": "2026-12-06T22:15:00Z"
+  },
+  "S7 5262|2026-12-06T22:10:00Z": {
+   "number": "S7 5262",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Delayed",
+   "scheduled": "2026-12-06T22:10:00Z",
+   "actual": "2026-12-06T22:30:00Z"
+  },
+  "R3 461|2026-12-06T22:40:00Z": {
+   "number": "R3 461",
+   "airline": "Yakutia",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-700",
+   "status": "Expected",
+   "scheduled": "2026-12-06T22:40:00Z",
+   "actual": "2026-12-06T22:40:00Z"
   }
  },
  "fetched": [
   "2026-12-06T16:07:27Z",
   "2026-12-06T18:07:29Z",
-  "2026-12-06T20:07:24Z"
+  "2026-12-06T20:07:24Z",
+  "2026-12-06T22:07:25Z"
  ]
 }
