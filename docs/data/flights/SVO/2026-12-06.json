@@ -197,7 +197,7 @@
    "airline": "Aeroflot",
    "to": "IKT",
    "to_name": "Irkutsk",
-   "model": "Boeing 737",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-05T21:55:00Z",
    "actual": "2026-12-05T21:55:00Z"
@@ -371,10 +371,31 @@
    "status": "Departed",
    "scheduled": "2026-12-05T23:55:00Z",
    "actual": "2026-12-05T23:55:00Z"
+  },
+  "JU 139|2026-12-06T01:00:00Z": {
+   "number": "JU 139",
+   "airline": "Air Serbia",
+   "to": "BEG",
+   "to_name": "Belgrade",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-06T01:00:00Z",
+   "actual": "2026-12-06T01:45:00Z"
+  },
+  "SU 1264|2026-12-06T02:40:00Z": {
+   "number": "SU 1264",
+   "airline": "Aeroflot",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T02:40:00Z",
+   "actual": "2026-12-06T02:40:00Z"
   }
  },
  "fetched": [
   "2026-12-05T22:07:28Z",
-  "2026-12-06T00:07:24Z"
+  "2026-12-06T00:07:24Z",
+  "2026-12-06T02:07:24Z"
  ]
 }

@@ -1,10 +1,22 @@
 {
  "airport": "NUX",
  "date": "2026-12-06",
- "flights": {},
+ "flights": {
+  "YC 189|2026-12-06T03:05:00Z": {
+   "number": "YC 189",
+   "airline": "Yamal",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T03:05:00Z",
+   "actual": "2026-12-06T03:05:00Z"
+  }
+ },
  "fetched": [
   "2026-12-05T20:07:25Z",
   "2026-12-05T22:07:28Z",
-  "2026-12-06T00:07:24Z"
+  "2026-12-06T00:07:24Z",
+  "2026-12-06T02:07:24Z"
  ]
 }

@@ -18,7 +18,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-05T21:15:00Z",
    "actual": null
   },
@@ -28,7 +28,7 @@
    "to": "TOF",
    "to_name": "Tomsk",
    "model": "ATR 42-500",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-05T22:25:00Z",
    "actual": null
   },
@@ -127,9 +127,69 @@
    "airline": "Rossiya",
    "to": "TJM",
    "to_name": "Tyumen",
-   "model": "Sukhoi Superjet 100-95",
+   "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-06T01:05:00Z",
+   "actual": null
+  },
+  "FV 6881|2026-12-06T01:20:00Z": {
+   "number": "FV 6881",
+   "airline": "Rossiya",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Unknown",
+   "scheduled": "2026-12-06T01:20:00Z",
+   "actual": null
+  },
+  "FV 6879|2026-12-06T01:35:00Z": {
+   "number": "FV 6879",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-06T01:35:00Z",
+   "actual": null
+  },
+  "KV 105|2026-12-06T01:45:00Z": {
+   "number": "KV 105",
+   "airline": "KrasAvia",
+   "to": "NOZ",
+   "to_name": "Novokuznetsk",
+   "model": "ATR 42-500",
+   "status": "Expected",
+   "scheduled": "2026-12-06T01:45:00Z",
+   "actual": null
+  },
+  "FV 2441|2026-12-06T02:50:00Z": {
+   "number": "FV 2441",
+   "airline": "Rossiya",
+   "to": "UUD",
+   "to_name": "Ulan-Ude",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-06T02:50:00Z",
+   "actual": null
+  },
+  "FV 6791|2026-12-06T03:00:00Z": {
+   "number": "FV 6791",
+   "airline": "Rossiya",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-06T03:00:00Z",
+   "actual": null
+  },
+  "S7 5306|2026-12-06T03:00:00Z": {
+   "number": "S7 5306",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-06T03:00:00Z",
    "actual": null
   }
  },
@@ -137,6 +197,7 @@
   "2026-12-05T18:07:23Z",
   "2026-12-05T20:07:25Z",
   "2026-12-05T22:07:28Z",
-  "2026-12-06T00:07:24Z"
+  "2026-12-06T00:07:24Z",
+  "2026-12-06T02:07:24Z"
  ]
 }

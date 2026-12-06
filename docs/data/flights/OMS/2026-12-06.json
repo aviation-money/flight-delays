@@ -18,9 +18,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-05T23:20:00Z",
-   "actual": "2026-12-05T23:20:00Z"
+   "actual": "2026-12-06T01:43:00Z"
   },
   "FV 6472|2026-12-05T23:10:00Z": {
    "number": "FV 6472",
@@ -38,9 +38,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "B737-9",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T23:50:00Z",
-   "actual": "2026-12-05T23:50:00Z"
+   "actual": "2026-12-06T00:24:00Z"
   },
   "S7 2566|2026-12-06T00:25:00Z": {
    "number": "S7 2566",
@@ -48,9 +48,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-06T00:25:00Z",
-   "actual": "2026-12-06T00:25:00Z"
+   "actual": "2026-12-06T00:31:00Z"
   },
   "N4 308|2026-12-06T00:30:00Z": {
    "number": "N4 308",
@@ -58,9 +58,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T00:30:00Z",
-   "actual": "2026-12-06T00:30:00Z"
+   "actual": "2026-12-06T01:02:00Z"
   },
   "U6 388|2026-12-06T00:35:00Z": {
    "number": "U6 388",
@@ -68,9 +68,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T00:35:00Z",
-   "actual": "2026-12-06T00:35:00Z"
+   "actual": "2026-12-06T00:39:00Z"
   },
   "DP 6522|2026-12-06T01:05:00Z": {
    "number": "DP 6522",
@@ -81,12 +81,33 @@
    "status": "Expected",
    "scheduled": "2026-12-06T01:05:00Z",
    "actual": "2026-12-06T01:05:00Z"
+  },
+  "SU 1639|2026-12-06T02:05:00Z": {
+   "number": "SU 1639",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-06T02:05:00Z",
+   "actual": "2026-12-06T02:05:00Z"
+  },
+  "EO 760|2026-12-06T02:25:00Z": {
+   "number": "EO 760",
+   "airline": "Pegas Fly",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Embraer 190",
+   "status": "Expected",
+   "scheduled": "2026-12-06T02:25:00Z",
+   "actual": "2026-12-06T02:25:00Z"
   }
  },
  "fetched": [
   "2026-12-05T18:07:23Z",
   "2026-12-05T20:07:25Z",
   "2026-12-05T22:07:28Z",
-  "2026-12-06T00:07:24Z"
+  "2026-12-06T00:07:24Z",
+  "2026-12-06T02:07:24Z"
  ]
 }

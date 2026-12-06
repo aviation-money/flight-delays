@@ -78,7 +78,7 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-05T21:10:00Z",
    "actual": "2026-12-05T21:43:00Z"
   },
@@ -130,7 +130,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-05T22:20:00Z",
-   "actual": "2026-12-05T23:40:00Z"
+   "actual": "2026-12-05T23:53:00Z"
   },
   "HZ 5680|2026-12-06T00:40:00Z": {
    "number": "HZ 5680",
@@ -140,7 +140,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-06T00:40:00Z",
-   "actual": "2026-12-06T00:40:00Z"
+   "actual": "2026-12-06T00:50:00Z"
   },
   "SU 644|2026-12-06T00:55:00Z": {
    "number": "SU 644",
@@ -150,7 +150,17 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-06T00:55:00Z",
-   "actual": "2026-12-06T00:55:00Z"
+   "actual": "2026-12-06T01:03:00Z"
+  },
+  "FV 6256|2026-12-06T02:05:00Z": {
+   "number": "FV 6256",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300",
+   "status": "Expected",
+   "scheduled": "2026-12-06T02:05:00Z",
+   "actual": "2026-12-06T02:05:00Z"
   }
  },
  "fetched": [
@@ -159,6 +169,7 @@
   "2026-12-05T18:07:23Z",
   "2026-12-05T20:07:25Z",
   "2026-12-05T22:07:28Z",
-  "2026-12-06T00:07:24Z"
+  "2026-12-06T00:07:24Z",
+  "2026-12-06T02:07:24Z"
  ]
 }

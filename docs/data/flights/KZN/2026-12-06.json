@@ -48,9 +48,9 @@
    "to": "PEE",
    "to_name": "Perm",
    "model": "Canadair CRJ 200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T01:00:00Z",
-   "actual": "2026-12-06T01:00:00Z"
+   "actual": "2026-12-06T00:48:00Z"
   },
   "SZ 206|2026-12-06T01:15:00Z": {
    "number": "SZ 206",
@@ -58,9 +58,9 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T01:15:00Z",
-   "actual": "2026-12-06T01:00:00Z"
+   "actual": "2026-12-06T00:48:00Z"
   },
   "JU 189|2026-12-06T00:15:00Z": {
    "number": "JU 189",
@@ -68,13 +68,24 @@
    "to": "BEG",
    "to_name": "Belgrade",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T00:15:00Z",
-   "actual": "2026-12-06T01:00:00Z"
+   "actual": "2026-12-06T01:35:00Z"
+  },
+  "UJ 744|2026-12-06T02:45:00Z": {
+   "number": "UJ 744",
+   "airline": "AlMasria",
+   "to": "Hurghada",
+   "to_name": "Hurghada",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T02:45:00Z",
+   "actual": "2026-12-06T02:45:00Z"
   }
  },
  "fetched": [
   "2026-12-05T22:07:28Z",
-  "2026-12-06T00:07:24Z"
+  "2026-12-06T00:07:24Z",
+  "2026-12-06T02:07:24Z"
  ]
 }

@@ -18,9 +18,29 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-05T23:30:00Z",
-   "actual": "2026-12-06T00:00:00Z"
+   "actual": "2026-12-06T00:08:00Z"
+  },
+  "SU 1731|2026-12-06T01:25:00Z": {
+   "number": "SU 1731",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Departed",
+   "scheduled": "2026-12-06T01:25:00Z",
+   "actual": "2026-12-06T01:35:00Z"
+  },
+  "HZ 5615|2026-12-06T01:40:00Z": {
+   "number": "HZ 5615",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-06T01:40:00Z",
+   "actual": "2026-12-06T01:49:00Z"
   }
  },
  "fetched": [
@@ -30,6 +50,7 @@
   "2026-12-05T18:07:23Z",
   "2026-12-05T20:07:25Z",
   "2026-12-05T22:07:28Z",
-  "2026-12-06T00:07:24Z"
+  "2026-12-06T00:07:24Z",
+  "2026-12-06T02:07:24Z"
  ]
 }
