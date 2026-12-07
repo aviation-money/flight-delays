@@ -70,7 +70,7 @@
    "model": "Boeing 737",
    "status": "Delayed",
    "scheduled": "2026-12-07T03:00:00Z",
-   "actual": "2026-12-07T05:00:00Z"
+   "actual": "2026-12-07T07:00:00Z"
   },
   "DP 6512|2026-12-07T01:00:00Z": {
    "number": "DP 6512",
@@ -78,19 +78,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T01:00:00Z",
-   "actual": "2026-12-07T04:15:00Z"
+   "actual": "2026-12-07T04:17:00Z"
   },
   "SU 421|2026-12-07T03:42:00Z": {
    "number": "SU 421",
    "airline": "Aeroflot",
-   "to": "Moscow",
+   "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-07T03:42:00Z",
-   "actual": "2026-12-07T04:42:00Z"
+   "actual": "2026-12-07T05:46:00Z"
   }
  },
  "fetched": [
@@ -98,6 +98,7 @@
   "2026-12-06T22:07:25Z",
   "2026-12-07T00:07:26Z",
   "2026-12-07T02:07:25Z",
-  "2026-12-07T04:07:30Z"
+  "2026-12-07T04:07:30Z",
+  "2026-12-07T06:07:26Z"
  ]
 }

@@ -68,9 +68,9 @@
    "to": "GVN",
    "to_name": "Sovetskaya Gavan",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T03:50:00Z",
-   "actual": "2026-12-07T03:50:00Z"
+   "actual": "2026-12-07T03:48:00Z"
   },
   "HZ 3034|2026-12-07T04:05:00Z": {
    "number": "HZ 3034",
@@ -78,9 +78,19 @@
    "to": "DEE",
    "to_name": "Kunashir Island",
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T04:05:00Z",
-   "actual": "2026-12-07T04:05:00Z"
+   "actual": "2026-12-07T04:01:00Z"
+  },
+  "FV 5708|2026-12-07T06:30:00Z": {
+   "number": "FV 5708",
+   "airline": "Rossiya",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T06:30:00Z",
+   "actual": "2026-12-07T06:30:00Z"
   }
  },
  "fetched": [
@@ -91,6 +101,7 @@
   "2026-12-06T22:07:25Z",
   "2026-12-07T00:07:26Z",
   "2026-12-07T02:07:25Z",
-  "2026-12-07T04:07:30Z"
+  "2026-12-07T04:07:30Z",
+  "2026-12-07T06:07:26Z"
  ]
 }

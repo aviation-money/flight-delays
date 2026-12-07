@@ -8,25 +8,46 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T04:10:00Z",
-   "actual": "2026-12-07T04:10:00Z"
+   "actual": "2026-12-07T04:27:00Z"
   },
   "SM 926|2026-12-07T05:05:00Z": {
    "number": "SM 926",
    "airline": "Air Cairo",
    "to": "Sharm el-Sheikh",
    "to_name": "Sharm el-Sheikh",
-   "model": null,
-   "status": "CheckIn",
+   "model": "Airbus A320 NEO",
+   "status": "Departed",
    "scheduled": "2026-12-07T05:05:00Z",
-   "actual": "2026-12-07T05:05:00Z"
+   "actual": "2026-12-07T05:04:00Z"
+  },
+  "N4 282|2026-12-07T06:45:00Z": {
+   "number": "N4 282",
+   "airline": "Nordwind",
+   "to": "Saint Petersburg",
+   "to_name": "Saint Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-07T06:45:00Z",
+   "actual": "2026-12-07T06:45:00Z"
+  },
+  "LUK 9621|2026-12-07T07:00:00Z": {
+   "number": "LUK 9621",
+   "airline": "LUK",
+   "to": "Kaliningrad",
+   "to_name": "Kaliningrad",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-07T07:00:00Z",
+   "actual": "2026-12-07T07:00:00Z"
   }
  },
  "fetched": [
   "2026-12-06T22:07:25Z",
   "2026-12-07T00:07:26Z",
   "2026-12-07T02:07:25Z",
-  "2026-12-07T04:07:30Z"
+  "2026-12-07T04:07:30Z",
+  "2026-12-07T06:07:26Z"
  ]
 }

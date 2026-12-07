@@ -28,9 +28,9 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T03:30:00Z",
-   "actual": "2026-12-07T03:30:00Z"
+   "actual": "2026-12-07T04:12:00Z"
   },
   "S7 2572|2026-12-07T03:20:00Z": {
    "number": "S7 2572",
@@ -71,6 +71,56 @@
    "status": "Expected",
    "scheduled": "2026-12-07T05:00:00Z",
    "actual": "2026-12-07T05:00:00Z"
+  },
+  "YC 222|2026-12-07T05:25:00Z": {
+   "number": "YC 222",
+   "airline": "Yamal",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T05:25:00Z",
+   "actual": "2026-12-07T05:25:00Z"
+  },
+  "ЯЛ 44|2026-12-07T05:30:00Z": {
+   "number": "ЯЛ 44",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "APU",
+   "to_name": "Apucarana",
+   "model": "Mil Mi-8",
+   "status": "Departed",
+   "scheduled": "2026-12-07T05:30:00Z",
+   "actual": "2026-12-07T05:41:00Z"
+  },
+  "UTH 8924|2026-12-07T05:50:00Z": {
+   "number": "UTH 8924",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Vankor",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-07T05:50:00Z",
+   "actual": "2026-12-07T05:50:00Z"
+  },
+  "YC 845|2026-12-07T05:10:00Z": {
+   "number": "YC 845",
+   "airline": "Yamal",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-07T05:10:00Z",
+   "actual": "2026-12-07T06:10:00Z"
+  },
+  "YC 22|2026-12-07T06:40:00Z": {
+   "number": "YC 22",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T06:40:00Z",
+   "actual": "2026-12-07T06:40:00Z"
   }
  },
  "fetched": [
@@ -78,6 +128,7 @@
   "2026-12-06T22:07:25Z",
   "2026-12-07T00:07:26Z",
   "2026-12-07T02:07:25Z",
-  "2026-12-07T04:07:30Z"
+  "2026-12-07T04:07:30Z",
+  "2026-12-07T06:07:26Z"
  ]
 }
