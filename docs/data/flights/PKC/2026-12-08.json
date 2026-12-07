@@ -1,12 +1,34 @@
 {
  "airport": "PKC",
  "date": "2026-12-08",
- "flights": {},
+ "flights": {
+  "IO 314|2026-12-07T21:30:00Z": {
+   "number": "IO 314",
+   "airline": "IrAero",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-07T21:30:00Z",
+   "actual": "2026-12-07T21:33:00Z"
+  },
+  "PTK 107|2026-12-07T22:00:00Z": {
+   "number": "PTK 107",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "An-26",
+   "status": "Delayed",
+   "scheduled": "2026-12-07T22:00:00Z",
+   "actual": "2026-12-07T22:45:00Z"
+  }
+ },
  "fetched": [
   "2026-12-07T12:07:32Z",
   "2026-12-07T14:07:23Z",
   "2026-12-07T16:07:40Z",
   "2026-12-07T18:07:26Z",
-  "2026-12-07T20:07:24Z"
+  "2026-12-07T20:07:24Z",
+  "2026-12-07T22:07:24Z"
  ]
 }

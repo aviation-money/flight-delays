@@ -8,12 +8,53 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-07T20:45:00Z",
+   "actual": "2026-12-07T21:39:00Z"
+  },
+  "FZ 980|2026-12-07T21:20:00Z": {
+   "number": "FZ 980",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T21:20:00Z",
+   "actual": "2026-12-07T21:35:00Z"
+  },
+  "WZ 5003|2026-12-07T19:50:00Z": {
+   "number": "WZ 5003",
+   "airline": "Red Wings",
+   "to": "TOF",
+   "to_name": "Tomsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T19:50:00Z",
+   "actual": "2026-12-07T22:15:00Z"
+  },
+  "Y7 918|2026-12-07T20:45:00Z": {
+   "number": "Y7 918",
+   "airline": "NordStar",
+   "to": "NSK",
+   "to_name": "Norilsk",
+   "model": null,
    "status": "CheckIn",
    "scheduled": "2026-12-07T20:45:00Z",
-   "actual": "2026-12-07T20:45:00Z"
+   "actual": "2026-12-07T23:00:00Z"
+  },
+  "N4 3435|2026-12-07T23:05:00Z": {
+   "number": "N4 3435",
+   "airline": "Nordwind",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Airbus A330-300",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T23:05:00Z",
+   "actual": "2026-12-07T23:05:00Z"
   }
  },
  "fetched": [
-  "2026-12-07T20:07:24Z"
+  "2026-12-07T20:07:24Z",
+  "2026-12-07T22:07:24Z"
  ]
 }

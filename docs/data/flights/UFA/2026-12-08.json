@@ -8,12 +8,33 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T20:05:00Z",
-   "actual": "2026-12-07T20:05:00Z"
+   "actual": "2026-12-07T20:52:00Z"
+  },
+  "UT 6127|2026-12-07T22:10:00Z": {
+   "number": "UT 6127",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-400",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T22:10:00Z",
+   "actual": "2026-12-07T22:10:00Z"
+  },
+  "Y7 4011|2026-12-07T22:55:00Z": {
+   "number": "Y7 4011",
+   "airline": "NordStar",
+   "to": "NSK",
+   "to_name": "Norilsk",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T22:55:00Z",
+   "actual": "2026-12-07T22:55:00Z"
   }
  },
  "fetched": [
-  "2026-12-07T20:07:24Z"
+  "2026-12-07T20:07:24Z",
+  "2026-12-07T22:07:24Z"
  ]
 }

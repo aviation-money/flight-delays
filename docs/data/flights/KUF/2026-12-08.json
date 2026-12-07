@@ -1,8 +1,30 @@
 {
  "airport": "KUF",
  "date": "2026-12-08",
- "flights": {},
+ "flights": {
+  "FZ 996|2026-12-07T20:40:00Z": {
+   "number": "FZ 996",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T20:40:00Z",
+   "actual": "2026-12-07T21:10:00Z"
+  },
+  "UT 478|2026-12-07T21:35:00Z": {
+   "number": "UT 478",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T21:35:00Z",
+   "actual": "2026-12-07T21:35:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-07T20:07:24Z"
+  "2026-12-07T20:07:24Z",
+  "2026-12-07T22:07:24Z"
  ]
 }

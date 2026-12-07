@@ -1,11 +1,43 @@
 {
  "airport": "UUS",
  "date": "2026-12-08",
- "flights": {},
+ "flights": {
+  "S7 5258|2026-12-07T22:45:00Z": {
+   "number": "S7 5258",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T22:45:00Z",
+   "actual": "2026-12-07T22:45:00Z"
+  },
+  "HZ 5625|2026-12-07T22:45:00Z": {
+   "number": "HZ 5625",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T22:45:00Z",
+   "actual": "2026-12-07T22:45:00Z"
+  },
+  "TG 2651|2026-12-07T23:00:00Z": {
+   "number": "TG 2651",
+   "airline": "Thai  International",
+   "to": "GVN",
+   "to_name": "Sovetskaya Gavan",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T23:00:00Z",
+   "actual": "2026-12-07T23:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-07T14:07:23Z",
   "2026-12-07T16:07:40Z",
   "2026-12-07T18:07:26Z",
-  "2026-12-07T20:07:24Z"
+  "2026-12-07T20:07:24Z",
+  "2026-12-07T22:07:24Z"
  ]
 }
