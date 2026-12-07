@@ -138,9 +138,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T13:20:00Z",
-   "actual": "2026-12-07T15:25:00Z"
+   "actual": "2026-12-07T16:25:00Z"
   },
   "FV 6390|2026-12-07T08:25:00Z": {
    "number": "FV 6390",
@@ -158,9 +158,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-07T16:50:00Z",
-   "actual": "2026-12-07T16:50:00Z"
+   "actual": "2026-12-07T16:55:00Z"
   },
   "SU 1215|2026-12-07T16:55:00Z": {
    "number": "SU 1215",
@@ -168,9 +168,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-07T16:55:00Z",
-   "actual": "2026-12-07T16:55:00Z"
+   "actual": "2026-12-07T17:33:00Z"
+  },
+  "UT 282|2026-12-07T10:05:00Z": {
+   "number": "UT 282",
+   "airline": "UTAir",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T10:05:00Z",
+   "actual": "2026-12-07T18:50:00Z"
+  },
+  "SU 1217|2026-12-07T18:55:00Z": {
+   "number": "SU 1217",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T18:55:00Z",
+   "actual": "2026-12-07T18:55:00Z"
   }
  },
  "fetched": [
@@ -184,6 +204,7 @@
   "2026-12-07T10:07:34Z",
   "2026-12-07T12:07:32Z",
   "2026-12-07T14:07:23Z",
-  "2026-12-07T16:07:40Z"
+  "2026-12-07T16:07:40Z",
+  "2026-12-07T18:07:26Z"
  ]
 }
