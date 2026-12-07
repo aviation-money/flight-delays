@@ -37,7 +37,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-07T08:40:00Z",
    "actual": "2026-12-07T09:03:00Z"
@@ -71,6 +71,26 @@
    "status": "Departed",
    "scheduled": "2026-12-07T10:15:00Z",
    "actual": "2026-12-07T10:15:00Z"
+  },
+  "WZ 5008|2026-12-07T11:40:00Z": {
+   "number": "WZ 5008",
+   "airline": "Red Wings",
+   "to": "Ekaterinburg",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-07T11:40:00Z",
+   "actual": "2026-12-07T11:50:00Z"
+  },
+  "FV 6342|2026-12-07T12:15:00Z": {
+   "number": "FV 6342",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T12:15:00Z",
+   "actual": "2026-12-07T12:15:00Z"
   }
  },
  "fetched": [
@@ -80,6 +100,7 @@
   "2026-12-07T04:07:30Z",
   "2026-12-07T06:07:26Z",
   "2026-12-07T08:07:25Z",
-  "2026-12-07T10:07:34Z"
+  "2026-12-07T10:07:34Z",
+  "2026-12-07T12:07:32Z"
  ]
 }

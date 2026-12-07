@@ -68,9 +68,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-07T03:00:00Z",
-   "actual": "2026-12-07T10:45:00Z"
+   "actual": "2026-12-07T11:49:00Z"
   },
   "DP 6512|2026-12-07T01:00:00Z": {
    "number": "DP 6512",
@@ -91,6 +91,36 @@
    "status": "Departed",
    "scheduled": "2026-12-07T03:42:00Z",
    "actual": "2026-12-07T05:46:00Z"
+  },
+  "RT 239|2026-12-07T12:20:00Z": {
+   "number": "RT 239",
+   "airline": "UVT Aero",
+   "to": "USK",
+   "to_name": "Usinsk",
+   "model": "Bombardier",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T12:20:00Z",
+   "actual": "2026-12-07T12:20:00Z"
+  },
+  "U6 261|2026-12-07T10:09:00Z": {
+   "number": "U6 261",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus",
+   "status": "Delayed",
+   "scheduled": "2026-12-07T10:09:00Z",
+   "actual": "2026-12-07T12:45:00Z"
+  },
+  "SU 1203|2026-12-07T11:00:00Z": {
+   "number": "SU 1203",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Canceled",
+   "scheduled": "2026-12-07T11:00:00Z",
+   "actual": "2026-12-07T13:00:00Z"
   }
  },
  "fetched": [
@@ -101,6 +131,7 @@
   "2026-12-07T04:07:30Z",
   "2026-12-07T06:07:26Z",
   "2026-12-07T08:07:25Z",
-  "2026-12-07T10:07:34Z"
+  "2026-12-07T10:07:34Z",
+  "2026-12-07T12:07:32Z"
  ]
 }

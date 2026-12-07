@@ -8,9 +8,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-07T10:55:00Z",
-   "actual": "2026-12-07T10:55:00Z"
+   "actual": "2026-12-07T11:23:00Z"
+  },
+  "DP 6920|2026-12-07T08:05:00Z": {
+   "number": "DP 6920",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Delayed",
+   "scheduled": "2026-12-07T08:05:00Z",
+   "actual": "2026-12-07T12:15:00Z"
+  },
+  "DP 538|2026-12-07T08:50:00Z": {
+   "number": "DP 538",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T08:50:00Z",
+   "actual": "2026-12-07T12:40:00Z"
   }
  },
  "fetched": [
@@ -20,6 +40,7 @@
   "2026-12-07T04:07:30Z",
   "2026-12-07T06:07:26Z",
   "2026-12-07T08:07:25Z",
-  "2026-12-07T10:07:34Z"
+  "2026-12-07T10:07:34Z",
+  "2026-12-07T12:07:32Z"
  ]
 }

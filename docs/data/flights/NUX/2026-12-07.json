@@ -125,8 +125,8 @@
   "UT 542|2026-12-07T07:30:00Z": {
    "number": "UT 542",
    "airline": "UTAir",
-   "to": "TJM",
-   "to_name": "Tyumen",
+   "to": "SGC",
+   "to_name": "Surgut",
    "model": "Boeing 737-500",
    "status": "Departed",
    "scheduled": "2026-12-07T07:30:00Z",
@@ -158,9 +158,9 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": null,
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-07T09:00:00Z",
-   "actual": "2026-12-07T10:00:00Z"
+   "actual": "2026-12-07T10:49:00Z"
   },
   "UTH 9928|2026-12-07T09:02:00Z": {
    "number": "UTH 9928",
@@ -181,6 +181,66 @@
    "status": "Canceled",
    "scheduled": "2026-12-07T10:00:00Z",
    "actual": "2026-12-07T10:00:00Z"
+  },
+  "YAL 22624|2026-12-07T10:00:00Z": {
+   "number": "YAL 22624",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-07T10:00:00Z",
+   "actual": "2026-12-07T10:03:00Z"
+  },
+  "RT 276|2026-12-07T10:30:00Z": {
+   "number": "RT 276",
+   "airline": "UVT Aero",
+   "to": "RMZ",
+   "to_name": "Tobolsk",
+   "model": "Bombardier CRJ200",
+   "status": "Canceled",
+   "scheduled": "2026-12-07T10:30:00Z",
+   "actual": "2026-12-07T10:30:00Z"
+  },
+  "UT 186|2026-12-07T11:30:00Z": {
+   "number": "UT 186",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-400",
+   "status": "Canceled",
+   "scheduled": "2026-12-07T11:30:00Z",
+   "actual": "2026-12-07T11:30:00Z"
+  },
+  "YC 89|2026-12-07T11:55:00Z": {
+   "number": "YC 89",
+   "airline": "Yamal",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T11:55:00Z",
+   "actual": "2026-12-07T11:55:00Z"
+  },
+  "S7 8932|2026-12-07T11:50:00Z": {
+   "number": "S7 8932",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-07T11:50:00Z",
+   "actual": "2026-12-07T12:00:00Z"
+  },
+  "4G 271|2026-12-07T11:00:00Z": {
+   "number": "4G 271",
+   "airline": "Gazpromavia",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-07T11:00:00Z",
+   "actual": "2026-12-07T12:00:00Z"
   }
  },
  "fetched": [
@@ -191,6 +251,7 @@
   "2026-12-07T04:07:30Z",
   "2026-12-07T06:07:26Z",
   "2026-12-07T08:07:25Z",
-  "2026-12-07T10:07:34Z"
+  "2026-12-07T10:07:34Z",
+  "2026-12-07T12:07:32Z"
  ]
 }
