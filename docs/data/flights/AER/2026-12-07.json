@@ -208,9 +208,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T05:10:00Z",
-   "actual": "2026-12-07T12:00:00Z"
+   "actual": "2026-12-07T12:19:00Z"
   },
   "S7 5104|2026-12-07T10:10:00Z": {
    "number": "S7 5104",
@@ -288,7 +288,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T11:10:00Z",
    "actual": "2026-12-07T11:55:00Z"
   },
@@ -298,9 +298,9 @@
    "to": "KVX",
    "to_name": "Kirov",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T09:35:00Z",
-   "actual": "2026-12-07T12:00:00Z"
+   "actual": "2026-12-07T12:09:00Z"
   },
   "FV 6570|2026-12-07T12:35:00Z": {
    "number": "FV 6570",
@@ -318,9 +318,69 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T13:05:00Z",
-   "actual": "2026-12-07T13:05:00Z"
+   "actual": "2026-12-07T13:31:00Z"
+  },
+  "FV 6570|2026-12-07T12:25:00Z": {
+   "number": "FV 6570",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-07T12:25:00Z",
+   "actual": "2026-12-07T12:25:00Z"
+  },
+  "SU 1125|2026-12-07T14:05:00Z": {
+   "number": "SU 1125",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T14:05:00Z",
+   "actual": "2026-12-07T14:05:00Z"
+  },
+  "DP 6942|2026-12-07T12:50:00Z": {
+   "number": "DP 6942",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T12:50:00Z",
+   "actual": "2026-12-07T14:20:00Z"
+  },
+  "DP 337|2026-12-07T10:35:00Z": {
+   "number": "DP 337",
+   "airline": "Pobeda",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T10:35:00Z",
+   "actual": "2026-12-07T14:25:00Z"
+  },
+  "FV 6129|2026-12-07T14:55:00Z": {
+   "number": "FV 6129",
+   "airline": "Rossiya",
+   "to": "PEE",
+   "to_name": "Perm",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-07T14:55:00Z",
+   "actual": "2026-12-07T14:55:00Z"
+  },
+  "3F 3350|2026-12-07T15:00:00Z": {
+   "number": "3F 3350",
+   "airline": "FlyOne Armenia",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T15:00:00Z",
+   "actual": "2026-12-07T15:00:00Z"
   }
  },
  "fetched": [
@@ -331,6 +391,7 @@
   "2026-12-07T06:07:26Z",
   "2026-12-07T08:07:25Z",
   "2026-12-07T10:07:34Z",
-  "2026-12-07T12:07:32Z"
+  "2026-12-07T12:07:32Z",
+  "2026-12-07T14:07:23Z"
  ]
 }

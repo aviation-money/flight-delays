@@ -88,9 +88,9 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-06T23:05:00Z",
-   "actual": "2026-12-07T11:55:00Z"
+   "actual": "2026-12-07T13:08:00Z"
   },
   "FV 6232|2026-12-07T08:00:00Z": {
    "number": "FV 6232",
@@ -98,19 +98,19 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T08:00:00Z",
-   "actual": "2026-12-07T12:00:00Z"
+   "actual": "2026-12-07T12:09:00Z"
   },
   "SU 1605|2026-12-07T09:55:00Z": {
    "number": "SU 1605",
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
-   "status": "GateClosed",
+   "model": "Airbus A321-211",
+   "status": "Departed",
    "scheduled": "2026-12-07T09:55:00Z",
-   "actual": "2026-12-07T12:05:00Z"
+   "actual": "2026-12-07T12:34:00Z"
   },
   "S7 5032|2026-12-07T11:25:00Z": {
    "number": "S7 5032",
@@ -121,6 +121,16 @@
    "status": "Canceled",
    "scheduled": "2026-12-07T11:25:00Z",
    "actual": "2026-12-07T12:10:00Z"
+  },
+  "FV 6392|2026-12-07T13:50:00Z": {
+   "number": "FV 6392",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T13:50:00Z",
+   "actual": "2026-12-07T13:50:00Z"
   }
  },
  "fetched": [
@@ -132,6 +142,7 @@
   "2026-12-07T06:07:26Z",
   "2026-12-07T08:07:25Z",
   "2026-12-07T10:07:34Z",
-  "2026-12-07T12:07:32Z"
+  "2026-12-07T12:07:32Z",
+  "2026-12-07T14:07:23Z"
  ]
 }

@@ -98,7 +98,7 @@
    "to": "USK",
    "to_name": "Usinsk",
    "model": "Bombardier",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T12:20:00Z",
    "actual": "2026-12-07T12:20:00Z"
   },
@@ -108,9 +108,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-07T10:09:00Z",
-   "actual": "2026-12-07T12:45:00Z"
+   "actual": "2026-12-07T13:20:00Z"
   },
   "SU 1203|2026-12-07T11:00:00Z": {
    "number": "SU 1203",
@@ -121,6 +121,26 @@
    "status": "Canceled",
    "scheduled": "2026-12-07T11:00:00Z",
    "actual": "2026-12-07T13:00:00Z"
+  },
+  "S7 5040|2026-12-07T12:10:00Z": {
+   "number": "S7 5040",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T12:10:00Z",
+   "actual": "2026-12-07T14:10:00Z"
+  },
+  "FV 6434|2026-12-07T08:00:00Z": {
+   "number": "FV 6434",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-07T08:00:00Z",
+   "actual": "2026-12-07T14:30:00Z"
   }
  },
  "fetched": [
@@ -132,6 +152,7 @@
   "2026-12-07T06:07:26Z",
   "2026-12-07T08:07:25Z",
   "2026-12-07T10:07:34Z",
-  "2026-12-07T12:07:32Z"
+  "2026-12-07T12:07:32Z",
+  "2026-12-07T14:07:23Z"
  ]
 }
