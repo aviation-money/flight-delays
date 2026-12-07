@@ -238,7 +238,7 @@
    "to": "YKS",
    "to_name": "Yakutsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T03:10:00Z",
    "actual": "2026-12-07T05:44:00Z"
   },
@@ -248,7 +248,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T05:20:00Z",
    "actual": "2026-12-07T07:48:00Z"
   },
@@ -258,7 +258,7 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T06:35:00Z",
    "actual": "2026-12-07T06:43:00Z"
   },
@@ -268,7 +268,7 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T02:20:00Z",
    "actual": "2026-12-07T07:09:00Z"
   },
@@ -291,6 +291,36 @@
    "status": "Expected",
    "scheduled": "2026-12-07T07:00:00Z",
    "actual": "2026-12-07T07:33:00Z"
+  },
+  "Y7 3306|2026-12-07T09:50:00Z": {
+   "number": "Y7 3306",
+   "airline": "NordStar",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-07T09:50:00Z",
+   "actual": "2026-12-07T09:50:00Z"
+  },
+  "JS 372|2026-12-07T04:40:00Z": {
+   "number": "JS 372",
+   "airline": "Air Koryo",
+   "to": "FNJ",
+   "to_name": "Pyongyang-si",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-07T04:40:00Z",
+   "actual": "2026-12-07T10:10:00Z"
+  },
+  "HZ 4216|2026-12-07T11:05:00Z": {
+   "number": "HZ 4216",
+   "airline": "Aurora",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-07T11:05:00Z",
+   "actual": "2026-12-07T11:05:00Z"
   }
  },
  "fetched": [
@@ -303,6 +333,7 @@
   "2026-12-07T02:07:25Z",
   "2026-12-07T04:07:30Z",
   "2026-12-07T06:07:26Z",
-  "2026-12-07T08:07:25Z"
+  "2026-12-07T08:07:25Z",
+  "2026-12-07T10:07:34Z"
  ]
 }

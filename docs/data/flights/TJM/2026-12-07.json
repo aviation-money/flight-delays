@@ -170,7 +170,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "GateClosed",
    "scheduled": "2026-12-07T08:15:00Z",
-   "actual": "2026-12-07T08:15:00Z"
+   "actual": "2026-12-07T10:15:00Z"
   },
   "SU 1505|2026-12-07T08:25:00Z": {
    "number": "SU 1505",
@@ -178,9 +178,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-07T08:25:00Z",
-   "actual": "2026-12-07T08:25:00Z"
+   "actual": "2026-12-07T10:55:00Z"
   },
   "UT 287|2026-12-07T08:45:00Z": {
    "number": "UT 287",
@@ -188,9 +188,19 @@
    "to": "Nizhnevartovsk",
    "to_name": "Nizhnevartovsk",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Expected",
    "scheduled": "2026-12-07T08:45:00Z",
-   "actual": "2026-12-07T08:45:00Z"
+   "actual": "2026-12-07T11:00:00Z"
+  },
+  "YC 46|2026-12-07T10:10:00Z": {
+   "number": "YC 46",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-07T10:10:00Z",
+   "actual": "2026-12-07T10:10:00Z"
   }
  },
  "fetched": [
@@ -200,6 +210,7 @@
   "2026-12-07T02:07:25Z",
   "2026-12-07T04:07:30Z",
   "2026-12-07T06:07:26Z",
-  "2026-12-07T08:07:25Z"
+  "2026-12-07T08:07:25Z",
+  "2026-12-07T10:07:34Z"
  ]
 }

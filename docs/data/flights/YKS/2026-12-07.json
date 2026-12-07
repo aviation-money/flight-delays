@@ -178,9 +178,9 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T08:00:00Z",
-   "actual": "2026-12-07T08:00:00Z"
+   "actual": "2026-12-07T08:07:00Z"
   },
   "IO 185|2026-12-07T08:20:00Z": {
    "number": "IO 185",
@@ -188,9 +188,19 @@
    "to": "Olekminsk",
    "to_name": "Olekminsk",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T08:20:00Z",
-   "actual": "2026-12-07T08:20:00Z"
+   "actual": "2026-12-07T08:37:00Z"
+  },
+  "S7 6208|2026-12-07T07:45:00Z": {
+   "number": "S7 6208",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-07T07:45:00Z",
+   "actual": "2026-12-07T10:00:00Z"
   }
  },
  "fetched": [
@@ -202,6 +212,7 @@
   "2026-12-07T02:07:25Z",
   "2026-12-07T04:07:30Z",
   "2026-12-07T06:07:26Z",
-  "2026-12-07T08:07:25Z"
+  "2026-12-07T08:07:25Z",
+  "2026-12-07T10:07:34Z"
  ]
 }
