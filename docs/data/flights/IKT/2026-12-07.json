@@ -347,7 +347,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-8LJ",
    "status": "Expected",
    "scheduled": "2026-12-07T05:05:00Z",
    "actual": null
@@ -381,6 +381,16 @@
    "status": "Expected",
    "scheduled": "2026-12-07T06:25:00Z",
    "actual": null
+  },
+  "UT 6238|2026-12-07T09:00:00Z": {
+   "number": "UT 6238",
+   "airline": "UTAir",
+   "to": "BTK",
+   "to_name": "Bratsk",
+   "model": "ATR 72",
+   "status": "Unknown",
+   "scheduled": "2026-12-07T09:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -391,6 +401,7 @@
   "2026-12-07T00:07:26Z",
   "2026-12-07T02:07:25Z",
   "2026-12-07T04:07:30Z",
-  "2026-12-07T06:07:26Z"
+  "2026-12-07T06:07:26Z",
+  "2026-12-07T08:07:25Z"
  ]
 }

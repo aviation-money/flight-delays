@@ -161,6 +161,36 @@
    "status": "Departed",
    "scheduled": "2026-12-07T04:30:00Z",
    "actual": "2026-12-07T04:37:00Z"
+  },
+  "4G 270|2026-12-07T08:15:00Z": {
+   "number": "4G 270",
+   "airline": "Gazpromavia",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T08:15:00Z",
+   "actual": "2026-12-07T08:15:00Z"
+  },
+  "SU 1505|2026-12-07T08:25:00Z": {
+   "number": "SU 1505",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-07T08:25:00Z",
+   "actual": "2026-12-07T08:25:00Z"
+  },
+  "UT 287|2026-12-07T08:45:00Z": {
+   "number": "UT 287",
+   "airline": "UTAir",
+   "to": "Nizhnevartovsk",
+   "to_name": "Nizhnevartovsk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T08:45:00Z",
+   "actual": "2026-12-07T08:45:00Z"
   }
  },
  "fetched": [
@@ -169,6 +199,7 @@
   "2026-12-07T00:07:26Z",
   "2026-12-07T02:07:25Z",
   "2026-12-07T04:07:30Z",
-  "2026-12-07T06:07:26Z"
+  "2026-12-07T06:07:26Z",
+  "2026-12-07T08:07:25Z"
  ]
 }

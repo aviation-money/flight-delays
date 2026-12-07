@@ -48,9 +48,9 @@
    "to": "MJZ",
    "to_name": "Mirny",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-06T21:10:00Z",
-   "actual": "2026-12-07T06:00:00Z"
+   "actual": "2026-12-07T06:51:00Z"
   },
   "S7 5262|2026-12-06T22:10:00Z": {
    "number": "S7 5262",
@@ -168,9 +168,29 @@
    "to": "ZIX",
    "to_name": "Zhigansk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T06:50:00Z",
-   "actual": "2026-12-07T06:50:00Z"
+   "actual": "2026-12-07T07:01:00Z"
+  },
+  "FV 2456|2026-12-07T08:00:00Z": {
+   "number": "FV 2456",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-07T08:00:00Z",
+   "actual": "2026-12-07T08:00:00Z"
+  },
+  "IO 185|2026-12-07T08:20:00Z": {
+   "number": "IO 185",
+   "airline": "IrAero",
+   "to": "Olekminsk",
+   "to_name": "Olekminsk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-07T08:20:00Z",
+   "actual": "2026-12-07T08:20:00Z"
   }
  },
  "fetched": [
@@ -181,6 +201,7 @@
   "2026-12-07T00:07:26Z",
   "2026-12-07T02:07:25Z",
   "2026-12-07T04:07:30Z",
-  "2026-12-07T06:07:26Z"
+  "2026-12-07T06:07:26Z",
+  "2026-12-07T08:07:25Z"
  ]
 }

@@ -78,9 +78,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T05:25:00Z",
-   "actual": "2026-12-07T05:25:00Z"
+   "actual": "2026-12-07T05:52:00Z"
   },
   "ЯЛ 44|2026-12-07T05:30:00Z": {
    "number": "ЯЛ 44",
@@ -108,9 +108,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-07T05:10:00Z",
-   "actual": "2026-12-07T06:10:00Z"
+   "actual": "2026-12-07T07:05:00Z"
   },
   "YC 22|2026-12-07T06:40:00Z": {
    "number": "YC 22",
@@ -118,9 +118,59 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-07T06:40:00Z",
-   "actual": "2026-12-07T06:40:00Z"
+   "actual": "2026-12-07T06:53:00Z"
+  },
+  "UT 542|2026-12-07T07:30:00Z": {
+   "number": "UT 542",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-07T07:30:00Z",
+   "actual": "2026-12-07T07:45:00Z"
+  },
+  "FV 6818|2026-12-07T08:40:00Z": {
+   "number": "FV 6818",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T08:40:00Z",
+   "actual": "2026-12-07T08:40:00Z"
+  },
+  "UTH 8911|2026-12-07T08:41:00Z": {
+   "number": "UTH 8911",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-07T08:41:00Z",
+   "actual": "2026-12-07T08:41:00Z"
+  },
+  "YC 9716|2026-12-07T09:00:00Z": {
+   "number": "YC 9716",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-07T09:00:00Z",
+   "actual": "2026-12-07T09:00:00Z"
+  },
+  "UTH 9928|2026-12-07T09:02:00Z": {
+   "number": "UTH 9928",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-07T09:02:00Z",
+   "actual": "2026-12-07T09:02:00Z"
   }
  },
  "fetched": [
@@ -129,6 +179,7 @@
   "2026-12-07T00:07:26Z",
   "2026-12-07T02:07:25Z",
   "2026-12-07T04:07:30Z",
-  "2026-12-07T06:07:26Z"
+  "2026-12-07T06:07:26Z",
+  "2026-12-07T08:07:25Z"
  ]
 }
