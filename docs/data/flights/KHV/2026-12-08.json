@@ -1,10 +1,32 @@
 {
  "airport": "KHV",
  "date": "2026-12-08",
- "flights": {},
+ "flights": {
+  "S7 6511|2026-12-07T19:10:00Z": {
+   "number": "S7 6511",
+   "airline": "S7",
+   "to": "Yuzhno-Sakhalinsk",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus Industrie А320",
+   "status": "Canceled",
+   "scheduled": "2026-12-07T19:10:00Z",
+   "actual": "2026-12-07T19:10:00Z"
+  },
+  "S7 6406|2026-12-07T20:55:00Z": {
+   "number": "S7 6406",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "del2",
+   "status": "Expected",
+   "scheduled": "2026-12-07T20:55:00Z",
+   "actual": "2026-12-07T20:55:00Z"
+  }
+ },
  "fetched": [
   "2026-12-07T14:07:23Z",
   "2026-12-07T16:07:40Z",
-  "2026-12-07T18:07:26Z"
+  "2026-12-07T18:07:26Z",
+  "2026-12-07T20:07:24Z"
  ]
 }

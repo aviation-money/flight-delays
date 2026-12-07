@@ -237,7 +237,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A321",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-07T15:40:00Z",
    "actual": "2026-12-07T16:01:00Z"
@@ -258,9 +258,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T17:25:00Z",
-   "actual": "2026-12-07T17:25:00Z"
+   "actual": "2026-12-07T18:20:00Z"
   },
   "A4 6119|2026-12-07T17:35:00Z": {
    "number": "A4 6119",
@@ -268,9 +268,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T17:35:00Z",
-   "actual": "2026-12-07T17:35:00Z"
+   "actual": "2026-12-07T18:58:00Z"
   },
   "A4 6039|2026-12-07T17:40:00Z": {
    "number": "A4 6039",
@@ -278,9 +278,9 @@
    "to": "SKX",
    "to_name": "Saransk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T17:40:00Z",
-   "actual": "2026-12-07T17:40:00Z"
+   "actual": "2026-12-07T19:10:00Z"
   },
   "A4 6307|2026-12-07T18:00:00Z": {
    "number": "A4 6307",
@@ -298,9 +298,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T17:15:00Z",
-   "actual": "2026-12-07T18:00:00Z"
+   "actual": "2026-12-07T18:50:00Z"
   },
   "A4 6111|2026-12-07T17:45:00Z": {
    "number": "A4 6111",
@@ -308,9 +308,9 @@
    "to": "MCX",
    "to_name": "Makhachkala",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-07T17:45:00Z",
-   "actual": "2026-12-07T18:00:00Z"
+   "actual": "2026-12-07T19:45:00Z"
   },
   "UT 374|2026-12-07T11:30:00Z": {
    "number": "UT 374",
@@ -318,9 +318,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-07T11:30:00Z",
-   "actual": "2026-12-07T18:40:00Z"
+   "actual": "2026-12-07T19:29:00Z"
   },
   "DP 6912|2026-12-07T16:35:00Z": {
    "number": "DP 6912",
@@ -328,9 +328,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-07T16:35:00Z",
-   "actual": "2026-12-07T19:05:00Z"
+   "actual": "2026-12-07T19:27:00Z"
   }
  },
  "fetched": [
@@ -344,6 +344,7 @@
   "2026-12-07T12:07:32Z",
   "2026-12-07T14:07:23Z",
   "2026-12-07T16:07:40Z",
-  "2026-12-07T18:07:26Z"
+  "2026-12-07T18:07:26Z",
+  "2026-12-07T20:07:24Z"
  ]
 }

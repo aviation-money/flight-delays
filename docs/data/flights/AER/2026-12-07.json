@@ -417,7 +417,7 @@
    "airline": "Air Serbia",
    "to": "BEG",
    "to_name": "Belgrade",
-   "model": "Airbus A319",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-07T15:50:00Z",
    "actual": "2026-12-07T16:07:00Z"
@@ -458,9 +458,19 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T12:10:00Z",
    "actual": "2026-12-07T17:39:00Z"
+  },
+  "A4 5185|2026-12-07T20:00:00Z": {
+   "number": "A4 5185",
+   "airline": "Azimuth",
+   "to": "SKD",
+   "to_name": "Samarkand",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T20:00:00Z",
+   "actual": "2026-12-07T20:00:00Z"
   }
  },
  "fetched": [
@@ -474,6 +484,7 @@
   "2026-12-07T12:07:32Z",
   "2026-12-07T14:07:23Z",
   "2026-12-07T16:07:40Z",
-  "2026-12-07T18:07:26Z"
+  "2026-12-07T18:07:26Z",
+  "2026-12-07T20:07:24Z"
  ]
 }
