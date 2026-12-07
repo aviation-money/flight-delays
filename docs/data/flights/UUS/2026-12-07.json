@@ -8,9 +8,29 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-06T22:45:00Z",
-   "actual": "2026-12-06T22:45:00Z"
+   "actual": "2026-12-06T22:40:00Z"
+  },
+  "HZ 3016|2026-12-06T23:20:00Z": {
+   "number": "HZ 3016",
+   "airline": "Aurora",
+   "to": "Kurilsk",
+   "to_name": "Kurilsk",
+   "model": "Bombardier Dash 8 Q400 / DHC-8-400",
+   "status": "Departed",
+   "scheduled": "2026-12-06T23:20:00Z",
+   "actual": "2026-12-06T23:07:00Z"
+  },
+  "HZ 5627|2026-12-07T00:40:00Z": {
+   "number": "HZ 5627",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T00:40:00Z",
+   "actual": "2026-12-07T00:40:00Z"
   }
  },
  "fetched": [
@@ -18,6 +38,7 @@
   "2026-12-06T16:07:27Z",
   "2026-12-06T18:07:29Z",
   "2026-12-06T20:07:24Z",
-  "2026-12-06T22:07:25Z"
+  "2026-12-06T22:07:25Z",
+  "2026-12-07T00:07:26Z"
  ]
 }

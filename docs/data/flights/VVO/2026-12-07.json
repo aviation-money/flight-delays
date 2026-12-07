@@ -78,9 +78,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-06T22:00:00Z",
-   "actual": "2026-12-06T22:00:00Z"
+   "actual": "2026-12-06T22:07:00Z"
   },
   "U6 572|2026-12-06T22:20:00Z": {
    "number": "U6 572",
@@ -90,7 +90,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-06T22:20:00Z",
-   "actual": "2026-12-06T22:20:00Z"
+   "actual": "2026-12-06T22:50:00Z"
   },
   "S7 6241|2026-12-06T20:35:00Z": {
    "number": "S7 6241",
@@ -100,7 +100,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-06T20:35:00Z",
-   "actual": "2026-12-06T22:40:00Z"
+   "actual": "2026-12-06T23:14:00Z"
   },
   "S7 5204|2026-12-06T22:50:00Z": {
    "number": "S7 5204",
@@ -110,7 +110,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-06T22:50:00Z",
-   "actual": "2026-12-06T22:50:00Z"
+   "actual": "2026-12-06T22:55:00Z"
   },
   "FV 2463|2026-12-06T23:05:00Z": {
    "number": "FV 2463",
@@ -120,7 +120,47 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-06T23:05:00Z",
-   "actual": "2026-12-06T23:05:00Z"
+   "actual": "2026-12-07T00:15:00Z"
+  },
+  "HZ 513|2026-12-06T23:25:00Z": {
+   "number": "HZ 513",
+   "airline": "Aurora",
+   "to": "Preobrazhenie",
+   "to_name": "Preobrazhenie",
+   "model": "De Havilland Canada DHC-6 Twin Otter",
+   "status": "Expected",
+   "scheduled": "2026-12-06T23:25:00Z",
+   "actual": "2026-12-06T23:37:00Z"
+  },
+  "R3 492|2026-12-07T00:05:00Z": {
+   "number": "R3 492",
+   "airline": "Yakutia",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-07T00:05:00Z",
+   "actual": "2026-12-07T00:05:00Z"
+  },
+  "HZ 5680|2026-12-07T00:40:00Z": {
+   "number": "HZ 5680",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-07T00:40:00Z",
+   "actual": "2026-12-07T00:40:00Z"
+  },
+  "FV 5701|2026-12-07T01:00:00Z": {
+   "number": "FV 5701",
+   "airline": "Rossiya",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-07T01:00:00Z",
+   "actual": "2026-12-07T01:00:00Z"
   }
  },
  "fetched": [
@@ -128,6 +168,7 @@
   "2026-12-06T16:07:27Z",
   "2026-12-06T18:07:29Z",
   "2026-12-06T20:07:24Z",
-  "2026-12-06T22:07:25Z"
+  "2026-12-06T22:07:25Z",
+  "2026-12-07T00:07:26Z"
  ]
 }

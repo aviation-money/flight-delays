@@ -1,9 +1,51 @@
 {
  "airport": "UFA",
  "date": "2026-12-07",
- "flights": {},
+ "flights": {
+  "UT 408|2026-12-06T23:30:00Z": {
+   "number": "UT 408",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-06T23:30:00Z",
+   "actual": "2026-12-06T23:30:00Z"
+  },
+  "Y7 4701|2026-12-07T00:25:00Z": {
+   "number": "Y7 4701",
+   "airline": "NordStar",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T00:25:00Z",
+   "actual": "2026-12-07T00:25:00Z"
+  },
+  "DP 560|2026-12-07T00:40:00Z": {
+   "number": "DP 560",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T00:40:00Z",
+   "actual": "2026-12-07T00:40:00Z"
+  },
+  "WZ 1081|2026-12-06T23:50:00Z": {
+   "number": "WZ 1081",
+   "airline": "Red Wings",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-06T23:50:00Z",
+   "actual": "2026-12-07T01:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-06T20:07:24Z",
-  "2026-12-06T22:07:25Z"
+  "2026-12-06T22:07:25Z",
+  "2026-12-07T00:07:26Z"
  ]
 }

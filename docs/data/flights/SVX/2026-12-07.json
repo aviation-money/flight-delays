@@ -37,7 +37,7 @@
    "airline": "Red Wings",
    "to": "ABA",
    "to_name": "Abakan",
-   "model": "Sukhoi Superjet 100",
+   "model": "Sukhoi Superjet 100-95",
    "status": "Departed",
    "scheduled": "2026-12-06T21:00:00Z",
    "actual": "2026-12-06T21:24:00Z"
@@ -58,19 +58,19 @@
    "to": "HRI",
    "to_name": "Mattala",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-06T21:25:00Z",
-   "actual": "2026-12-06T21:25:00Z"
+   "actual": "2026-12-06T22:05:00Z"
   },
   "FZ 980|2026-12-06T21:20:00Z": {
    "number": "FZ 980",
    "airline": "flydubai",
    "to": "DXB",
    "to_name": "Dubai",
-   "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "model": "Boeing 737 MAX 8",
+   "status": "Departed",
    "scheduled": "2026-12-06T21:20:00Z",
-   "actual": "2026-12-06T21:40:00Z"
+   "actual": "2026-12-06T22:08:00Z"
   },
   "J2 646|2026-12-06T21:50:00Z": {
    "number": "J2 646",
@@ -78,13 +78,54 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Airbus A320",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-06T21:50:00Z",
-   "actual": "2026-12-06T22:45:00Z"
+   "actual": "2026-12-06T22:51:00Z"
+  },
+  "FV 6122|2026-12-07T00:05:00Z": {
+   "number": "FV 6122",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T00:05:00Z",
+   "actual": "2026-12-07T00:05:00Z"
+  },
+  "U6 2953|2026-12-07T00:25:00Z": {
+   "number": "U6 2953",
+   "airline": "Ural",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T00:25:00Z",
+   "actual": "2026-12-07T00:25:00Z"
+  },
+  "DP 516|2026-12-07T00:30:00Z": {
+   "number": "DP 516",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-07T00:30:00Z",
+   "actual": "2026-12-07T00:45:00Z"
+  },
+  "FV 6402|2026-12-07T01:00:00Z": {
+   "number": "FV 6402",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T01:00:00Z",
+   "actual": "2026-12-07T01:00:00Z"
   }
  },
  "fetched": [
   "2026-12-06T20:07:24Z",
-  "2026-12-06T22:07:25Z"
+  "2026-12-06T22:07:25Z",
+  "2026-12-07T00:07:26Z"
  ]
 }
