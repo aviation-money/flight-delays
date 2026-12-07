@@ -88,9 +88,29 @@
    "to": "BAX",
    "to_name": "Barnaul",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T02:05:00Z",
-   "actual": "2026-12-07T02:05:00Z"
+   "actual": "2026-12-07T02:07:00Z"
+  },
+  "IO 176|2026-12-07T04:15:00Z": {
+   "number": "IO 176",
+   "airline": "IrAero",
+   "to": "Chara",
+   "to_name": "Chara",
+   "model": "An-24",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T04:15:00Z",
+   "actual": "2026-12-07T04:15:00Z"
+  },
+  "АЯ 9185|2026-12-07T05:00:00Z": {
+   "number": "АЯ 9185",
+   "airline": "Aeroservis",
+   "to": "Gazimurskiy Zavod",
+   "to_name": "Gazimurskiy Zavod",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T05:00:00Z",
+   "actual": "2026-12-07T05:00:00Z"
   }
  },
  "fetched": [
@@ -99,6 +119,7 @@
   "2026-12-06T20:07:24Z",
   "2026-12-06T22:07:25Z",
   "2026-12-07T00:07:26Z",
-  "2026-12-07T02:07:25Z"
+  "2026-12-07T02:07:25Z",
+  "2026-12-07T04:07:30Z"
  ]
 }

@@ -20,7 +20,7 @@
    "model": "Boeing 737-800",
    "status": "CheckIn",
    "scheduled": "2026-12-07T00:25:00Z",
-   "actual": "2026-12-07T03:00:00Z"
+   "actual": "2026-12-07T04:30:00Z"
   },
   "DP 560|2026-12-07T00:40:00Z": {
    "number": "DP 560",
@@ -38,15 +38,76 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "CheckIn",
    "scheduled": "2026-12-06T23:50:00Z",
-   "actual": "2026-12-07T02:25:00Z"
+   "actual": "2026-12-07T05:00:00Z"
+  },
+  "UT 364|2026-12-07T03:00:00Z": {
+   "number": "UT 364",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T03:00:00Z",
+   "actual": "2026-12-07T05:00:00Z"
+  },
+  "UT 6183|2026-12-07T03:45:00Z": {
+   "number": "UT 6183",
+   "airline": "UTAir",
+   "to": "NOJ",
+   "to_name": "Noyabrsk",
+   "model": "Boeing 737-400",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T03:45:00Z",
+   "actual": "2026-12-07T05:00:00Z"
+  },
+  "UT 6561|2026-12-07T00:45:00Z": {
+   "number": "UT 6561",
+   "airline": "UTAir",
+   "to": "KGP",
+   "to_name": "Kogalym",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T00:45:00Z",
+   "actual": "2026-12-07T05:00:00Z"
+  },
+  "UT 6109|2026-12-06T23:40:00Z": {
+   "number": "UT 6109",
+   "airline": "UTAir",
+   "to": "IAA",
+   "to_name": "Igarka",
+   "model": "Boeing 737-400",
+   "status": "CheckIn",
+   "scheduled": "2026-12-06T23:40:00Z",
+   "actual": "2026-12-07T05:00:00Z"
+  },
+  "UT 106|2026-12-07T04:05:00Z": {
+   "number": "UT 106",
+   "airline": "UTAir",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T04:05:00Z",
+   "actual": "2026-12-07T05:00:00Z"
+  },
+  "UT 6169|2026-12-07T00:20:00Z": {
+   "number": "UT 6169",
+   "airline": "UTAir",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Boeing 737-400",
+   "status": "Canceled",
+   "scheduled": "2026-12-07T00:20:00Z",
+   "actual": "2026-12-07T05:00:00Z"
   }
  },
  "fetched": [
   "2026-12-06T20:07:24Z",
   "2026-12-06T22:07:25Z",
   "2026-12-07T00:07:26Z",
-  "2026-12-07T02:07:25Z"
+  "2026-12-07T02:07:25Z",
+  "2026-12-07T04:07:30Z"
  ]
 }

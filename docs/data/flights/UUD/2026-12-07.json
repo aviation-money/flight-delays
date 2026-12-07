@@ -48,9 +48,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-07T02:30:00Z",
-   "actual": "2026-12-07T02:05:00Z"
+   "actual": "2026-12-07T02:33:00Z"
   },
   "SU 1455|2026-12-07T02:05:00Z": {
    "number": "SU 1455",
@@ -58,9 +58,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T02:05:00Z",
-   "actual": "2026-12-07T03:05:00Z"
+   "actual": "2026-12-07T03:20:00Z"
+  },
+  "WZ 5052|2026-12-07T03:05:00Z": {
+   "number": "WZ 5052",
+   "airline": "Red Wings",
+   "to": "KEJ",
+   "to_name": "Kemerovo",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-07T03:05:00Z",
+   "actual": "2026-12-07T03:15:00Z"
   }
  },
  "fetched": [
@@ -69,6 +79,7 @@
   "2026-12-06T20:07:24Z",
   "2026-12-06T22:07:25Z",
   "2026-12-07T00:07:26Z",
-  "2026-12-07T02:07:25Z"
+  "2026-12-07T02:07:25Z",
+  "2026-12-07T04:07:30Z"
  ]
 }

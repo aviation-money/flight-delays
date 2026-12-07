@@ -275,8 +275,8 @@
   "5N 231|2026-12-06T23:40:00Z": {
    "number": "5N 231",
    "airline": "Smartavia",
-   "to": "REN",
-   "to_name": "Orenburg",
+   "to": "CEK",
+   "to_name": "Chelyabinsk",
    "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-12-06T23:40:00Z",
@@ -318,9 +318,9 @@
    "to": "BEG",
    "to_name": "Belgrade",
    "model": "Airbus A319",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-07T01:00:00Z",
-   "actual": "2026-12-07T02:10:00Z"
+   "actual": "2026-12-07T02:28:00Z"
   },
   "FV 6381|2026-12-07T02:55:00Z": {
    "number": "FV 6381",
@@ -328,9 +328,9 @@
    "to": "IJK",
    "to_name": "Izhevsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-07T02:55:00Z",
-   "actual": "2026-12-07T02:55:00Z"
+   "actual": "2026-12-07T02:50:00Z"
   },
   "FV 5953|2026-12-07T03:05:00Z": {
    "number": "FV 5953",
@@ -338,14 +338,295 @@
    "to": "HRG",
    "to_name": "Hurghada",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-07T03:05:00Z",
-   "actual": "2026-12-07T03:05:00Z"
+   "actual": "2026-12-07T03:04:00Z"
+  },
+  "SU 1256|2026-12-07T03:10:00Z": {
+   "number": "SU 1256",
+   "airline": "Aeroflot",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-07T03:10:00Z",
+   "actual": "2026-12-07T03:10:00Z"
+  },
+  "FV 6405|2026-12-07T03:10:00Z": {
+   "number": "FV 6405",
+   "airline": "Rossiya",
+   "to": "SCW",
+   "to_name": "Syktyvkar",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-07T03:10:00Z",
+   "actual": "2026-12-07T03:22:00Z"
+  },
+  "SU 1000|2026-12-07T03:30:00Z": {
+   "number": "SU 1000",
+   "airline": "Aeroflot",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-07T03:30:00Z",
+   "actual": "2026-12-07T03:26:00Z"
+  },
+  "FV 6209|2026-12-07T03:40:00Z": {
+   "number": "FV 6209",
+   "airline": "Rossiya",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-07T03:40:00Z",
+   "actual": "2026-12-07T03:39:00Z"
+  },
+  "SU 1534|2026-12-07T03:45:00Z": {
+   "number": "SU 1534",
+   "airline": "Aeroflot",
+   "to": "CEK",
+   "to_name": "Chelyabinsk",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-07T03:45:00Z",
+   "actual": "2026-12-07T03:41:00Z"
+  },
+  "SU 1644|2026-12-07T03:55:00Z": {
+   "number": "SU 1644",
+   "airline": "Aeroflot",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-07T03:55:00Z",
+   "actual": "2026-12-07T03:52:00Z"
+  },
+  "FV 6127|2026-12-07T04:00:00Z": {
+   "number": "FV 6127",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-07T04:00:00Z",
+   "actual": "2026-12-07T03:57:00Z"
+  },
+  "SU 2140|2026-12-07T04:05:00Z": {
+   "number": "SU 2140",
+   "airline": "Aeroflot",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T04:05:00Z",
+   "actual": "2026-12-07T04:05:00Z"
+  },
+  "SU 1122|2026-12-07T04:10:00Z": {
+   "number": "SU 1122",
+   "airline": "Aeroflot",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T04:10:00Z",
+   "actual": "2026-12-07T04:10:00Z"
+  },
+  "SU 422|2026-12-07T04:10:00Z": {
+   "number": "SU 422",
+   "airline": "Aeroflot",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Airbus A321 NEO",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T04:10:00Z",
+   "actual": "2026-12-07T04:10:00Z"
+  },
+  "SU 1148|2026-12-07T04:15:00Z": {
+   "number": "SU 1148",
+   "airline": "Aeroflot",
+   "to": "GDZ",
+   "to_name": "Gelendzhik",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T04:15:00Z",
+   "actual": "2026-12-07T04:15:00Z"
+  },
+  "FV 6247|2026-12-07T03:55:00Z": {
+   "number": "FV 6247",
+   "airline": "Rossiya",
+   "to": "NBC",
+   "to_name": "Nizhnekamsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T03:55:00Z",
+   "actual": "2026-12-07T04:20:00Z"
+  },
+  "SU 1758|2026-12-07T04:20:00Z": {
+   "number": "SU 1758",
+   "airline": "Aeroflot",
+   "to": "VOG",
+   "to_name": "Volgograd",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T04:20:00Z",
+   "actual": "2026-12-07T04:20:00Z"
+  },
+  "SU 1504|2026-12-07T04:30:00Z": {
+   "number": "SU 1504",
+   "airline": "Aeroflot",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T04:30:00Z",
+   "actual": "2026-12-07T04:30:00Z"
+  },
+  "DP 6841|2026-12-07T04:30:00Z": {
+   "number": "DP 6841",
+   "airline": "Pobeda",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T04:30:00Z",
+   "actual": "2026-12-07T04:30:00Z"
+  },
+  "SU 1444|2026-12-07T04:35:00Z": {
+   "number": "SU 1444",
+   "airline": "Aeroflot",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T04:35:00Z",
+   "actual": "2026-12-07T04:35:00Z"
+  },
+  "SU 1310|2026-12-07T04:35:00Z": {
+   "number": "SU 1310",
+   "airline": "Aeroflot",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T04:35:00Z",
+   "actual": "2026-12-07T04:35:00Z"
+  },
+  "SU 520|2026-12-07T04:40:00Z": {
+   "number": "SU 520",
+   "airline": "Aeroflot",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Airbus A330",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T04:40:00Z",
+   "actual": "2026-12-07T04:40:00Z"
+  },
+  "SU 1318|2026-12-07T04:45:00Z": {
+   "number": "SU 1318",
+   "airline": "Aeroflot",
+   "to": "MMK",
+   "to_name": "Murmansk",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T04:45:00Z",
+   "actual": "2026-12-07T04:45:00Z"
+  },
+  "SU 1914|2026-12-07T04:50:00Z": {
+   "number": "SU 1914",
+   "airline": "Aeroflot",
+   "to": "NQZ",
+   "to_name": "Astana",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T04:50:00Z",
+   "actual": "2026-12-07T04:50:00Z"
+  },
+  "SU 1872|2026-12-07T04:50:00Z": {
+   "number": "SU 1872",
+   "airline": "Aeroflot",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T04:50:00Z",
+   "actual": "2026-12-07T04:50:00Z"
+  },
+  "SU 1540|2026-12-07T04:55:00Z": {
+   "number": "SU 1540",
+   "airline": "Aeroflot",
+   "to": "NOZ",
+   "to_name": "Novokuznetsk",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-07T04:55:00Z",
+   "actual": "2026-12-07T04:55:00Z"
+  },
+  "SU 1682|2026-12-07T04:55:00Z": {
+   "number": "SU 1682",
+   "airline": "Aeroflot",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T04:55:00Z",
+   "actual": "2026-12-07T04:55:00Z"
+  },
+  "SU 1854|2026-12-07T05:00:00Z": {
+   "number": "SU 1854",
+   "airline": "Aeroflot",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T05:00:00Z",
+   "actual": "2026-12-07T05:00:00Z"
+  },
+  "DP 6835|2026-12-07T05:00:00Z": {
+   "number": "DP 6835",
+   "airline": "Pobeda",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737",
+   "status": "Canceled",
+   "scheduled": "2026-12-07T05:00:00Z",
+   "actual": "2026-12-07T05:00:00Z"
+  },
+  "FV 6955|2026-12-07T05:00:00Z": {
+   "number": "FV 6955",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T05:00:00Z",
+   "actual": "2026-12-07T05:00:00Z"
+  },
+  "SU 1780|2026-12-07T05:00:00Z": {
+   "number": "SU 1780",
+   "airline": "Aeroflot",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T05:00:00Z",
+   "actual": "2026-12-07T05:00:00Z"
+  },
+  "SU 1052|2026-12-07T05:05:00Z": {
+   "number": "SU 1052",
+   "airline": "Aeroflot",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T05:05:00Z",
+   "actual": "2026-12-07T05:05:00Z"
   }
  },
  "fetched": [
   "2026-12-06T22:07:25Z",
   "2026-12-07T00:07:26Z",
-  "2026-12-07T02:07:25Z"
+  "2026-12-07T02:07:25Z",
+  "2026-12-07T04:07:30Z"
  ]
 }
