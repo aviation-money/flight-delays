@@ -137,10 +137,30 @@
    "airline": "UTAir",
    "to": "VKO",
    "to_name": "Moscow",
-   "model": "Boeing 737-500",
+   "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-12-07T13:00:00Z",
    "actual": "2026-12-07T13:06:00Z"
+  },
+  "UT 320|2026-12-07T15:15:00Z": {
+   "number": "UT 320",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-12-07T15:15:00Z",
+   "actual": "2026-12-07T15:15:00Z"
+  },
+  "UT 116|2026-12-07T16:00:00Z": {
+   "number": "UT 116",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-12-07T16:00:00Z",
+   "actual": "2026-12-07T16:00:00Z"
   }
  },
  "fetched": [
@@ -153,6 +173,7 @@
   "2026-12-07T08:07:25Z",
   "2026-12-07T10:07:34Z",
   "2026-12-07T12:07:32Z",
-  "2026-12-07T14:07:23Z"
+  "2026-12-07T14:07:23Z",
+  "2026-12-07T16:07:40Z"
  ]
 }

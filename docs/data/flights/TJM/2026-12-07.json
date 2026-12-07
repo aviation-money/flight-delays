@@ -178,9 +178,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T08:25:00Z",
-   "actual": "2026-12-07T13:25:00Z"
+   "actual": "2026-12-07T14:01:00Z"
   },
   "UT 287|2026-12-07T08:45:00Z": {
    "number": "UT 287",
@@ -188,9 +188,9 @@
    "to": "Nizhnevartovsk",
    "to_name": "Nizhnevartovsk",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T08:45:00Z",
-   "actual": "2026-12-07T15:00:00Z"
+   "actual": "2026-12-07T15:16:00Z"
   },
   "YC 46|2026-12-07T10:10:00Z": {
    "number": "YC 46",
@@ -210,7 +210,7 @@
    "model": "Embraer 170",
    "status": "Expected",
    "scheduled": "2026-12-07T10:15:00Z",
-   "actual": "2026-12-07T11:50:00Z"
+   "actual": "2026-12-07T17:00:00Z"
   },
   "UT 464|2026-12-07T13:00:00Z": {
    "number": "UT 464",
@@ -218,9 +218,19 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-07T13:00:00Z",
-   "actual": "2026-12-07T15:00:00Z"
+   "actual": "2026-12-07T15:50:00Z"
+  },
+  "S7 5352|2026-12-07T12:35:00Z": {
+   "number": "S7 5352",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Canceled",
+   "scheduled": "2026-12-07T12:35:00Z",
+   "actual": "2026-12-07T15:10:00Z"
   }
  },
  "fetched": [
@@ -233,6 +243,7 @@
   "2026-12-07T08:07:25Z",
   "2026-12-07T10:07:34Z",
   "2026-12-07T12:07:32Z",
-  "2026-12-07T14:07:23Z"
+  "2026-12-07T14:07:23Z",
+  "2026-12-07T16:07:40Z"
  ]
 }

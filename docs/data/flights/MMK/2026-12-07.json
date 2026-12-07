@@ -98,9 +98,49 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T09:35:00Z",
-   "actual": "2026-12-07T14:25:00Z"
+   "actual": "2026-12-07T14:37:00Z"
+  },
+  "D2 52|2026-12-07T15:15:00Z": {
+   "number": "D2 52",
+   "airline": "Severstal Aircompany",
+   "to": "Arkhangelsk",
+   "to_name": "Arkhangelsk",
+   "model": "Bombardier CRJ200",
+   "status": "Departed",
+   "scheduled": "2026-12-07T15:15:00Z",
+   "actual": "2026-12-07T15:29:00Z"
+  },
+  "SU 1329|2026-12-07T15:55:00Z": {
+   "number": "SU 1329",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-07T15:55:00Z",
+   "actual": "2026-12-07T15:56:00Z"
+  },
+  "5N 518|2026-12-07T16:15:00Z": {
+   "number": "5N 518",
+   "airline": "Smartavia",
+   "to": "Saint-Petersburg",
+   "to_name": "Saint-Petersburg",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-07T16:15:00Z",
+   "actual": "2026-12-07T16:10:00Z"
+  },
+  "EO 734|2026-12-07T16:20:00Z": {
+   "number": "EO 734",
+   "airline": "Pegas Fly",
+   "to": "Kazan",
+   "to_name": "Kazan",
+   "model": "Embraer 190",
+   "status": "Departed",
+   "scheduled": "2026-12-07T16:20:00Z",
+   "actual": "2026-12-07T16:24:00Z"
   }
  },
  "fetched": [
@@ -112,6 +152,7 @@
   "2026-12-07T08:07:25Z",
   "2026-12-07T10:07:34Z",
   "2026-12-07T12:07:32Z",
-  "2026-12-07T14:07:23Z"
+  "2026-12-07T14:07:23Z",
+  "2026-12-07T16:07:40Z"
  ]
 }

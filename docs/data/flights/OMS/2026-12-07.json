@@ -168,9 +168,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T14:00:00Z",
-   "actual": "2026-12-07T14:00:00Z"
+   "actual": "2026-12-07T14:06:00Z"
   },
   "S7 5355|2026-12-07T15:00:00Z": {
    "number": "S7 5355",
@@ -181,6 +181,16 @@
    "status": "Expected",
    "scheduled": "2026-12-07T15:00:00Z",
    "actual": "2026-12-07T15:00:00Z"
+  },
+  "S7 5355|2026-12-07T15:30:00Z": {
+   "number": "S7 5355",
+   "airline": "S7",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "EMB170",
+   "status": "Departed",
+   "scheduled": "2026-12-07T15:30:00Z",
+   "actual": "2026-12-07T15:33:00Z"
   }
  },
  "fetched": [
@@ -194,6 +204,7 @@
   "2026-12-07T08:07:25Z",
   "2026-12-07T10:07:34Z",
   "2026-12-07T12:07:32Z",
-  "2026-12-07T14:07:23Z"
+  "2026-12-07T14:07:23Z",
+  "2026-12-07T16:07:40Z"
  ]
 }
