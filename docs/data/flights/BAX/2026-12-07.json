@@ -18,15 +18,36 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-07T00:50:00Z",
-   "actual": "2026-12-07T00:50:00Z"
+   "actual": "2026-12-07T01:01:00Z"
+  },
+  "SU 1537|2026-12-07T01:20:00Z": {
+   "number": "SU 1537",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-07T01:20:00Z",
+   "actual": "2026-12-07T01:48:00Z"
+  },
+  "SU 1431|2026-12-07T02:55:00Z": {
+   "number": "SU 1431",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-07T02:55:00Z",
+   "actual": "2026-12-07T02:55:00Z"
   }
  },
  "fetched": [
   "2026-12-06T18:07:29Z",
   "2026-12-06T20:07:24Z",
   "2026-12-06T22:07:25Z",
-  "2026-12-07T00:07:26Z"
+  "2026-12-07T00:07:26Z",
+  "2026-12-07T02:07:25Z"
  ]
 }

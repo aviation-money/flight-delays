@@ -98,9 +98,9 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T00:30:00Z",
-   "actual": "2026-12-07T00:30:00Z"
+   "actual": "2026-12-07T00:43:00Z"
   },
   "S7 5282|2026-12-07T00:55:00Z": {
    "number": "S7 5282",
@@ -108,7 +108,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus Industrie А320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T00:55:00Z",
    "actual": "2026-12-07T00:55:00Z"
   },
@@ -130,7 +130,17 @@
    "model": "Airbus A319",
    "status": "Departed",
    "scheduled": "2026-12-07T00:55:00Z",
-   "actual": "2026-12-07T00:55:00Z"
+   "actual": "2026-12-07T01:08:00Z"
+  },
+  "НИ 411|2026-12-07T02:50:00Z": {
+   "number": "НИ 411",
+   "airline": "Khabavia",
+   "to": "Chegdomyn",
+   "to_name": "Chegdomyn",
+   "model": "Mil Mi-8",
+   "status": "Expected",
+   "scheduled": "2026-12-07T02:50:00Z",
+   "actual": "2026-12-07T02:50:00Z"
   }
  },
  "fetched": [
@@ -139,6 +149,7 @@
   "2026-12-06T18:07:29Z",
   "2026-12-06T20:07:24Z",
   "2026-12-06T22:07:25Z",
-  "2026-12-07T00:07:26Z"
+  "2026-12-07T00:07:26Z",
+  "2026-12-07T02:07:25Z"
  ]
 }
