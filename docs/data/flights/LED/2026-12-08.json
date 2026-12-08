@@ -408,9 +408,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:00:00Z",
-   "actual": "2026-12-08T06:00:00Z"
+   "actual": "2026-12-08T08:30:00Z"
   },
   "DP 539|2026-12-08T05:10:00Z": {
    "number": "DP 539",
@@ -418,9 +418,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T05:10:00Z",
-   "actual": "2026-12-08T06:05:00Z"
+   "actual": "2026-12-08T06:21:00Z"
   },
   "5N 505|2026-12-08T06:10:00Z": {
    "number": "5N 505",
@@ -438,9 +438,9 @@
    "to": "MMK",
    "to_name": "Murmansk",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:10:00Z",
-   "actual": "2026-12-08T06:10:00Z"
+   "actual": "2026-12-08T06:52:00Z"
   },
   "DP 506|2026-12-08T06:05:00Z": {
    "number": "DP 506",
@@ -448,9 +448,9 @@
    "to": "MCX",
    "to_name": "Makhachkala",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:05:00Z",
-   "actual": "2026-12-08T06:10:00Z"
+   "actual": "2026-12-08T06:20:00Z"
   },
   "D2 120|2026-12-08T06:15:00Z": {
    "number": "D2 120",
@@ -458,9 +458,9 @@
    "to": "CEE",
    "to_name": "Cherepovets",
    "model": "Canadair CRJ 200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:15:00Z",
-   "actual": "2026-12-08T06:15:00Z"
+   "actual": "2026-12-08T06:12:00Z"
   },
   "DP 529|2026-12-08T04:10:00Z": {
    "number": "DP 529",
@@ -468,9 +468,9 @@
    "to": "KGD",
    "to_name": "Kaliningrad",
    "model": "Boeing 737-800(sv)",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T04:10:00Z",
-   "actual": "2026-12-08T06:20:00Z"
+   "actual": "2026-12-08T06:40:00Z"
   },
   "5N 531|2026-12-08T06:45:00Z": {
    "number": "5N 531",
@@ -478,9 +478,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:45:00Z",
-   "actual": "2026-12-08T06:45:00Z"
+   "actual": "2026-12-08T06:48:00Z"
   },
   "FV 6569|2026-12-08T06:55:00Z": {
    "number": "FV 6569",
@@ -488,9 +488,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:55:00Z",
-   "actual": "2026-12-08T06:55:00Z"
+   "actual": "2026-12-08T06:48:00Z"
   },
   "5N 507|2026-12-08T06:55:00Z": {
    "number": "5N 507",
@@ -498,7 +498,7 @@
    "to": "MMK",
    "to_name": "Murmansk",
    "model": "Boeing 737-700",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:55:00Z",
    "actual": "2026-12-08T06:55:00Z"
   },
@@ -508,9 +508,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T07:00:00Z",
-   "actual": "2026-12-08T07:00:00Z"
+   "actual": "2026-12-08T06:51:00Z"
   },
   "FV 6007|2026-12-08T07:00:00Z": {
    "number": "FV 6007",
@@ -518,9 +518,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T07:00:00Z",
-   "actual": "2026-12-08T07:00:00Z"
+   "actual": "2026-12-08T07:01:00Z"
   },
   "DP 527|2026-12-08T07:05:00Z": {
    "number": "DP 527",
@@ -528,9 +528,169 @@
    "to": "NBC",
    "to_name": "Nizhnekamsk",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T07:05:00Z",
-   "actual": "2026-12-08T07:05:00Z"
+   "actual": "2026-12-08T07:19:00Z"
+  },
+  "HY 9640|2026-12-08T07:10:00Z": {
+   "number": "HY 9640",
+   "airline": "Uzbekistan",
+   "to": "SKD",
+   "to_name": "Samarkand",
+   "model": "Airbus A320 NEO",
+   "status": "Departed",
+   "scheduled": "2026-12-08T07:10:00Z",
+   "actual": "2026-12-08T07:10:00Z"
+  },
+  "N4 281|2026-12-08T07:30:00Z": {
+   "number": "N4 281",
+   "airline": "Nordwind",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-08T07:30:00Z",
+   "actual": "2026-12-08T07:25:00Z"
+  },
+  "FV 6531|2026-12-08T07:15:00Z": {
+   "number": "FV 6531",
+   "airline": "Rossiya",
+   "to": "ALA",
+   "to_name": "Almaty",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-08T07:15:00Z",
+   "actual": "2026-12-08T07:36:00Z"
+  },
+  "DP 507|2026-12-08T05:45:00Z": {
+   "number": "DP 507",
+   "airline": "Pobeda",
+   "to": "OGZ",
+   "to_name": "Vladikavkaz",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-08T05:45:00Z",
+   "actual": "2026-12-08T07:36:00Z"
+  },
+  "B2 942|2026-12-08T07:50:00Z": {
+   "number": "B2 942",
+   "airline": "Belavia",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Embraer 195",
+   "status": "Departed",
+   "scheduled": "2026-12-08T07:50:00Z",
+   "actual": "2026-12-08T07:40:00Z"
+  },
+  "FV 6325|2026-12-08T07:55:00Z": {
+   "number": "FV 6325",
+   "airline": "Rossiya",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-08T07:55:00Z",
+   "actual": "2026-12-08T07:46:00Z"
+  },
+  "FV 6857|2026-12-08T07:50:00Z": {
+   "number": "FV 6857",
+   "airline": "Rossiya",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T07:50:00Z",
+   "actual": "2026-12-08T07:50:00Z"
+  },
+  "UT 731|2026-12-08T07:50:00Z": {
+   "number": "UT 731",
+   "airline": "UTAir",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T07:50:00Z",
+   "actual": "2026-12-08T07:50:00Z"
+  },
+  "FV 6813|2026-12-08T08:00:00Z": {
+   "number": "FV 6813",
+   "airline": "Rossiya",
+   "to": "KVK",
+   "to_name": "Apatity",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-08T08:00:00Z",
+   "actual": "2026-12-08T07:53:00Z"
+  },
+  "FV 6132|2026-12-08T07:55:00Z": {
+   "number": "FV 6132",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T07:55:00Z",
+   "actual": "2026-12-08T07:55:00Z"
+  },
+  "VGV 613|2026-12-08T08:10:00Z": {
+   "number": "VGV 613",
+   "airline": "Vologda Air Company",
+   "to": "VGD",
+   "to_name": "Vologda",
+   "model": "Yak 40",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T08:10:00Z",
+   "actual": "2026-12-08T08:10:00Z"
+  },
+  "HH 748|2026-12-08T08:20:00Z": {
+   "number": "HH 748",
+   "airline": "Taban",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-08T08:20:00Z",
+   "actual": "2026-12-08T08:20:00Z"
+  },
+  "EY 854|2026-12-08T08:20:00Z": {
+   "number": "EY 854",
+   "airline": "Etihad",
+   "to": "AUH",
+   "to_name": "Abu Dhabi",
+   "model": "Boeing 787-9",
+   "status": "Boarding",
+   "scheduled": "2026-12-08T08:20:00Z",
+   "actual": "2026-12-08T08:20:00Z"
+  },
+  "FV 6065|2026-12-08T08:55:00Z": {
+   "number": "FV 6065",
+   "airline": "Rossiya",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Airbus A320",
+   "status": "Canceled",
+   "scheduled": "2026-12-08T08:55:00Z",
+   "actual": "2026-12-08T08:55:00Z"
+  },
+  "FV 6025|2026-12-08T09:00:00Z": {
+   "number": "FV 6025",
+   "airline": "Rossiya",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T09:00:00Z",
+   "actual": "2026-12-08T09:00:00Z"
+  },
+  "DP 519|2026-12-08T07:35:00Z": {
+   "number": "DP 519",
+   "airline": "Pobeda",
+   "to": "ASF",
+   "to_name": "Astrakhan",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T07:35:00Z",
+   "actual": "2026-12-08T09:05:00Z"
   }
  },
  "fetched": [
@@ -538,6 +698,7 @@
   "2026-12-08T00:07:25Z",
   "2026-12-08T02:07:25Z",
   "2026-12-08T04:07:30Z",
-  "2026-12-08T06:07:24Z"
+  "2026-12-08T06:07:24Z",
+  "2026-12-08T08:07:24Z"
  ]
 }

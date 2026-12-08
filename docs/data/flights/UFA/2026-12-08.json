@@ -108,9 +108,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T00:55:00Z",
-   "actual": "2026-12-08T05:30:00Z"
+   "actual": "2026-12-08T06:03:00Z"
   },
   "N4 256|2026-12-08T01:25:00Z": {
    "number": "N4 256",
@@ -158,9 +158,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T03:00:00Z",
-   "actual": "2026-12-08T05:40:00Z"
+   "actual": "2026-12-08T05:59:00Z"
   },
   "0E 9159|2026-12-08T06:25:00Z": {
    "number": "0E 9159",
@@ -178,9 +178,19 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:30:00Z",
-   "actual": "2026-12-08T06:30:00Z"
+   "actual": "2026-12-08T06:41:00Z"
+  },
+  "UT 9045|2026-12-08T08:20:00Z": {
+   "number": "UT 9045",
+   "airline": "UTAir",
+   "to": "BTK",
+   "to_name": "Bratsk",
+   "model": "Boeing 737-500",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T08:20:00Z",
+   "actual": "2026-12-08T08:20:00Z"
   }
  },
  "fetched": [
@@ -189,6 +199,7 @@
   "2026-12-08T00:07:25Z",
   "2026-12-08T02:07:25Z",
   "2026-12-08T04:07:30Z",
-  "2026-12-08T06:07:24Z"
+  "2026-12-08T06:07:24Z",
+  "2026-12-08T08:07:24Z"
  ]
 }

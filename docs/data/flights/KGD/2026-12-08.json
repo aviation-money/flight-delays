@@ -38,9 +38,9 @@
    "to": "Kaliningrad",
    "to_name": "Kaliningrad",
    "model": null,
-   "status": "GateClosed",
+   "status": "Canceled",
    "scheduled": "2026-12-08T06:00:00Z",
-   "actual": "2026-12-08T06:00:00Z"
+   "actual": "2026-12-08T08:00:00Z"
   },
   "LUK 9623|2026-12-08T06:30:00Z": {
    "number": "LUK 9623",
@@ -58,9 +58,79 @@
    "to": "Kaliningrad",
    "to_name": "Kaliningrad",
    "model": null,
-   "status": "Expected",
+   "status": "Canceled",
    "scheduled": "2026-12-08T07:05:00Z",
-   "actual": "2026-12-08T07:05:00Z"
+   "actual": "2026-12-08T07:30:00Z"
+  },
+  "SU 1001|2026-12-08T07:15:00Z": {
+   "number": "SU 1001",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-08T07:15:00Z",
+   "actual": "2026-12-08T07:33:00Z"
+  },
+  "FV 6324|2026-12-08T07:35:00Z": {
+   "number": "FV 6324",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-08T07:35:00Z",
+   "actual": "2026-12-08T07:36:00Z"
+  },
+  "LUK 9627|2026-12-08T07:30:00Z": {
+   "number": "LUK 9627",
+   "airline": "LUK",
+   "to": "Kaliningrad",
+   "to_name": "Kaliningrad",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-08T07:30:00Z",
+   "actual": "2026-12-08T08:00:00Z"
+  },
+  "SU 1781|2026-12-08T08:45:00Z": {
+   "number": "SU 1781",
+   "airline": "Aeroflot",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-08T08:45:00Z",
+   "actual": "2026-12-08T08:45:00Z"
+  },
+  "N4 855|2026-12-08T08:50:00Z": {
+   "number": "N4 855",
+   "airline": "Nordwind",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T08:50:00Z",
+   "actual": "2026-12-08T08:50:00Z"
+  },
+  "5N 506|2026-12-08T09:00:00Z": {
+   "number": "5N 506",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "Canceled",
+   "scheduled": "2026-12-08T09:00:00Z",
+   "actual": "2026-12-08T09:00:00Z"
+  },
+  "DP 530|2026-12-08T06:40:00Z": {
+   "number": "DP 530",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T06:40:00Z",
+   "actual": "2026-12-08T09:00:00Z"
   }
  },
  "fetched": [
@@ -68,6 +138,7 @@
   "2026-12-08T00:07:25Z",
   "2026-12-08T02:07:25Z",
   "2026-12-08T04:07:30Z",
-  "2026-12-08T06:07:24Z"
+  "2026-12-08T06:07:24Z",
+  "2026-12-08T08:07:24Z"
  ]
 }

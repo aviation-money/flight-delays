@@ -98,9 +98,29 @@
    "to": "KKQ",
    "to_name": "Krasnoselkup",
    "model": "Mil Mi-8",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T07:00:00Z",
-   "actual": "2026-12-08T07:00:00Z"
+   "actual": "2026-12-08T07:02:00Z"
+  },
+  "UT 542|2026-12-08T07:30:00Z": {
+   "number": "UT 542",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-08T07:30:00Z",
+   "actual": "2026-12-08T07:34:00Z"
+  },
+  "4G 260|2026-12-08T07:50:00Z": {
+   "number": "4G 260",
+   "airline": "Gazpromavia",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-08T07:50:00Z",
+   "actual": "2026-12-08T07:50:00Z"
   }
  },
  "fetched": [
@@ -109,6 +129,7 @@
   "2026-12-08T00:07:25Z",
   "2026-12-08T02:07:25Z",
   "2026-12-08T04:07:30Z",
-  "2026-12-08T06:07:24Z"
+  "2026-12-08T06:07:24Z",
+  "2026-12-08T08:07:24Z"
  ]
 }

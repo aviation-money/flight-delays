@@ -307,7 +307,7 @@
    "airline": "Turkish",
    "to": "IST",
    "to_name": "Istanbul",
-   "model": "Airbus A330-300",
+   "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-12-08T04:55:00Z",
    "actual": "2026-12-08T05:32:00Z"
@@ -358,9 +358,9 @@
    "to": "TBS",
    "to_name": "Tbilisi",
    "model": "Sukhoi Superjet 100-95",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T05:40:00Z",
-   "actual": "2026-12-08T05:40:00Z"
+   "actual": "2026-12-08T06:16:00Z"
   },
   "UT 809|2026-12-08T05:30:00Z": {
    "number": "UT 809",
@@ -368,9 +368,9 @@
    "to": "SKD",
    "to_name": "Samarkand",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T05:30:00Z",
-   "actual": "2026-12-08T06:00:00Z"
+   "actual": "2026-12-08T06:22:00Z"
   },
   "HY 9928|2026-12-08T06:05:00Z": {
    "number": "HY 9928",
@@ -378,9 +378,9 @@
    "to": "FEG",
    "to_name": "Fergana",
    "model": "Airbus A320 NEO",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:05:00Z",
-   "actual": "2026-12-08T06:05:00Z"
+   "actual": "2026-12-08T06:32:00Z"
   },
   "NE 645|2026-12-08T06:00:00Z": {
    "number": "NE 645",
@@ -388,19 +388,19 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:00:00Z",
-   "actual": "2026-12-08T06:05:00Z"
+   "actual": "2026-12-08T06:34:00Z"
   },
   "NE 491|2026-12-08T06:10:00Z": {
    "number": "NE 491",
    "airline": "Nesma",
    "to": "HRG",
    "to_name": "Hurghada",
-   "model": "Airbus A320",
-   "status": "Boarding",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:10:00Z",
-   "actual": "2026-12-08T06:10:00Z"
+   "actual": "2026-12-08T06:37:00Z"
   },
   "B2 982|2026-12-08T06:15:00Z": {
    "number": "B2 982",
@@ -418,9 +418,9 @@
    "to": "ULV",
    "to_name": "Ulyanovsk",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:20:00Z",
-   "actual": "2026-12-08T06:20:00Z"
+   "actual": "2026-12-08T07:01:00Z"
   },
   "UT 801|2026-12-08T06:20:00Z": {
    "number": "UT 801",
@@ -428,9 +428,9 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:20:00Z",
-   "actual": "2026-12-08T06:20:00Z"
+   "actual": "2026-12-08T07:09:00Z"
   },
   "FV 6052|2026-12-08T06:30:00Z": {
    "number": "FV 6052",
@@ -438,9 +438,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100-95",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:30:00Z",
-   "actual": "2026-12-08T06:30:00Z"
+   "actual": "2026-12-08T06:52:00Z"
   },
   "NE 603|2026-12-08T06:30:00Z": {
    "number": "NE 603",
@@ -448,9 +448,9 @@
    "to": "HRG",
    "to_name": "Hurghada",
    "model": "Airbus A321",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:30:00Z",
-   "actual": "2026-12-08T06:30:00Z"
+   "actual": "2026-12-08T06:59:00Z"
   },
   "UT 745|2026-12-08T06:50:00Z": {
    "number": "UT 745",
@@ -458,9 +458,9 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-08T06:50:00Z",
-   "actual": "2026-12-08T06:50:00Z"
+   "actual": "2026-12-08T07:35:00Z"
   },
   "HY 9620|2026-12-08T06:50:00Z": {
    "number": "HY 9620",
@@ -468,9 +468,9 @@
    "to": "NMA",
    "to_name": "Namangan",
    "model": "Airbus A320 NEO",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:50:00Z",
-   "actual": "2026-12-08T06:50:00Z"
+   "actual": "2026-12-08T07:26:00Z"
   },
   "DP 793|2026-12-08T06:55:00Z": {
    "number": "DP 793",
@@ -478,9 +478,9 @@
    "to": "DWC",
    "to_name": "Jebel Ali",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:55:00Z",
-   "actual": "2026-12-08T06:55:00Z"
+   "actual": "2026-12-08T07:20:00Z"
   },
   "UT 463|2026-12-08T07:00:00Z": {
    "number": "UT 463",
@@ -488,9 +488,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-08T07:00:00Z",
-   "actual": "2026-12-08T07:00:00Z"
+   "actual": "2026-12-08T07:35:00Z"
   },
   "UT 373|2026-12-08T07:00:00Z": {
    "number": "UT 373",
@@ -498,9 +498,139 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T07:00:00Z",
+   "actual": "2026-12-08T07:35:00Z"
+  },
+  "DP 201|2026-12-08T05:30:00Z": {
+   "number": "DP 201",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T05:30:00Z",
+   "actual": "2026-12-08T07:20:00Z"
+  },
+  "A4 7053|2026-12-08T07:20:00Z": {
+   "number": "A4 7053",
+   "airline": "Azimuth",
+   "to": "BUS",
+   "to_name": "Batumi",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T07:20:00Z",
+   "actual": "2026-12-08T07:20:00Z"
+  },
+  "UT 575|2026-12-08T07:20:00Z": {
+   "number": "UT 575",
+   "airline": "UTAir",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T07:20:00Z",
+   "actual": "2026-12-08T07:20:00Z"
+  },
+  "NE 639|2026-12-08T07:05:00Z": {
+   "number": "NE 639",
+   "airline": "Nesma",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-08T07:05:00Z",
+   "actual": "2026-12-08T07:28:00Z"
+  },
+  "UT 455|2026-12-08T07:10:00Z": {
+   "number": "UT 455",
+   "airline": "UTAir",
+   "to": "NOJ",
+   "to_name": "Noyabrsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-08T07:10:00Z",
+   "actual": "2026-12-08T07:39:00Z"
+  },
+  "FV 6004|2026-12-08T07:30:00Z": {
+   "number": "FV 6004",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T07:30:00Z",
+   "actual": "2026-12-08T07:40:00Z"
+  },
+  "DV 1006|2026-12-08T07:10:00Z": {
+   "number": "DV 1006",
+   "airline": "SCAT",
+   "to": "ALA",
+   "to_name": "Almaty",
+   "model": "Boeing 737 MAX 8",
+   "status": "Departed",
+   "scheduled": "2026-12-08T07:10:00Z",
+   "actual": "2026-12-08T07:43:00Z"
+  },
+  "3F 3322|2026-12-08T06:50:00Z": {
+   "number": "3F 3322",
+   "airline": "FlyOne Armenia",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-08T06:50:00Z",
+   "actual": "2026-12-08T07:45:00Z"
+  },
+  "UT 295|2026-12-08T08:15:00Z": {
+   "number": "UT 295",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-08T08:15:00Z",
+   "actual": "2026-12-08T08:15:00Z"
+  },
+  "A9 935|2026-12-08T08:15:00Z": {
+   "number": "A9 935",
+   "airline": "Georgian",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-08T08:15:00Z",
+   "actual": "2026-12-08T08:15:00Z"
+  },
+  "UT 351|2026-12-08T08:20:00Z": {
+   "number": "UT 351",
+   "airline": "UTAir",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Boeing 737-500",
+   "status": "Boarding",
+   "scheduled": "2026-12-08T08:20:00Z",
+   "actual": "2026-12-08T08:20:00Z"
+  },
+  "TC 423|2026-12-08T07:40:00Z": {
+   "number": "TC 423",
+   "airline": "Air Tanzania",
+   "to": "ZNZ",
+   "to_name": "Zanzibar",
+   "model": "Boeing 787-8",
+   "status": "Boarding",
+   "scheduled": "2026-12-08T07:40:00Z",
+   "actual": "2026-12-08T08:45:00Z"
+  },
+  "DP 855|2026-12-08T07:00:00Z": {
+   "number": "DP 855",
+   "airline": "Pobeda",
+   "to": "LWN",
+   "to_name": "Gyumri",
+   "model": "Boeing 737-800",
    "status": "CheckIn",
    "scheduled": "2026-12-08T07:00:00Z",
-   "actual": "2026-12-08T07:00:00Z"
+   "actual": "2026-12-08T08:50:00Z"
   }
  },
  "fetched": [
@@ -508,6 +638,7 @@
   "2026-12-08T00:07:25Z",
   "2026-12-08T02:07:25Z",
   "2026-12-08T04:07:30Z",
-  "2026-12-08T06:07:24Z"
+  "2026-12-08T06:07:24Z",
+  "2026-12-08T08:07:24Z"
  ]
 }

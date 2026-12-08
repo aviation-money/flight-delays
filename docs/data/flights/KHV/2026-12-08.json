@@ -191,6 +191,26 @@
    "status": "Departed",
    "scheduled": "2026-12-08T05:10:00Z",
    "actual": "2026-12-08T05:14:00Z"
+  },
+  "S7 6513|2026-12-08T08:30:00Z": {
+   "number": "S7 6513",
+   "airline": "S7",
+   "to": "Yuzhno-Sakhalinsk",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus Industrie А320",
+   "status": "Canceled",
+   "scheduled": "2026-12-08T08:30:00Z",
+   "actual": "2026-12-08T08:30:00Z"
+  },
+  "HZ 5601|2026-12-08T09:00:00Z": {
+   "number": "HZ 5601",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-08T09:00:00Z",
+   "actual": "2026-12-08T09:00:00Z"
   }
  },
  "fetched": [
@@ -202,6 +222,7 @@
   "2026-12-08T00:07:25Z",
   "2026-12-08T02:07:25Z",
   "2026-12-08T04:07:30Z",
-  "2026-12-08T06:07:24Z"
+  "2026-12-08T06:07:24Z",
+  "2026-12-08T08:07:24Z"
  ]
 }

@@ -135,12 +135,12 @@
   "IO 181|2026-12-08T05:00:00Z": {
    "number": "IO 181",
    "airline": "IrAero",
-   "to": "ULK",
-   "to_name": "Lensk",
+   "to": "IKT",
+   "to_name": "Irkutsk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-12-08T05:00:00Z",
-   "actual": "2026-12-08T05:00:00Z"
+   "actual": "2026-12-08T07:20:00Z"
   },
   "IO 9191|2026-12-08T06:20:00Z": {
    "number": "IO 9191",
@@ -148,7 +148,7 @@
    "to": "Deputatskiy",
    "to_name": "Deputatskiy",
    "model": "An-26",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:20:00Z",
    "actual": "2026-12-08T06:20:00Z"
   },
@@ -158,9 +158,9 @@
    "to": "Olekminsk",
    "to_name": "Olekminsk",
    "model": "Dhc8-300",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-08T06:20:00Z",
-   "actual": "2026-12-08T06:20:00Z"
+   "actual": "2026-12-08T06:48:00Z"
   },
   "R3 415|2026-12-08T05:30:00Z": {
    "number": "R3 415",
@@ -170,7 +170,7 @@
    "model": null,
    "status": "Delayed",
    "scheduled": "2026-12-08T05:30:00Z",
-   "actual": "2026-12-08T06:30:00Z"
+   "actual": "2026-12-08T08:20:00Z"
   }
  },
  "fetched": [
@@ -181,6 +181,7 @@
   "2026-12-08T00:07:25Z",
   "2026-12-08T02:07:25Z",
   "2026-12-08T04:07:30Z",
-  "2026-12-08T06:07:24Z"
+  "2026-12-08T06:07:24Z",
+  "2026-12-08T08:07:24Z"
  ]
 }

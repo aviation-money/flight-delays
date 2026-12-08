@@ -117,7 +117,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-08T03:00:00Z",
    "actual": "2026-12-08T03:22:00Z"
@@ -138,9 +138,29 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-400",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-08T04:20:00Z",
-   "actual": "2026-12-08T05:30:00Z"
+   "actual": "2026-12-08T06:21:00Z"
+  },
+  "UT 153|2026-12-08T07:10:00Z": {
+   "number": "UT 153",
+   "airline": "UTAir",
+   "to": "Beloyarskiy",
+   "to_name": "Beloyarskiy",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-12-08T07:10:00Z",
+   "actual": "2026-12-08T07:10:00Z"
+  },
+  "UT 139|2026-12-08T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T08:25:00Z",
+   "actual": "2026-12-08T08:25:00Z"
   }
  },
  "fetched": [
@@ -149,6 +169,7 @@
   "2026-12-08T00:07:25Z",
   "2026-12-08T02:07:25Z",
   "2026-12-08T04:07:30Z",
-  "2026-12-08T06:07:24Z"
+  "2026-12-08T06:07:24Z",
+  "2026-12-08T08:07:24Z"
  ]
 }
