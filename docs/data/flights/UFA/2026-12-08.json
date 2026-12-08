@@ -108,9 +108,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-08T00:55:00Z",
-   "actual": "2026-12-08T05:00:00Z"
+   "actual": "2026-12-08T05:30:00Z"
   },
   "N4 256|2026-12-08T01:25:00Z": {
    "number": "N4 256",
@@ -118,9 +118,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T01:25:00Z",
-   "actual": "2026-12-08T04:50:00Z"
+   "actual": "2026-12-08T05:11:00Z"
   },
   "FV 5973|2026-12-07T19:05:00Z": {
    "number": "FV 5973",
@@ -128,9 +128,9 @@
    "to": "HRG",
    "to_name": "Hurghada",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-07T19:05:00Z",
-   "actual": "2026-12-08T04:10:00Z"
+   "actual": "2026-12-08T04:44:00Z"
   },
   "4G 272|2026-12-08T04:15:00Z": {
    "number": "4G 272",
@@ -148,9 +148,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T02:55:00Z",
-   "actual": "2026-12-08T04:55:00Z"
+   "actual": "2026-12-08T05:39:00Z"
   },
   "UT 364|2026-12-08T03:00:00Z": {
    "number": "UT 364",
@@ -158,9 +158,29 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-400",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-08T03:00:00Z",
-   "actual": "2026-12-08T05:00:00Z"
+   "actual": "2026-12-08T05:40:00Z"
+  },
+  "0E 9159|2026-12-08T06:25:00Z": {
+   "number": "0E 9159",
+   "airline": "0E",
+   "to": "Sabetta",
+   "to_name": "Sabetta",
+   "model": "Airbus A321 NEO",
+   "status": "Expected",
+   "scheduled": "2026-12-08T06:25:00Z",
+   "actual": "2026-12-08T06:25:00Z"
+  },
+  "HY 9658|2026-12-08T06:30:00Z": {
+   "number": "HY 9658",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-08T06:30:00Z",
+   "actual": "2026-12-08T06:30:00Z"
   }
  },
  "fetched": [
@@ -168,6 +188,7 @@
   "2026-12-07T22:07:24Z",
   "2026-12-08T00:07:25Z",
   "2026-12-08T02:07:25Z",
-  "2026-12-08T04:07:30Z"
+  "2026-12-08T04:07:30Z",
+  "2026-12-08T06:07:24Z"
  ]
 }
