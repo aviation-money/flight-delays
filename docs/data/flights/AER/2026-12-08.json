@@ -228,9 +228,69 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-08T13:05:00Z",
-   "actual": "2026-12-08T15:05:00Z"
+   "actual": "2026-12-08T15:40:00Z"
+  },
+  "SU 1125|2026-12-08T15:03:00Z": {
+   "number": "SU 1125",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-08T15:03:00Z",
+   "actual": "2026-12-08T15:03:00Z"
+  },
+  "FV 6641|2026-12-08T15:30:00Z": {
+   "number": "FV 6641",
+   "airline": "Rossiya",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-08T15:30:00Z",
+   "actual": "2026-12-08T15:30:00Z"
+  },
+  "3F 3350|2026-12-08T15:34:00Z": {
+   "number": "3F 3350",
+   "airline": "FlyOne Armenia",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-08T15:34:00Z",
+   "actual": "2026-12-08T15:34:00Z"
+  },
+  "FV 6560|2026-12-08T16:35:00Z": {
+   "number": "FV 6560",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-08T16:35:00Z",
+   "actual": "2026-12-08T16:35:00Z"
+  },
+  "FV 6203|2026-12-08T05:35:00Z": {
+   "number": "FV 6203",
+   "airline": "Rossiya",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-08T05:35:00Z",
+   "actual": "2026-12-08T16:50:00Z"
+  },
+  "HY 686|2026-12-08T17:00:00Z": {
+   "number": "HY 686",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-08T17:00:00Z",
+   "actual": "2026-12-08T17:00:00Z"
   }
  },
  "fetched": [
@@ -242,6 +302,7 @@
   "2026-12-08T08:07:24Z",
   "2026-12-08T10:07:33Z",
   "2026-12-08T12:07:28Z",
-  "2026-12-08T14:07:25Z"
+  "2026-12-08T14:07:25Z",
+  "2026-12-08T16:07:24Z"
  ]
 }

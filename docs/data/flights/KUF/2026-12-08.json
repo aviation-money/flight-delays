@@ -118,9 +118,9 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-08T14:00:00Z",
-   "actual": "2026-12-08T14:00:00Z"
+   "actual": "2026-12-08T16:00:00Z"
   },
   "DP 5582|2026-12-08T14:40:00Z": {
    "number": "DP 5582",
@@ -128,9 +128,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Delayed",
    "scheduled": "2026-12-08T14:40:00Z",
-   "actual": "2026-12-08T14:40:00Z"
+   "actual": "2026-12-08T16:45:00Z"
+  },
+  "FV 6392|2026-12-08T13:50:00Z": {
+   "number": "FV 6392",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T13:50:00Z",
+   "actual": "2026-12-08T15:50:00Z"
+  },
+  "N4 856|2026-12-08T13:25:00Z": {
+   "number": "N4 856",
+   "airline": "Nordwind",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-08T13:25:00Z",
+   "actual": "2026-12-08T16:25:00Z"
   }
  },
  "fetched": [
@@ -143,6 +163,7 @@
   "2026-12-08T08:07:24Z",
   "2026-12-08T10:07:33Z",
   "2026-12-08T12:07:28Z",
-  "2026-12-08T14:07:25Z"
+  "2026-12-08T14:07:25Z",
+  "2026-12-08T16:07:24Z"
  ]
 }
