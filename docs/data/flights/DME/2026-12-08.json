@@ -61,11 +61,42 @@
    "status": "Departed",
    "scheduled": "2026-12-08T00:45:00Z",
    "actual": "2026-12-08T01:18:00Z"
+  },
+  "HH 706|2026-12-08T03:40:00Z": {
+   "number": "HH 706",
+   "airline": "Taban",
+   "to": "NMA",
+   "to_name": "Namangan",
+   "model": "Airbus A320-200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T03:40:00Z",
+   "actual": "2026-12-08T03:40:00Z"
+  },
+  "U6 2127|2026-12-08T04:00:00Z": {
+   "number": "U6 2127",
+   "airline": "Ural",
+   "to": "KSQ",
+   "to_name": "Khanabad",
+   "model": "Airbus A320-200",
+   "status": "Boarding",
+   "scheduled": "2026-12-08T04:00:00Z",
+   "actual": "2026-12-08T04:00:00Z"
+  },
+  "U6 279|2026-12-08T04:05:00Z": {
+   "number": "U6 279",
+   "airline": "Ural",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A320",
+   "status": "Unknown",
+   "scheduled": "2026-12-08T04:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-07T22:07:24Z",
   "2026-12-08T00:07:25Z",
-  "2026-12-08T02:07:25Z"
+  "2026-12-08T02:07:25Z",
+  "2026-12-08T04:07:30Z"
  ]
 }

@@ -1,10 +1,22 @@
 {
  "airport": "GOJ",
  "date": "2026-12-08",
- "flights": {},
+ "flights": {
+  "N4 860|2026-12-08T04:40:00Z": {
+   "number": "N4 860",
+   "airline": "Nordwind",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T04:40:00Z",
+   "actual": "2026-12-08T04:40:00Z"
+  }
+ },
  "fetched": [
   "2026-12-07T22:07:24Z",
   "2026-12-08T00:07:25Z",
-  "2026-12-08T02:07:25Z"
+  "2026-12-08T02:07:25Z",
+  "2026-12-08T04:07:30Z"
  ]
 }

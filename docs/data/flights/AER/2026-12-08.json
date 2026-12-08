@@ -1,10 +1,32 @@
 {
  "airport": "AER",
  "date": "2026-12-08",
- "flights": {},
+ "flights": {
+  "DP 6946|2026-12-08T04:55:00Z": {
+   "number": "DP 6946",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-08T04:55:00Z",
+   "actual": "2026-12-08T04:55:00Z"
+  },
+  "A4 5037|2026-12-08T05:05:00Z": {
+   "number": "A4 5037",
+   "airline": "Azimuth",
+   "to": "Penza",
+   "to_name": "Penza",
+   "model": "Sukhoi Superjet 100",
+   "status": "Canceled",
+   "scheduled": "2026-12-08T05:05:00Z",
+   "actual": "2026-12-08T05:05:00Z"
+  }
+ },
  "fetched": [
   "2026-12-07T22:07:24Z",
   "2026-12-08T00:07:25Z",
-  "2026-12-08T02:07:25Z"
+  "2026-12-08T02:07:25Z",
+  "2026-12-08T04:07:30Z"
  ]
 }

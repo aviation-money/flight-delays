@@ -118,7 +118,7 @@
    "to": "UUD",
    "to_name": "Ulan-Ude",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-08T01:05:00Z",
    "actual": null
   },
@@ -181,6 +181,26 @@
    "status": "Expected",
    "scheduled": "2026-12-08T03:00:00Z",
    "actual": null
+  },
+  "FV 6819|2026-12-08T03:50:00Z": {
+   "number": "FV 6819",
+   "airline": "Rossiya",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Expected",
+   "scheduled": "2026-12-08T03:50:00Z",
+   "actual": null
+  },
+  "SU 1483|2026-12-08T04:05:00Z": {
+   "number": "SU 1483",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-08T04:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -188,6 +208,7 @@
   "2026-12-07T20:07:24Z",
   "2026-12-07T22:07:24Z",
   "2026-12-08T00:07:25Z",
-  "2026-12-08T02:07:25Z"
+  "2026-12-08T02:07:25Z",
+  "2026-12-08T04:07:30Z"
  ]
 }

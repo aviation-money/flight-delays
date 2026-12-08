@@ -25,10 +25,10 @@
   "DP 6945|2026-12-07T23:20:00Z": {
    "number": "DP 6945",
    "airline": "Pobeda",
-   "to": "Sochi",
+   "to": "AER",
    "to_name": "Sochi",
-   "model": null,
-   "status": "GateClosed",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-12-07T23:20:00Z",
    "actual": "2026-12-07T23:50:00Z"
   },
@@ -48,9 +48,9 @@
    "to": "Hurghada",
    "to_name": "Hurghada",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T02:00:00Z",
-   "actual": "2026-12-08T02:00:00Z"
+   "actual": "2026-12-08T03:23:00Z"
   },
   "A4 6153|2026-12-08T02:35:00Z": {
    "number": "A4 6153",
@@ -58,14 +58,15 @@
    "to": "TBS",
    "to_name": "Tbilisi",
    "model": "Sukhoi Superjet 100",
-   "status": "Boarding",
+   "status": "GateClosed",
    "scheduled": "2026-12-08T02:35:00Z",
-   "actual": "2026-12-08T02:35:00Z"
+   "actual": "2026-12-08T03:35:00Z"
   }
  },
  "fetched": [
   "2026-12-07T22:07:24Z",
   "2026-12-08T00:07:25Z",
-  "2026-12-08T02:07:25Z"
+  "2026-12-08T02:07:25Z",
+  "2026-12-08T04:07:30Z"
  ]
 }

@@ -88,9 +88,9 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T01:40:00Z",
-   "actual": "2026-12-08T01:40:00Z"
+   "actual": "2026-12-08T02:05:00Z"
   },
   "DP 436|2026-12-08T01:05:00Z": {
    "number": "DP 436",
@@ -110,7 +110,7 @@
    "model": "Boeing 737-800",
    "status": "CheckIn",
    "scheduled": "2026-12-08T00:55:00Z",
-   "actual": "2026-12-08T02:55:00Z"
+   "actual": "2026-12-08T05:00:00Z"
   },
   "N4 256|2026-12-08T01:25:00Z": {
    "number": "N4 256",
@@ -120,7 +120,7 @@
    "model": "Boeing 737-800",
    "status": "CheckIn",
    "scheduled": "2026-12-08T01:25:00Z",
-   "actual": "2026-12-08T03:00:00Z"
+   "actual": "2026-12-08T04:50:00Z"
   },
   "FV 5973|2026-12-07T19:05:00Z": {
    "number": "FV 5973",
@@ -128,15 +128,46 @@
    "to": "HRG",
    "to_name": "Hurghada",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-07T19:05:00Z",
-   "actual": "2026-12-08T03:00:00Z"
+   "actual": "2026-12-08T04:10:00Z"
+  },
+  "4G 272|2026-12-08T04:15:00Z": {
+   "number": "4G 272",
+   "airline": "Gazpromavia",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-08T04:15:00Z",
+   "actual": "2026-12-08T04:15:00Z"
+  },
+  "SU 1261|2026-12-08T02:55:00Z": {
+   "number": "SU 1261",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T02:55:00Z",
+   "actual": "2026-12-08T04:55:00Z"
+  },
+  "UT 364|2026-12-08T03:00:00Z": {
+   "number": "UT 364",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-400",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T03:00:00Z",
+   "actual": "2026-12-08T05:00:00Z"
   }
  },
  "fetched": [
   "2026-12-07T20:07:24Z",
   "2026-12-07T22:07:24Z",
   "2026-12-08T00:07:25Z",
-  "2026-12-08T02:07:25Z"
+  "2026-12-08T02:07:25Z",
+  "2026-12-08T04:07:30Z"
  ]
 }

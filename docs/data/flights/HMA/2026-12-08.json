@@ -18,9 +18,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-08T01:50:00Z",
-   "actual": "2026-12-08T01:43:00Z"
+   "actual": "2026-12-08T02:06:00Z"
   },
   "NF 986|2026-12-08T03:00:00Z": {
    "number": "NF 986",
@@ -28,15 +28,46 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "Mil Mi",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-08T03:00:00Z",
-   "actual": "2026-12-08T03:00:00Z"
+   "actual": "2026-12-08T04:00:00Z"
+  },
+  "UT 215|2026-12-08T03:40:00Z": {
+   "number": "UT 215",
+   "airline": "UTAir",
+   "to": "NYA",
+   "to_name": "Nyagan",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T03:40:00Z",
+   "actual": "2026-12-08T03:40:00Z"
+  },
+  "NF 977|2026-12-08T04:00:00Z": {
+   "number": "NF 977",
+   "airline": "Air Vanuatu",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Mil Mi",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T04:00:00Z",
+   "actual": "2026-12-08T04:00:00Z"
+  },
+  "UT 121|2026-12-08T05:00:00Z": {
+   "number": "UT 121",
+   "airline": "UTAir",
+   "to": "URJ",
+   "to_name": "Uray",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T05:00:00Z",
+   "actual": "2026-12-08T05:00:00Z"
   }
  },
  "fetched": [
   "2026-12-07T20:07:24Z",
   "2026-12-07T22:07:24Z",
   "2026-12-08T00:07:25Z",
-  "2026-12-08T02:07:25Z"
+  "2026-12-08T02:07:25Z",
+  "2026-12-08T04:07:30Z"
  ]
 }

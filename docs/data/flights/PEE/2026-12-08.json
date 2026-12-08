@@ -17,8 +17,8 @@
    "airline": "Pobeda",
    "to": "VKO",
    "to_name": "Moscow",
-   "model": "Boeing 737",
-   "status": "Departed",
+   "model": "Boeing 737-800",
+   "status": "Canceled",
    "scheduled": "2026-12-08T00:50:00Z",
    "actual": "2026-12-08T01:35:00Z"
   },
@@ -28,9 +28,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T01:30:00Z",
-   "actual": "2026-12-08T01:30:00Z"
+   "actual": "2026-12-08T02:38:00Z"
   },
   "SU 1395|2026-12-08T02:20:00Z": {
    "number": "SU 1395",
@@ -38,9 +38,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T02:20:00Z",
-   "actual": "2026-12-08T02:20:00Z"
+   "actual": "2026-12-08T02:45:00Z"
   },
   "A4 6018|2026-12-08T02:10:00Z": {
    "number": "A4 6018",
@@ -48,9 +48,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-08T02:10:00Z",
-   "actual": "2026-12-08T02:50:00Z"
+   "actual": "2026-12-08T03:55:00Z"
   },
   "A4 4028|2026-12-08T02:55:00Z": {
    "number": "A4 4028",
@@ -61,12 +61,33 @@
    "status": "Unknown",
    "scheduled": "2026-12-08T02:55:00Z",
    "actual": null
+  },
+  "DP 570|2026-12-08T00:20:00Z": {
+   "number": "DP 570",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T00:20:00Z",
+   "actual": "2026-12-08T03:45:00Z"
+  },
+  "DP 6512|2026-12-08T01:00:00Z": {
+   "number": "DP 6512",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T01:00:00Z",
+   "actual": "2026-12-08T03:50:00Z"
   }
  },
  "fetched": [
   "2026-12-07T20:07:24Z",
   "2026-12-07T22:07:24Z",
   "2026-12-08T00:07:25Z",
-  "2026-12-08T02:07:25Z"
+  "2026-12-08T02:07:25Z",
+  "2026-12-08T04:07:30Z"
  ]
 }
