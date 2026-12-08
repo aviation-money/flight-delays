@@ -1,9 +1,21 @@
 {
  "airport": "HMA",
  "date": "2026-12-08",
- "flights": {},
+ "flights": {
+  "UT 300|2026-12-08T00:25:00Z": {
+   "number": "UT 300",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T00:25:00Z",
+   "actual": "2026-12-08T00:25:00Z"
+  }
+ },
  "fetched": [
   "2026-12-07T20:07:24Z",
-  "2026-12-07T22:07:24Z"
+  "2026-12-07T22:07:24Z",
+  "2026-12-08T00:07:25Z"
  ]
 }

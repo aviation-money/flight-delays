@@ -18,12 +18,33 @@
    "to": "Sharm el Sheikh",
    "to_name": "Sharm el Sheikh",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-07T22:30:00Z",
-   "actual": "2026-12-07T23:00:00Z"
+   "actual": "2026-12-08T00:05:00Z"
+  },
+  "DP 6945|2026-12-07T23:20:00Z": {
+   "number": "DP 6945",
+   "airline": "Pobeda",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-07T23:20:00Z",
+   "actual": "2026-12-07T23:50:00Z"
+  },
+  "FZ 978|2026-12-08T00:30:00Z": {
+   "number": "FZ 978",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-12-08T00:30:00Z",
+   "actual": "2026-12-08T00:30:00Z"
   }
  },
  "fetched": [
-  "2026-12-07T22:07:24Z"
+  "2026-12-07T22:07:24Z",
+  "2026-12-08T00:07:25Z"
  ]
 }

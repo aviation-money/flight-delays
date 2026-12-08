@@ -7,7 +7,7 @@
    "airline": "Nesma",
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
-   "model": null,
+   "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-12-07T20:45:00Z",
    "actual": "2026-12-07T21:39:00Z"
@@ -18,9 +18,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T21:20:00Z",
-   "actual": "2026-12-07T21:35:00Z"
+   "actual": "2026-12-07T21:56:00Z"
   },
   "WZ 5003|2026-12-07T19:50:00Z": {
    "number": "WZ 5003",
@@ -28,9 +28,9 @@
    "to": "TOF",
    "to_name": "Tomsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-07T19:50:00Z",
-   "actual": "2026-12-07T22:15:00Z"
+   "actual": "2026-12-07T22:35:00Z"
   },
   "Y7 918|2026-12-07T20:45:00Z": {
    "number": "Y7 918",
@@ -38,9 +38,9 @@
    "to": "NSK",
    "to_name": "Norilsk",
    "model": null,
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-07T20:45:00Z",
-   "actual": "2026-12-07T23:00:00Z"
+   "actual": "2026-12-07T23:45:00Z"
   },
   "N4 3435|2026-12-07T23:05:00Z": {
    "number": "N4 3435",
@@ -48,13 +48,24 @@
    "to": "HKT",
    "to_name": "Phuket",
    "model": "Airbus A330-300",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-07T23:05:00Z",
-   "actual": "2026-12-07T23:05:00Z"
+   "actual": "2026-12-07T23:23:00Z"
+  },
+  "FV 6402|2026-12-08T01:00:00Z": {
+   "number": "FV 6402",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T01:00:00Z",
+   "actual": "2026-12-08T01:00:00Z"
   }
  },
  "fetched": [
   "2026-12-07T20:07:24Z",
-  "2026-12-07T22:07:24Z"
+  "2026-12-07T22:07:24Z",
+  "2026-12-08T00:07:25Z"
  ]
 }
