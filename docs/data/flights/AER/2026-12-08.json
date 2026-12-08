@@ -268,7 +268,7 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-08T16:35:00Z",
    "actual": "2026-12-08T16:35:00Z"
   },
@@ -278,9 +278,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-08T05:35:00Z",
-   "actual": "2026-12-08T16:50:00Z"
+   "actual": "2026-12-08T17:50:00Z"
   },
   "HY 686|2026-12-08T17:00:00Z": {
    "number": "HY 686",
@@ -291,6 +291,46 @@
    "status": "Expected",
    "scheduled": "2026-12-08T17:00:00Z",
    "actual": "2026-12-08T17:00:00Z"
+  },
+  "FV 6562|2026-12-08T15:40:00Z": {
+   "number": "FV 6562",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-08T15:40:00Z",
+   "actual": "2026-12-08T17:36:00Z"
+  },
+  "DP 6942|2026-12-08T16:50:00Z": {
+   "number": "DP 6942",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-08T16:50:00Z",
+   "actual": "2026-12-08T17:36:00Z"
+  },
+  "HY 686|2026-12-08T17:41:00Z": {
+   "number": "HY 686",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-08T17:41:00Z",
+   "actual": "2026-12-08T17:41:00Z"
+  },
+  "FV 6876|2026-12-08T18:40:00Z": {
+   "number": "FV 6876",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T18:40:00Z",
+   "actual": "2026-12-08T18:40:00Z"
   }
  },
  "fetched": [
@@ -303,6 +343,7 @@
   "2026-12-08T10:07:33Z",
   "2026-12-08T12:07:28Z",
   "2026-12-08T14:07:25Z",
-  "2026-12-08T16:07:24Z"
+  "2026-12-08T16:07:24Z",
+  "2026-12-08T18:07:26Z"
  ]
 }

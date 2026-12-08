@@ -278,9 +278,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T14:45:00Z",
-   "actual": "2026-12-08T15:15:00Z"
+   "actual": "2026-12-08T16:02:00Z"
   },
   "U6 206|2026-12-08T15:05:00Z": {
    "number": "U6 206",
@@ -298,9 +298,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T15:40:00Z",
-   "actual": "2026-12-08T15:40:00Z"
+   "actual": "2026-12-08T16:06:00Z"
   },
   "S7 2168|2026-12-08T15:10:00Z": {
    "number": "S7 2168",
@@ -328,9 +328,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-08T16:35:00Z",
-   "actual": "2026-12-08T16:50:00Z"
+   "actual": "2026-12-08T18:00:00Z"
+  },
+  "A4 6011|2026-12-08T17:00:00Z": {
+   "number": "A4 6011",
+   "airline": "Azimuth",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T17:00:00Z",
+   "actual": "2026-12-08T17:50:00Z"
+  },
+  "UJ 122|2026-12-08T18:00:00Z": {
+   "number": "UJ 122",
+   "airline": "Al Masria",
+   "to": "Sharm el Sheikh",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T18:00:00Z",
+   "actual": "2026-12-08T18:00:00Z"
+  },
+  "A4 6021|2026-12-08T18:20:00Z": {
+   "number": "A4 6021",
+   "airline": "Azimuth",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-08T18:20:00Z",
+   "actual": "2026-12-08T18:20:00Z"
   }
  },
  "fetched": [
@@ -343,6 +373,7 @@
   "2026-12-08T10:07:33Z",
   "2026-12-08T12:07:28Z",
   "2026-12-08T14:07:25Z",
-  "2026-12-08T16:07:24Z"
+  "2026-12-08T16:07:24Z",
+  "2026-12-08T18:07:26Z"
  ]
 }

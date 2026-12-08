@@ -165,7 +165,7 @@
   "N4 228|2026-12-08T15:00:00Z": {
    "number": "N4 228",
    "airline": "Nordwind",
-   "to": "LED",
+   "to": "Saint-Petersburg",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
    "status": "Unknown",
@@ -181,6 +181,16 @@
    "status": "Expected",
    "scheduled": "2026-12-08T15:20:00Z",
    "actual": null
+  },
+  "DP 6922|2026-12-08T17:50:00Z": {
+   "number": "DP 6922",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-08T17:50:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -193,6 +203,7 @@
   "2026-12-08T10:07:33Z",
   "2026-12-08T12:07:28Z",
   "2026-12-08T14:07:25Z",
-  "2026-12-08T16:07:24Z"
+  "2026-12-08T16:07:24Z",
+  "2026-12-08T18:07:26Z"
  ]
 }
