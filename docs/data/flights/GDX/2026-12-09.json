@@ -1,11 +1,53 @@
 {
  "airport": "GDX",
  "date": "2026-12-09",
- "flights": {},
+ "flights": {
+  "S7 5266|2026-12-08T20:35:00Z": {
+   "number": "S7 5266",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-08T20:35:00Z",
+   "actual": "2026-12-08T22:10:00Z"
+  },
+  "СЛ 1095|2026-12-08T22:00:00Z": {
+   "number": "СЛ 1095",
+   "airline": "Sila",
+   "to": "Susuman",
+   "to_name": "Susuman",
+   "model": "An-28",
+   "status": "Expected",
+   "scheduled": "2026-12-08T22:00:00Z",
+   "actual": "2026-12-08T22:30:00Z"
+  },
+  "IO 9135|2026-12-08T22:30:00Z": {
+   "number": "IO 9135",
+   "airline": "IrAero",
+   "to": "Severo-Evensk",
+   "to_name": "Severo-Evensk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-08T22:30:00Z",
+   "actual": "2026-12-08T22:30:00Z"
+  },
+  "IO 133|2026-12-08T23:00:00Z": {
+   "number": "IO 133",
+   "airline": "IrAero",
+   "to": "KPW",
+   "to_name": "Keperveem",
+   "model": "An-24",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T23:00:00Z",
+   "actual": "2026-12-08T23:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-08T14:07:25Z",
   "2026-12-08T16:07:24Z",
   "2026-12-08T18:07:26Z",
-  "2026-12-08T20:07:25Z"
+  "2026-12-08T20:07:25Z",
+  "2026-12-08T22:07:26Z"
  ]
 }

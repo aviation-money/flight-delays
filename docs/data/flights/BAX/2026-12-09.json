@@ -1,9 +1,21 @@
 {
  "airport": "BAX",
  "date": "2026-12-09",
- "flights": {},
+ "flights": {
+  "WZ 5076|2026-12-08T22:00:00Z": {
+   "number": "WZ 5076",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T22:00:00Z",
+   "actual": "2026-12-08T22:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-08T18:07:26Z",
-  "2026-12-08T20:07:25Z"
+  "2026-12-08T20:07:25Z",
+  "2026-12-08T22:07:26Z"
  ]
 }

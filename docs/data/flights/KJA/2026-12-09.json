@@ -8,7 +8,7 @@
    "to": "OSS",
    "to_name": "Osh",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-08T17:15:00Z",
    "actual": null
   },
@@ -21,10 +21,21 @@
    "status": "Expected",
    "scheduled": "2026-12-08T19:00:00Z",
    "actual": null
+  },
+  "S7 5310|2026-12-08T21:15:00Z": {
+   "number": "S7 5310",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-08T21:15:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-08T18:07:26Z",
-  "2026-12-08T20:07:25Z"
+  "2026-12-08T20:07:25Z",
+  "2026-12-08T22:07:26Z"
  ]
 }

@@ -1,10 +1,62 @@
 {
  "airport": "YKS",
  "date": "2026-12-09",
- "flights": {},
+ "flights": {
+  "R3 401|2026-12-08T21:35:00Z": {
+   "number": "R3 401",
+   "airline": "Yakutia",
+   "to": "CYX",
+   "to_name": "Cherskiy",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-08T21:35:00Z",
+   "actual": "2026-12-08T21:50:00Z"
+  },
+  "IO 9195|2026-12-08T22:00:00Z": {
+   "number": "IO 9195",
+   "airline": "IrAero",
+   "to": "Belaya Gora",
+   "to_name": "Belaya Gora",
+   "model": "An-26",
+   "status": "Expected",
+   "scheduled": "2026-12-08T22:00:00Z",
+   "actual": "2026-12-08T22:00:00Z"
+  },
+  "S7 5262|2026-12-08T22:10:00Z": {
+   "number": "S7 5262",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-08T22:10:00Z",
+   "actual": "2026-12-08T22:10:00Z"
+  },
+  "S7 6402|2026-12-08T21:25:00Z": {
+   "number": "S7 6402",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-08T21:25:00Z",
+   "actual": "2026-12-08T22:20:00Z"
+  },
+  "PI 213|2026-12-08T22:20:00Z": {
+   "number": "PI 213",
+   "airline": "Polar",
+   "to": "BQJ",
+   "to_name": "Batagay",
+   "model": "Dhc8-300",
+   "status": "Expected",
+   "scheduled": "2026-12-08T22:20:00Z",
+   "actual": "2026-12-08T22:20:00Z"
+  }
+ },
  "fetched": [
   "2026-12-08T16:07:24Z",
   "2026-12-08T18:07:26Z",
-  "2026-12-08T20:07:25Z"
+  "2026-12-08T20:07:25Z",
+  "2026-12-08T22:07:26Z"
  ]
 }

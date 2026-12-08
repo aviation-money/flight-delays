@@ -7,7 +7,7 @@
    "airline": "Nordwind",
    "to": "PQC",
    "to_name": "Duong Dong",
-   "model": null,
+   "model": "Boeing 777",
    "status": "Departed",
    "scheduled": "2026-12-08T19:10:00Z",
    "actual": "2026-12-08T19:33:00Z"
@@ -28,12 +28,53 @@
    "to": "PKX",
    "to_name": "Beijing",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T19:50:00Z",
-   "actual": "2026-12-08T19:50:00Z"
+   "actual": "2026-12-08T20:16:00Z"
+  },
+  "J2 646|2026-12-08T21:50:00Z": {
+   "number": "J2 646",
+   "airline": "AZAL Azerbaijan",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T21:50:00Z",
+   "actual": "2026-12-08T21:50:00Z"
+  },
+  "FZ 980|2026-12-08T21:20:00Z": {
+   "number": "FZ 980",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T21:20:00Z",
+   "actual": "2026-12-08T21:50:00Z"
+  },
+  "FV 6212|2026-12-08T19:45:00Z": {
+   "number": "FV 6212",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-08T19:45:00Z",
+   "actual": "2026-12-08T22:20:00Z"
+  },
+  "7R 815|2026-12-08T22:25:00Z": {
+   "number": "7R 815",
+   "airline": "RusLine",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Bombardier CRJ",
+   "status": "Boarding",
+   "scheduled": "2026-12-08T22:25:00Z",
+   "actual": "2026-12-08T22:25:00Z"
   }
  },
  "fetched": [
-  "2026-12-08T20:07:25Z"
+  "2026-12-08T20:07:25Z",
+  "2026-12-08T22:07:26Z"
  ]
 }

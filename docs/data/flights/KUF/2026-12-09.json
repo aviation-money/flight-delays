@@ -1,8 +1,20 @@
 {
  "airport": "KUF",
  "date": "2026-12-09",
- "flights": {},
+ "flights": {
+  "UT 478|2026-12-08T21:35:00Z": {
+   "number": "UT 478",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-08T21:35:00Z",
+   "actual": "2026-12-08T21:36:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-08T20:07:25Z"
+  "2026-12-08T20:07:25Z",
+  "2026-12-08T22:07:26Z"
  ]
 }
