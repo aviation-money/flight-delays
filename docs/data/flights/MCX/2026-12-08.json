@@ -65,10 +65,10 @@
   "DP 761|2026-12-08T08:50:00Z": {
    "number": "DP 761",
    "airline": "Pobeda",
-   "to": "Dubai",
-   "to_name": "Dubai",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
    "model": "Boeing 737-800",
-   "status": "Unknown",
+   "status": "Expected",
    "scheduled": "2026-12-08T08:50:00Z",
    "actual": null
   },
@@ -111,6 +111,46 @@
    "status": "Expected",
    "scheduled": "2026-12-08T10:25:00Z",
    "actual": null
+  },
+  "S7 7100|2026-12-08T11:15:00Z": {
+   "number": "S7 7100",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-08T11:15:00Z",
+   "actual": null
+  },
+  "SU 1055|2026-12-08T11:40:00Z": {
+   "number": "SU 1055",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-08T11:40:00Z",
+   "actual": null
+  },
+  "U6 1344|2026-12-08T12:20:00Z": {
+   "number": "U6 1344",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Unknown",
+   "scheduled": "2026-12-08T12:20:00Z",
+   "actual": null
+  },
+  "DP 6924|2026-12-08T13:00:00Z": {
+   "number": "DP 6924",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-08T13:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -120,6 +160,7 @@
   "2026-12-08T04:07:30Z",
   "2026-12-08T06:07:24Z",
   "2026-12-08T08:07:24Z",
-  "2026-12-08T10:07:33Z"
+  "2026-12-08T10:07:33Z",
+  "2026-12-08T12:07:28Z"
  ]
 }

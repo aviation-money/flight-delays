@@ -38,9 +38,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T09:40:00Z",
-   "actual": "2026-12-08T09:40:00Z"
+   "actual": "2026-12-08T10:11:00Z"
   },
   "FV 6344|2026-12-08T09:10:00Z": {
    "number": "FV 6344",
@@ -48,9 +48,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T09:10:00Z",
-   "actual": "2026-12-08T09:50:00Z"
+   "actual": "2026-12-08T10:05:00Z"
   },
   "SU 1323|2026-12-08T10:15:00Z": {
    "number": "SU 1323",
@@ -60,7 +60,7 @@
    "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-08T10:15:00Z",
-   "actual": "2026-12-08T10:15:00Z"
+   "actual": "2026-12-08T10:30:00Z"
   },
   "5N 508|2026-12-08T10:50:00Z": {
    "number": "5N 508",
@@ -68,9 +68,19 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T10:50:00Z",
-   "actual": "2026-12-08T10:50:00Z"
+   "actual": "2026-12-08T11:08:00Z"
+  },
+  "FV 6342|2026-12-08T12:15:00Z": {
+   "number": "FV 6342",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T12:15:00Z",
+   "actual": "2026-12-08T12:15:00Z"
   }
  },
  "fetched": [
@@ -80,6 +90,7 @@
   "2026-12-08T04:07:30Z",
   "2026-12-08T06:07:24Z",
   "2026-12-08T08:07:24Z",
-  "2026-12-08T10:07:33Z"
+  "2026-12-08T10:07:33Z",
+  "2026-12-08T12:07:28Z"
  ]
 }

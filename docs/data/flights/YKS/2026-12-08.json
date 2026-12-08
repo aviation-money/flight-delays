@@ -168,9 +168,9 @@
    "to": "Deputatskiy",
    "to_name": "Deputatskiy",
    "model": null,
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-08T05:30:00Z",
-   "actual": "2026-12-08T09:52:00Z"
+   "actual": "2026-12-08T10:00:00Z"
   },
   "R3 487|2026-12-08T01:00:00Z": {
    "number": "R3 487",
@@ -181,6 +181,16 @@
    "status": "Departed",
    "scheduled": "2026-12-08T01:00:00Z",
    "actual": "2026-12-08T09:33:00Z"
+  },
+  "R3 736|2026-12-08T08:40:00Z": {
+   "number": "R3 736",
+   "airline": "Yakutia",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-700",
+   "status": "Delayed",
+   "scheduled": "2026-12-08T08:40:00Z",
+   "actual": "2026-12-08T11:30:00Z"
   }
  },
  "fetched": [
@@ -193,6 +203,7 @@
   "2026-12-08T04:07:30Z",
   "2026-12-08T06:07:24Z",
   "2026-12-08T08:07:24Z",
-  "2026-12-08T10:07:33Z"
+  "2026-12-08T10:07:33Z",
+  "2026-12-08T12:07:28Z"
  ]
 }
