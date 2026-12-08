@@ -180,7 +180,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "Departed",
    "scheduled": "2026-12-08T11:15:00Z",
-   "actual": "2026-12-08T11:53:00Z"
+   "actual": "2026-12-08T11:52:00Z"
   },
   "UT 296|2026-12-08T13:00:00Z": {
    "number": "UT 296",
@@ -188,9 +188,29 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T13:00:00Z",
-   "actual": "2026-12-08T13:00:00Z"
+   "actual": "2026-12-08T13:39:00Z"
+  },
+  "UT 119|2026-12-08T13:45:00Z": {
+   "number": "UT 119",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-08T13:45:00Z",
+   "actual": "2026-12-08T13:45:00Z"
+  },
+  "А4 6202|2026-12-08T14:15:00Z": {
+   "number": "А4 6202",
+   "airline": "Azimut",
+   "to": "Mineralnye Vody",
+   "to_name": "Mineralnye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T14:15:00Z",
+   "actual": "2026-12-08T14:30:00Z"
   }
  },
  "fetched": [
@@ -202,6 +222,7 @@
   "2026-12-08T06:07:24Z",
   "2026-12-08T08:07:24Z",
   "2026-12-08T10:07:33Z",
-  "2026-12-08T12:07:28Z"
+  "2026-12-08T12:07:28Z",
+  "2026-12-08T14:07:25Z"
  ]
 }

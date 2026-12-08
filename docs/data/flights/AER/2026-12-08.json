@@ -188,7 +188,7 @@
    "to": "Hurghada",
    "to_name": "Hurghada",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-08T11:58:00Z",
    "actual": "2026-12-08T11:58:00Z"
   },
@@ -201,6 +201,36 @@
    "status": "Boarding",
    "scheduled": "2026-12-08T12:35:00Z",
    "actual": "2026-12-08T12:35:00Z"
+  },
+  "FV 6570|2026-12-08T12:24:00Z": {
+   "number": "FV 6570",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-08T12:24:00Z",
+   "actual": "2026-12-08T12:24:00Z"
+  },
+  "SU 1125|2026-12-08T14:05:00Z": {
+   "number": "SU 1125",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T14:05:00Z",
+   "actual": "2026-12-08T14:05:00Z"
+  },
+  "SU 1151|2026-12-08T13:05:00Z": {
+   "number": "SU 1151",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-08T13:05:00Z",
+   "actual": "2026-12-08T15:05:00Z"
   }
  },
  "fetched": [
@@ -211,6 +241,7 @@
   "2026-12-08T06:07:24Z",
   "2026-12-08T08:07:24Z",
   "2026-12-08T10:07:33Z",
-  "2026-12-08T12:07:28Z"
+  "2026-12-08T12:07:28Z",
+  "2026-12-08T14:07:25Z"
  ]
 }

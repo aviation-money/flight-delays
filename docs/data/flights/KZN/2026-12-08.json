@@ -228,9 +228,9 @@
    "to": "Istanbul (Havalimani New)",
    "to_name": "Istanbul (Havalimani New)",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T12:05:00Z",
-   "actual": "2026-12-08T12:30:00Z"
+   "actual": "2026-12-08T13:38:00Z"
   },
   "SU 1197|2026-12-08T12:35:00Z": {
    "number": "SU 1197",
@@ -238,9 +238,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320 (Sharklets)",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T12:35:00Z",
-   "actual": "2026-12-08T12:35:00Z"
+   "actual": "2026-12-08T13:02:00Z"
+  },
+  "N4 250|2026-12-08T10:30:00Z": {
+   "number": "N4 250",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Embraer 190",
+   "status": "Departed",
+   "scheduled": "2026-12-08T10:30:00Z",
+   "actual": "2026-12-08T11:13:00Z"
+  },
+  "EO 725|2026-12-08T14:15:00Z": {
+   "number": "EO 725",
+   "airline": "Pegas Fly",
+   "to": "ASF",
+   "to_name": "Astrakhan",
+   "model": "Embraer 190",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T14:15:00Z",
+   "actual": "2026-12-08T14:15:00Z"
   }
  },
  "fetched": [
@@ -251,6 +271,7 @@
   "2026-12-08T06:07:24Z",
   "2026-12-08T08:07:24Z",
   "2026-12-08T10:07:33Z",
-  "2026-12-08T12:07:28Z"
+  "2026-12-08T12:07:28Z",
+  "2026-12-08T14:07:25Z"
  ]
 }

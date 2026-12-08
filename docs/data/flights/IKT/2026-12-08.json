@@ -438,7 +438,7 @@
    "to": "HTA",
    "to_name": "Chita",
    "model": "Bombardier CRJ",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-08T10:30:00Z",
    "actual": null
   },
@@ -471,6 +471,16 @@
    "status": "Unknown",
    "scheduled": "2026-12-08T12:10:00Z",
    "actual": null
+  },
+  "S7 6325|2026-12-08T13:55:00Z": {
+   "number": "S7 6325",
+   "airline": "S7",
+   "to": "PVG",
+   "to_name": "Shanghai",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-08T13:55:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -484,6 +494,7 @@
   "2026-12-08T06:07:24Z",
   "2026-12-08T08:07:24Z",
   "2026-12-08T10:07:33Z",
-  "2026-12-08T12:07:28Z"
+  "2026-12-08T12:07:28Z",
+  "2026-12-08T14:07:25Z"
  ]
 }

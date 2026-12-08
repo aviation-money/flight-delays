@@ -68,9 +68,9 @@
    "to": "Varandey",
    "to_name": "Varandey",
    "model": "An-24",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-08T10:30:00Z",
-   "actual": "2026-12-08T10:30:00Z"
+   "actual": "2026-12-08T13:08:00Z"
   },
   "СИ 9641|2026-12-08T12:00:00Z": {
    "number": "СИ 9641",
@@ -88,9 +88,19 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T12:55:00Z",
-   "actual": "2026-12-08T12:55:00Z"
+   "actual": "2026-12-08T12:50:00Z"
+  },
+  "СИ 9641|2026-12-08T12:30:00Z": {
+   "number": "СИ 9641",
+   "airline": "Arktika",
+   "to": "Moskva Ramenskoe",
+   "to_name": "Moskva Ramenskoe",
+   "model": "Yak 42",
+   "status": "Departed",
+   "scheduled": "2026-12-08T12:30:00Z",
+   "actual": "2026-12-08T13:14:00Z"
   }
  },
  "fetched": [
@@ -101,6 +111,7 @@
   "2026-12-08T06:07:24Z",
   "2026-12-08T08:07:24Z",
   "2026-12-08T10:07:33Z",
-  "2026-12-08T12:07:28Z"
+  "2026-12-08T12:07:28Z",
+  "2026-12-08T14:07:25Z"
  ]
 }
