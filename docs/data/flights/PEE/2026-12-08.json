@@ -8,9 +8,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T00:10:00Z",
-   "actual": "2026-12-08T00:10:00Z"
+   "actual": "2026-12-08T00:38:00Z"
   },
   "DP 434|2026-12-08T00:50:00Z": {
    "number": "DP 434",
@@ -18,14 +18,55 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T00:50:00Z",
-   "actual": "2026-12-08T00:50:00Z"
+   "actual": "2026-12-08T01:35:00Z"
+  },
+  "FV 6582|2026-12-08T01:30:00Z": {
+   "number": "FV 6582",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T01:30:00Z",
+   "actual": "2026-12-08T01:30:00Z"
+  },
+  "SU 1395|2026-12-08T02:20:00Z": {
+   "number": "SU 1395",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T02:20:00Z",
+   "actual": "2026-12-08T02:20:00Z"
+  },
+  "A4 6018|2026-12-08T02:10:00Z": {
+   "number": "A4 6018",
+   "airline": "Azimuth",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T02:10:00Z",
+   "actual": "2026-12-08T02:50:00Z"
+  },
+  "A4 4028|2026-12-08T02:55:00Z": {
+   "number": "A4 4028",
+   "airline": "Azimuth",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-08T02:55:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-07T20:07:24Z",
   "2026-12-07T22:07:24Z",
-  "2026-12-08T00:07:25Z"
+  "2026-12-08T00:07:25Z",
+  "2026-12-08T02:07:25Z"
  ]
 }

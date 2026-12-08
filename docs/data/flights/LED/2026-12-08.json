@@ -158,9 +158,9 @@
    "to": "NYM",
    "to_name": "Nadym",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T23:50:00Z",
-   "actual": "2026-12-07T23:50:00Z"
+   "actual": "2026-12-08T00:05:00Z"
   },
   "VF 292|2026-12-08T00:35:00Z": {
    "number": "VF 292",
@@ -168,13 +168,44 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T00:35:00Z",
-   "actual": "2026-12-08T00:35:00Z"
+   "actual": "2026-12-08T00:42:00Z"
+  },
+  "JU 125|2026-12-08T01:10:00Z": {
+   "number": "JU 125",
+   "airline": "Air Serbia",
+   "to": "BEG",
+   "to_name": "Belgrade",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-08T01:10:00Z",
+   "actual": "2026-12-08T00:56:00Z"
+  },
+  "SU 732|2026-12-08T01:10:00Z": {
+   "number": "SU 732",
+   "airline": "Aeroflot",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Airbus A330-300",
+   "status": "Boarding",
+   "scheduled": "2026-12-08T01:10:00Z",
+   "actual": "2026-12-08T02:10:00Z"
+  },
+  "FV 6810|2026-12-08T03:00:00Z": {
+   "number": "FV 6810",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-08T03:00:00Z",
+   "actual": "2026-12-08T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-07T22:07:24Z",
-  "2026-12-08T00:07:25Z"
+  "2026-12-08T00:07:25Z",
+  "2026-12-08T02:07:25Z"
  ]
 }

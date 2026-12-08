@@ -88,7 +88,7 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-07T21:05:00Z",
    "actual": "2026-12-07T21:35:00Z"
   },
@@ -130,7 +130,7 @@
    "model": "De Havilland Canada DHC-6 Twin Otter",
    "status": "Expected",
    "scheduled": "2026-12-07T23:25:00Z",
-   "actual": "2026-12-07T23:25:00Z"
+   "actual": "2026-12-07T23:55:00Z"
   },
   "HZ 5616|2026-12-08T00:30:00Z": {
    "number": "HZ 5616",
@@ -140,7 +140,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-08T00:30:00Z",
-   "actual": "2026-12-08T00:30:00Z"
+   "actual": "2026-12-08T01:20:00Z"
   },
   "U6 572|2026-12-07T22:20:00Z": {
    "number": "U6 572",
@@ -150,7 +150,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-07T22:20:00Z",
-   "actual": "2026-12-08T00:30:00Z"
+   "actual": "2026-12-08T00:57:00Z"
   },
   "HZ 5680|2026-12-08T00:40:00Z": {
    "number": "HZ 5680",
@@ -160,7 +160,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-08T00:40:00Z",
-   "actual": "2026-12-08T00:40:00Z"
+   "actual": "2026-12-08T01:13:00Z"
   },
   "SU 644|2026-12-08T00:50:00Z": {
    "number": "SU 644",
@@ -170,7 +170,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-08T00:50:00Z",
-   "actual": "2026-12-08T00:50:00Z"
+   "actual": "2026-12-08T01:39:00Z"
   },
   "FV 5701|2026-12-08T01:00:00Z": {
    "number": "FV 5701",
@@ -180,7 +180,27 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-08T01:00:00Z",
-   "actual": "2026-12-08T01:00:00Z"
+   "actual": "2026-12-08T01:24:00Z"
+  },
+  "SU 1705|2026-12-08T02:05:00Z": {
+   "number": "SU 1705",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-08T02:05:00Z",
+   "actual": "2026-12-08T02:05:00Z"
+  },
+  "S7 6219|2026-12-08T03:00:00Z": {
+   "number": "S7 6219",
+   "airline": "S7",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-08T03:00:00Z",
+   "actual": "2026-12-08T03:00:00Z"
   }
  },
  "fetched": [
@@ -189,6 +209,7 @@
   "2026-12-07T18:07:26Z",
   "2026-12-07T20:07:24Z",
   "2026-12-07T22:07:24Z",
-  "2026-12-08T00:07:25Z"
+  "2026-12-08T00:07:25Z",
+  "2026-12-08T02:07:25Z"
  ]
 }

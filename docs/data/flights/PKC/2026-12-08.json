@@ -38,9 +38,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-07T23:30:00Z",
-   "actual": "2026-12-07T23:35:00Z"
+   "actual": "2026-12-07T23:56:00Z"
   },
   "PTK 9471|2026-12-07T23:40:00Z": {
    "number": "PTK 9471",
@@ -51,6 +51,16 @@
    "status": "Departed",
    "scheduled": "2026-12-07T23:40:00Z",
    "actual": "2026-12-07T23:44:00Z"
+  },
+  "SU 1731|2026-12-08T01:25:00Z": {
+   "number": "SU 1731",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T01:25:00Z",
+   "actual": "2026-12-08T02:15:00Z"
   }
  },
  "fetched": [
@@ -60,6 +70,7 @@
   "2026-12-07T18:07:26Z",
   "2026-12-07T20:07:24Z",
   "2026-12-07T22:07:24Z",
-  "2026-12-08T00:07:25Z"
+  "2026-12-08T00:07:25Z",
+  "2026-12-08T02:07:25Z"
  ]
 }
