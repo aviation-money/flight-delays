@@ -78,9 +78,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T08:00:00Z",
-   "actual": "2026-12-08T08:00:00Z"
+   "actual": "2026-12-08T08:32:00Z"
   },
   "NF 973|2026-12-08T09:00:00Z": {
    "number": "NF 973",
@@ -88,9 +88,19 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "Mil Mi",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T09:00:00Z",
-   "actual": "2026-12-08T09:00:00Z"
+   "actual": "2026-12-08T09:14:00Z"
+  },
+  "A2 113|2026-12-08T09:10:00Z": {
+   "number": "A2 113",
+   "airline": "A2",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "An-24",
+   "status": "Departed",
+   "scheduled": "2026-12-08T09:10:00Z",
+   "actual": "2026-12-08T09:11:00Z"
   }
  },
  "fetched": [
@@ -100,6 +110,7 @@
   "2026-12-08T02:07:25Z",
   "2026-12-08T04:07:30Z",
   "2026-12-08T06:07:24Z",
-  "2026-12-08T08:07:24Z"
+  "2026-12-08T08:07:24Z",
+  "2026-12-08T10:07:33Z"
  ]
 }
