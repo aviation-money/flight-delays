@@ -67,7 +67,7 @@
    "airline": "S7",
    "to": "OVB",
    "to_name": "Novosibirsk",
-   "model": "Airbus A321",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-09T10:10:00Z",
    "actual": "2026-12-09T10:32:00Z"
@@ -88,9 +88,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T08:05:00Z",
-   "actual": "2026-12-09T12:00:00Z"
+   "actual": "2026-12-09T12:07:00Z"
   },
   "S7 2042|2026-12-09T11:05:00Z": {
    "number": "S7 2042",
@@ -118,9 +118,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T10:35:00Z",
-   "actual": "2026-12-09T11:46:00Z"
+   "actual": "2026-12-09T11:51:00Z"
   },
   "SU 1137|2026-12-09T10:20:00Z": {
    "number": "SU 1137",
@@ -128,7 +128,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T10:20:00Z",
    "actual": "2026-12-09T11:49:00Z"
   },
@@ -138,9 +138,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Boarding",
    "scheduled": "2026-12-09T11:15:00Z",
-   "actual": "2026-12-09T12:35:00Z"
+   "actual": "2026-12-09T13:55:00Z"
   },
   "A4 5029|2026-12-09T13:00:00Z": {
    "number": "A4 5029",
@@ -150,7 +150,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-09T13:00:00Z",
-   "actual": "2026-12-09T13:00:00Z"
+   "actual": "2026-12-09T13:33:00Z"
   },
   "SU 1151|2026-12-09T13:05:00Z": {
    "number": "SU 1151",
@@ -161,6 +161,36 @@
    "status": "Expected",
    "scheduled": "2026-12-09T13:05:00Z",
    "actual": "2026-12-09T13:05:00Z"
+  },
+  "YC 186|2026-12-09T14:20:00Z": {
+   "number": "YC 186",
+   "airline": "Yamal",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T14:20:00Z",
+   "actual": "2026-12-09T14:45:00Z"
+  },
+  "Y7 401|2026-12-09T13:35:00Z": {
+   "number": "Y7 401",
+   "airline": "NordStar",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T13:35:00Z",
+   "actual": "2026-12-09T14:50:00Z"
+  },
+  "DP 112|2026-12-09T05:40:00Z": {
+   "number": "DP 112",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-09T05:40:00Z",
+   "actual": "2026-12-09T15:05:00Z"
   }
  },
  "fetched": [
@@ -171,6 +201,7 @@
   "2026-12-09T06:07:26Z",
   "2026-12-09T08:07:31Z",
   "2026-12-09T10:07:23Z",
-  "2026-12-09T12:07:34Z"
+  "2026-12-09T12:07:34Z",
+  "2026-12-09T14:07:27Z"
  ]
 }
