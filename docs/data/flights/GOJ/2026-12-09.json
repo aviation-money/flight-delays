@@ -38,9 +38,19 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T14:05:00Z",
-   "actual": "2026-12-09T14:05:00Z"
+   "actual": "2026-12-09T14:58:00Z"
+  },
+  "SU 1225|2026-12-09T16:25:00Z": {
+   "number": "SU 1225",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T16:25:00Z",
+   "actual": "2026-12-09T17:00:00Z"
   }
  },
  "fetched": [
@@ -52,6 +62,7 @@
   "2026-12-09T08:07:31Z",
   "2026-12-09T10:07:23Z",
   "2026-12-09T12:07:34Z",
-  "2026-12-09T14:07:27Z"
+  "2026-12-09T14:07:27Z",
+  "2026-12-09T16:07:25Z"
  ]
 }

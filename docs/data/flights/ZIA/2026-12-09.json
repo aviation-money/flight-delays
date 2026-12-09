@@ -58,9 +58,29 @@
    "to": "TLV",
    "to_name": "Tel Aviv Yafo",
    "model": "Tu-204",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T14:40:00Z",
-   "actual": "2026-12-09T14:40:00Z"
+   "actual": "2026-12-09T15:22:00Z"
+  },
+  "U6 2461|2026-12-09T15:10:00Z": {
+   "number": "U6 2461",
+   "airline": "Ural",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-09T15:10:00Z",
+   "actual": "2026-12-09T15:15:00Z"
+  },
+  "U6 2447|2026-12-09T16:00:00Z": {
+   "number": "U6 2447",
+   "airline": "Ural",
+   "to": "OSS",
+   "to_name": "Osh",
+   "model": "Airbus A321",
+   "status": "Canceled",
+   "scheduled": "2026-12-09T16:00:00Z",
+   "actual": "2026-12-09T16:00:00Z"
   }
  },
  "fetched": [
@@ -72,6 +92,7 @@
   "2026-12-09T08:07:31Z",
   "2026-12-09T10:07:23Z",
   "2026-12-09T12:07:34Z",
-  "2026-12-09T14:07:27Z"
+  "2026-12-09T14:07:27Z",
+  "2026-12-09T16:07:25Z"
  ]
 }

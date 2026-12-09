@@ -367,7 +367,7 @@
    "airline": "EgyptAir",
    "to": "CAI",
    "to_name": "Cairo",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-800 (winglets)",
    "status": "CheckIn",
    "scheduled": "2026-12-09T12:45:00Z",
    "actual": "2026-12-09T12:45:00Z"
@@ -378,7 +378,7 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T13:00:00Z",
    "actual": "2026-12-09T13:00:00Z"
   },
@@ -387,7 +387,7 @@
    "airline": "Emirates",
    "to": "DXB",
    "to_name": "Dubai",
-   "model": "Airbus A380-800",
+   "model": "Airbus A380",
    "status": "CheckIn",
    "scheduled": "2026-12-09T13:25:00Z",
    "actual": "2026-12-09T13:25:00Z"
@@ -428,7 +428,7 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T14:15:00Z",
    "actual": "2026-12-09T14:15:00Z"
   },
@@ -441,6 +441,56 @@
    "status": "CheckIn",
    "scheduled": "2026-12-09T14:45:00Z",
    "actual": "2026-12-09T14:45:00Z"
+  },
+  "S7 3007|2026-12-09T15:20:00Z": {
+   "number": "S7 3007",
+   "airline": "S7",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Airbus A321-200 (Sharklets)",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T15:20:00Z",
+   "actual": "2026-12-09T15:20:00Z"
+  },
+  "S7 3031|2026-12-09T15:50:00Z": {
+   "number": "S7 3031",
+   "airline": "S7",
+   "to": "UUD",
+   "to_name": "Ulan-Ude",
+   "model": "Airbus A320-200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T15:50:00Z",
+   "actual": "2026-12-09T15:50:00Z"
+  },
+  "EK 132|2026-12-09T16:00:00Z": {
+   "number": "EK 132",
+   "airline": "Emirates",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Airbus A380-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T16:00:00Z",
+   "actual": "2026-12-09T16:00:00Z"
+  },
+  "U6 93|2026-12-09T16:40:00Z": {
+   "number": "U6 93",
+   "airline": "Ural",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T16:40:00Z",
+   "actual": "2026-12-09T16:40:00Z"
+  },
+  "U6 2771|2026-12-09T16:45:00Z": {
+   "number": "U6 2771",
+   "airline": "Ural",
+   "to": "SKD",
+   "to_name": "Samarkand",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T16:45:00Z",
+   "actual": "2026-12-09T16:45:00Z"
   }
  },
  "fetched": [
@@ -452,6 +502,7 @@
   "2026-12-09T08:07:31Z",
   "2026-12-09T10:07:23Z",
   "2026-12-09T12:07:34Z",
-  "2026-12-09T14:07:27Z"
+  "2026-12-09T14:07:27Z",
+  "2026-12-09T16:07:25Z"
  ]
 }

@@ -128,9 +128,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T13:15:00Z",
-   "actual": "2026-12-09T13:15:00Z"
+   "actual": "2026-12-09T14:15:00Z"
   },
   "N4 883|2026-12-09T13:25:00Z": {
    "number": "N4 883",
@@ -148,9 +148,29 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T09:00:00Z",
-   "actual": "2026-12-09T14:25:00Z"
+   "actual": "2026-12-09T14:45:00Z"
+  },
+  "RT 245|2026-12-09T15:00:00Z": {
+   "number": "RT 245",
+   "airline": "UVT Aero",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Bombardier",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T15:00:00Z",
+   "actual": "2026-12-09T15:30:00Z"
+  },
+  "SU 1769|2026-12-09T15:25:00Z": {
+   "number": "SU 1769",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-09T15:25:00Z",
+   "actual": "2026-12-09T16:15:00Z"
   }
  },
  "fetched": [
@@ -163,6 +183,7 @@
   "2026-12-09T08:07:31Z",
   "2026-12-09T10:07:23Z",
   "2026-12-09T12:07:34Z",
-  "2026-12-09T14:07:27Z"
+  "2026-12-09T14:07:27Z",
+  "2026-12-09T16:07:25Z"
  ]
 }

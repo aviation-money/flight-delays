@@ -138,9 +138,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T13:50:00Z",
-   "actual": "2026-12-09T13:50:00Z"
+   "actual": "2026-12-09T14:17:00Z"
+  },
+  "S7 1074|2026-12-09T16:50:00Z": {
+   "number": "S7 1074",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T16:50:00Z",
+   "actual": "2026-12-09T16:50:00Z"
+  },
+  "RT 246|2026-12-09T17:05:00Z": {
+   "number": "RT 246",
+   "airline": "UVT Aero",
+   "to": "PEE",
+   "to_name": "Perm",
+   "model": "Bombardier CRJ200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T17:05:00Z",
+   "actual": "2026-12-09T17:05:00Z"
   }
  },
  "fetched": [
@@ -153,6 +173,7 @@
   "2026-12-09T08:07:31Z",
   "2026-12-09T10:07:23Z",
   "2026-12-09T12:07:34Z",
-  "2026-12-09T14:07:27Z"
+  "2026-12-09T14:07:27Z",
+  "2026-12-09T16:07:25Z"
  ]
 }
