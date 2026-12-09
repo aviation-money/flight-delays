@@ -78,9 +78,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T04:40:00Z",
-   "actual": "2026-12-09T06:10:00Z"
+   "actual": "2026-12-09T06:32:00Z"
   },
   "4G 9826|2026-12-09T05:10:00Z": {
    "number": "4G 9826",
@@ -98,9 +98,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-09T05:25:00Z",
-   "actual": "2026-12-09T06:10:00Z"
+   "actual": "2026-12-09T07:07:00Z"
   },
   "YC 22|2026-12-09T06:40:00Z": {
    "number": "YC 22",
@@ -108,9 +108,29 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T06:40:00Z",
-   "actual": "2026-12-09T06:40:00Z"
+   "actual": "2026-12-09T07:00:00Z"
+  },
+  "WZ 5304|2026-12-09T02:20:00Z": {
+   "number": "WZ 5304",
+   "airline": "Red Wings",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-09T02:20:00Z",
+   "actual": "2026-12-09T06:55:00Z"
+  },
+  "UT 542|2026-12-09T07:30:00Z": {
+   "number": "UT 542",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-500",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T07:30:00Z",
+   "actual": "2026-12-09T08:00:00Z"
   }
  },
  "fetched": [
@@ -119,6 +139,7 @@
   "2026-12-09T00:07:25Z",
   "2026-12-09T02:07:26Z",
   "2026-12-09T04:07:25Z",
-  "2026-12-09T06:07:26Z"
+  "2026-12-09T06:07:26Z",
+  "2026-12-09T08:07:31Z"
  ]
 }

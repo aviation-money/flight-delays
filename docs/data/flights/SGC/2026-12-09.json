@@ -138,9 +138,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-400",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T04:20:00Z",
-   "actual": "2026-12-09T07:00:00Z"
+   "actual": "2026-12-09T07:30:00Z"
   },
   "UT 205|2026-12-09T04:40:00Z": {
    "number": "UT 205",
@@ -148,9 +148,19 @@
    "to": "PEE",
    "to_name": "Perm",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "CheckIn",
    "scheduled": "2026-12-09T04:40:00Z",
-   "actual": "2026-12-09T07:00:00Z"
+   "actual": "2026-12-09T09:00:00Z"
+  },
+  "UT 139|2026-12-09T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T08:25:00Z",
+   "actual": "2026-12-09T08:25:00Z"
   }
  },
  "fetched": [
@@ -159,6 +169,7 @@
   "2026-12-09T00:07:25Z",
   "2026-12-09T02:07:26Z",
   "2026-12-09T04:07:25Z",
-  "2026-12-09T06:07:26Z"
+  "2026-12-09T06:07:26Z",
+  "2026-12-09T08:07:31Z"
  ]
 }

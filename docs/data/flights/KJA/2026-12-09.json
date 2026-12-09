@@ -218,7 +218,7 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T03:10:00Z",
    "actual": null
   },
@@ -228,7 +228,7 @@
    "to": "HTA",
    "to_name": "Chita",
    "model": "Sukhoi Superjet 100-95",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T03:50:00Z",
    "actual": null
   },
@@ -247,9 +247,19 @@
    "airline": "Azimuth",
    "to": "UFA",
    "to_name": "Ufa",
-   "model": "Sukhoi Superjet 100-95",
+   "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-09T04:30:00Z",
+   "actual": null
+  },
+  "S7 5308|2026-12-09T07:50:00Z": {
+   "number": "S7 5308",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-09T07:50:00Z",
    "actual": null
   }
  },
@@ -260,6 +270,7 @@
   "2026-12-09T00:07:25Z",
   "2026-12-09T02:07:26Z",
   "2026-12-09T04:07:25Z",
-  "2026-12-09T06:07:26Z"
+  "2026-12-09T06:07:26Z",
+  "2026-12-09T08:07:31Z"
  ]
 }

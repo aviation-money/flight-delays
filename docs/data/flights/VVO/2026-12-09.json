@@ -168,7 +168,7 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T03:55:00Z",
    "actual": "2026-12-09T04:04:00Z"
   },
@@ -208,7 +208,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T05:20:00Z",
    "actual": "2026-12-09T05:30:00Z"
   },
@@ -218,9 +218,9 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T06:15:00Z",
-   "actual": "2026-12-09T06:15:00Z"
+   "actual": "2026-12-09T06:29:00Z"
   },
   "HZ 5602|2026-12-09T06:35:00Z": {
    "number": "HZ 5602",
@@ -228,9 +228,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T06:35:00Z",
-   "actual": "2026-12-09T06:35:00Z"
+   "actual": "2026-12-09T06:40:00Z"
   },
   "CA 810|2026-12-09T06:50:00Z": {
    "number": "CA 810",
@@ -240,7 +240,7 @@
    "model": "Airbus A321",
    "status": "Expected",
    "scheduled": "2026-12-09T06:50:00Z",
-   "actual": "2026-12-09T06:50:00Z"
+   "actual": "2026-12-09T07:00:00Z"
   },
   "FV 5752|2026-12-09T07:00:00Z": {
    "number": "FV 5752",
@@ -250,7 +250,27 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-09T07:00:00Z",
-   "actual": "2026-12-09T07:00:00Z"
+   "actual": "2026-12-09T07:23:00Z"
+  },
+  "SU 1701|2026-12-09T06:05:00Z": {
+   "number": "SU 1701",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A330-300",
+   "status": "Expected",
+   "scheduled": "2026-12-09T06:05:00Z",
+   "actual": "2026-12-09T08:35:00Z"
+  },
+  "KN 878|2026-12-09T09:05:00Z": {
+   "number": "KN 878",
+   "airline": "China United",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-09T09:05:00Z",
+   "actual": "2026-12-09T09:05:00Z"
   }
  },
  "fetched": [
@@ -262,6 +282,7 @@
   "2026-12-09T00:07:25Z",
   "2026-12-09T02:07:26Z",
   "2026-12-09T04:07:25Z",
-  "2026-12-09T06:07:26Z"
+  "2026-12-09T06:07:26Z",
+  "2026-12-09T08:07:31Z"
  ]
 }

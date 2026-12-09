@@ -158,9 +158,9 @@
    "to": "TOF",
    "to_name": "Tomsk",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Expected",
    "scheduled": "2026-12-09T04:35:00Z",
-   "actual": "2026-12-09T07:00:00Z"
+   "actual": "2026-12-09T08:30:00Z"
   },
   "FV 6822|2026-12-09T05:00:00Z": {
    "number": "FV 6822",
@@ -178,9 +178,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T05:40:00Z",
-   "actual": "2026-12-09T06:10:00Z"
+   "actual": "2026-12-09T06:33:00Z"
   },
   "YC 9741|2026-12-09T06:35:00Z": {
    "number": "YC 9741",
@@ -188,9 +188,19 @@
    "to": "Sabetta",
    "to_name": "Sabetta",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T06:35:00Z",
-   "actual": "2026-12-09T06:35:00Z"
+   "actual": "2026-12-09T06:44:00Z"
+  },
+  "SU 1505|2026-12-09T08:25:00Z": {
+   "number": "SU 1505",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-09T08:25:00Z",
+   "actual": "2026-12-09T08:25:00Z"
   }
  },
  "fetched": [
@@ -199,6 +209,7 @@
   "2026-12-09T00:07:25Z",
   "2026-12-09T02:07:26Z",
   "2026-12-09T04:07:25Z",
-  "2026-12-09T06:07:26Z"
+  "2026-12-09T06:07:26Z",
+  "2026-12-09T08:07:31Z"
  ]
 }
