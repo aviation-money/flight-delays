@@ -18,9 +18,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Delayed",
+   "status": "GateClosed",
    "scheduled": "2026-12-09T01:05:00Z",
-   "actual": "2026-12-09T09:05:00Z"
+   "actual": "2026-12-09T10:00:00Z"
+  },
+  "WZ 5050|2026-12-09T04:50:00Z": {
+   "number": "WZ 5050",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-09T04:50:00Z",
+   "actual": "2026-12-09T10:00:00Z"
   }
  },
  "fetched": [
@@ -30,6 +40,7 @@
   "2026-12-09T02:07:26Z",
   "2026-12-09T04:07:25Z",
   "2026-12-09T06:07:26Z",
-  "2026-12-09T08:07:31Z"
+  "2026-12-09T08:07:31Z",
+  "2026-12-09T10:07:23Z"
  ]
 }

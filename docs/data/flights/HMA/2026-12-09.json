@@ -78,9 +78,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T00:25:00Z",
-   "actual": "2026-12-09T09:00:00Z"
+   "actual": "2026-12-09T09:23:00Z"
   },
   "NF 975|2026-12-09T07:40:00Z": {
    "number": "NF 975",
@@ -88,9 +88,9 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "Mil Mi",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T07:40:00Z",
-   "actual": "2026-12-09T07:40:00Z"
+   "actual": "2026-12-09T08:22:00Z"
   },
   "A2 321|2026-12-09T07:40:00Z": {
    "number": "A2 321",
@@ -101,6 +101,26 @@
    "status": "Departed",
    "scheduled": "2026-12-09T07:40:00Z",
    "actual": "2026-12-09T07:56:00Z"
+  },
+  "UT 305|2026-12-09T09:50:00Z": {
+   "number": "UT 305",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T09:50:00Z",
+   "actual": "2026-12-09T09:50:00Z"
+  },
+  "NF 979|2026-12-09T09:40:00Z": {
+   "number": "NF 979",
+   "airline": "Air Vanuatu",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Mil Mi",
+   "status": "Departed",
+   "scheduled": "2026-12-09T09:40:00Z",
+   "actual": "2026-12-09T09:53:00Z"
   }
  },
  "fetched": [
@@ -110,6 +130,7 @@
   "2026-12-09T02:07:26Z",
   "2026-12-09T04:07:25Z",
   "2026-12-09T06:07:26Z",
-  "2026-12-09T08:07:31Z"
+  "2026-12-09T08:07:31Z",
+  "2026-12-09T10:07:23Z"
  ]
 }

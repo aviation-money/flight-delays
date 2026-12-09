@@ -35,12 +35,72 @@
   "A4 5069|2026-12-09T06:40:00Z": {
    "number": "A4 5069",
    "airline": "Azimuth",
-   "to": "Istanbul",
+   "to": "IST",
    "to_name": "Istanbul",
    "model": "Sukhoi Superjet 100",
    "status": "Departed",
    "scheduled": "2026-12-09T06:40:00Z",
    "actual": "2026-12-09T07:07:00Z"
+  },
+  "FV 6201|2026-12-09T05:25:00Z": {
+   "number": "FV 6201",
+   "airline": "Rossiya",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-09T05:25:00Z",
+   "actual": "2026-12-09T09:25:00Z"
+  },
+  "EY 858|2026-12-09T10:25:00Z": {
+   "number": "EY 858",
+   "airline": "Etihad",
+   "to": "AUH",
+   "to_name": "Abu Dhabi",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T10:25:00Z",
+   "actual": "2026-12-09T10:25:00Z"
+  },
+  "S7 5104|2026-12-09T10:10:00Z": {
+   "number": "S7 5104",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-09T10:10:00Z",
+   "actual": "2026-12-09T10:40:00Z"
+  },
+  "DP 329|2026-12-09T10:15:00Z": {
+   "number": "DP 329",
+   "airline": "Pobeda",
+   "to": "GSV",
+   "to_name": "Saratov",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T10:15:00Z",
+   "actual": "2026-12-09T10:45:00Z"
+  },
+  "SU 1153|2026-12-09T08:05:00Z": {
+   "number": "SU 1153",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-09T08:05:00Z",
+   "actual": "2026-12-09T10:50:00Z"
+  },
+  "S7 2042|2026-12-09T11:05:00Z": {
+   "number": "S7 2042",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-09T11:05:00Z",
+   "actual": "2026-12-09T11:05:00Z"
   }
  },
  "fetched": [
@@ -49,6 +109,7 @@
   "2026-12-09T02:07:26Z",
   "2026-12-09T04:07:25Z",
   "2026-12-09T06:07:26Z",
-  "2026-12-09T08:07:31Z"
+  "2026-12-09T08:07:31Z",
+  "2026-12-09T10:07:23Z"
  ]
 }

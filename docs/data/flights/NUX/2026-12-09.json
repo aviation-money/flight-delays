@@ -128,9 +128,19 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T07:30:00Z",
-   "actual": "2026-12-09T08:00:00Z"
+   "actual": "2026-12-09T08:17:00Z"
+  },
+  "YC 187|2026-12-09T05:40:00Z": {
+   "number": "YC 187",
+   "airline": "Yamal",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-09T05:40:00Z",
+   "actual": "2026-12-09T10:40:00Z"
   }
  },
  "fetched": [
@@ -140,6 +150,7 @@
   "2026-12-09T02:07:26Z",
   "2026-12-09T04:07:25Z",
   "2026-12-09T06:07:26Z",
-  "2026-12-09T08:07:31Z"
+  "2026-12-09T08:07:31Z",
+  "2026-12-09T10:07:23Z"
  ]
 }

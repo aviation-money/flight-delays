@@ -81,6 +81,36 @@
    "status": "Unknown",
    "scheduled": "2026-12-09T07:00:00Z",
    "actual": null
+  },
+  "SU 1311|2026-12-09T09:10:00Z": {
+   "number": "SU 1311",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-09T09:10:00Z",
+   "actual": "2026-12-09T09:19:00Z"
+  },
+  "DP 6914|2026-12-09T09:05:00Z": {
+   "number": "DP 6914",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-09T09:05:00Z",
+   "actual": "2026-12-09T09:30:00Z"
+  },
+  "A4 1128|2026-12-09T10:35:00Z": {
+   "number": "A4 1128",
+   "airline": "Azimuth",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-09T10:35:00Z",
+   "actual": "2026-12-09T10:35:00Z"
   }
  },
  "fetched": [
@@ -89,6 +119,7 @@
   "2026-12-09T02:07:26Z",
   "2026-12-09T04:07:25Z",
   "2026-12-09T06:07:26Z",
-  "2026-12-09T08:07:31Z"
+  "2026-12-09T08:07:31Z",
+  "2026-12-09T10:07:23Z"
  ]
 }

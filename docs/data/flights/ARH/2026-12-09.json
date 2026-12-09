@@ -37,10 +37,20 @@
    "airline": "Smartavia",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737",
-   "status": "CheckIn",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-12-09T08:15:00Z",
-   "actual": "2026-12-09T08:15:00Z"
+   "actual": "2026-12-09T08:33:00Z"
+  },
+  "SU 1333|2026-12-09T10:00:00Z": {
+   "number": "SU 1333",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T10:00:00Z",
+   "actual": "2026-12-09T10:00:00Z"
   }
  },
  "fetched": [
@@ -49,6 +59,7 @@
   "2026-12-09T02:07:26Z",
   "2026-12-09T04:07:25Z",
   "2026-12-09T06:07:26Z",
-  "2026-12-09T08:07:31Z"
+  "2026-12-09T08:07:31Z",
+  "2026-12-09T10:07:23Z"
  ]
 }
