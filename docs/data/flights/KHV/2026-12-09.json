@@ -138,9 +138,9 @@
    "to": "Kamran",
    "to_name": "Kamran",
    "model": "Airbus A321 NEO",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T01:20:00Z",
-   "actual": "2026-12-09T01:20:00Z"
+   "actual": "2026-12-09T02:23:00Z"
   },
   "SU 1711|2026-12-09T02:20:00Z": {
    "number": "SU 1711",
@@ -148,9 +148,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300ER",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T02:20:00Z",
-   "actual": "2026-12-09T02:20:00Z"
+   "actual": "2026-12-09T02:34:00Z"
   },
   "ТГ 2657|2026-12-09T01:10:00Z": {
    "number": "ТГ 2657",
@@ -160,7 +160,67 @@
    "model": "Mil Mi-8",
    "status": "Delayed",
    "scheduled": "2026-12-09T01:10:00Z",
-   "actual": "2026-12-09T02:30:00Z"
+   "actual": "2026-12-09T04:00:00Z"
+  },
+  "FV 2477|2026-12-09T03:25:00Z": {
+   "number": "FV 2477",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-09T03:25:00Z",
+   "actual": "2026-12-09T03:29:00Z"
+  },
+  "HZ 4008|2026-12-09T03:30:00Z": {
+   "number": "HZ 4008",
+   "airline": "Aurora",
+   "to": "OHH",
+   "to_name": "Okha",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Departed",
+   "scheduled": "2026-12-09T03:30:00Z",
+   "actual": "2026-12-09T03:41:00Z"
+  },
+  "FV 5707|2026-12-09T04:00:00Z": {
+   "number": "FV 5707",
+   "airline": "Rossiya",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-09T04:00:00Z",
+   "actual": "2026-12-09T04:00:00Z"
+  },
+  "HZ 5628|2026-12-09T04:00:00Z": {
+   "number": "HZ 5628",
+   "airline": "Aurora",
+   "to": "Yuzhno-Sakhalinsk",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Canceled",
+   "scheduled": "2026-12-09T04:00:00Z",
+   "actual": "2026-12-09T04:00:00Z"
+  },
+  "НИ 469|2026-12-09T04:00:00Z": {
+   "number": "НИ 469",
+   "airline": "Khabavia",
+   "to": "BQG",
+   "to_name": "Bogorodskoye",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-09T04:00:00Z",
+   "actual": "2026-12-09T04:00:00Z"
+  },
+  "S7 6523|2026-12-09T05:00:00Z": {
+   "number": "S7 6523",
+   "airline": "S7",
+   "to": "Yuzhno-Sakhalinsk",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "del2",
+   "status": "Canceled",
+   "scheduled": "2026-12-09T05:00:00Z",
+   "actual": "2026-12-09T05:00:00Z"
   }
  },
  "fetched": [
@@ -170,6 +230,7 @@
   "2026-12-08T20:07:25Z",
   "2026-12-08T22:07:26Z",
   "2026-12-09T00:07:25Z",
-  "2026-12-09T02:07:26Z"
+  "2026-12-09T02:07:26Z",
+  "2026-12-09T04:07:25Z"
  ]
 }

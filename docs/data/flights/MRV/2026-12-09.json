@@ -35,17 +35,28 @@
   "DP 6992|2026-12-09T03:00:00Z": {
    "number": "DP 6992",
    "airline": "Pobeda",
-   "to": "Moscow",
+   "to": "SVO",
    "to_name": "Moscow",
-   "model": null,
-   "status": "Expected",
+   "model": "Boeing 737",
+   "status": "GateClosed",
    "scheduled": "2026-12-09T03:00:00Z",
-   "actual": "2026-12-09T03:00:00Z"
+   "actual": "2026-12-09T04:00:00Z"
+  },
+  "SU 812|2026-12-09T04:30:00Z": {
+   "number": "SU 812",
+   "airline": "Aeroflot",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-09T04:30:00Z",
+   "actual": "2026-12-09T04:30:00Z"
   }
  },
  "fetched": [
   "2026-12-08T22:07:26Z",
   "2026-12-09T00:07:25Z",
-  "2026-12-09T02:07:26Z"
+  "2026-12-09T02:07:26Z",
+  "2026-12-09T04:07:25Z"
  ]
 }

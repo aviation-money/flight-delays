@@ -108,9 +108,19 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-700",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-08T22:40:00Z",
-   "actual": "2026-12-09T01:50:00Z"
+   "actual": "2026-12-09T01:55:00Z"
+  },
+  "PI 271|2026-12-09T04:00:00Z": {
+   "number": "PI 271",
+   "airline": "Polar",
+   "to": "IKS",
+   "to_name": "Tiksi",
+   "model": "Dhc8-300",
+   "status": "Departed",
+   "scheduled": "2026-12-09T04:00:00Z",
+   "actual": "2026-12-09T04:00:00Z"
   }
  },
  "fetched": [
@@ -119,6 +129,7 @@
   "2026-12-08T20:07:25Z",
   "2026-12-08T22:07:26Z",
   "2026-12-09T00:07:25Z",
-  "2026-12-09T02:07:26Z"
+  "2026-12-09T02:07:26Z",
+  "2026-12-09T04:07:25Z"
  ]
 }

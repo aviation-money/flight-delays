@@ -8,9 +8,9 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T01:40:00Z",
-   "actual": "2026-12-09T01:40:00Z"
+   "actual": "2026-12-09T02:15:00Z"
   },
   "SU 1173|2026-12-09T03:00:00Z": {
    "number": "SU 1173",
@@ -21,12 +21,23 @@
    "status": "Unknown",
    "scheduled": "2026-12-09T03:00:00Z",
    "actual": null
+  },
+  "ЛЩ 9671|2026-12-09T04:30:00Z": {
+   "number": "ЛЩ 9671",
+   "airline": "Mars Avia",
+   "to": "Filanovskogo-1",
+   "to_name": "Filanovskogo-1",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-09T04:30:00Z",
+   "actual": "2026-12-09T04:30:00Z"
   }
  },
  "fetched": [
   "2026-12-08T20:07:25Z",
   "2026-12-08T22:07:26Z",
   "2026-12-09T00:07:25Z",
-  "2026-12-09T02:07:26Z"
+  "2026-12-09T02:07:26Z",
+  "2026-12-09T04:07:25Z"
  ]
 }

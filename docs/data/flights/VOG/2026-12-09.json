@@ -1,10 +1,22 @@
 {
  "airport": "VOG",
  "date": "2026-12-09",
- "flights": {},
+ "flights": {
+  "SM 918|2026-12-09T01:35:00Z": {
+   "number": "SM 918",
+   "airline": "Air Cairo",
+   "to": "Sharm el-Sheikh",
+   "to_name": "Sharm el-Sheikh",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-09T01:35:00Z",
+   "actual": "2026-12-09T05:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-08T22:07:26Z",
   "2026-12-09T00:07:25Z",
-  "2026-12-09T02:07:26Z"
+  "2026-12-09T02:07:26Z",
+  "2026-12-09T04:07:25Z"
  ]
 }

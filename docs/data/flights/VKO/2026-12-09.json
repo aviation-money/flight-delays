@@ -158,9 +158,9 @@
    "to": "ALA",
    "to_name": "Almaty",
    "model": "Boeing 757-200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T22:30:00Z",
-   "actual": "2026-12-09T00:40:00Z"
+   "actual": "2026-12-09T01:17:00Z"
   },
   "DP 731|2026-12-09T00:15:00Z": {
    "number": "DP 731",
@@ -170,17 +170,17 @@
    "model": "Boeing 737-800",
    "status": "CheckIn",
    "scheduled": "2026-12-09T00:15:00Z",
-   "actual": "2026-12-09T02:50:00Z"
+   "actual": "2026-12-09T03:15:00Z"
   },
   "PC 1577|2026-12-09T01:10:00Z": {
    "number": "PC 1577",
    "airline": "Pegasus",
    "to": "AYT",
    "to_name": "Antalya",
-   "model": "Airbus A320 NEO",
-   "status": "GateClosed",
+   "model": "Airbus A321 (Sharklets)",
+   "status": "Departed",
    "scheduled": "2026-12-09T01:10:00Z",
-   "actual": "2026-12-09T01:40:00Z"
+   "actual": "2026-12-09T02:18:00Z"
   },
   "VF 588|2026-12-09T02:30:00Z": {
    "number": "VF 588",
@@ -188,9 +188,9 @@
    "to": "ESB",
    "to_name": "Ankara",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T02:30:00Z",
-   "actual": "2026-12-09T02:30:00Z"
+   "actual": "2026-12-09T03:33:00Z"
   },
   "VF 278|2026-12-09T03:00:00Z": {
    "number": "VF 278",
@@ -198,14 +198,95 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T03:00:00Z",
-   "actual": "2026-12-09T03:00:00Z"
+   "actual": "2026-12-09T03:36:00Z"
+  },
+  "TK 408|2026-12-09T03:20:00Z": {
+   "number": "TK 408",
+   "airline": "Turkish",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-09T03:20:00Z",
+   "actual": "2026-12-09T03:57:00Z"
+  },
+  "DP 991|2026-12-09T04:00:00Z": {
+   "number": "DP 991",
+   "airline": "Pobeda",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-09T04:00:00Z",
+   "actual": "2026-12-09T04:40:00Z"
+  },
+  "DP 201|2026-12-09T04:00:00Z": {
+   "number": "DP 201",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-09T04:00:00Z",
+   "actual": "2026-12-09T04:40:00Z"
+  },
+  "FZ 970|2026-12-09T04:50:00Z": {
+   "number": "FZ 970",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737 MAX 8",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T04:50:00Z",
+   "actual": "2026-12-09T04:50:00Z"
+  },
+  "TK 420|2026-12-09T04:55:00Z": {
+   "number": "TK 420",
+   "airline": "Turkish",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A330-300",
+   "status": "Boarding",
+   "scheduled": "2026-12-09T04:55:00Z",
+   "actual": "2026-12-09T04:55:00Z"
+  },
+  "FV 6170|2026-12-09T05:00:00Z": {
+   "number": "FV 6170",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T05:00:00Z",
+   "actual": "2026-12-09T05:00:00Z"
+  },
+  "DP 111|2026-12-09T05:05:00Z": {
+   "number": "DP 111",
+   "airline": "Pobeda",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-09T05:05:00Z",
+   "actual": "2026-12-09T05:05:00Z"
+  },
+  "7R 193|2026-12-09T05:05:00Z": {
+   "number": "7R 193",
+   "airline": "RusLine",
+   "to": "TBW",
+   "to_name": "Tambov",
+   "model": "Bombardier CRJ200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T05:05:00Z",
+   "actual": "2026-12-09T05:05:00Z"
   }
  },
  "fetched": [
   "2026-12-08T22:07:26Z",
   "2026-12-09T00:07:25Z",
-  "2026-12-09T02:07:26Z"
+  "2026-12-09T02:07:26Z",
+  "2026-12-09T04:07:25Z"
  ]
 }
