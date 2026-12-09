@@ -108,9 +108,9 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T09:50:00Z",
-   "actual": "2026-12-09T09:50:00Z"
+   "actual": "2026-12-09T10:00:00Z"
   },
   "NF 979|2026-12-09T09:40:00Z": {
    "number": "NF 979",
@@ -121,6 +121,16 @@
    "status": "Departed",
    "scheduled": "2026-12-09T09:40:00Z",
    "actual": "2026-12-09T09:53:00Z"
+  },
+  "UT 352|2026-12-09T13:00:00Z": {
+   "number": "UT 352",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T13:00:00Z",
+   "actual": "2026-12-09T13:00:00Z"
   }
  },
  "fetched": [
@@ -131,6 +141,7 @@
   "2026-12-09T04:07:25Z",
   "2026-12-09T06:07:26Z",
   "2026-12-09T08:07:31Z",
-  "2026-12-09T10:07:23Z"
+  "2026-12-09T10:07:23Z",
+  "2026-12-09T12:07:34Z"
  ]
 }
