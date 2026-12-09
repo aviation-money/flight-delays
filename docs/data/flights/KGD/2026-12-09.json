@@ -7,13 +7,24 @@
    "airline": "AlMasria",
    "to": "Sharm el-Sheikh",
    "to_name": "Sharm el-Sheikh",
-   "model": null,
-   "status": "CheckIn",
+   "model": "Airbus A321",
+   "status": "Departed",
    "scheduled": "2026-12-08T22:05:00Z",
-   "actual": "2026-12-08T22:05:00Z"
+   "actual": "2026-12-08T22:34:00Z"
+  },
+  "N4 859|2026-12-08T23:30:00Z": {
+   "number": "N4 859",
+   "airline": "Nordwind",
+   "to": "Nizhny Novgorod",
+   "to_name": "Nizhny Novgorod",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T23:30:00Z",
+   "actual": "2026-12-08T23:30:00Z"
   }
  },
  "fetched": [
-  "2026-12-08T22:07:26Z"
+  "2026-12-08T22:07:26Z",
+  "2026-12-09T00:07:25Z"
  ]
 }

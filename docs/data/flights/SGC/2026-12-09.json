@@ -8,13 +8,34 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-08T22:50:00Z",
-   "actual": "2026-12-08T22:50:00Z"
+   "actual": "2026-12-08T23:05:00Z"
+  },
+  "DP 502|2026-12-09T00:05:00Z": {
+   "number": "DP 502",
+   "airline": "Pobeda",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T00:05:00Z",
+   "actual": "2026-12-09T00:05:00Z"
+  },
+  "SU 1511|2026-12-08T23:30:00Z": {
+   "number": "SU 1511",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-08T23:30:00Z",
+   "actual": "2026-12-09T00:15:00Z"
   }
  },
  "fetched": [
   "2026-12-08T20:07:25Z",
-  "2026-12-08T22:07:26Z"
+  "2026-12-08T22:07:26Z",
+  "2026-12-09T00:07:25Z"
  ]
 }

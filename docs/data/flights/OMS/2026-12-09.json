@@ -18,14 +18,55 @@
    "to": "NQZ",
    "to_name": "Astana",
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-08T22:20:00Z",
-   "actual": "2026-12-08T22:20:00Z"
+   "actual": "2026-12-08T22:42:00Z"
+  },
+  "FV 6872|2026-12-08T23:20:00Z": {
+   "number": "FV 6872",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "B737-9",
+   "status": "Expected",
+   "scheduled": "2026-12-08T23:20:00Z",
+   "actual": "2026-12-08T23:20:00Z"
+  },
+  "FV 6472|2026-12-08T23:10:00Z": {
+   "number": "FV 6472",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-08T23:10:00Z",
+   "actual": "2026-12-08T23:28:00Z"
+  },
+  "S7 2566|2026-12-09T00:25:00Z": {
+   "number": "S7 2566",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-09T00:25:00Z",
+   "actual": "2026-12-09T00:25:00Z"
+  },
+  "DP 6522|2026-12-09T01:05:00Z": {
+   "number": "DP 6522",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-09T01:05:00Z",
+   "actual": "2026-12-09T01:05:00Z"
   }
  },
  "fetched": [
   "2026-12-08T18:07:26Z",
   "2026-12-08T20:07:25Z",
-  "2026-12-08T22:07:26Z"
+  "2026-12-08T22:07:26Z",
+  "2026-12-09T00:07:25Z"
  ]
 }

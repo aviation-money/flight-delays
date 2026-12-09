@@ -1,9 +1,21 @@
 {
  "airport": "PEE",
  "date": "2026-12-09",
- "flights": {},
+ "flights": {
+  "UJ 754|2026-12-08T23:50:00Z": {
+   "number": "UJ 754",
+   "airline": "Al Masriya Yuniversal Airlaynz",
+   "to": "Sharm el Sheikh",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-08T23:50:00Z",
+   "actual": "2026-12-09T00:05:00Z"
+  }
+ },
  "fetched": [
   "2026-12-08T20:07:25Z",
-  "2026-12-08T22:07:26Z"
+  "2026-12-08T22:07:26Z",
+  "2026-12-09T00:07:25Z"
  ]
 }

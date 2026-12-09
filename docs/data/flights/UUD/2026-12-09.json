@@ -18,15 +18,36 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Embraer 170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-08T21:40:00Z",
-   "actual": "2026-12-08T21:40:00Z"
+   "actual": "2026-12-08T23:48:00Z"
+  },
+  "S7 3032|2026-12-08T23:00:00Z": {
+   "number": "S7 3032",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-08T23:00:00Z",
+   "actual": "2026-12-08T23:48:00Z"
+  },
+  "IO 117|2026-12-09T00:45:00Z": {
+   "number": "IO 117",
+   "airline": "IrAero",
+   "to": "GDX",
+   "to_name": "Magadan",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-09T00:45:00Z",
+   "actual": "2026-12-09T00:45:00Z"
   }
  },
  "fetched": [
   "2026-12-08T16:07:24Z",
   "2026-12-08T18:07:26Z",
   "2026-12-08T20:07:25Z",
-  "2026-12-08T22:07:26Z"
+  "2026-12-08T22:07:26Z",
+  "2026-12-09T00:07:25Z"
  ]
 }
