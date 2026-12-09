@@ -240,7 +240,7 @@
    "model": "Boeing 737-800",
    "status": "Delayed",
    "scheduled": "2026-12-09T14:00:00Z",
-   "actual": "2026-12-09T17:00:00Z"
+   "actual": "2026-12-09T20:00:00Z"
   },
   "S7 2168|2026-12-09T15:10:00Z": {
    "number": "S7 2168",
@@ -298,9 +298,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T14:00:00Z",
-   "actual": "2026-12-09T18:00:00Z"
+   "actual": "2026-12-09T18:02:00Z"
   },
   "A4 6153|2026-12-09T15:00:00Z": {
    "number": "A4 6153",
@@ -308,9 +308,9 @@
    "to": "TBS",
    "to_name": "Tbilisi",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T15:00:00Z",
-   "actual": "2026-12-09T17:50:00Z"
+   "actual": "2026-12-09T18:38:00Z"
   },
   "A4 6111|2026-12-09T17:45:00Z": {
    "number": "A4 6111",
@@ -318,9 +318,9 @@
    "to": "MCX",
    "to_name": "Makhachkala",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T17:45:00Z",
-   "actual": "2026-12-09T18:10:00Z"
+   "actual": "2026-12-09T19:18:00Z"
   },
   "HY 646|2026-12-09T18:30:00Z": {
    "number": "HY 646",
@@ -328,9 +328,9 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-09T18:30:00Z",
-   "actual": "2026-12-09T18:30:00Z"
+   "actual": "2026-12-09T18:52:00Z"
   },
   "DP 344|2026-12-09T12:50:00Z": {
    "number": "DP 344",
@@ -341,6 +341,36 @@
    "status": "Delayed",
    "scheduled": "2026-12-09T12:50:00Z",
    "actual": "2026-12-09T18:50:00Z"
+  },
+  "A4 6149|2026-12-09T19:15:00Z": {
+   "number": "A4 6149",
+   "airline": "Azimuth",
+   "to": "REN",
+   "to_name": "Orenburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T19:15:00Z",
+   "actual": "2026-12-09T19:15:00Z"
+  },
+  "A4 6067|2026-12-09T19:50:00Z": {
+   "number": "A4 6067",
+   "airline": "Azimuth",
+   "to": "Nizhnevartovsk",
+   "to_name": "Nizhnevartovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T19:50:00Z",
+   "actual": "2026-12-09T19:50:00Z"
+  },
+  "FV 6202|2026-12-09T20:15:00Z": {
+   "number": "FV 6202",
+   "airline": "Rossiya",
+   "to": "Sochi",
+   "to_name": "Sochi",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-09T20:15:00Z",
+   "actual": "2026-12-09T20:15:00Z"
   }
  },
  "fetched": [
@@ -354,6 +384,7 @@
   "2026-12-09T12:07:34Z",
   "2026-12-09T14:07:27Z",
   "2026-12-09T16:07:25Z",
-  "2026-12-09T18:07:27Z"
+  "2026-12-09T18:07:27Z",
+  "2026-12-09T20:07:24Z"
  ]
 }

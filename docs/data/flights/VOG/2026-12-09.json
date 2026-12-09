@@ -8,7 +8,7 @@
    "to": "Sharm el-Sheikh",
    "to_name": "Sharm el-Sheikh",
    "model": null,
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-09T01:35:00Z",
    "actual": "2026-12-09T19:00:00Z"
   },
@@ -68,9 +68,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T15:10:00Z",
-   "actual": "2026-12-09T17:10:00Z"
+   "actual": "2026-12-09T18:21:00Z"
   },
   "DP 6970|2026-12-09T18:15:00Z": {
    "number": "DP 6970",
@@ -78,9 +78,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T18:15:00Z",
-   "actual": "2026-12-09T18:50:00Z"
+   "actual": "2026-12-09T19:19:00Z"
+  },
+  "FV 6116|2026-12-09T17:20:00Z": {
+   "number": "FV 6116",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T17:20:00Z",
+   "actual": "2026-12-09T20:10:00Z"
+  },
+  "FZ 962|2026-12-09T20:10:00Z": {
+   "number": "FZ 962",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T20:10:00Z",
+   "actual": "2026-12-09T20:10:00Z"
   }
  },
  "fetched": [
@@ -94,6 +114,7 @@
   "2026-12-09T12:07:34Z",
   "2026-12-09T14:07:27Z",
   "2026-12-09T16:07:25Z",
-  "2026-12-09T18:07:27Z"
+  "2026-12-09T18:07:27Z",
+  "2026-12-09T20:07:24Z"
  ]
 }

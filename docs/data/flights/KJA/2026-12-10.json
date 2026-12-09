@@ -11,9 +11,30 @@
    "status": "Expected",
    "scheduled": "2026-12-09T19:00:00Z",
    "actual": null
+  },
+  "HY 9684|2026-12-09T20:00:00Z": {
+   "number": "HY 9684",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-09T20:00:00Z",
+   "actual": null
+  },
+  "KV 103|2026-12-09T20:30:00Z": {
+   "number": "KV 103",
+   "airline": "KrasAvia",
+   "to": "BAX",
+   "to_name": "Barnaul",
+   "model": "ATR 42-500",
+   "status": "Expected",
+   "scheduled": "2026-12-09T20:30:00Z",
+   "actual": null
   }
  },
  "fetched": [
-  "2026-12-09T18:07:27Z"
+  "2026-12-09T18:07:27Z",
+  "2026-12-09T20:07:24Z"
  ]
 }
