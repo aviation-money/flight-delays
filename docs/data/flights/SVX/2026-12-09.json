@@ -198,9 +198,9 @@
    "to": "REN",
    "to_name": "Orenburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Delayed",
    "scheduled": "2026-12-09T02:25:00Z",
-   "actual": "2026-12-09T02:25:00Z"
+   "actual": "2026-12-09T07:00:00Z"
   },
   "WZ 5029|2026-12-09T02:35:00Z": {
    "number": "WZ 5029",
@@ -208,9 +208,9 @@
    "to": "GOJ",
    "to_name": "Nizhniy Novgorod",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-09T02:35:00Z",
-   "actual": "2026-12-09T04:10:00Z"
+   "actual": "2026-12-09T05:22:00Z"
   },
   "U6 403|2026-12-09T03:00:00Z": {
    "number": "U6 403",
@@ -228,9 +228,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-08T23:30:00Z",
-   "actual": "2026-12-09T05:00:00Z"
+   "actual": "2026-12-09T05:55:00Z"
   },
   "U6 2949|2026-12-09T03:00:00Z": {
    "number": "U6 2949",
@@ -238,9 +238,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T03:00:00Z",
-   "actual": "2026-12-09T03:25:00Z"
+   "actual": "2026-12-09T03:59:00Z"
   },
   "U6 262|2026-12-09T03:15:00Z": {
    "number": "U6 262",
@@ -258,9 +258,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-09T03:15:00Z",
-   "actual": "2026-12-09T04:10:00Z"
+   "actual": "2026-12-09T04:37:00Z"
   },
   "U6 272|2026-12-09T04:30:00Z": {
    "number": "U6 272",
@@ -268,9 +268,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T04:30:00Z",
-   "actual": "2026-12-09T04:30:00Z"
+   "actual": "2026-12-09T05:17:00Z"
   },
   "U6 623|2026-12-09T05:05:00Z": {
    "number": "U6 623",
@@ -278,9 +278,39 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T05:05:00Z",
-   "actual": "2026-12-09T05:05:00Z"
+   "actual": "2026-12-09T05:25:00Z"
+  },
+  "UT 302|2026-12-09T06:35:00Z": {
+   "number": "UT 302",
+   "airline": "UTAir",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T06:35:00Z",
+   "actual": "2026-12-09T06:35:00Z"
+  },
+  "UT 281|2026-12-09T06:50:00Z": {
+   "number": "UT 281",
+   "airline": "UTAir",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T06:50:00Z",
+   "actual": "2026-12-09T06:50:00Z"
+  },
+  "U6 300|2026-12-09T07:00:00Z": {
+   "number": "U6 300",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T07:00:00Z",
+   "actual": "2026-12-09T07:00:00Z"
   }
  },
  "fetched": [
@@ -288,6 +318,7 @@
   "2026-12-08T22:07:26Z",
   "2026-12-09T00:07:25Z",
   "2026-12-09T02:07:26Z",
-  "2026-12-09T04:07:25Z"
+  "2026-12-09T04:07:25Z",
+  "2026-12-09T06:07:26Z"
  ]
 }

@@ -38,9 +38,9 @@
    "to": "UUA",
    "to_name": "Bugulma",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T03:50:00Z",
-   "actual": "2026-12-09T03:50:00Z"
+   "actual": "2026-12-09T04:01:00Z"
   },
   "4G 9843|2026-12-09T04:00:00Z": {
    "number": "4G 9843",
@@ -48,9 +48,9 @@
    "to": "WNR",
    "to_name": "Novyy Urengoy",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T04:00:00Z",
-   "actual": "2026-12-09T04:00:00Z"
+   "actual": "2026-12-09T04:11:00Z"
   },
   "RT 556|2026-12-09T04:05:00Z": {
    "number": "RT 556",
@@ -58,9 +58,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T04:05:00Z",
-   "actual": "2026-12-09T04:05:00Z"
+   "actual": "2026-12-09T04:23:00Z"
   },
   "4G 9814|2026-12-09T04:30:00Z": {
    "number": "4G 9814",
@@ -68,9 +68,9 @@
    "to": "Novyy Port",
    "to_name": "Novyy Port",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T04:30:00Z",
-   "actual": "2026-12-09T04:30:00Z"
+   "actual": "2026-12-09T04:46:00Z"
   },
   "YC 845|2026-12-09T04:40:00Z": {
    "number": "YC 845",
@@ -78,9 +78,39 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-09T04:40:00Z",
-   "actual": "2026-12-09T04:40:00Z"
+   "actual": "2026-12-09T06:10:00Z"
+  },
+  "4G 9826|2026-12-09T05:10:00Z": {
+   "number": "4G 9826",
+   "airline": "Gazpromavia",
+   "to": "TQL",
+   "to_name": "Tarko-Sale",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-09T05:10:00Z",
+   "actual": "2026-12-09T05:21:00Z"
+  },
+  "YC 222|2026-12-09T05:25:00Z": {
+   "number": "YC 222",
+   "airline": "Yamal",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-09T05:25:00Z",
+   "actual": "2026-12-09T06:10:00Z"
+  },
+  "YC 22|2026-12-09T06:40:00Z": {
+   "number": "YC 22",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T06:40:00Z",
+   "actual": "2026-12-09T06:40:00Z"
   }
  },
  "fetched": [
@@ -88,6 +118,7 @@
   "2026-12-08T22:07:26Z",
   "2026-12-09T00:07:25Z",
   "2026-12-09T02:07:26Z",
-  "2026-12-09T04:07:25Z"
+  "2026-12-09T04:07:25Z",
+  "2026-12-09T06:07:26Z"
  ]
 }

@@ -107,7 +107,7 @@
    "airline": "Yakutia",
    "to": "VKO",
    "to_name": "Moscow",
-   "model": "Boeing 737-700",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-08T22:40:00Z",
    "actual": "2026-12-09T01:55:00Z"
@@ -121,6 +121,26 @@
    "status": "Departed",
    "scheduled": "2026-12-09T04:00:00Z",
    "actual": "2026-12-09T04:00:00Z"
+  },
+  "6R 520|2026-12-09T02:40:00Z": {
+   "number": "6R 520",
+   "airline": "Alrosa",
+   "to": "MJZ",
+   "to_name": "Mirny",
+   "model": "An-24",
+   "status": "Delayed",
+   "scheduled": "2026-12-09T02:40:00Z",
+   "actual": "2026-12-09T06:15:00Z"
+  },
+  "FV 2456|2026-12-09T07:00:00Z": {
+   "number": "FV 2456",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-09T07:00:00Z",
+   "actual": "2026-12-09T07:00:00Z"
   }
  },
  "fetched": [
@@ -130,6 +150,7 @@
   "2026-12-08T22:07:26Z",
   "2026-12-09T00:07:25Z",
   "2026-12-09T02:07:26Z",
-  "2026-12-09T04:07:25Z"
+  "2026-12-09T04:07:25Z",
+  "2026-12-09T06:07:26Z"
  ]
 }

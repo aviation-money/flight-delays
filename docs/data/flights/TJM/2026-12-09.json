@@ -138,9 +138,9 @@
    "to": "KRR",
    "to_name": "Krasnodar",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T03:30:00Z",
-   "actual": "2026-12-09T03:30:00Z"
+   "actual": "2026-12-09T03:55:00Z"
   },
   "UT 541|2026-12-09T04:10:00Z": {
    "number": "UT 541",
@@ -148,9 +148,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T04:10:00Z",
-   "actual": "2026-12-09T04:10:00Z"
+   "actual": "2026-12-09T04:33:00Z"
   },
   "UT 167|2026-12-09T04:35:00Z": {
    "number": "UT 167",
@@ -158,9 +158,9 @@
    "to": "TOF",
    "to_name": "Tomsk",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-09T04:35:00Z",
-   "actual": "2026-12-09T04:35:00Z"
+   "actual": "2026-12-09T07:00:00Z"
   },
   "FV 6822|2026-12-09T05:00:00Z": {
    "number": "FV 6822",
@@ -168,9 +168,29 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T05:00:00Z",
-   "actual": "2026-12-09T05:00:00Z"
+   "actual": "2026-12-09T05:24:00Z"
+  },
+  "N4 334|2026-12-09T05:40:00Z": {
+   "number": "N4 334",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T05:40:00Z",
+   "actual": "2026-12-09T06:10:00Z"
+  },
+  "YC 9741|2026-12-09T06:35:00Z": {
+   "number": "YC 9741",
+   "airline": "Yamal",
+   "to": "Sabetta",
+   "to_name": "Sabetta",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T06:35:00Z",
+   "actual": "2026-12-09T06:35:00Z"
   }
  },
  "fetched": [
@@ -178,6 +198,7 @@
   "2026-12-08T22:07:26Z",
   "2026-12-09T00:07:25Z",
   "2026-12-09T02:07:26Z",
-  "2026-12-09T04:07:25Z"
+  "2026-12-09T04:07:25Z",
+  "2026-12-09T06:07:26Z"
  ]
 }
