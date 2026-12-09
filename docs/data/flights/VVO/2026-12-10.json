@@ -8,7 +8,7 @@
    "to": "PVG",
    "to_name": "Shanghai",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T14:10:00Z",
    "actual": "2026-12-09T14:17:00Z"
   },
@@ -40,11 +40,32 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-09T16:55:00Z",
-   "actual": "2026-12-09T16:55:00Z"
+   "actual": "2026-12-09T17:07:00Z"
+  },
+  "S7 6215|2026-12-09T17:10:00Z": {
+   "number": "S7 6215",
+   "airline": "S7",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-09T17:10:00Z",
+   "actual": "2026-12-09T17:23:00Z"
+  },
+  "FV 6645|2026-12-09T19:05:00Z": {
+   "number": "FV 6645",
+   "airline": "Rossiya",
+   "to": "HRB",
+   "to_name": "Harbin",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-09T19:05:00Z",
+   "actual": "2026-12-09T19:05:00Z"
   }
  },
  "fetched": [
   "2026-12-09T14:07:27Z",
-  "2026-12-09T16:07:25Z"
+  "2026-12-09T16:07:25Z",
+  "2026-12-09T18:07:27Z"
  ]
 }

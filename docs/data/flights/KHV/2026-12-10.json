@@ -1,9 +1,21 @@
 {
  "airport": "KHV",
  "date": "2026-12-10",
- "flights": {},
+ "flights": {
+  "IO 2177|2026-12-09T15:05:00Z": {
+   "number": "IO 2177",
+   "airline": "IrAero",
+   "to": "Kalibo",
+   "to_name": "Kalibo",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-09T15:05:00Z",
+   "actual": "2026-12-09T18:20:00Z"
+  }
+ },
  "fetched": [
   "2026-12-09T14:07:27Z",
-  "2026-12-09T16:07:25Z"
+  "2026-12-09T16:07:25Z",
+  "2026-12-09T18:07:27Z"
  ]
 }

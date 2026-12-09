@@ -148,9 +148,9 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T16:00:00Z",
-   "actual": "2026-12-09T16:00:00Z"
+   "actual": "2026-12-09T16:01:00Z"
   },
   "UT 6114|2026-12-09T16:40:00Z": {
    "number": "UT 6114",
@@ -158,9 +158,19 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-400",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T16:40:00Z",
-   "actual": "2026-12-09T16:40:00Z"
+   "actual": "2026-12-09T17:01:00Z"
+  },
+  "UT 320|2026-12-09T15:15:00Z": {
+   "number": "UT 320",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T15:15:00Z",
+   "actual": "2026-12-09T18:50:00Z"
   }
  },
  "fetched": [
@@ -174,6 +184,7 @@
   "2026-12-09T10:07:23Z",
   "2026-12-09T12:07:34Z",
   "2026-12-09T14:07:27Z",
-  "2026-12-09T16:07:25Z"
+  "2026-12-09T16:07:25Z",
+  "2026-12-09T18:07:27Z"
  ]
 }

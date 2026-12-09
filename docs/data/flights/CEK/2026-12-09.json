@@ -118,9 +118,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T14:30:00Z",
-   "actual": "2026-12-09T16:00:00Z"
+   "actual": "2026-12-09T16:29:00Z"
+  },
+  "S7 7046|2026-12-09T17:55:00Z": {
+   "number": "S7 7046",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T17:55:00Z",
+   "actual": "2026-12-09T18:00:00Z"
   }
  },
  "fetched": [
@@ -134,6 +144,7 @@
   "2026-12-09T10:07:23Z",
   "2026-12-09T12:07:34Z",
   "2026-12-09T14:07:27Z",
-  "2026-12-09T16:07:25Z"
+  "2026-12-09T16:07:25Z",
+  "2026-12-09T18:07:27Z"
  ]
 }

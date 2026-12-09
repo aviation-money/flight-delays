@@ -587,7 +587,7 @@
    "airline": "Ural",
    "to": "GYD",
    "to_name": "Baku",
-   "model": "Airbus A319",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-09T14:05:00Z",
    "actual": "2026-12-09T15:14:00Z"
@@ -618,9 +618,9 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T15:40:00Z",
-   "actual": "2026-12-09T15:40:00Z"
+   "actual": "2026-12-09T16:03:00Z"
   },
   "U6 173|2026-12-09T13:55:00Z": {
    "number": "U6 173",
@@ -628,9 +628,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T13:55:00Z",
-   "actual": "2026-12-09T15:55:00Z"
+   "actual": "2026-12-09T16:35:00Z"
   },
   "S7 5020|2026-12-09T16:15:00Z": {
    "number": "S7 5020",
@@ -638,9 +638,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T16:15:00Z",
-   "actual": "2026-12-09T16:15:00Z"
+   "actual": "2026-12-09T16:21:00Z"
   },
   "WZ 5091|2026-12-09T16:30:00Z": {
    "number": "WZ 5091",
@@ -648,9 +648,9 @@
    "to": "NOZ",
    "to_name": "Novokuznetsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T16:30:00Z",
-   "actual": "2026-12-09T16:30:00Z"
+   "actual": "2026-12-09T17:08:00Z"
   },
   "U6 2861|2026-12-09T16:00:00Z": {
    "number": "U6 2861",
@@ -658,9 +658,9 @@
    "to": "SKD",
    "to_name": "Samarkand",
    "model": "Airbus A319",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-09T16:00:00Z",
-   "actual": "2026-12-09T16:35:00Z"
+   "actual": "2026-12-09T17:13:00Z"
   },
   "U6 2955|2026-12-09T16:40:00Z": {
    "number": "U6 2955",
@@ -668,9 +668,79 @@
    "to": "LBD",
    "to_name": "Khudzhand",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T16:40:00Z",
-   "actual": "2026-12-09T16:40:00Z"
+   "actual": "2026-12-09T17:06:00Z"
+  },
+  "U6 624|2026-12-09T17:15:00Z": {
+   "number": "U6 624",
+   "airline": "Ural",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-09T17:15:00Z",
+   "actual": "2026-12-09T17:27:00Z"
+  },
+  "FV 6208|2026-12-09T16:15:00Z": {
+   "number": "FV 6208",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T16:15:00Z",
+   "actual": "2026-12-09T17:30:00Z"
+  },
+  "WZ 1033|2026-12-09T17:45:00Z": {
+   "number": "WZ 1033",
+   "airline": "Red Wings",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T17:45:00Z",
+   "actual": "2026-12-09T17:45:00Z"
+  },
+  "DV 452|2026-12-09T17:45:00Z": {
+   "number": "DV 452",
+   "airline": "SCAT",
+   "to": "DMB",
+   "to_name": "Taraz",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-09T17:45:00Z",
+   "actual": "2026-12-09T17:54:00Z"
+  },
+  "WZ 1067|2026-12-09T17:25:00Z": {
+   "number": "WZ 1067",
+   "airline": "Red Wings",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-09T17:25:00Z",
+   "actual": "2026-12-09T17:56:00Z"
+  },
+  "FV 6404|2026-12-09T17:15:00Z": {
+   "number": "FV 6404",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-09T17:15:00Z",
+   "actual": "2026-12-09T17:58:00Z"
+  },
+  "SU 1415|2026-12-09T18:10:00Z": {
+   "number": "SU 1415",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T18:10:00Z",
+   "actual": "2026-12-09T18:10:00Z"
   }
  },
  "fetched": [
@@ -684,6 +754,7 @@
   "2026-12-09T10:07:23Z",
   "2026-12-09T12:07:34Z",
   "2026-12-09T14:07:27Z",
-  "2026-12-09T16:07:25Z"
+  "2026-12-09T16:07:25Z",
+  "2026-12-09T18:07:27Z"
  ]
 }
