@@ -8,12 +8,23 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Bombardier",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T19:25:00Z",
    "actual": "2026-12-09T19:55:00Z"
+  },
+  "NE 427|2026-12-09T22:50:00Z": {
+   "number": "NE 427",
+   "airline": "Nesma",
+   "to": "Sharm el Sheikh",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-09T22:50:00Z",
+   "actual": "2026-12-09T22:50:00Z"
   }
  },
  "fetched": [
-  "2026-12-09T20:07:24Z"
+  "2026-12-09T20:07:24Z",
+  "2026-12-09T22:07:27Z"
  ]
 }

@@ -8,12 +8,63 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T20:05:00Z",
-   "actual": "2026-12-09T20:05:00Z"
+   "actual": "2026-12-09T21:02:00Z"
+  },
+  "Y7 4011|2026-12-09T22:15:00Z": {
+   "number": "Y7 4011",
+   "airline": "NordStar",
+   "to": "NSK",
+   "to_name": "Norilsk",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T22:15:00Z",
+   "actual": "2026-12-09T22:15:00Z"
+  },
+  "A4 4039|2026-12-09T22:30:00Z": {
+   "number": "A4 4039",
+   "airline": "Azimuth",
+   "to": "SKD",
+   "to_name": "Samarkand",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T22:30:00Z",
+   "actual": "2026-12-09T22:30:00Z"
+  },
+  "UT 6107|2026-12-09T22:40:00Z": {
+   "number": "UT 6107",
+   "airline": "UTAir",
+   "to": "IAA",
+   "to_name": "Igarka",
+   "model": "Boeing 737-400",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T22:40:00Z",
+   "actual": "2026-12-09T22:40:00Z"
+  },
+  "UT 422|2026-12-09T19:25:00Z": {
+   "number": "UT 422",
+   "airline": "UTAir",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T19:25:00Z",
+   "actual": "2026-12-09T23:00:00Z"
+  },
+  "KV 9411|2026-12-09T23:05:00Z": {
+   "number": "KV 9411",
+   "airline": "KrasAvia",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Yak 42",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T23:05:00Z",
+   "actual": "2026-12-09T23:05:00Z"
   }
  },
  "fetched": [
-  "2026-12-09T20:07:24Z"
+  "2026-12-09T20:07:24Z",
+  "2026-12-09T22:07:27Z"
  ]
 }
