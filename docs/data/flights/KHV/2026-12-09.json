@@ -27,7 +27,7 @@
    "airline": "S7",
    "to": "OVB",
    "to_name": "Novosibirsk",
-   "model": "Airbus Industrie А320",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-08T20:45:00Z",
    "actual": "2026-12-08T21:14:00Z"
@@ -100,7 +100,7 @@
    "model": "An-24",
    "status": "Delayed",
    "scheduled": "2026-12-08T23:20:00Z",
-   "actual": "2026-12-09T00:05:00Z"
+   "actual": "2026-12-08T23:20:00Z"
   },
   "HZ 5684|2026-12-09T00:30:00Z": {
    "number": "HZ 5684",
@@ -108,9 +108,9 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T00:30:00Z",
-   "actual": "2026-12-09T00:30:00Z"
+   "actual": "2026-12-09T00:37:00Z"
   },
   "SU 850|2026-12-08T15:30:00Z": {
    "number": "SU 850",
@@ -118,9 +118,9 @@
    "to": "SYX",
    "to_name": "Sanya",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-08T15:30:00Z",
-   "actual": "2026-12-09T00:30:00Z"
+   "actual": "2026-12-09T01:31:00Z"
   },
   "HZ 5612|2026-12-09T00:55:00Z": {
    "number": "HZ 5612",
@@ -128,9 +128,39 @@
    "to": "GDX",
    "to_name": "Magadan",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T00:55:00Z",
-   "actual": "2026-12-09T00:55:00Z"
+   "actual": "2026-12-09T01:09:00Z"
+  },
+  "VJ 6889|2026-12-09T01:20:00Z": {
+   "number": "VJ 6889",
+   "airline": "VietJetAir",
+   "to": "Kamran",
+   "to_name": "Kamran",
+   "model": "Airbus A321 NEO",
+   "status": "Expected",
+   "scheduled": "2026-12-09T01:20:00Z",
+   "actual": "2026-12-09T01:20:00Z"
+  },
+  "SU 1711|2026-12-09T02:20:00Z": {
+   "number": "SU 1711",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-09T02:20:00Z",
+   "actual": "2026-12-09T02:20:00Z"
+  },
+  "ТГ 2657|2026-12-09T01:10:00Z": {
+   "number": "ТГ 2657",
+   "airline": "Taiga",
+   "to": "Amurzet",
+   "to_name": "Amurzet",
+   "model": "Mil Mi-8",
+   "status": "Delayed",
+   "scheduled": "2026-12-09T01:10:00Z",
+   "actual": "2026-12-09T02:30:00Z"
   }
  },
  "fetched": [
@@ -139,6 +169,7 @@
   "2026-12-08T18:07:26Z",
   "2026-12-08T20:07:25Z",
   "2026-12-08T22:07:26Z",
-  "2026-12-09T00:07:25Z"
+  "2026-12-09T00:07:25Z",
+  "2026-12-09T02:07:26Z"
  ]
 }

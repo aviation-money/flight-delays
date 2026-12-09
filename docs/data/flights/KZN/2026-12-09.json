@@ -38,13 +38,34 @@
    "to": "HKT",
    "to_name": "Phuket",
    "model": "Boeing 777-200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T01:00:00Z",
-   "actual": "2026-12-09T01:00:00Z"
+   "actual": "2026-12-09T01:43:00Z"
+  },
+  "NE 651|2026-12-09T01:20:00Z": {
+   "number": "NE 651",
+   "airline": "Nesma",
+   "to": "Hurghada",
+   "to_name": "Hurghada",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Boarding",
+   "scheduled": "2026-12-09T01:20:00Z",
+   "actual": "2026-12-09T01:16:00Z"
+  },
+  "SM 934|2026-12-09T01:50:00Z": {
+   "number": "SM 934",
+   "airline": "Air Cairo",
+   "to": "Sharm El Sheikh",
+   "to_name": "Sharm El Sheikh",
+   "model": "Airbus A320 NEO",
+   "status": "Boarding",
+   "scheduled": "2026-12-09T01:50:00Z",
+   "actual": "2026-12-09T02:05:00Z"
   }
  },
  "fetched": [
   "2026-12-08T22:07:26Z",
-  "2026-12-09T00:07:25Z"
+  "2026-12-09T00:07:25Z",
+  "2026-12-09T02:07:26Z"
  ]
 }

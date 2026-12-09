@@ -138,7 +138,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-08T22:15:00Z",
    "actual": null
   },
@@ -178,7 +178,7 @@
    "to": "UUD",
    "to_name": "Ulan-Ude",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-08T22:55:00Z",
    "actual": null
   },
@@ -205,7 +205,7 @@
   "IO 153|2026-12-09T00:10:00Z": {
    "number": "IO 153",
    "airline": "IrAero",
-   "to": "ODO",
+   "to": "Bodaybo",
    "to_name": "Bodaybo",
    "model": "An-24",
    "status": "Unknown",
@@ -231,6 +231,66 @@
    "status": "Expected",
    "scheduled": "2026-12-09T00:40:00Z",
    "actual": null
+  },
+  "S7 3018|2026-12-09T01:25:00Z": {
+   "number": "S7 3018",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Unknown",
+   "scheduled": "2026-12-09T01:25:00Z",
+   "actual": null
+  },
+  "SU 1443|2026-12-09T01:50:00Z": {
+   "number": "SU 1443",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-09T01:50:00Z",
+   "actual": null
+  },
+  "S7 6409|2026-12-09T01:50:00Z": {
+   "number": "S7 6409",
+   "airline": "S7",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-09T01:50:00Z",
+   "actual": null
+  },
+  "UT 284|2026-12-09T02:00:00Z": {
+   "number": "UT 284",
+   "airline": "UTAir",
+   "to": "UKX",
+   "to_name": "Ust-Kut",
+   "model": "ATR 72",
+   "status": "Unknown",
+   "scheduled": "2026-12-09T02:00:00Z",
+   "actual": null
+  },
+  "S7 6309|2026-12-09T02:05:00Z": {
+   "number": "S7 6309",
+   "airline": "S7",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-09T02:05:00Z",
+   "actual": null
+  },
+  "FV 6732|2026-12-09T03:05:00Z": {
+   "number": "FV 6732",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-09T03:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -238,6 +298,7 @@
   "2026-12-08T18:07:26Z",
   "2026-12-08T20:07:25Z",
   "2026-12-08T22:07:26Z",
-  "2026-12-09T00:07:25Z"
+  "2026-12-09T00:07:25Z",
+  "2026-12-09T02:07:26Z"
  ]
 }

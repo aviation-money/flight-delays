@@ -1,10 +1,22 @@
 {
  "airport": "REN",
  "date": "2026-12-09",
- "flights": {},
+ "flights": {
+  "FV 6454|2026-12-09T01:25:00Z": {
+   "number": "FV 6454",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Delayed",
+   "scheduled": "2026-12-09T01:25:00Z",
+   "actual": "2026-12-09T01:25:00Z"
+  }
+ },
  "fetched": [
   "2026-12-08T20:07:25Z",
   "2026-12-08T22:07:26Z",
-  "2026-12-09T00:07:25Z"
+  "2026-12-09T00:07:25Z",
+  "2026-12-09T02:07:26Z"
  ]
 }

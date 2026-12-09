@@ -71,6 +71,36 @@
    "status": "CheckIn",
    "scheduled": "2026-12-09T00:45:00Z",
    "actual": "2026-12-09T00:45:00Z"
+  },
+  "HZ 5615|2026-12-09T01:40:00Z": {
+   "number": "HZ 5615",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-09T01:40:00Z",
+   "actual": "2026-12-09T01:48:00Z"
+  },
+  "PTK 9449|2026-12-09T00:25:00Z": {
+   "number": "PTK 9449",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "GDX",
+   "to_name": "Magadan",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-09T00:25:00Z",
+   "actual": "2026-12-09T02:00:00Z"
+  },
+  "SU 1731|2026-12-09T01:25:00Z": {
+   "number": "SU 1731",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T01:25:00Z",
+   "actual": "2026-12-09T02:05:00Z"
   }
  },
  "fetched": [
@@ -80,6 +110,7 @@
   "2026-12-08T18:07:26Z",
   "2026-12-08T20:07:25Z",
   "2026-12-08T22:07:26Z",
-  "2026-12-09T00:07:25Z"
+  "2026-12-09T00:07:25Z",
+  "2026-12-09T02:07:26Z"
  ]
 }

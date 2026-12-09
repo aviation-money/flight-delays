@@ -137,7 +137,7 @@
    "airline": "Aeroflot",
    "to": "OVB",
    "to_name": "Novosibirsk",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-08T21:55:00Z",
    "actual": "2026-12-08T21:55:00Z"
@@ -260,7 +260,7 @@
    "model": "Airbus A330",
    "status": "Departed",
    "scheduled": "2026-12-08T23:35:00Z",
-   "actual": "2026-12-08T23:40:00Z"
+   "actual": "2026-12-08T23:38:00Z"
   },
   "SU 1562|2026-12-08T21:55:00Z": {
    "number": "SU 1562",
@@ -268,13 +268,34 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Boeing 737",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-08T21:55:00Z",
-   "actual": "2026-12-09T00:25:00Z"
+   "actual": "2026-12-09T00:19:00Z"
+  },
+  "FV 6381|2026-12-09T02:55:00Z": {
+   "number": "FV 6381",
+   "airline": "Rossiya",
+   "to": "IJK",
+   "to_name": "Izhevsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T02:55:00Z",
+   "actual": "2026-12-09T02:55:00Z"
+  },
+  "FV 6039|2026-12-09T03:00:00Z": {
+   "number": "FV 6039",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-09T03:00:00Z",
+   "actual": "2026-12-09T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-08T22:07:26Z",
-  "2026-12-09T00:07:25Z"
+  "2026-12-09T00:07:25Z",
+  "2026-12-09T02:07:26Z"
  ]
 }
