@@ -188,9 +188,19 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T08:25:00Z",
    "actual": "2026-12-10T10:20:00Z"
+  },
+  "UT 296|2026-12-10T13:00:00Z": {
+   "number": "UT 296",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-10T13:00:00Z",
+   "actual": "2026-12-10T13:00:00Z"
   }
  },
  "fetched": [
@@ -201,6 +211,7 @@
   "2026-12-10T04:07:24Z",
   "2026-12-10T06:07:32Z",
   "2026-12-10T08:07:25Z",
-  "2026-12-10T10:07:26Z"
+  "2026-12-10T10:07:26Z",
+  "2026-12-10T12:07:26Z"
  ]
 }

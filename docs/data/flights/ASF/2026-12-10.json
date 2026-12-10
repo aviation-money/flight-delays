@@ -88,9 +88,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T09:40:00Z",
-   "actual": "2026-12-10T09:40:00Z"
+   "actual": "2026-12-10T10:13:00Z"
   },
   "ЛЩ 9659|2026-12-10T10:30:00Z": {
    "number": "ЛЩ 9659",
@@ -101,6 +101,26 @@
    "status": "Expected",
    "scheduled": "2026-12-10T10:30:00Z",
    "actual": "2026-12-10T10:30:00Z"
+  },
+  "ЛЩ 9659|2026-12-10T11:30:00Z": {
+   "number": "ЛЩ 9659",
+   "airline": "Mars Avia",
+   "to": "Korchagina-MLSP",
+   "to_name": "Korchagina-MLSP",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-10T11:30:00Z",
+   "actual": "2026-12-10T11:31:00Z"
+  },
+  "DP 520|2026-12-10T11:30:00Z": {
+   "number": "DP 520",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T11:30:00Z",
+   "actual": "2026-12-10T12:05:00Z"
   }
  },
  "fetched": [
@@ -111,6 +131,7 @@
   "2026-12-10T04:07:24Z",
   "2026-12-10T06:07:32Z",
   "2026-12-10T08:07:25Z",
-  "2026-12-10T10:07:26Z"
+  "2026-12-10T10:07:26Z",
+  "2026-12-10T12:07:26Z"
  ]
 }

@@ -108,9 +108,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T08:20:00Z",
-   "actual": "2026-12-10T08:20:00Z"
+   "actual": "2026-12-10T10:54:00Z"
   },
   "YC 418|2026-12-10T08:30:00Z": {
    "number": "YC 418",
@@ -141,6 +141,26 @@
    "status": "Expected",
    "scheduled": "2026-12-10T10:55:00Z",
    "actual": "2026-12-10T10:55:00Z"
+  },
+  "FV 6772|2026-12-10T11:15:00Z": {
+   "number": "FV 6772",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-10T11:15:00Z",
+   "actual": "2026-12-10T11:15:00Z"
+  },
+  "S7 5346|2026-12-10T13:05:00Z": {
+   "number": "S7 5346",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "EMB170",
+   "status": "Expected",
+   "scheduled": "2026-12-10T13:05:00Z",
+   "actual": "2026-12-10T13:05:00Z"
   }
  },
  "fetched": [
@@ -152,6 +172,7 @@
   "2026-12-10T04:07:24Z",
   "2026-12-10T06:07:32Z",
   "2026-12-10T08:07:25Z",
-  "2026-12-10T10:07:26Z"
+  "2026-12-10T10:07:26Z",
+  "2026-12-10T12:07:26Z"
  ]
 }

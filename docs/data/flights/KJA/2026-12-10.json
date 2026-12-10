@@ -258,7 +258,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T07:50:00Z",
    "actual": null
   },
@@ -271,6 +271,56 @@
    "status": "Unknown",
    "scheduled": "2026-12-10T10:45:00Z",
    "actual": null
+  },
+  "FV 6476|2026-12-10T11:45:00Z": {
+   "number": "FV 6476",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-10T11:45:00Z",
+   "actual": null
+  },
+  "SZ 214|2026-12-10T12:15:00Z": {
+   "number": "SZ 214",
+   "airline": "Somon Air",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-10T12:15:00Z",
+   "actual": null
+  },
+  "S7 5312|2026-12-10T12:25:00Z": {
+   "number": "S7 5312",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-10T12:25:00Z",
+   "actual": null
+  },
+  "FV 6635|2026-12-10T12:25:00Z": {
+   "number": "FV 6635",
+   "airline": "Rossiya",
+   "to": "Kharbin",
+   "to_name": "Kharbin",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Unknown",
+   "scheduled": "2026-12-10T12:25:00Z",
+   "actual": null
+  },
+  "SU 1487|2026-12-10T13:05:00Z": {
+   "number": "SU 1487",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-10T13:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -282,6 +332,7 @@
   "2026-12-10T04:07:24Z",
   "2026-12-10T06:07:32Z",
   "2026-12-10T08:07:25Z",
-  "2026-12-10T10:07:26Z"
+  "2026-12-10T10:07:26Z",
+  "2026-12-10T12:07:26Z"
  ]
 }
