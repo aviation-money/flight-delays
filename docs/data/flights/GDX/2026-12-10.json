@@ -8,9 +8,9 @@
    "to": "Omsukchan",
    "to_name": "Omsukchan",
    "model": "An-28",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T22:05:00Z",
-   "actual": "2026-12-09T22:05:00Z"
+   "actual": "2026-12-09T22:04:00Z"
   },
   "IO 131|2026-12-09T22:30:00Z": {
    "number": "IO 131",
@@ -18,9 +18,9 @@
    "to": "Severo-Evensk",
    "to_name": "Severo-Evensk",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T22:30:00Z",
-   "actual": "2026-12-09T22:30:00Z"
+   "actual": "2026-12-09T23:03:00Z"
   },
   "АЯ 1097|2026-12-09T22:55:00Z": {
    "number": "АЯ 1097",
@@ -28,9 +28,9 @@
    "to": "Sinegorye",
    "to_name": "Sinegorye",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T22:55:00Z",
-   "actual": "2026-12-09T22:55:00Z"
+   "actual": "2026-12-09T23:23:00Z"
   },
   "IO 133|2026-12-09T23:00:00Z": {
    "number": "IO 133",
@@ -38,9 +38,59 @@
    "to": "KPW",
    "to_name": "Keperveem",
    "model": "An-24",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T23:00:00Z",
-   "actual": "2026-12-09T23:00:00Z"
+   "actual": "2026-12-09T23:27:00Z"
+  },
+  "S7 5220|2026-12-09T23:10:00Z": {
+   "number": "S7 5220",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-09T23:10:00Z",
+   "actual": "2026-12-09T23:10:00Z"
+  },
+  "IO 9701|2026-12-09T23:30:00Z": {
+   "number": "IO 9701",
+   "airline": "IrAero",
+   "to": "Baimskaya",
+   "to_name": "Baimskaya",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T23:30:00Z",
+   "actual": "2026-12-09T23:30:00Z"
+  },
+  "IO 9601|2026-12-09T23:15:00Z": {
+   "number": "IO 9601",
+   "airline": "IrAero",
+   "to": "Pevek",
+   "to_name": "Pevek",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T23:15:00Z",
+   "actual": "2026-12-09T23:45:00Z"
+  },
+  "IO 9703|2026-12-10T00:00:00Z": {
+   "number": "IO 9703",
+   "airline": "IrAero",
+   "to": "Keperveem",
+   "to_name": "Keperveem",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T00:00:00Z",
+   "actual": "2026-12-10T00:00:00Z"
+  },
+  "IO 9705|2026-12-10T00:30:00Z": {
+   "number": "IO 9705",
+   "airline": "IrAero",
+   "to": "Keperveem",
+   "to_name": "Keperveem",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-10T00:30:00Z",
+   "actual": "2026-12-10T00:30:00Z"
   }
  },
  "fetched": [
@@ -48,6 +98,7 @@
   "2026-12-09T16:07:25Z",
   "2026-12-09T18:07:27Z",
   "2026-12-09T20:07:24Z",
-  "2026-12-09T22:07:27Z"
+  "2026-12-09T22:07:27Z",
+  "2026-12-10T00:07:24Z"
  ]
 }

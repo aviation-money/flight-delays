@@ -67,10 +67,10 @@
    "airline": "AlMasria",
    "to": "HRG",
    "to_name": "Hurghada",
-   "model": null,
-   "status": "GateClosed",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-12-09T20:35:00Z",
-   "actual": "2026-12-09T21:40:00Z"
+   "actual": "2026-12-09T22:23:00Z"
   },
   "WZ 5015|2026-12-09T21:00:00Z": {
    "number": "WZ 5015",
@@ -88,9 +88,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T21:20:00Z",
-   "actual": "2026-12-09T21:25:00Z"
+   "actual": "2026-12-09T22:07:00Z"
   },
   "7R 815|2026-12-09T22:25:00Z": {
    "number": "7R 815",
@@ -98,13 +98,44 @@
    "to": "NJC",
    "to_name": "Nizhnevartovsk",
    "model": "Bombardier CRJ",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-09T22:25:00Z",
-   "actual": "2026-12-09T22:25:00Z"
+   "actual": "2026-12-09T23:32:00Z"
+  },
+  "UJ 662|2026-12-09T23:20:00Z": {
+   "number": "UJ 662",
+   "airline": "AlMasria",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-09T23:20:00Z",
+   "actual": "2026-12-09T23:55:00Z"
+  },
+  "DP 406|2026-12-10T00:50:00Z": {
+   "number": "DP 406",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-10T00:50:00Z",
+   "actual": "2026-12-10T00:50:00Z"
+  },
+  "DP 516|2026-12-10T00:30:00Z": {
+   "number": "DP 516",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-10T00:30:00Z",
+   "actual": "2026-12-10T01:05:00Z"
   }
  },
  "fetched": [
   "2026-12-09T20:07:24Z",
-  "2026-12-09T22:07:27Z"
+  "2026-12-09T22:07:27Z",
+  "2026-12-10T00:07:24Z"
  ]
 }

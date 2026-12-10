@@ -28,9 +28,9 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T21:35:00Z",
-   "actual": "2026-12-09T21:40:00Z"
+   "actual": "2026-12-09T22:23:00Z"
   },
   "HZ 5617|2026-12-09T21:30:00Z": {
    "number": "HZ 5617",
@@ -58,9 +58,9 @@
    "to": "Ossora",
    "to_name": "Ossora",
    "model": "Yak 40",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-09T22:30:00Z",
-   "actual": "2026-12-09T22:55:00Z"
+   "actual": "2026-12-10T00:40:00Z"
   },
   "PTK 9441|2026-12-09T21:55:00Z": {
    "number": "PTK 9441",
@@ -71,6 +71,26 @@
    "status": "Delayed",
    "scheduled": "2026-12-09T21:55:00Z",
    "actual": "2026-12-09T22:55:00Z"
+  },
+  "TGA 2653|2026-12-09T22:20:00Z": {
+   "number": "TGA 2653",
+   "airline": "Taiga",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-09T22:20:00Z",
+   "actual": "2026-12-10T01:00:00Z"
+  },
+  "PTK 9471|2026-12-10T00:30:00Z": {
+   "number": "PTK 9471",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-10T00:30:00Z",
+   "actual": "2026-12-10T00:30:00Z"
   }
  },
  "fetched": [
@@ -79,6 +99,7 @@
   "2026-12-09T16:07:25Z",
   "2026-12-09T18:07:27Z",
   "2026-12-09T20:07:24Z",
-  "2026-12-09T22:07:27Z"
+  "2026-12-09T22:07:27Z",
+  "2026-12-10T00:07:24Z"
  ]
 }

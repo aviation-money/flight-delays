@@ -1,8 +1,20 @@
 {
  "airport": "MRV",
  "date": "2026-12-10",
- "flights": {},
+ "flights": {
+  "FZ 978|2026-12-10T00:30:00Z": {
+   "number": "FZ 978",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-12-10T00:30:00Z",
+   "actual": "2026-12-10T00:30:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-09T22:07:27Z"
+  "2026-12-09T22:07:27Z",
+  "2026-12-10T00:07:24Z"
  ]
 }

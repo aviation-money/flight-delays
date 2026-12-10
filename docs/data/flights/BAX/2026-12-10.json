@@ -1,10 +1,42 @@
 {
  "airport": "BAX",
  "date": "2026-12-10",
- "flights": {},
+ "flights": {
+  "KV 104|2026-12-09T23:30:00Z": {
+   "number": "KV 104",
+   "airline": "KrasAvia",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "ATR 42-500",
+   "status": "Departed",
+   "scheduled": "2026-12-09T23:30:00Z",
+   "actual": "2026-12-09T23:39:00Z"
+  },
+  "DP 6532|2026-12-09T22:45:00Z": {
+   "number": "DP 6532",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-09T22:45:00Z",
+   "actual": "2026-12-09T23:55:00Z"
+  },
+  "S7 2602|2026-12-10T00:50:00Z": {
+   "number": "S7 2602",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-10T00:50:00Z",
+   "actual": "2026-12-10T00:50:00Z"
+  }
+ },
  "fetched": [
   "2026-12-09T18:07:27Z",
   "2026-12-09T20:07:24Z",
-  "2026-12-09T22:07:27Z"
+  "2026-12-09T22:07:27Z",
+  "2026-12-10T00:07:24Z"
  ]
 }

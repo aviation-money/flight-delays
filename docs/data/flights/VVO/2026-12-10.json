@@ -80,7 +80,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-09T20:35:00Z",
-   "actual": "2026-12-09T21:35:00Z"
+   "actual": "2026-12-09T22:04:00Z"
   },
   "S7 6404|2026-12-09T21:45:00Z": {
    "number": "S7 6404",
@@ -90,7 +90,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-09T21:45:00Z",
-   "actual": "2026-12-09T21:48:00Z"
+   "actual": "2026-12-09T22:01:00Z"
   },
   "HZ 5600|2026-12-09T22:00:00Z": {
    "number": "HZ 5600",
@@ -98,9 +98,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T22:00:00Z",
-   "actual": "2026-12-09T22:00:00Z"
+   "actual": "2026-12-09T22:09:00Z"
   },
   "U6 572|2026-12-09T22:20:00Z": {
    "number": "U6 572",
@@ -110,7 +110,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-09T22:20:00Z",
-   "actual": "2026-12-09T22:20:00Z"
+   "actual": "2026-12-09T22:59:00Z"
   },
   "S7 5204|2026-12-09T22:50:00Z": {
    "number": "S7 5204",
@@ -120,7 +120,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-09T22:50:00Z",
-   "actual": "2026-12-09T22:50:00Z"
+   "actual": "2026-12-09T23:13:00Z"
   },
   "HZ 517|2026-12-09T23:00:00Z": {
    "number": "HZ 517",
@@ -130,7 +130,7 @@
    "model": "De Havilland Canada DHC-6 Twin Otter",
    "status": "Expected",
    "scheduled": "2026-12-09T23:00:00Z",
-   "actual": "2026-12-09T23:00:00Z"
+   "actual": "2026-12-09T23:18:00Z"
   },
   "S7 6203|2026-12-09T23:05:00Z": {
    "number": "S7 6203",
@@ -140,7 +140,47 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-09T23:05:00Z",
-   "actual": "2026-12-09T23:05:00Z"
+   "actual": "2026-12-09T23:20:00Z"
+  },
+  "FV 2463|2026-12-09T23:15:00Z": {
+   "number": "FV 2463",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-09T23:15:00Z",
+   "actual": "2026-12-09T23:33:00Z"
+  },
+  "HZ 5680|2026-12-10T00:40:00Z": {
+   "number": "HZ 5680",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-10T00:40:00Z",
+   "actual": "2026-12-10T00:40:00Z"
+  },
+  "SU 644|2026-12-10T00:50:00Z": {
+   "number": "SU 644",
+   "airline": "Aeroflot",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-10T00:50:00Z",
+   "actual": "2026-12-10T00:50:00Z"
+  },
+  "FV 5701|2026-12-10T01:00:00Z": {
+   "number": "FV 5701",
+   "airline": "Rossiya",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-10T01:00:00Z",
+   "actual": "2026-12-10T01:00:00Z"
   }
  },
  "fetched": [
@@ -148,6 +188,7 @@
   "2026-12-09T16:07:25Z",
   "2026-12-09T18:07:27Z",
   "2026-12-09T20:07:24Z",
-  "2026-12-09T22:07:27Z"
+  "2026-12-09T22:07:27Z",
+  "2026-12-10T00:07:24Z"
  ]
 }

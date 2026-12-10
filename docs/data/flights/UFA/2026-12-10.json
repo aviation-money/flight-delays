@@ -18,9 +18,9 @@
    "to": "NSK",
    "to_name": "Norilsk",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T22:15:00Z",
-   "actual": "2026-12-09T22:15:00Z"
+   "actual": "2026-12-09T22:45:00Z"
   },
   "A4 4039|2026-12-09T22:30:00Z": {
    "number": "A4 4039",
@@ -28,9 +28,9 @@
    "to": "SKD",
    "to_name": "Samarkand",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T22:30:00Z",
-   "actual": "2026-12-09T22:30:00Z"
+   "actual": "2026-12-09T23:31:00Z"
   },
   "UT 6107|2026-12-09T22:40:00Z": {
    "number": "UT 6107",
@@ -38,9 +38,9 @@
    "to": "IAA",
    "to_name": "Igarka",
    "model": "Boeing 737-400",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T22:40:00Z",
-   "actual": "2026-12-09T22:40:00Z"
+   "actual": "2026-12-09T23:01:00Z"
   },
   "UT 422|2026-12-09T19:25:00Z": {
    "number": "UT 422",
@@ -48,9 +48,9 @@
    "to": "TLK",
    "to_name": "Talakan",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T19:25:00Z",
-   "actual": "2026-12-09T23:00:00Z"
+   "actual": "2026-12-09T23:48:00Z"
   },
   "KV 9411|2026-12-09T23:05:00Z": {
    "number": "KV 9411",
@@ -58,13 +58,34 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Yak 42",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-09T23:05:00Z",
-   "actual": "2026-12-09T23:05:00Z"
+   "actual": "2026-12-09T23:34:00Z"
+  },
+  "FV 6893|2026-12-10T00:30:00Z": {
+   "number": "FV 6893",
+   "airline": "Rossiya",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-10T00:30:00Z",
+   "actual": "2026-12-10T00:30:00Z"
+  },
+  "UT 6577|2026-12-10T00:45:00Z": {
+   "number": "UT 6577",
+   "airline": "UTAir",
+   "to": "KGP",
+   "to_name": "Kogalym",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-10T00:45:00Z",
+   "actual": "2026-12-10T00:45:00Z"
   }
  },
  "fetched": [
   "2026-12-09T20:07:24Z",
-  "2026-12-09T22:07:27Z"
+  "2026-12-09T22:07:27Z",
+  "2026-12-10T00:07:24Z"
  ]
 }
