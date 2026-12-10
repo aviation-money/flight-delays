@@ -58,9 +58,29 @@
    "to": "Taksimo",
    "to_name": "Taksimo",
    "model": "An-24",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T05:00:00Z",
-   "actual": "2026-12-10T04:00:00Z"
+   "actual": "2026-12-10T04:30:00Z"
+  },
+  "FV 2442|2026-12-10T05:50:00Z": {
+   "number": "FV 2442",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T05:50:00Z",
+   "actual": "2026-12-10T05:50:00Z"
+  },
+  "MR 816|2026-12-10T06:10:00Z": {
+   "number": "MR 816",
+   "airline": "Hunnu Air",
+   "to": "Sanya",
+   "to_name": "Sanya",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-10T06:10:00Z",
+   "actual": "2026-12-10T06:10:00Z"
   }
  },
  "fetched": [
@@ -70,6 +90,7 @@
   "2026-12-09T22:07:27Z",
   "2026-12-10T00:07:24Z",
   "2026-12-10T02:07:26Z",
-  "2026-12-10T04:07:24Z"
+  "2026-12-10T04:07:24Z",
+  "2026-12-10T06:07:32Z"
  ]
 }

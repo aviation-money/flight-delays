@@ -18,9 +18,9 @@
    "to": "Varandey",
    "to_name": "Varandey",
    "model": "An-24",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-10T04:30:00Z",
-   "actual": "2026-12-10T04:30:00Z"
+   "actual": "2026-12-10T04:46:00Z"
   },
   "А2 9719|2026-12-10T05:00:00Z": {
    "number": "А2 9719",
@@ -28,15 +28,26 @@
    "to": "Varandey",
    "to_name": "Varandey",
    "model": "An-24",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-10T05:00:00Z",
-   "actual": "2026-12-10T05:00:00Z"
+   "actual": "2026-12-10T05:10:00Z"
+  },
+  "СИ 9641|2026-12-10T07:00:00Z": {
+   "number": "СИ 9641",
+   "airline": "Arktika",
+   "to": "Amderma-2",
+   "to_name": "Amderma-2",
+   "model": "Yak 42",
+   "status": "Expected",
+   "scheduled": "2026-12-10T07:00:00Z",
+   "actual": "2026-12-10T07:00:00Z"
   }
  },
  "fetched": [
   "2026-12-09T22:07:27Z",
   "2026-12-10T00:07:24Z",
   "2026-12-10T02:07:26Z",
-  "2026-12-10T04:07:24Z"
+  "2026-12-10T04:07:24Z",
+  "2026-12-10T06:07:32Z"
  ]
 }

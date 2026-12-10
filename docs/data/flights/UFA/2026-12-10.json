@@ -138,9 +138,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-10T03:00:00Z",
-   "actual": "2026-12-10T03:00:00Z"
+   "actual": "2026-12-10T06:25:00Z"
   },
   "A4 6122|2026-12-10T03:05:00Z": {
    "number": "A4 6122",
@@ -158,9 +158,9 @@
    "to": "NOJ",
    "to_name": "Noyabrsk",
    "model": "Boeing 737-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T03:45:00Z",
-   "actual": "2026-12-10T03:45:00Z"
+   "actual": "2026-12-10T04:19:00Z"
   },
   "4G 248|2026-12-10T03:20:00Z": {
    "number": "4G 248",
@@ -178,9 +178,19 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T03:55:00Z",
-   "actual": "2026-12-10T03:55:00Z"
+   "actual": "2026-12-10T04:20:00Z"
+  },
+  "UT 1402|2026-12-10T06:45:00Z": {
+   "number": "UT 1402",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-10T06:45:00Z",
+   "actual": "2026-12-10T06:45:00Z"
   }
  },
  "fetched": [
@@ -188,6 +198,7 @@
   "2026-12-09T22:07:27Z",
   "2026-12-10T00:07:24Z",
   "2026-12-10T02:07:26Z",
-  "2026-12-10T04:07:24Z"
+  "2026-12-10T04:07:24Z",
+  "2026-12-10T06:07:32Z"
  ]
 }
