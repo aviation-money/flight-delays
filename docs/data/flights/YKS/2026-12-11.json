@@ -38,14 +38,45 @@
    "to": "Moma",
    "to_name": "Moma",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T21:00:00Z",
-   "actual": "2026-12-10T21:00:00Z"
+   "actual": "2026-12-10T21:21:00Z"
+  },
+  "S7 6402|2026-12-10T21:25:00Z": {
+   "number": "S7 6402",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-10T21:25:00Z",
+   "actual": "2026-12-10T22:05:00Z"
+  },
+  "S7 5262|2026-12-10T22:10:00Z": {
+   "number": "S7 5262",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-10T22:10:00Z",
+   "actual": "2026-12-10T22:10:00Z"
+  },
+  "PI 213|2026-12-10T22:20:00Z": {
+   "number": "PI 213",
+   "airline": "Polar",
+   "to": "BQJ",
+   "to_name": "Batagay",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-10T22:20:00Z",
+   "actual": "2026-12-10T22:20:00Z"
   }
  },
  "fetched": [
   "2026-12-10T16:07:27Z",
   "2026-12-10T18:07:26Z",
-  "2026-12-10T20:07:27Z"
+  "2026-12-10T20:07:27Z",
+  "2026-12-10T22:07:25Z"
  ]
 }

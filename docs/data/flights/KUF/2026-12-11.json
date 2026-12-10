@@ -8,12 +8,43 @@
    "to": "NMA",
    "to_name": "Namangan",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T20:05:00Z",
-   "actual": "2026-12-10T20:05:00Z"
+   "actual": "2026-12-10T20:34:00Z"
+  },
+  "FZ 996|2026-12-10T20:40:00Z": {
+   "number": "FZ 996",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-10T20:40:00Z",
+   "actual": "2026-12-10T21:43:00Z"
+  },
+  "SZ 212|2026-12-10T21:50:00Z": {
+   "number": "SZ 212",
+   "airline": "Somon Air",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T21:50:00Z",
+   "actual": "2026-12-10T21:50:00Z"
+  },
+  "UT 414|2026-12-10T21:50:00Z": {
+   "number": "UT 414",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-500",
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T21:50:00Z",
+   "actual": "2026-12-10T21:50:00Z"
   }
  },
  "fetched": [
-  "2026-12-10T20:07:27Z"
+  "2026-12-10T20:07:27Z",
+  "2026-12-10T22:07:25Z"
  ]
 }

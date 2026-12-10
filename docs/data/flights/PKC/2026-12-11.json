@@ -1,12 +1,24 @@
 {
  "airport": "PKC",
  "date": "2026-12-11",
- "flights": {},
+ "flights": {
+  "PTK 107|2026-12-10T23:30:00Z": {
+   "number": "PTK 107",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "An-26",
+   "status": "Departed",
+   "scheduled": "2026-12-10T23:30:00Z",
+   "actual": "2026-12-10T23:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-10T12:07:26Z",
   "2026-12-10T14:07:28Z",
   "2026-12-10T16:07:27Z",
   "2026-12-10T18:07:26Z",
-  "2026-12-10T20:07:27Z"
+  "2026-12-10T20:07:27Z",
+  "2026-12-10T22:07:25Z"
  ]
 }
