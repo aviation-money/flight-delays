@@ -218,9 +218,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-10T15:05:00Z",
-   "actual": "2026-12-10T15:05:00Z"
+   "actual": "2026-12-10T15:11:00Z"
+  },
+  "FV 6766|2026-12-10T15:20:00Z": {
+   "number": "FV 6766",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-10T15:20:00Z",
+   "actual": "2026-12-10T15:31:00Z"
+  },
+  "UT 102|2026-12-10T16:30:00Z": {
+   "number": "UT 102",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "Boarding",
+   "scheduled": "2026-12-10T16:30:00Z",
+   "actual": "2026-12-10T16:30:00Z"
   }
  },
  "fetched": [
@@ -233,6 +253,7 @@
   "2026-12-10T08:07:25Z",
   "2026-12-10T10:07:26Z",
   "2026-12-10T12:07:26Z",
-  "2026-12-10T14:07:28Z"
+  "2026-12-10T14:07:28Z",
+  "2026-12-10T16:07:27Z"
  ]
 }

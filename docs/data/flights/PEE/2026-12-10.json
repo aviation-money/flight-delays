@@ -108,9 +108,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T08:00:00Z",
-   "actual": "2026-12-10T14:40:00Z"
+   "actual": "2026-12-10T15:20:00Z"
+  },
+  "SU 1769|2026-12-10T15:25:00Z": {
+   "number": "SU 1769",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Departed",
+   "scheduled": "2026-12-10T15:25:00Z",
+   "actual": "2026-12-10T15:52:00Z"
   }
  },
  "fetched": [
@@ -123,6 +133,7 @@
   "2026-12-10T08:07:25Z",
   "2026-12-10T10:07:26Z",
   "2026-12-10T12:07:26Z",
-  "2026-12-10T14:07:28Z"
+  "2026-12-10T14:07:28Z",
+  "2026-12-10T16:07:27Z"
  ]
 }
