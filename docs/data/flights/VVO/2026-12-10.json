@@ -138,7 +138,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T23:05:00Z",
    "actual": "2026-12-09T23:20:00Z"
   },
@@ -148,7 +148,7 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T23:15:00Z",
    "actual": "2026-12-09T23:33:00Z"
   },
@@ -160,7 +160,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-10T00:40:00Z",
-   "actual": "2026-12-10T00:40:00Z"
+   "actual": "2026-12-10T00:47:00Z"
   },
   "SU 644|2026-12-10T00:50:00Z": {
    "number": "SU 644",
@@ -170,7 +170,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-10T00:50:00Z",
-   "actual": "2026-12-10T00:50:00Z"
+   "actual": "2026-12-10T00:57:00Z"
   },
   "FV 5701|2026-12-10T01:00:00Z": {
    "number": "FV 5701",
@@ -180,7 +180,27 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-10T01:00:00Z",
-   "actual": "2026-12-10T01:00:00Z"
+   "actual": "2026-12-10T01:21:00Z"
+  },
+  "FV 6256|2026-12-10T02:05:00Z": {
+   "number": "FV 6256",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-10T02:05:00Z",
+   "actual": "2026-12-10T02:45:00Z"
+  },
+  "HZ 525|2026-12-10T03:00:00Z": {
+   "number": "HZ 525",
+   "airline": "Aurora",
+   "to": "TLY",
+   "to_name": "Plastun",
+   "model": "De Havilland Canada DHC-6 Twin Otter",
+   "status": "Expected",
+   "scheduled": "2026-12-10T03:00:00Z",
+   "actual": "2026-12-10T03:00:00Z"
   }
  },
  "fetched": [
@@ -189,6 +209,7 @@
   "2026-12-09T18:07:27Z",
   "2026-12-09T20:07:24Z",
   "2026-12-09T22:07:27Z",
-  "2026-12-10T00:07:24Z"
+  "2026-12-10T00:07:24Z",
+  "2026-12-10T02:07:26Z"
  ]
 }

@@ -5,7 +5,7 @@
   "U6 8253|2026-12-09T21:55:00Z": {
    "number": "U6 8253",
    "airline": "Ural",
-   "to": "DYU",
+   "to": "Dushanbe",
    "to_name": "Dushanbe",
    "model": "Airbus A321",
    "status": "GateClosed",
@@ -48,9 +48,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Airbus A320-200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-09T23:50:00Z",
-   "actual": "2026-12-09T23:50:00Z"
+   "actual": "2026-12-10T00:03:00Z"
   },
   "YC 32|2026-12-10T00:05:00Z": {
    "number": "YC 32",
@@ -58,14 +58,14 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T00:05:00Z",
-   "actual": "2026-12-10T00:05:00Z"
+   "actual": "2026-12-10T00:33:00Z"
   },
   "HH 704|2026-12-10T00:30:00Z": {
    "number": "HH 704",
    "airline": "Taban",
-   "to": "Fergana",
+   "to": "FEG",
    "to_name": "Fergana",
    "model": "Airbus A320-200",
    "status": "CheckIn",
@@ -78,13 +78,14 @@
    "to": "NYM",
    "to_name": "Nadym",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-10T00:45:00Z",
-   "actual": "2026-12-10T00:45:00Z"
+   "actual": "2026-12-10T01:12:00Z"
   }
  },
  "fetched": [
   "2026-12-09T22:07:27Z",
-  "2026-12-10T00:07:24Z"
+  "2026-12-10T00:07:24Z",
+  "2026-12-10T02:07:26Z"
  ]
 }

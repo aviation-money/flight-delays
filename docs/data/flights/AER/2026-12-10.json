@@ -8,13 +8,24 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Expected",
    "scheduled": "2026-12-09T23:35:00Z",
-   "actual": "2026-12-10T00:15:00Z"
+   "actual": "2026-12-10T00:59:00Z"
+  },
+  "A4 5051|2026-12-10T02:30:00Z": {
+   "number": "A4 5051",
+   "airline": "Azimuth",
+   "to": "AYT",
+   "to_name": "Antalya",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T02:30:00Z",
+   "actual": "2026-12-10T02:30:00Z"
   }
  },
  "fetched": [
   "2026-12-09T22:07:27Z",
-  "2026-12-10T00:07:24Z"
+  "2026-12-10T00:07:24Z",
+  "2026-12-10T02:07:26Z"
  ]
 }
