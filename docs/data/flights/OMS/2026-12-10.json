@@ -48,7 +48,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-10T00:25:00Z",
    "actual": "2026-12-10T00:25:00Z"
   },
@@ -58,9 +58,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T00:35:00Z",
-   "actual": "2026-12-10T00:35:00Z"
+   "actual": "2026-12-10T02:14:00Z"
   },
   "DP 6522|2026-12-10T01:05:00Z": {
    "number": "DP 6522",
@@ -78,9 +78,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T02:05:00Z",
-   "actual": "2026-12-10T02:05:00Z"
+   "actual": "2026-12-10T02:27:00Z"
   }
  },
  "fetched": [
@@ -88,6 +88,7 @@
   "2026-12-09T20:07:24Z",
   "2026-12-09T22:07:27Z",
   "2026-12-10T00:07:24Z",
-  "2026-12-10T02:07:26Z"
+  "2026-12-10T02:07:26Z",
+  "2026-12-10T04:07:24Z"
  ]
 }

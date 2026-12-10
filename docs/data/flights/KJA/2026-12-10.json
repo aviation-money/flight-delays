@@ -138,7 +138,7 @@
    "to": "NOZ",
    "to_name": "Novokuznetsk",
    "model": "Yak 42",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T01:30:00Z",
    "actual": null
   },
@@ -227,9 +227,19 @@
    "airline": "Rossiya",
    "to": "SVX",
    "to_name": "Ekaterinburg",
-   "model": "Boeing 737-800",
+   "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-10T03:05:00Z",
+   "actual": null
+  },
+  "SU 1483|2026-12-10T04:05:00Z": {
+   "number": "SU 1483",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-10T04:05:00Z",
    "actual": null
   }
  },
@@ -238,6 +248,7 @@
   "2026-12-09T20:07:24Z",
   "2026-12-09T22:07:27Z",
   "2026-12-10T00:07:24Z",
-  "2026-12-10T02:07:26Z"
+  "2026-12-10T02:07:26Z",
+  "2026-12-10T04:07:24Z"
  ]
 }
