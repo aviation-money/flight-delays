@@ -1,9 +1,21 @@
 {
  "airport": "HTA",
  "date": "2026-12-11",
- "flights": {},
+ "flights": {
+  "S7 5276|2026-12-10T20:45:00Z": {
+   "number": "S7 5276",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-10T20:45:00Z",
+   "actual": "2026-12-10T20:45:00Z"
+  }
+ },
  "fetched": [
   "2026-12-10T16:07:27Z",
-  "2026-12-10T18:07:26Z"
+  "2026-12-10T18:07:26Z",
+  "2026-12-10T20:07:27Z"
  ]
 }

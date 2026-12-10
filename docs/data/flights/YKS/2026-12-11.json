@@ -8,9 +8,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A320",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-10T17:00:00Z",
-   "actual": "2026-12-10T18:30:00Z"
+   "actual": "2026-12-10T18:54:00Z"
   },
   "R3 295|2026-12-10T19:00:00Z": {
    "number": "R3 295",
@@ -21,10 +21,31 @@
    "status": "Unknown",
    "scheduled": "2026-12-10T19:00:00Z",
    "actual": null
+  },
+  "R3 493|2026-12-10T20:00:00Z": {
+   "number": "R3 493",
+   "airline": "Yakutia",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Canceled",
+   "scheduled": "2026-12-10T20:00:00Z",
+   "actual": "2026-12-10T20:00:00Z"
+  },
+  "PI 231|2026-12-10T21:00:00Z": {
+   "number": "PI 231",
+   "airline": "Polar",
+   "to": "Moma",
+   "to_name": "Moma",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-10T21:00:00Z",
+   "actual": "2026-12-10T21:00:00Z"
   }
  },
  "fetched": [
   "2026-12-10T16:07:27Z",
-  "2026-12-10T18:07:26Z"
+  "2026-12-10T18:07:26Z",
+  "2026-12-10T20:07:27Z"
  ]
 }

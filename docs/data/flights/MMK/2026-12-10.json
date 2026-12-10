@@ -165,7 +165,7 @@
   "D2 52|2026-12-10T15:15:00Z": {
    "number": "D2 52",
    "airline": "Severstal Aircompany",
-   "to": "ARH",
+   "to": "Arkhangelsk",
    "to_name": "Arkhangelsk",
    "model": "Bombardier CRJ200",
    "status": "Departed",
@@ -190,7 +190,17 @@
    "model": "Airbus A319",
    "status": "Departed",
    "scheduled": "2026-12-10T17:55:00Z",
-   "actual": "2026-12-10T17:55:00Z"
+   "actual": "2026-12-10T18:33:00Z"
+  },
+  "DP 5856|2026-12-10T19:40:00Z": {
+   "number": "DP 5856",
+   "airline": "Pobeda",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-10T19:40:00Z",
+   "actual": "2026-12-10T20:25:00Z"
   }
  },
  "fetched": [
@@ -204,6 +214,7 @@
   "2026-12-10T12:07:26Z",
   "2026-12-10T14:07:28Z",
   "2026-12-10T16:07:27Z",
-  "2026-12-10T18:07:26Z"
+  "2026-12-10T18:07:26Z",
+  "2026-12-10T20:07:27Z"
  ]
 }
