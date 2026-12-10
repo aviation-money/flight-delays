@@ -178,9 +178,9 @@
    "to": "CEK",
    "to_name": "Chelyabinsk",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-10T08:40:00Z",
-   "actual": "2026-12-10T08:40:00Z"
+   "actual": "2026-12-10T13:28:00Z"
   },
   "UT 139|2026-12-10T08:25:00Z": {
    "number": "UT 139",
@@ -198,9 +198,29 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-10T13:00:00Z",
-   "actual": "2026-12-10T13:00:00Z"
+   "actual": "2026-12-10T13:15:00Z"
+  },
+  "SZ 260|2026-12-10T11:40:00Z": {
+   "number": "SZ 260",
+   "airline": "Somon Air",
+   "to": "LBD",
+   "to_name": "Khudzhand",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-10T11:40:00Z",
+   "actual": "2026-12-10T14:00:00Z"
+  },
+  "N4 938|2026-12-10T14:20:00Z": {
+   "number": "N4 938",
+   "airline": "Nordwind",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-10T14:20:00Z",
+   "actual": "2026-12-10T14:20:00Z"
   }
  },
  "fetched": [
@@ -212,6 +232,7 @@
   "2026-12-10T06:07:32Z",
   "2026-12-10T08:07:25Z",
   "2026-12-10T10:07:26Z",
-  "2026-12-10T12:07:26Z"
+  "2026-12-10T12:07:26Z",
+  "2026-12-10T14:07:28Z"
  ]
 }

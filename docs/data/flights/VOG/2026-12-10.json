@@ -38,9 +38,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-10T11:05:00Z",
-   "actual": "2026-12-10T12:45:00Z"
+   "actual": "2026-12-10T13:15:00Z"
+  },
+  "DP 518|2026-12-10T11:20:00Z": {
+   "number": "DP 518",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T11:20:00Z",
+   "actual": "2026-12-10T13:55:00Z"
   }
  },
  "fetched": [
@@ -51,6 +61,7 @@
   "2026-12-10T06:07:32Z",
   "2026-12-10T08:07:25Z",
   "2026-12-10T10:07:26Z",
-  "2026-12-10T12:07:26Z"
+  "2026-12-10T12:07:26Z",
+  "2026-12-10T14:07:28Z"
  ]
 }
