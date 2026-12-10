@@ -115,12 +115,12 @@
   "IO 181|2026-12-10T05:00:00Z": {
    "number": "IO 181",
    "airline": "IrAero",
-   "to": "ULK",
-   "to_name": "Lensk",
+   "to": "IKT",
+   "to_name": "Irkutsk",
    "model": "An-24",
    "status": "Delayed",
    "scheduled": "2026-12-10T05:00:00Z",
-   "actual": "2026-12-10T07:00:00Z"
+   "actual": "2026-12-10T08:20:00Z"
   },
   "PI 243|2026-12-10T06:00:00Z": {
    "number": "PI 243",
@@ -128,9 +128,9 @@
    "to": "ZIX",
    "to_name": "Zhigansk",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-10T06:00:00Z",
-   "actual": "2026-12-10T06:30:00Z"
+   "actual": "2026-12-10T07:32:00Z"
   },
   "PI 287|2026-12-10T06:10:00Z": {
    "number": "PI 287",
@@ -138,9 +138,9 @@
    "to": "Olekminsk",
    "to_name": "Olekminsk",
    "model": "Dhc8-300",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-10T06:10:00Z",
-   "actual": "2026-12-10T06:40:00Z"
+   "actual": "2026-12-10T07:48:00Z"
   },
   "R3 465|2026-12-10T01:15:00Z": {
    "number": "R3 465",
@@ -151,6 +151,26 @@
    "status": "Delayed",
    "scheduled": "2026-12-10T01:15:00Z",
    "actual": "2026-12-10T07:00:00Z"
+  },
+  "R3 433|2026-12-10T07:20:00Z": {
+   "number": "R3 433",
+   "airline": "Yakutia",
+   "to": "Olenek",
+   "to_name": "Olenek",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-10T07:20:00Z",
+   "actual": "2026-12-10T07:20:00Z"
+  },
+  "R3 411|2026-12-10T01:20:00Z": {
+   "number": "R3 411",
+   "airline": "Yakutia",
+   "to": "Mirnyy",
+   "to_name": "Mirnyy",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Delayed",
+   "scheduled": "2026-12-10T01:20:00Z",
+   "actual": "2026-12-10T08:40:00Z"
   }
  },
  "fetched": [
@@ -161,6 +181,7 @@
   "2026-12-10T00:07:24Z",
   "2026-12-10T02:07:26Z",
   "2026-12-10T04:07:24Z",
-  "2026-12-10T06:07:32Z"
+  "2026-12-10T06:07:32Z",
+  "2026-12-10T08:07:25Z"
  ]
 }

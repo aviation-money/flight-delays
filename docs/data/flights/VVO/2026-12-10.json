@@ -208,7 +208,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T04:30:00Z",
    "actual": "2026-12-10T04:35:00Z"
   },
@@ -238,7 +238,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T05:20:00Z",
    "actual": "2026-12-10T05:31:00Z"
   },
@@ -248,9 +248,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T06:35:00Z",
-   "actual": "2026-12-10T06:35:00Z"
+   "actual": "2026-12-10T06:40:00Z"
   },
   "CA 810|2026-12-10T06:45:00Z": {
    "number": "CA 810",
@@ -260,7 +260,17 @@
    "model": "Airbus A321",
    "status": "Expected",
    "scheduled": "2026-12-10T06:45:00Z",
-   "actual": "2026-12-10T06:45:00Z"
+   "actual": "2026-12-10T06:52:00Z"
+  },
+  "KN 878|2026-12-10T09:05:00Z": {
+   "number": "KN 878",
+   "airline": "China United",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Boeing 737",
+   "status": "Unknown",
+   "scheduled": "2026-12-10T09:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -272,6 +282,7 @@
   "2026-12-10T00:07:24Z",
   "2026-12-10T02:07:26Z",
   "2026-12-10T04:07:24Z",
-  "2026-12-10T06:07:32Z"
+  "2026-12-10T06:07:32Z",
+  "2026-12-10T08:07:25Z"
  ]
 }

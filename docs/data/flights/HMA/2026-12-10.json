@@ -58,17 +58,17 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-10T05:00:00Z",
-   "actual": "2026-12-10T06:20:00Z"
+   "actual": "2026-12-10T06:35:00Z"
   },
   "WL 9794|2026-12-10T06:30:00Z": {
    "number": "WL 9794",
    "airline": "World Atlantic",
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
-   "model": "H8P",
-   "status": "Expected",
+   "model": "H80",
+   "status": "Delayed",
    "scheduled": "2026-12-10T06:30:00Z",
    "actual": "2026-12-10T06:30:00Z"
   },
@@ -78,9 +78,19 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "Mil Mi",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-10T06:40:00Z",
-   "actual": "2026-12-10T06:40:00Z"
+   "actual": "2026-12-10T06:49:00Z"
+  },
+  "NF 973|2026-12-10T09:00:00Z": {
+   "number": "NF 973",
+   "airline": "Air Vanuatu",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Mil Mi",
+   "status": "Expected",
+   "scheduled": "2026-12-10T09:00:00Z",
+   "actual": "2026-12-10T09:00:00Z"
   }
  },
  "fetched": [
@@ -89,6 +99,7 @@
   "2026-12-10T00:07:24Z",
   "2026-12-10T02:07:26Z",
   "2026-12-10T04:07:24Z",
-  "2026-12-10T06:07:32Z"
+  "2026-12-10T06:07:32Z",
+  "2026-12-10T08:07:25Z"
  ]
 }

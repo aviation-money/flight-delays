@@ -18,9 +18,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-09T23:10:00Z",
-   "actual": "2026-12-09T23:10:00Z"
+   "actual": "2026-12-10T06:23:00Z"
   },
   "FV 6872|2026-12-09T23:50:00Z": {
    "number": "FV 6872",
@@ -88,9 +88,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "EMB170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T05:45:00Z",
-   "actual": "2026-12-10T05:45:00Z"
+   "actual": "2026-12-10T06:12:00Z"
   },
   "RT 652|2026-12-10T06:05:00Z": {
    "number": "RT 652",
@@ -98,9 +98,29 @@
    "to": "RMZ",
    "to_name": "Tobolsk",
    "model": "TsR200",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T06:05:00Z",
    "actual": "2026-12-10T06:05:00Z"
+  },
+  "YC 318|2026-12-10T08:20:00Z": {
+   "number": "YC 318",
+   "airline": "Yamal",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-10T08:20:00Z",
+   "actual": "2026-12-10T08:20:00Z"
+  },
+  "YC 418|2026-12-10T08:30:00Z": {
+   "number": "YC 418",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T08:30:00Z",
+   "actual": "2026-12-10T08:30:00Z"
   }
  },
  "fetched": [
@@ -110,6 +130,7 @@
   "2026-12-10T00:07:24Z",
   "2026-12-10T02:07:26Z",
   "2026-12-10T04:07:24Z",
-  "2026-12-10T06:07:32Z"
+  "2026-12-10T06:07:32Z",
+  "2026-12-10T08:07:25Z"
  ]
 }

@@ -127,7 +127,7 @@
    "airline": "UTAir",
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-800 (winglets)",
    "status": "Departed",
    "scheduled": "2026-12-10T04:05:00Z",
    "actual": "2026-12-10T04:39:00Z"
@@ -161,6 +161,26 @@
    "status": "Departed",
    "scheduled": "2026-12-10T00:55:00Z",
    "actual": "2026-12-10T05:02:00Z"
+  },
+  "RT 456|2026-12-10T08:05:00Z": {
+   "number": "RT 456",
+   "airline": "Yuvtaero",
+   "to": "NBC",
+   "to_name": "Nizhnekamsk",
+   "model": "Bombardier CRJ200",
+   "status": "Expected",
+   "scheduled": "2026-12-10T08:05:00Z",
+   "actual": "2026-12-10T08:05:00Z"
+  },
+  "UT 259|2026-12-10T08:40:00Z": {
+   "number": "UT 259",
+   "airline": "UTAir",
+   "to": "CEK",
+   "to_name": "Chelyabinsk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-10T08:40:00Z",
+   "actual": "2026-12-10T08:40:00Z"
   }
  },
  "fetched": [
@@ -169,6 +189,7 @@
   "2026-12-10T00:07:24Z",
   "2026-12-10T02:07:26Z",
   "2026-12-10T04:07:24Z",
-  "2026-12-10T06:07:32Z"
+  "2026-12-10T06:07:32Z",
+  "2026-12-10T08:07:25Z"
  ]
 }
