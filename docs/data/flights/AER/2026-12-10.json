@@ -278,7 +278,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T11:10:00Z",
    "actual": "2026-12-10T15:56:00Z"
   },
@@ -288,9 +288,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T15:35:00Z",
-   "actual": "2026-12-10T16:10:00Z"
+   "actual": "2026-12-10T16:18:00Z"
   },
   "SU 1151|2026-12-10T12:05:00Z": {
    "number": "SU 1151",
@@ -300,7 +300,7 @@
    "model": "Boeing 737-800",
    "status": "Canceled",
    "scheduled": "2026-12-10T12:05:00Z",
-   "actual": "2026-12-10T16:20:00Z"
+   "actual": "2026-12-10T16:22:00Z"
   },
   "SU 1127|2026-12-10T16:30:00Z": {
    "number": "SU 1127",
@@ -318,9 +318,9 @@
    "to": "St-Petersburg",
    "to_name": "St-Petersburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T15:15:00Z",
-   "actual": "2026-12-10T16:30:00Z"
+   "actual": "2026-12-10T16:38:00Z"
   },
   "HY 686|2026-12-10T17:00:00Z": {
    "number": "HY 686",
@@ -331,6 +331,46 @@
    "status": "Expected",
    "scheduled": "2026-12-10T17:00:00Z",
    "actual": "2026-12-10T17:00:00Z"
+  },
+  "3F 3350|2026-12-10T16:01:00Z": {
+   "number": "3F 3350",
+   "airline": "FlyOne Armenia",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-10T16:01:00Z",
+   "actual": "2026-12-10T16:01:00Z"
+  },
+  "SU 1127|2026-12-10T16:38:00Z": {
+   "number": "SU 1127",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-10T16:38:00Z",
+   "actual": "2026-12-10T16:38:00Z"
+  },
+  "HY 686|2026-12-10T16:52:00Z": {
+   "number": "HY 686",
+   "airline": "Uzbekistan",
+   "to": "Tashkent",
+   "to_name": "Tashkent",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-10T16:52:00Z",
+   "actual": "2026-12-10T16:52:00Z"
+  },
+  "SU 1137|2026-12-10T10:20:00Z": {
+   "number": "SU 1137",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-10T10:20:00Z",
+   "actual": "2026-12-10T17:31:00Z"
   }
  },
  "fetched": [
@@ -343,6 +383,7 @@
   "2026-12-10T10:07:26Z",
   "2026-12-10T12:07:26Z",
   "2026-12-10T14:07:28Z",
-  "2026-12-10T16:07:27Z"
+  "2026-12-10T16:07:27Z",
+  "2026-12-10T18:07:26Z"
  ]
 }

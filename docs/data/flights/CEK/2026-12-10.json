@@ -121,6 +121,36 @@
    "status": "Departed",
    "scheduled": "2026-12-10T15:50:00Z",
    "actual": "2026-12-10T15:50:00Z"
+  },
+  "UT 260|2026-12-10T12:35:00Z": {
+   "number": "UT 260",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-12-10T12:35:00Z",
+   "actual": "2026-12-10T17:18:00Z"
+  },
+  "S7 7046|2026-12-10T17:55:00Z": {
+   "number": "S7 7046",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T17:55:00Z",
+   "actual": "2026-12-10T17:55:00Z"
+  },
+  "FV 6844|2026-12-10T18:50:00Z": {
+   "number": "FV 6844",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-10T18:50:00Z",
+   "actual": "2026-12-10T18:50:00Z"
   }
  },
  "fetched": [
@@ -134,6 +164,7 @@
   "2026-12-10T10:07:26Z",
   "2026-12-10T12:07:26Z",
   "2026-12-10T14:07:28Z",
-  "2026-12-10T16:07:27Z"
+  "2026-12-10T16:07:27Z",
+  "2026-12-10T18:07:26Z"
  ]
 }

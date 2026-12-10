@@ -107,10 +107,10 @@
    "airline": "UTAir",
    "to": "VKO",
    "to_name": "Moscow",
-   "model": "Boeing 737-500",
-   "status": "Delayed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-10T13:00:00Z",
-   "actual": "2026-12-10T15:49:00Z"
+   "actual": "2026-12-10T16:18:00Z"
   },
   "UT 320|2026-12-10T15:15:00Z": {
    "number": "UT 320",
@@ -121,6 +121,16 @@
    "status": "Departed",
    "scheduled": "2026-12-10T15:15:00Z",
    "actual": "2026-12-10T15:23:00Z"
+  },
+  "UT 315|2026-12-10T15:45:00Z": {
+   "number": "UT 315",
+   "airline": "UTAir",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T15:45:00Z",
+   "actual": "2026-12-10T17:50:00Z"
   }
  },
  "fetched": [
@@ -134,6 +144,7 @@
   "2026-12-10T10:07:26Z",
   "2026-12-10T12:07:26Z",
   "2026-12-10T14:07:28Z",
-  "2026-12-10T16:07:27Z"
+  "2026-12-10T16:07:27Z",
+  "2026-12-10T18:07:26Z"
  ]
 }

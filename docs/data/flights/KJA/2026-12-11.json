@@ -1,0 +1,29 @@
+{
+ "airport": "KJA",
+ "date": "2026-12-11",
+ "flights": {
+  "SU 1495|2026-12-10T18:00:00Z": {
+   "number": "SU 1495",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-10T18:00:00Z",
+   "actual": null
+  },
+  "9Z 3519|2026-12-10T19:00:00Z": {
+   "number": "9Z 3519",
+   "airline": "Siam Wings",
+   "to": "Krabi",
+   "to_name": "Krabi",
+   "model": "Airbus A330-200",
+   "status": "Unknown",
+   "scheduled": "2026-12-10T19:00:00Z",
+   "actual": null
+  }
+ },
+ "fetched": [
+  "2026-12-10T18:07:26Z"
+ ]
+}

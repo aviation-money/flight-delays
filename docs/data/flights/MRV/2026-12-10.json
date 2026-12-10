@@ -267,10 +267,10 @@
    "airline": "Ural",
    "to": "Hurghada",
    "to_name": "Hurghada",
-   "model": null,
-   "status": "GateClosed",
+   "model": "Airbus A321",
+   "status": "Departed",
    "scheduled": "2026-12-10T15:50:00Z",
-   "actual": "2026-12-10T15:50:00Z"
+   "actual": "2026-12-10T16:31:00Z"
   },
   "U6 206|2026-12-10T15:05:00Z": {
    "number": "U6 206",
@@ -278,9 +278,29 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-10T15:05:00Z",
-   "actual": "2026-12-10T16:40:00Z"
+   "actual": "2026-12-10T16:48:00Z"
+  },
+  "A4 6215|2026-12-10T17:30:00Z": {
+   "number": "A4 6215",
+   "airline": "Azimuth",
+   "to": "AYT",
+   "to_name": "Antalya",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T17:30:00Z",
+   "actual": "2026-12-10T17:30:00Z"
+  },
+  "A4 6153|2026-12-10T18:50:00Z": {
+   "number": "A4 6153",
+   "airline": "Azimuth",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-10T18:50:00Z",
+   "actual": "2026-12-10T18:50:00Z"
   }
  },
  "fetched": [
@@ -293,6 +313,7 @@
   "2026-12-10T10:07:26Z",
   "2026-12-10T12:07:26Z",
   "2026-12-10T14:07:28Z",
-  "2026-12-10T16:07:27Z"
+  "2026-12-10T16:07:27Z",
+  "2026-12-10T18:07:26Z"
  ]
 }
