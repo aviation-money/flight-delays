@@ -108,9 +108,29 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T07:30:00Z",
-   "actual": "2026-12-10T08:10:00Z"
+   "actual": "2026-12-10T08:51:00Z"
+  },
+  "UTH 9920|2026-12-10T08:00:00Z": {
+   "number": "UTH 9920",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-10T08:00:00Z",
+   "actual": "2026-12-10T08:37:00Z"
+  },
+  "KV 9412|2026-12-10T10:30:00Z": {
+   "number": "KV 9412",
+   "airline": "KrasAvia",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Yak 42",
+   "status": "Boarding",
+   "scheduled": "2026-12-10T10:30:00Z",
+   "actual": "2026-12-10T10:30:00Z"
   }
  },
  "fetched": [
@@ -120,6 +140,7 @@
   "2026-12-10T02:07:26Z",
   "2026-12-10T04:07:24Z",
   "2026-12-10T06:07:32Z",
-  "2026-12-10T08:07:25Z"
+  "2026-12-10T08:07:25Z",
+  "2026-12-10T10:07:26Z"
  ]
 }

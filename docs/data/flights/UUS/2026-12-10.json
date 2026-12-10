@@ -178,9 +178,19 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T08:00:00Z",
-   "actual": "2026-12-10T08:00:00Z"
+   "actual": "2026-12-10T07:52:00Z"
+  },
+  "HZ 5623|2026-12-10T09:10:00Z": {
+   "number": "HZ 5623",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-10T09:10:00Z",
+   "actual": "2026-12-10T09:01:00Z"
   }
  },
  "fetched": [
@@ -193,6 +203,7 @@
   "2026-12-10T02:07:26Z",
   "2026-12-10T04:07:24Z",
   "2026-12-10T06:07:32Z",
-  "2026-12-10T08:07:25Z"
+  "2026-12-10T08:07:25Z",
+  "2026-12-10T10:07:26Z"
  ]
 }

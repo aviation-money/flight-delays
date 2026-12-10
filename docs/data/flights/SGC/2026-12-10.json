@@ -168,7 +168,7 @@
    "to": "NBC",
    "to_name": "Nizhnekamsk",
    "model": "Bombardier CRJ200",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T08:05:00Z",
    "actual": "2026-12-10T08:05:00Z"
   },
@@ -181,6 +181,16 @@
    "status": "CheckIn",
    "scheduled": "2026-12-10T08:40:00Z",
    "actual": "2026-12-10T08:40:00Z"
+  },
+  "UT 139|2026-12-10T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-10T08:25:00Z",
+   "actual": "2026-12-10T10:20:00Z"
   }
  },
  "fetched": [
@@ -190,6 +200,7 @@
   "2026-12-10T02:07:26Z",
   "2026-12-10T04:07:24Z",
   "2026-12-10T06:07:32Z",
-  "2026-12-10T08:07:25Z"
+  "2026-12-10T08:07:25Z",
+  "2026-12-10T10:07:26Z"
  ]
 }

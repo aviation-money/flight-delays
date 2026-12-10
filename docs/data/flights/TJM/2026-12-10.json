@@ -158,9 +158,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T01:05:00Z",
-   "actual": "2026-12-10T08:30:00Z"
+   "actual": "2026-12-10T09:22:00Z"
   },
   "SU 1505|2026-12-10T08:25:00Z": {
    "number": "SU 1505",
@@ -168,9 +168,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T08:25:00Z",
-   "actual": "2026-12-10T08:25:00Z"
+   "actual": "2026-12-10T08:54:00Z"
+  },
+  "YC 956|2026-12-10T10:10:00Z": {
+   "number": "YC 956",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T10:10:00Z",
+   "actual": "2026-12-10T10:10:00Z"
+  },
+  "UT 227|2026-12-10T10:15:00Z": {
+   "number": "UT 227",
+   "airline": "UTAir",
+   "to": "KGP",
+   "to_name": "Kogalym",
+   "model": "ATR 72",
+   "status": "Unknown",
+   "scheduled": "2026-12-10T10:15:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -180,6 +200,7 @@
   "2026-12-10T02:07:26Z",
   "2026-12-10T04:07:24Z",
   "2026-12-10T06:07:32Z",
-  "2026-12-10T08:07:25Z"
+  "2026-12-10T08:07:25Z",
+  "2026-12-10T10:07:26Z"
  ]
 }
