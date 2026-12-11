@@ -8,7 +8,7 @@
    "to": "PEE",
    "to_name": "Perm",
    "model": "Bombardier CRJ200",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-11T20:20:00Z",
    "actual": "2026-12-11T20:20:00Z"
   },
@@ -18,9 +18,9 @@
    "to": "UGC",
    "to_name": "Urgench",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T20:50:00Z",
-   "actual": "2026-12-11T20:50:00Z"
+   "actual": "2026-12-11T21:22:00Z"
   },
   "FZ 996|2026-12-11T20:40:00Z": {
    "number": "FZ 996",
@@ -28,12 +28,33 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-11T20:40:00Z",
    "actual": "2026-12-11T21:05:00Z"
+  },
+  "NE 447|2026-12-11T21:30:00Z": {
+   "number": "NE 447",
+   "airline": "Nesma",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T21:30:00Z",
+   "actual": "2026-12-11T21:30:00Z"
+  },
+  "UJ 642|2026-12-11T22:10:00Z": {
+   "number": "UJ 642",
+   "airline": "AlMasria",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-11T22:10:00Z",
+   "actual": "2026-12-11T22:10:00Z"
   }
  },
  "fetched": [
-  "2026-12-11T20:07:25Z"
+  "2026-12-11T20:07:25Z",
+  "2026-12-11T22:07:25Z"
  ]
 }

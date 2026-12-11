@@ -1,0 +1,39 @@
+{
+ "airport": "KZN",
+ "date": "2026-12-12",
+ "flights": {
+  "2S 24|2026-12-11T21:05:00Z": {
+   "number": "2S 24",
+   "airline": "Southwind",
+   "to": "AYT",
+   "to_name": "Antalya",
+   "model": "Boeing 737 MAX 8",
+   "status": "Departed",
+   "scheduled": "2026-12-11T21:05:00Z",
+   "actual": "2026-12-11T21:15:00Z"
+  },
+  "FZ 974|2026-12-11T22:10:00Z": {
+   "number": "FZ 974",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T22:10:00Z",
+   "actual": "2026-12-11T22:10:00Z"
+  },
+  "N4 753|2026-12-11T22:45:00Z": {
+   "number": "N4 753",
+   "airline": "Nordwind",
+   "to": "NOZ",
+   "to_name": "Novokuznetsk",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T22:45:00Z",
+   "actual": "2026-12-11T22:45:00Z"
+  }
+ },
+ "fetched": [
+  "2026-12-11T22:07:25Z"
+ ]
+}

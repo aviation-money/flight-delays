@@ -1,8 +1,20 @@
 {
  "airport": "PEE",
  "date": "2026-12-12",
- "flights": {},
+ "flights": {
+  "RT 542|2026-12-11T22:35:00Z": {
+   "number": "RT 542",
+   "airline": "UVT Aero",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Bombardier",
+   "status": "Expected",
+   "scheduled": "2026-12-11T22:35:00Z",
+   "actual": "2026-12-11T22:35:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-11T20:07:25Z"
+  "2026-12-11T20:07:25Z",
+  "2026-12-11T22:07:25Z"
  ]
 }

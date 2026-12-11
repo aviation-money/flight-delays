@@ -8,9 +8,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T20:05:00Z",
-   "actual": "2026-12-11T20:20:00Z"
+   "actual": "2026-12-11T21:11:00Z"
   },
   "4G 491|2026-12-11T20:45:00Z": {
    "number": "4G 491",
@@ -18,9 +18,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Boeing 737-700",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T20:45:00Z",
-   "actual": "2026-12-11T20:45:00Z"
+   "actual": "2026-12-11T21:21:00Z"
   },
   "NE 457|2026-12-11T20:50:00Z": {
    "number": "NE 457",
@@ -28,12 +28,53 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T20:50:00Z",
-   "actual": "2026-12-11T20:50:00Z"
+   "actual": "2026-12-11T21:07:00Z"
+  },
+  "KV 9501|2026-12-11T22:05:00Z": {
+   "number": "KV 9501",
+   "airline": "KrasAvia",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Yak 42",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T22:05:00Z",
+   "actual": "2026-12-11T22:05:00Z"
+  },
+  "UT 6167|2026-12-11T22:10:00Z": {
+   "number": "UT 6167",
+   "airline": "UTAir",
+   "to": "IAA",
+   "to_name": "Igarka",
+   "model": "Boeing 737-400",
+   "status": "Canceled",
+   "scheduled": "2026-12-11T22:10:00Z",
+   "actual": "2026-12-11T22:10:00Z"
+  },
+  "UT 810|2026-12-11T21:00:00Z": {
+   "number": "UT 810",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-11T21:00:00Z",
+   "actual": "2026-12-11T22:15:00Z"
+  },
+  "Y7 4011|2026-12-11T22:25:00Z": {
+   "number": "Y7 4011",
+   "airline": "NordStar",
+   "to": "NSK",
+   "to_name": "Norilsk",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T22:25:00Z",
+   "actual": "2026-12-11T22:25:00Z"
   }
  },
  "fetched": [
-  "2026-12-11T20:07:25Z"
+  "2026-12-11T20:07:25Z",
+  "2026-12-11T22:07:25Z"
  ]
 }
