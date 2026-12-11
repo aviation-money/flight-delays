@@ -58,9 +58,9 @@
    "to": "NQZ",
    "to_name": "Astana",
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-11T18:35:00Z",
-   "actual": "2026-12-11T18:35:00Z"
+   "actual": "2026-12-11T18:48:00Z"
   },
   "S7 5263|2026-12-11T18:45:00Z": {
    "number": "S7 5263",
@@ -68,12 +68,93 @@
    "to": "YKS",
    "to_name": "Yakutsk",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T18:45:00Z",
-   "actual": "2026-12-11T18:45:00Z"
+   "actual": "2026-12-11T19:09:00Z"
+  },
+  "S7 5309|2026-12-11T19:20:00Z": {
+   "number": "S7 5309",
+   "airline": "S7",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-11T19:20:00Z",
+   "actual": "2026-12-11T19:36:00Z"
+  },
+  "S7 5725|2026-12-11T19:10:00Z": {
+   "number": "S7 5725",
+   "airline": "S7",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-11T19:10:00Z",
+   "actual": "2026-12-11T19:40:00Z"
+  },
+  "6R 590|2026-12-11T19:30:00Z": {
+   "number": "6R 590",
+   "airline": "Alrosa",
+   "to": "MJZ",
+   "to_name": "Mirny",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-11T19:30:00Z",
+   "actual": "2026-12-11T19:43:00Z"
+  },
+  "HY 668|2026-12-11T19:45:00Z": {
+   "number": "HY 668",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T19:45:00Z",
+   "actual": "2026-12-11T19:45:00Z"
+  },
+  "S7 5225|2026-12-11T19:15:00Z": {
+   "number": "S7 5225",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-11T19:15:00Z",
+   "actual": "2026-12-11T19:48:00Z"
+  },
+  "S7 5223|2026-12-11T19:15:00Z": {
+   "number": "S7 5223",
+   "airline": "S7",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T19:15:00Z",
+   "actual": "2026-12-11T19:51:00Z"
+  },
+  "S7 5357|2026-12-11T20:45:00Z": {
+   "number": "S7 5357",
+   "airline": "S7",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T20:45:00Z",
+   "actual": "2026-12-11T20:45:00Z"
+  },
+  "S7 5327|2026-12-11T20:55:00Z": {
+   "number": "S7 5327",
+   "airline": "S7",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T20:55:00Z",
+   "actual": "2026-12-11T20:55:00Z"
   }
  },
  "fetched": [
-  "2026-12-11T18:07:25Z"
+  "2026-12-11T18:07:25Z",
+  "2026-12-11T20:07:25Z"
  ]
 }

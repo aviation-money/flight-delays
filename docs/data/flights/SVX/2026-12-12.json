@@ -1,0 +1,39 @@
+{
+ "airport": "SVX",
+ "date": "2026-12-12",
+ "flights": {
+  "WZ 5003|2026-12-11T19:50:00Z": {
+   "number": "WZ 5003",
+   "airline": "Red Wings",
+   "to": "TOF",
+   "to_name": "Tomsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T19:50:00Z",
+   "actual": "2026-12-11T20:00:00Z"
+  },
+  "U6 775|2026-12-11T19:50:00Z": {
+   "number": "U6 775",
+   "airline": "Ural",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T19:50:00Z",
+   "actual": "2026-12-11T20:05:00Z"
+  },
+  "N4 3433|2026-12-11T20:40:00Z": {
+   "number": "N4 3433",
+   "airline": "Nordwind",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Airbus A330-300",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T20:40:00Z",
+   "actual": "2026-12-11T20:40:00Z"
+  }
+ },
+ "fetched": [
+  "2026-12-11T20:07:25Z"
+ ]
+}

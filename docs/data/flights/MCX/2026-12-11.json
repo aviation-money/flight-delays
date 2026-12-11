@@ -138,7 +138,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T15:20:00Z",
    "actual": null
   },
@@ -155,11 +155,21 @@
   "DP 192|2026-12-11T17:45:00Z": {
    "number": "DP 192",
    "airline": "Pobeda",
-   "to": "VKO",
+   "to": "Moscow",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
    "status": "Unknown",
    "scheduled": "2026-12-11T17:45:00Z",
+   "actual": null
+  },
+  "DP 501|2026-12-11T19:10:00Z": {
+   "number": "DP 501",
+   "airline": "Pobeda",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-11T19:10:00Z",
    "actual": null
   }
  },
@@ -174,6 +184,7 @@
   "2026-12-11T12:07:31Z",
   "2026-12-11T14:07:26Z",
   "2026-12-11T16:07:27Z",
-  "2026-12-11T18:07:25Z"
+  "2026-12-11T18:07:25Z",
+  "2026-12-11T20:07:25Z"
  ]
 }
