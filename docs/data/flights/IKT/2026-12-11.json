@@ -371,6 +371,46 @@
    "status": "Expected",
    "scheduled": "2026-12-11T07:20:00Z",
    "actual": null
+  },
+  "CA 870|2026-12-11T10:00:00Z": {
+   "number": "CA 870",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-11T10:00:00Z",
+   "actual": null
+  },
+  "FV 6882|2026-12-11T10:10:00Z": {
+   "number": "FV 6882",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-11T10:10:00Z",
+   "actual": null
+  },
+  "IO 169|2026-12-11T10:35:00Z": {
+   "number": "IO 169",
+   "airline": "IrAero",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Bombardier CRJ",
+   "status": "Expected",
+   "scheduled": "2026-12-11T10:35:00Z",
+   "actual": null
+  },
+  "HY 9674|2026-12-11T11:05:00Z": {
+   "number": "HY 9674",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-11T11:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -382,6 +422,7 @@
   "2026-12-11T02:07:26Z",
   "2026-12-11T04:07:22Z",
   "2026-12-11T06:07:24Z",
-  "2026-12-11T08:07:23Z"
+  "2026-12-11T08:07:23Z",
+  "2026-12-11T10:07:23Z"
  ]
 }

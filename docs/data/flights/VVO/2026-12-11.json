@@ -120,7 +120,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-10T23:05:00Z",
-   "actual": "2026-12-10T23:05:00Z"
+   "actual": "2026-12-11T09:40:00Z"
   },
   "HZ 511|2026-12-10T23:50:00Z": {
    "number": "HZ 511",
@@ -238,7 +238,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T06:15:00Z",
    "actual": "2026-12-11T06:39:00Z"
   },
@@ -248,7 +248,7 @@
    "to": "HTA",
    "to_name": "Chita",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T06:20:00Z",
    "actual": "2026-12-11T06:42:00Z"
   },
@@ -258,7 +258,7 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T06:35:00Z",
    "actual": "2026-12-11T06:56:00Z"
   },
@@ -268,7 +268,7 @@
    "to": "PEK",
    "to_name": "Beijing",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T06:45:00Z",
    "actual": "2026-12-11T07:14:00Z"
   },
@@ -280,7 +280,7 @@
    "model": "Airbus A330-300",
    "status": "Expected",
    "scheduled": "2026-12-11T08:05:00Z",
-   "actual": "2026-12-11T08:05:00Z"
+   "actual": "2026-12-11T09:00:00Z"
   },
   "CA 812|2026-12-11T08:20:00Z": {
    "number": "CA 812",
@@ -290,7 +290,7 @@
    "model": "Airbus A321",
    "status": "Expected",
    "scheduled": "2026-12-11T08:20:00Z",
-   "actual": "2026-12-11T08:20:00Z"
+   "actual": "2026-12-11T08:42:00Z"
   },
   "KN 878|2026-12-11T09:05:00Z": {
    "number": "KN 878",
@@ -300,7 +300,27 @@
    "model": "Boeing 737",
    "status": "Expected",
    "scheduled": "2026-12-11T09:05:00Z",
-   "actual": "2026-12-11T09:05:00Z"
+   "actual": "2026-12-11T09:11:00Z"
+  },
+  "FV 6258|2026-12-11T09:15:00Z": {
+   "number": "FV 6258",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-11T09:15:00Z",
+   "actual": "2026-12-11T09:15:00Z"
+  },
+  "EU 2718|2026-12-11T09:40:00Z": {
+   "number": "EU 2718",
+   "airline": "Chengdu",
+   "to": "HRB",
+   "to_name": "Harbin",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-11T09:40:00Z",
+   "actual": "2026-12-11T09:43:00Z"
   }
  },
  "fetched": [
@@ -313,6 +333,7 @@
   "2026-12-11T02:07:26Z",
   "2026-12-11T04:07:22Z",
   "2026-12-11T06:07:24Z",
-  "2026-12-11T08:07:23Z"
+  "2026-12-11T08:07:23Z",
+  "2026-12-11T10:07:23Z"
  ]
 }

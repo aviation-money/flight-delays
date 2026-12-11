@@ -118,9 +118,29 @@
    "to": "NJC",
    "to_name": "Nizhnevartovsk",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T08:40:00Z",
-   "actual": "2026-12-11T08:40:00Z"
+   "actual": "2026-12-11T08:48:00Z"
+  },
+  "S7 5342|2026-12-11T09:10:00Z": {
+   "number": "S7 5342",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "EMB170",
+   "status": "Departed",
+   "scheduled": "2026-12-11T09:10:00Z",
+   "actual": "2026-12-11T09:10:00Z"
+  },
+  "UT 140|2026-12-11T10:55:00Z": {
+   "number": "UT 140",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-11T10:55:00Z",
+   "actual": "2026-12-11T10:55:00Z"
   }
  },
  "fetched": [
@@ -131,6 +151,7 @@
   "2026-12-11T02:07:26Z",
   "2026-12-11T04:07:22Z",
   "2026-12-11T06:07:24Z",
-  "2026-12-11T08:07:23Z"
+  "2026-12-11T08:07:23Z",
+  "2026-12-11T10:07:23Z"
  ]
 }

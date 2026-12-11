@@ -208,9 +208,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T08:25:00Z",
-   "actual": "2026-12-11T08:25:00Z"
+   "actual": "2026-12-11T09:19:00Z"
   },
   "N4 334|2026-12-11T08:50:00Z": {
    "number": "N4 334",
@@ -218,9 +218,39 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T08:50:00Z",
-   "actual": "2026-12-11T08:50:00Z"
+   "actual": "2026-12-11T09:37:00Z"
+  },
+  "YC 956|2026-12-11T10:10:00Z": {
+   "number": "YC 956",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T10:10:00Z",
+   "actual": "2026-12-11T10:10:00Z"
+  },
+  "S7 5356|2026-12-11T10:15:00Z": {
+   "number": "S7 5356",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-11T10:15:00Z",
+   "actual": "2026-12-11T10:15:00Z"
+  },
+  "UT 227|2026-12-11T10:45:00Z": {
+   "number": "UT 227",
+   "airline": "UTAir",
+   "to": "Kogalym",
+   "to_name": "Kogalym",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T10:45:00Z",
+   "actual": "2026-12-11T10:45:00Z"
   }
  },
  "fetched": [
@@ -230,6 +260,7 @@
   "2026-12-11T02:07:26Z",
   "2026-12-11T04:07:22Z",
   "2026-12-11T06:07:24Z",
-  "2026-12-11T08:07:23Z"
+  "2026-12-11T08:07:23Z",
+  "2026-12-11T10:07:23Z"
  ]
 }

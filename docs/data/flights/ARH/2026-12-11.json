@@ -28,7 +28,7 @@
    "to": "Amderma-2",
    "to_name": "Amderma-2",
    "model": "Yak 42",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-11T07:00:00Z",
    "actual": "2026-12-11T07:00:00Z"
   },
@@ -48,9 +48,19 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T08:15:00Z",
-   "actual": "2026-12-11T08:15:00Z"
+   "actual": "2026-12-11T08:46:00Z"
+  },
+  "SU 1333|2026-12-11T10:00:00Z": {
+   "number": "SU 1333",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T10:00:00Z",
+   "actual": "2026-12-11T10:00:00Z"
   }
  },
  "fetched": [
@@ -59,6 +69,7 @@
   "2026-12-11T02:07:26Z",
   "2026-12-11T04:07:22Z",
   "2026-12-11T06:07:24Z",
-  "2026-12-11T08:07:23Z"
+  "2026-12-11T08:07:23Z",
+  "2026-12-11T10:07:23Z"
  ]
 }
