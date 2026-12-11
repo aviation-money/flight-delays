@@ -238,7 +238,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T07:50:00Z",
    "actual": null
   },
@@ -248,7 +248,7 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Sukhoi Superjet 100-95",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T08:05:00Z",
    "actual": null
   },
@@ -271,6 +271,66 @@
    "status": "Unknown",
    "scheduled": "2026-12-11T09:00:00Z",
    "actual": null
+  },
+  "FV 6875|2026-12-11T11:20:00Z": {
+   "number": "FV 6875",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-11T11:20:00Z",
+   "actual": null
+  },
+  "FV 5751|2026-12-11T11:30:00Z": {
+   "number": "FV 5751",
+   "airline": "Rossiya",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-11T11:30:00Z",
+   "actual": null
+  },
+  "FV 6476|2026-12-11T11:45:00Z": {
+   "number": "FV 6476",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-11T11:45:00Z",
+   "actual": null
+  },
+  "S7 5312|2026-12-11T12:25:00Z": {
+   "number": "S7 5312",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-11T12:25:00Z",
+   "actual": null
+  },
+  "FV 6649|2026-12-11T12:50:00Z": {
+   "number": "FV 6649",
+   "airline": "Rossiya",
+   "to": "PVG",
+   "to_name": "Shanghai",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-11T12:50:00Z",
+   "actual": null
+  },
+  "SU 1487|2026-12-11T13:05:00Z": {
+   "number": "SU 1487",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-11T13:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -282,6 +342,7 @@
   "2026-12-11T04:07:22Z",
   "2026-12-11T06:07:24Z",
   "2026-12-11T08:07:23Z",
-  "2026-12-11T10:07:23Z"
+  "2026-12-11T10:07:23Z",
+  "2026-12-11T12:07:31Z"
  ]
 }

@@ -228,9 +228,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T07:55:00Z",
-   "actual": "2026-12-11T10:00:00Z"
+   "actual": "2026-12-11T10:21:00Z"
   },
   "SU 1231|2026-12-11T09:10:00Z": {
    "number": "SU 1231",
@@ -268,19 +268,49 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T09:45:00Z",
-   "actual": "2026-12-11T10:00:00Z"
+   "actual": "2026-12-11T10:15:00Z"
   },
   "S7 1136|2026-12-11T10:55:00Z": {
    "number": "S7 1136",
    "airline": "S7",
    "to": "DME",
    "to_name": "Moscow",
-   "model": "Airbus A319",
-   "status": "CheckIn",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-12-11T10:55:00Z",
-   "actual": "2026-12-11T10:55:00Z"
+   "actual": "2026-12-11T11:24:00Z"
+  },
+  "S7 5046|2026-12-11T11:25:00Z": {
+   "number": "S7 5046",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-11T11:25:00Z",
+   "actual": "2026-12-11T11:26:00Z"
+  },
+  "SU 1235|2026-12-11T11:35:00Z": {
+   "number": "SU 1235",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-11T11:35:00Z",
+   "actual": "2026-12-11T11:49:00Z"
+  },
+  "EO 770|2026-12-11T12:00:00Z": {
+   "number": "EO 770",
+   "airline": "Pegas Fly",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Embraer 190",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T12:00:00Z",
+   "actual": "2026-12-11T12:00:00Z"
   }
  },
  "fetched": [
@@ -291,6 +321,7 @@
   "2026-12-11T04:07:22Z",
   "2026-12-11T06:07:24Z",
   "2026-12-11T08:07:23Z",
-  "2026-12-11T10:07:23Z"
+  "2026-12-11T10:07:23Z",
+  "2026-12-11T12:07:31Z"
  ]
 }

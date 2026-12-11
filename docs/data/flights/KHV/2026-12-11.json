@@ -308,9 +308,9 @@
    "to": "BQG",
    "to_name": "Bogorodskoye",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-11T04:00:00Z",
-   "actual": "2026-12-11T10:00:00Z"
+   "actual": "2026-12-11T10:18:00Z"
   },
   "FV 5702|2026-12-11T10:30:00Z": {
    "number": "FV 5702",
@@ -318,9 +318,39 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T10:30:00Z",
-   "actual": "2026-12-11T10:30:00Z"
+   "actual": "2026-12-11T10:51:00Z"
+  },
+  "R3 2134|2026-12-11T03:00:00Z": {
+   "number": "R3 2134",
+   "airline": "Yakutia",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-11T03:00:00Z",
+   "actual": "2026-12-11T11:50:00Z"
+  },
+  "HZ 5652|2026-12-11T11:55:00Z": {
+   "number": "HZ 5652",
+   "airline": "Aurora",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-11T11:55:00Z",
+   "actual": "2026-12-11T11:55:00Z"
+  },
+  "HZ 5430|2026-12-11T13:05:00Z": {
+   "number": "HZ 5430",
+   "airline": "Aurora",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-11T13:05:00Z",
+   "actual": "2026-12-11T13:05:00Z"
   }
  },
  "fetched": [
@@ -334,6 +364,7 @@
   "2026-12-11T04:07:22Z",
   "2026-12-11T06:07:24Z",
   "2026-12-11T08:07:23Z",
-  "2026-12-11T10:07:23Z"
+  "2026-12-11T10:07:23Z",
+  "2026-12-11T12:07:31Z"
  ]
 }

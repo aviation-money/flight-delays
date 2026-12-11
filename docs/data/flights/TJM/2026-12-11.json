@@ -207,7 +207,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Sukhoi Superjet 100",
    "status": "Departed",
    "scheduled": "2026-12-11T08:25:00Z",
    "actual": "2026-12-11T09:19:00Z"
@@ -217,7 +217,7 @@
    "airline": "Nordwind",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-12-11T08:50:00Z",
    "actual": "2026-12-11T09:37:00Z"
@@ -228,9 +228,9 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T10:10:00Z",
-   "actual": "2026-12-11T10:10:00Z"
+   "actual": "2026-12-11T10:14:00Z"
   },
   "S7 5356|2026-12-11T10:15:00Z": {
    "number": "S7 5356",
@@ -238,9 +238,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T10:15:00Z",
-   "actual": "2026-12-11T10:15:00Z"
+   "actual": "2026-12-11T10:38:00Z"
   },
   "UT 227|2026-12-11T10:45:00Z": {
    "number": "UT 227",
@@ -248,9 +248,39 @@
    "to": "Kogalym",
    "to_name": "Kogalym",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T10:45:00Z",
-   "actual": "2026-12-11T10:45:00Z"
+   "actual": "2026-12-11T11:03:00Z"
+  },
+  "WZ 5306|2026-12-11T11:35:00Z": {
+   "number": "WZ 5306",
+   "airline": "Red Wings",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T11:35:00Z",
+   "actual": "2026-12-11T11:35:00Z"
+  },
+  "S7 5352|2026-12-11T12:35:00Z": {
+   "number": "S7 5352",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-11T12:35:00Z",
+   "actual": "2026-12-11T12:35:00Z"
+  },
+  "YC 185|2026-12-11T13:05:00Z": {
+   "number": "YC 185",
+   "airline": "Yamal",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T13:05:00Z",
+   "actual": "2026-12-11T13:05:00Z"
   }
  },
  "fetched": [
@@ -261,6 +291,7 @@
   "2026-12-11T04:07:22Z",
   "2026-12-11T06:07:24Z",
   "2026-12-11T08:07:23Z",
-  "2026-12-11T10:07:23Z"
+  "2026-12-11T10:07:23Z",
+  "2026-12-11T12:07:31Z"
  ]
 }
