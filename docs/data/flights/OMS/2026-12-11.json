@@ -148,7 +148,7 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T12:00:00Z",
    "actual": "2026-12-11T12:00:00Z"
   },
@@ -158,9 +158,19 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "EMB170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T13:05:00Z",
-   "actual": "2026-12-11T13:05:00Z"
+   "actual": "2026-12-11T13:08:00Z"
+  },
+  "WZ 5072|2026-12-11T13:30:00Z": {
+   "number": "WZ 5072",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-11T13:30:00Z",
+   "actual": "2026-12-11T13:52:00Z"
   }
  },
  "fetched": [
@@ -173,6 +183,7 @@
   "2026-12-11T06:07:24Z",
   "2026-12-11T08:07:23Z",
   "2026-12-11T10:07:23Z",
-  "2026-12-11T12:07:31Z"
+  "2026-12-11T12:07:31Z",
+  "2026-12-11T14:07:26Z"
  ]
 }

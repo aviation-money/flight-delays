@@ -108,9 +108,9 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T06:40:00Z",
-   "actual": "2026-12-11T11:00:00Z"
+   "actual": "2026-12-11T11:13:00Z"
   },
   "4G 9814|2026-12-11T07:00:00Z": {
    "number": "4G 9814",
@@ -138,9 +138,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Boeing 737-500",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-11T07:30:00Z",
-   "actual": "2026-12-11T11:59:00Z"
+   "actual": "2026-12-11T12:09:00Z"
   },
   "4G 948|2026-12-11T10:30:00Z": {
    "number": "4G 948",
@@ -158,9 +158,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-11T10:45:00Z",
-   "actual": "2026-12-11T11:30:00Z"
+   "actual": "2026-12-11T12:17:00Z"
   },
   "YC 146|2026-12-11T11:45:00Z": {
    "number": "YC 146",
@@ -168,9 +168,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T11:45:00Z",
-   "actual": "2026-12-11T11:45:00Z"
+   "actual": "2026-12-11T12:01:00Z"
   },
   "YC 89|2026-12-11T11:55:00Z": {
    "number": "YC 89",
@@ -178,9 +178,19 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-11T11:55:00Z",
-   "actual": "2026-12-11T11:55:00Z"
+   "actual": "2026-12-11T12:25:00Z"
+  },
+  "UT 186|2026-12-11T11:30:00Z": {
+   "number": "UT 186",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-400",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T11:30:00Z",
+   "actual": "2026-12-11T13:40:00Z"
   }
  },
  "fetched": [
@@ -192,6 +202,7 @@
   "2026-12-11T06:07:24Z",
   "2026-12-11T08:07:23Z",
   "2026-12-11T10:07:23Z",
-  "2026-12-11T12:07:31Z"
+  "2026-12-11T12:07:31Z",
+  "2026-12-11T14:07:26Z"
  ]
 }
