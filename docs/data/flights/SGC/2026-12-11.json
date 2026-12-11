@@ -208,9 +208,9 @@
    "to": "LBD",
    "to_name": "Khudzhand",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T12:50:00Z",
-   "actual": "2026-12-11T14:10:00Z"
+   "actual": "2026-12-11T14:40:00Z"
   },
   "UT 296|2026-12-11T13:00:00Z": {
    "number": "UT 296",
@@ -231,6 +231,26 @@
    "status": "Departed",
    "scheduled": "2026-12-11T13:45:00Z",
    "actual": "2026-12-11T13:47:00Z"
+  },
+  "UT 415|2026-12-11T15:30:00Z": {
+   "number": "UT 415",
+   "airline": "UTAir",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-11T15:30:00Z",
+   "actual": "2026-12-11T15:33:00Z"
+  },
+  "UT 6128|2026-12-11T15:35:00Z": {
+   "number": "UT 6128",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-400",
+   "status": "Expected",
+   "scheduled": "2026-12-11T15:35:00Z",
+   "actual": "2026-12-11T16:05:00Z"
   }
  },
  "fetched": [
@@ -243,6 +263,7 @@
   "2026-12-11T08:07:23Z",
   "2026-12-11T10:07:23Z",
   "2026-12-11T12:07:31Z",
-  "2026-12-11T14:07:26Z"
+  "2026-12-11T14:07:26Z",
+  "2026-12-11T16:07:27Z"
  ]
 }
