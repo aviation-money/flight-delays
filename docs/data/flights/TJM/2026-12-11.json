@@ -201,6 +201,26 @@
    "status": "Departed",
    "scheduled": "2026-12-11T04:30:00Z",
    "actual": "2026-12-11T04:33:00Z"
+  },
+  "SU 1505|2026-12-11T08:25:00Z": {
+   "number": "SU 1505",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-11T08:25:00Z",
+   "actual": "2026-12-11T08:25:00Z"
+  },
+  "N4 334|2026-12-11T08:50:00Z": {
+   "number": "N4 334",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T08:50:00Z",
+   "actual": "2026-12-11T08:50:00Z"
   }
  },
  "fetched": [
@@ -209,6 +229,7 @@
   "2026-12-11T00:07:27Z",
   "2026-12-11T02:07:26Z",
   "2026-12-11T04:07:22Z",
-  "2026-12-11T06:07:24Z"
+  "2026-12-11T06:07:24Z",
+  "2026-12-11T08:07:23Z"
  ]
 }

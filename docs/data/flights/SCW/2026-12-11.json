@@ -8,9 +8,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-500",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-11T03:50:00Z",
-   "actual": "2026-12-11T06:00:00Z"
+   "actual": "2026-12-11T07:32:00Z"
   },
   "FV 6406|2026-12-11T06:15:00Z": {
    "number": "FV 6406",
@@ -18,9 +18,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "SSJ 100-95",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T06:15:00Z",
-   "actual": "2026-12-11T06:15:00Z"
+   "actual": "2026-12-11T07:43:00Z"
+  },
+  "FV 6588|2026-12-11T07:35:00Z": {
+   "number": "FV 6588",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "SSJ 100-95",
+   "status": "Departed",
+   "scheduled": "2026-12-11T07:35:00Z",
+   "actual": "2026-12-11T07:35:00Z"
   }
  },
  "fetched": [
@@ -28,6 +38,7 @@
   "2026-12-11T00:07:27Z",
   "2026-12-11T02:07:26Z",
   "2026-12-11T04:07:22Z",
-  "2026-12-11T06:07:24Z"
+  "2026-12-11T06:07:24Z",
+  "2026-12-11T08:07:23Z"
  ]
 }

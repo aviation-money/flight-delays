@@ -158,9 +158,9 @@
    "to": "Deputatskiy",
    "to_name": "Deputatskiy",
    "model": null,
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-11T05:30:00Z",
-   "actual": "2026-12-11T07:00:00Z"
+   "actual": "2026-12-11T07:48:00Z"
   },
   "FV 2456|2026-12-11T07:05:00Z": {
    "number": "FV 2456",
@@ -168,9 +168,29 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Canceled",
    "scheduled": "2026-12-11T07:05:00Z",
    "actual": "2026-12-11T07:05:00Z"
+  },
+  "R3 2102|2026-12-10T23:20:00Z": {
+   "number": "R3 2102",
+   "airline": "Yakutia",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-10T23:20:00Z",
+   "actual": "2026-12-11T07:53:00Z"
+  },
+  "R3 487|2026-12-10T22:45:00Z": {
+   "number": "R3 487",
+   "airline": "Yakutia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-700",
+   "status": "Delayed",
+   "scheduled": "2026-12-10T22:45:00Z",
+   "actual": "2026-12-11T08:30:00Z"
   }
  },
  "fetched": [
@@ -181,6 +201,7 @@
   "2026-12-11T00:07:27Z",
   "2026-12-11T02:07:26Z",
   "2026-12-11T04:07:22Z",
-  "2026-12-11T06:07:24Z"
+  "2026-12-11T06:07:24Z",
+  "2026-12-11T08:07:23Z"
  ]
 }

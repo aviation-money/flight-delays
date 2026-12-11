@@ -268,9 +268,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T06:20:00Z",
-   "actual": "2026-12-11T06:20:00Z"
+   "actual": "2026-12-11T06:34:00Z"
   },
   "3F 3478|2026-12-11T06:30:00Z": {
    "number": "3F 3478",
@@ -278,9 +278,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T06:30:00Z",
-   "actual": "2026-12-11T06:30:00Z"
+   "actual": "2026-12-11T06:54:00Z"
   },
   "U6 2753|2026-12-11T06:35:00Z": {
    "number": "U6 2753",
@@ -288,9 +288,9 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-11T06:35:00Z",
-   "actual": "2026-12-11T06:35:00Z"
+   "actual": "2026-12-11T07:55:00Z"
   },
   "UT 302|2026-12-11T06:35:00Z": {
    "number": "UT 302",
@@ -298,9 +298,9 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T06:35:00Z",
-   "actual": "2026-12-11T06:35:00Z"
+   "actual": "2026-12-11T06:37:00Z"
   },
   "FV 6792|2026-12-11T06:40:00Z": {
    "number": "FV 6792",
@@ -308,9 +308,9 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T06:40:00Z",
-   "actual": "2026-12-11T06:40:00Z"
+   "actual": "2026-12-11T07:00:00Z"
   },
   "UT 281|2026-12-11T06:50:00Z": {
    "number": "UT 281",
@@ -318,9 +318,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T06:50:00Z",
-   "actual": "2026-12-11T06:50:00Z"
+   "actual": "2026-12-11T07:02:00Z"
   },
   "U6 300|2026-12-11T07:00:00Z": {
    "number": "U6 300",
@@ -328,9 +328,149 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-11T07:00:00Z",
-   "actual": "2026-12-11T07:00:00Z"
+   "actual": "2026-12-11T07:35:00Z"
+  },
+  "FV 6210|2026-12-11T07:10:00Z": {
+   "number": "FV 6210",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-11T07:10:00Z",
+   "actual": "2026-12-11T07:22:00Z"
+  },
+  "U6 174|2026-12-11T07:30:00Z": {
+   "number": "U6 174",
+   "airline": "Ural",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T07:30:00Z",
+   "actual": "2026-12-11T07:40:00Z"
+  },
+  "YC 249|2026-12-11T07:45:00Z": {
+   "number": "YC 249",
+   "airline": "Yamal",
+   "to": "NOJ",
+   "to_name": "Noyabrsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T07:45:00Z",
+   "actual": "2026-12-11T07:45:00Z"
+  },
+  "U6 2985|2026-12-11T07:00:00Z": {
+   "number": "U6 2985",
+   "airline": "Ural",
+   "to": "BSZ",
+   "to_name": "Bishkek",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T07:00:00Z",
+   "actual": "2026-12-11T07:50:00Z"
+  },
+  "WZ 1403|2026-12-11T07:55:00Z": {
+   "number": "WZ 1403",
+   "airline": "Red Wings",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T07:55:00Z",
+   "actual": "2026-12-11T07:55:00Z"
+  },
+  "U6 219|2026-12-11T08:00:00Z": {
+   "number": "U6 219",
+   "airline": "Ural",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T08:00:00Z",
+   "actual": "2026-12-11T08:00:00Z"
+  },
+  "U6 773|2026-12-11T07:25:00Z": {
+   "number": "U6 773",
+   "airline": "Ural",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T07:25:00Z",
+   "actual": "2026-12-11T08:00:00Z"
+  },
+  "UT 332|2026-12-11T08:10:00Z": {
+   "number": "UT 332",
+   "airline": "UTAir",
+   "to": "NYA",
+   "to_name": "Nyagan",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T08:10:00Z",
+   "actual": "2026-12-11T08:10:00Z"
+  },
+  "YC 221|2026-12-11T08:30:00Z": {
+   "number": "YC 221",
+   "airline": "Yamal",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T08:30:00Z",
+   "actual": "2026-12-11T08:30:00Z"
+  },
+  "YC 121|2026-12-11T08:40:00Z": {
+   "number": "YC 121",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T08:40:00Z",
+   "actual": "2026-12-11T08:40:00Z"
+  },
+  "WZ 1017|2026-12-11T08:50:00Z": {
+   "number": "WZ 1017",
+   "airline": "Red Wings",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T08:50:00Z",
+   "actual": "2026-12-11T08:50:00Z"
+  },
+  "SU 1401|2026-12-11T08:55:00Z": {
+   "number": "SU 1401",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T08:55:00Z",
+   "actual": "2026-12-11T08:55:00Z"
+  },
+  "U6 209|2026-12-11T09:00:00Z": {
+   "number": "U6 209",
+   "airline": "Ural",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T09:00:00Z",
+   "actual": "2026-12-11T09:00:00Z"
+  },
+  "4G 311|2026-12-11T09:05:00Z": {
+   "number": "4G 311",
+   "airline": "Gazpromavia",
+   "to": "NYM",
+   "to_name": "Nadym",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T09:05:00Z",
+   "actual": "2026-12-11T09:05:00Z"
   }
  },
  "fetched": [
@@ -339,6 +479,7 @@
   "2026-12-11T00:07:27Z",
   "2026-12-11T02:07:26Z",
   "2026-12-11T04:07:22Z",
-  "2026-12-11T06:07:24Z"
+  "2026-12-11T06:07:24Z",
+  "2026-12-11T08:07:23Z"
  ]
 }
