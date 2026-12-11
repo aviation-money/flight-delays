@@ -8,9 +8,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737 MAX 8",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T21:25:00Z",
-   "actual": "2026-12-10T21:25:00Z"
+   "actual": "2026-12-10T22:22:00Z"
   },
   "TK 410|2026-12-10T21:35:00Z": {
    "number": "TK 410",
@@ -18,9 +18,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T21:35:00Z",
-   "actual": "2026-12-10T21:35:00Z"
+   "actual": "2026-12-10T22:24:00Z"
   },
   "DP 1435|2026-12-10T21:05:00Z": {
    "number": "DP 1435",
@@ -38,9 +38,9 @@
    "to": "SKD",
    "to_name": "Samarkand",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T22:00:00Z",
-   "actual": "2026-12-10T22:05:00Z"
+   "actual": "2026-12-10T22:31:00Z"
   },
   "DP 1413|2026-12-10T21:20:00Z": {
    "number": "DP 1413",
@@ -48,9 +48,9 @@
    "to": "CEK",
    "to_name": "Chelyabinsk",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T21:20:00Z",
-   "actual": "2026-12-10T22:05:00Z"
+   "actual": "2026-12-10T22:26:00Z"
   },
   "UT 785B|2026-12-10T21:30:00Z": {
    "number": "UT 785B",
@@ -58,9 +58,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T21:30:00Z",
-   "actual": "2026-12-10T22:05:00Z"
+   "actual": "2026-12-10T22:33:00Z"
   },
   "DP 433B|2026-12-10T21:35:00Z": {
    "number": "DP 433B",
@@ -68,9 +68,9 @@
    "to": "PEE",
    "to_name": "Perm",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T21:35:00Z",
-   "actual": "2026-12-10T22:20:00Z"
+   "actual": "2026-12-10T22:42:00Z"
   },
   "J2 810|2026-12-10T21:35:00Z": {
    "number": "J2 810",
@@ -78,12 +78,63 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Boeing 787-8",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-10T21:35:00Z",
-   "actual": "2026-12-10T22:35:00Z"
+   "actual": "2026-12-10T23:28:00Z"
+  },
+  "TK 412|2026-12-10T23:05:00Z": {
+   "number": "TK 412",
+   "airline": "Turkish",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A330-200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T23:05:00Z",
+   "actual": "2026-12-10T23:20:00Z"
+  },
+  "TK 422|2026-12-10T23:40:00Z": {
+   "number": "TK 422",
+   "airline": "Turkish",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T23:40:00Z",
+   "actual": "2026-12-10T23:45:00Z"
+  },
+  "VF 276|2026-12-10T23:50:00Z": {
+   "number": "VF 276",
+   "airline": "AJet",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-10T23:50:00Z",
+   "actual": "2026-12-11T00:30:00Z"
+  },
+  "VF 276A|2026-12-11T00:30:00Z": {
+   "number": "VF 276A",
+   "airline": "AJet",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-11T00:30:00Z",
+   "actual": "2026-12-11T00:30:00Z"
+  },
+  "PC 387|2026-12-11T00:10:00Z": {
+   "number": "PC 387",
+   "airline": "Pegasus",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Airbus A321 NEO",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T00:10:00Z",
+   "actual": "2026-12-11T01:05:00Z"
   }
  },
  "fetched": [
-  "2026-12-10T22:07:25Z"
+  "2026-12-10T22:07:25Z",
+  "2026-12-11T00:07:27Z"
  ]
 }

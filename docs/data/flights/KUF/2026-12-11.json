@@ -28,23 +28,34 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T21:50:00Z",
-   "actual": "2026-12-10T21:50:00Z"
+   "actual": "2026-12-10T22:00:00Z"
   },
   "UT 414|2026-12-10T21:50:00Z": {
    "number": "UT 414",
    "airline": "UTAir",
    "to": "SGC",
    "to_name": "Surgut",
-   "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-10T21:50:00Z",
-   "actual": "2026-12-10T21:50:00Z"
+   "actual": "2026-12-10T22:07:00Z"
+  },
+  "WZ 5303|2026-12-10T23:30:00Z": {
+   "number": "WZ 5303",
+   "airline": "Red Wings",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-10T23:30:00Z",
+   "actual": "2026-12-10T23:30:00Z"
   }
  },
  "fetched": [
   "2026-12-10T20:07:27Z",
-  "2026-12-10T22:07:25Z"
+  "2026-12-10T22:07:25Z",
+  "2026-12-11T00:07:27Z"
  ]
 }

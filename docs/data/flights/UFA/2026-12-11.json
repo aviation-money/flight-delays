@@ -18,9 +18,9 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Boeing 737-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T22:10:00Z",
-   "actual": "2026-12-10T22:10:00Z"
+   "actual": "2026-12-10T22:31:00Z"
   },
   "UT 6109|2026-12-10T22:10:00Z": {
    "number": "UT 6109",
@@ -28,9 +28,9 @@
    "to": "IAA",
    "to_name": "Igarka",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T22:10:00Z",
-   "actual": "2026-12-10T22:10:00Z"
+   "actual": "2026-12-10T22:28:00Z"
   },
   "Y7 912|2026-12-10T22:15:00Z": {
    "number": "Y7 912",
@@ -38,13 +38,54 @@
    "to": "NSK",
    "to_name": "Norilsk",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T22:15:00Z",
-   "actual": "2026-12-10T22:15:00Z"
+   "actual": "2026-12-10T22:34:00Z"
+  },
+  "Y7 4703|2026-12-11T00:25:00Z": {
+   "number": "Y7 4703",
+   "airline": "NordStar",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T00:25:00Z",
+   "actual": "2026-12-11T00:25:00Z"
+  },
+  "FV 6412|2026-12-11T00:30:00Z": {
+   "number": "FV 6412",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-11T00:30:00Z",
+   "actual": "2026-12-11T00:30:00Z"
+  },
+  "DP 775|2026-12-11T00:35:00Z": {
+   "number": "DP 775",
+   "airline": "Pobeda",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T00:35:00Z",
+   "actual": "2026-12-11T00:35:00Z"
+  },
+  "UT 6577|2026-12-11T00:45:00Z": {
+   "number": "UT 6577",
+   "airline": "UTAir",
+   "to": "KGP",
+   "to_name": "Kogalym",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T00:45:00Z",
+   "actual": "2026-12-11T00:45:00Z"
   }
  },
  "fetched": [
   "2026-12-10T20:07:27Z",
-  "2026-12-10T22:07:25Z"
+  "2026-12-10T22:07:25Z",
+  "2026-12-11T00:07:27Z"
  ]
 }
