@@ -1,11 +1,23 @@
 {
  "airport": "GOJ",
  "date": "2026-12-11",
- "flights": {},
+ "flights": {
+  "FV 6226|2026-12-11T06:00:00Z": {
+   "number": "FV 6226",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T06:00:00Z",
+   "actual": "2026-12-11T06:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-10T22:07:25Z",
   "2026-12-11T00:07:27Z",
   "2026-12-11T02:07:26Z",
-  "2026-12-11T04:07:22Z"
+  "2026-12-11T04:07:22Z",
+  "2026-12-11T06:07:24Z"
  ]
 }

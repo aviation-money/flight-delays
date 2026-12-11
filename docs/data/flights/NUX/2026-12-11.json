@@ -38,9 +38,9 @@
    "to": "WNR",
    "to_name": "Novyy Urengoy",
    "model": null,
-   "status": "CheckIn",
+   "status": "Delayed",
    "scheduled": "2026-12-11T04:00:00Z",
-   "actual": "2026-12-11T04:00:00Z"
+   "actual": "2026-12-11T06:00:00Z"
   },
   "WZ 5304|2026-12-11T03:35:00Z": {
    "number": "WZ 5304",
@@ -58,9 +58,9 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T04:15:00Z",
-   "actual": "2026-12-11T04:15:00Z"
+   "actual": "2026-12-11T04:37:00Z"
   },
   "YC 945|2026-12-11T04:40:00Z": {
    "number": "YC 945",
@@ -68,9 +68,59 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T04:40:00Z",
-   "actual": "2026-12-11T04:40:00Z"
+   "actual": "2026-12-11T04:53:00Z"
+  },
+  "YC 222|2026-12-11T05:25:00Z": {
+   "number": "YC 222",
+   "airline": "Yamal",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-11T05:25:00Z",
+   "actual": "2026-12-11T05:48:00Z"
+  },
+  "YC 187|2026-12-11T05:40:00Z": {
+   "number": "YC 187",
+   "airline": "Yamal",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-11T05:40:00Z",
+   "actual": "2026-12-11T05:55:00Z"
+  },
+  "ЯЛ 44|2026-12-11T05:30:00Z": {
+   "number": "ЯЛ 44",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "APU",
+   "to_name": "Apucarana",
+   "model": "Mil Mi-8",
+   "status": "Delayed",
+   "scheduled": "2026-12-11T05:30:00Z",
+   "actual": "2026-12-11T06:00:00Z"
+  },
+  "YC 22|2026-12-11T06:40:00Z": {
+   "number": "YC 22",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T06:40:00Z",
+   "actual": "2026-12-11T06:40:00Z"
+  },
+  "4G 9814|2026-12-11T07:00:00Z": {
+   "number": "4G 9814",
+   "airline": "Gazpromavia",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-11T07:00:00Z",
+   "actual": "2026-12-11T07:00:00Z"
   }
  },
  "fetched": [
@@ -78,6 +128,7 @@
   "2026-12-10T22:07:25Z",
   "2026-12-11T00:07:27Z",
   "2026-12-11T02:07:26Z",
-  "2026-12-11T04:07:22Z"
+  "2026-12-11T04:07:22Z",
+  "2026-12-11T06:07:24Z"
  ]
 }

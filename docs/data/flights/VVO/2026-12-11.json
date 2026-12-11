@@ -190,7 +190,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-11T03:10:00Z",
-   "actual": "2026-12-11T03:30:00Z"
+   "actual": "2026-12-11T04:07:00Z"
   },
   "IO 106|2026-12-11T03:55:00Z": {
    "number": "IO 106",
@@ -198,7 +198,7 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T03:55:00Z",
    "actual": "2026-12-11T03:55:00Z"
   },
@@ -210,7 +210,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-11T04:05:00Z",
-   "actual": "2026-12-11T04:05:00Z"
+   "actual": "2026-12-11T04:31:00Z"
   },
   "JS 372|2026-12-11T04:40:00Z": {
    "number": "JS 372",
@@ -220,7 +220,57 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-11T04:40:00Z",
-   "actual": "2026-12-11T04:40:00Z"
+   "actual": "2026-12-11T05:04:00Z"
+  },
+  "S7 6261|2026-12-11T04:30:00Z": {
+   "number": "S7 6261",
+   "airline": "S7",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-11T04:30:00Z",
+   "actual": "2026-12-11T05:40:00Z"
+  },
+  "HZ 5606|2026-12-11T06:15:00Z": {
+   "number": "HZ 5606",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-11T06:15:00Z",
+   "actual": "2026-12-11T06:15:00Z"
+  },
+  "HZ 4216|2026-12-11T06:20:00Z": {
+   "number": "HZ 4216",
+   "airline": "Aurora",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-11T06:20:00Z",
+   "actual": "2026-12-11T06:20:00Z"
+  },
+  "HZ 5602|2026-12-11T06:35:00Z": {
+   "number": "HZ 5602",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-11T06:35:00Z",
+   "actual": "2026-12-11T06:35:00Z"
+  },
+  "CA 810|2026-12-11T06:45:00Z": {
+   "number": "CA 810",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-11T06:45:00Z",
+   "actual": "2026-12-11T06:45:00Z"
   }
  },
  "fetched": [
@@ -231,6 +281,7 @@
   "2026-12-10T22:07:25Z",
   "2026-12-11T00:07:27Z",
   "2026-12-11T02:07:26Z",
-  "2026-12-11T04:07:22Z"
+  "2026-12-11T04:07:22Z",
+  "2026-12-11T06:07:24Z"
  ]
 }

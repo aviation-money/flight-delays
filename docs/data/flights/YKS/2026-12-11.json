@@ -128,9 +128,49 @@
    "to": "Ust-Kuyga",
    "to_name": "Ust-Kuyga",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T04:00:00Z",
-   "actual": "2026-12-11T04:00:00Z"
+   "actual": "2026-12-11T04:03:00Z"
+  },
+  "PI 271|2026-12-11T04:20:00Z": {
+   "number": "PI 271",
+   "airline": "Polar",
+   "to": "IKS",
+   "to_name": "Tiksi",
+   "model": "Dhc8-300",
+   "status": "Delayed",
+   "scheduled": "2026-12-11T04:20:00Z",
+   "actual": "2026-12-11T05:15:00Z"
+  },
+  "6R 520|2026-12-11T05:10:00Z": {
+   "number": "6R 520",
+   "airline": "Alrosa",
+   "to": "Mirnyy",
+   "to_name": "Mirnyy",
+   "model": "An-24",
+   "status": "Delayed",
+   "scheduled": "2026-12-11T05:10:00Z",
+   "actual": "2026-12-11T06:30:00Z"
+  },
+  "R3 415|2026-12-11T05:30:00Z": {
+   "number": "R3 415",
+   "airline": "Yakutia",
+   "to": "Deputatskiy",
+   "to_name": "Deputatskiy",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-11T05:30:00Z",
+   "actual": "2026-12-11T07:00:00Z"
+  },
+  "FV 2456|2026-12-11T07:05:00Z": {
+   "number": "FV 2456",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-11T07:05:00Z",
+   "actual": "2026-12-11T07:05:00Z"
   }
  },
  "fetched": [
@@ -140,6 +180,7 @@
   "2026-12-10T22:07:25Z",
   "2026-12-11T00:07:27Z",
   "2026-12-11T02:07:26Z",
-  "2026-12-11T04:07:22Z"
+  "2026-12-11T04:07:22Z",
+  "2026-12-11T06:07:24Z"
  ]
 }

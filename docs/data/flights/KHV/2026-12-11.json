@@ -208,9 +208,9 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T03:45:00Z",
-   "actual": "2026-12-11T03:45:00Z"
+   "actual": "2026-12-11T04:02:00Z"
   },
   "HZ 4008|2026-12-11T03:30:00Z": {
    "number": "HZ 4008",
@@ -218,9 +218,9 @@
    "to": "OHH",
    "to_name": "Okha",
    "model": "De Havilland DHC-8-400 Dash 8",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-11T03:30:00Z",
-   "actual": "2026-12-11T03:50:00Z"
+   "actual": "2026-12-11T04:18:00Z"
   },
   "HZ 5628|2026-12-11T04:00:00Z": {
    "number": "HZ 5628",
@@ -228,9 +228,9 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T04:00:00Z",
-   "actual": "2026-12-11T04:00:00Z"
+   "actual": "2026-12-11T04:08:00Z"
   },
   "HZ 3102|2026-12-11T04:40:00Z": {
    "number": "HZ 3102",
@@ -238,9 +238,19 @@
    "to": "Nikolayevsk-na-Amure Airport",
    "to_name": "Nikolayevsk-na-Amure Airport",
    "model": "De Havilland DHC-8-400 Dash 8",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T04:40:00Z",
-   "actual": "2026-12-11T04:40:00Z"
+   "actual": "2026-12-11T04:45:00Z"
+  },
+  "SU 5919|2026-12-11T04:35:00Z": {
+   "number": "SU 5919",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus Industrie А330-300",
+   "status": "Expected",
+   "scheduled": "2026-12-11T04:35:00Z",
+   "actual": "2026-12-11T04:35:00Z"
   }
  },
  "fetched": [
@@ -251,6 +261,7 @@
   "2026-12-10T22:07:25Z",
   "2026-12-11T00:07:27Z",
   "2026-12-11T02:07:26Z",
-  "2026-12-11T04:07:22Z"
+  "2026-12-11T04:07:22Z",
+  "2026-12-11T06:07:24Z"
  ]
 }

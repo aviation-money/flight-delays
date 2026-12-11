@@ -18,9 +18,29 @@
    "to": "Filanovskogo-2",
    "to_name": "Filanovskogo-2",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T04:30:00Z",
-   "actual": "2026-12-11T04:30:00Z"
+   "actual": "2026-12-11T04:59:00Z"
+  },
+  "ЛЩ 9683|2026-12-11T05:30:00Z": {
+   "number": "ЛЩ 9683",
+   "airline": "Mars Avia",
+   "to": "Filanovskogo-2",
+   "to_name": "Filanovskogo-2",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T05:30:00Z",
+   "actual": "2026-12-11T06:00:00Z"
+  },
+  "J2 8236|2026-12-11T06:30:00Z": {
+   "number": "J2 8236",
+   "airline": "AZAL Azerbaijan",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Embraer 190",
+   "status": "Boarding",
+   "scheduled": "2026-12-11T06:30:00Z",
+   "actual": "2026-12-11T06:30:00Z"
   }
  },
  "fetched": [
@@ -28,6 +48,7 @@
   "2026-12-10T22:07:25Z",
   "2026-12-11T00:07:27Z",
   "2026-12-11T02:07:26Z",
-  "2026-12-11T04:07:22Z"
+  "2026-12-11T04:07:22Z",
+  "2026-12-11T06:07:24Z"
  ]
 }
