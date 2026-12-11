@@ -48,9 +48,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T00:35:00Z",
-   "actual": "2026-12-11T01:20:00Z"
+   "actual": "2026-12-11T02:02:00Z"
   },
   "DP 414|2026-12-11T01:30:00Z": {
    "number": "DP 414",
@@ -67,7 +67,7 @@
    "airline": "Rossiya",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Airbus",
+   "model": "Airbus A319",
    "status": "Departed",
    "scheduled": "2026-12-11T01:25:00Z",
    "actual": "2026-12-11T01:59:00Z"
@@ -77,16 +77,17 @@
    "airline": "Smartavia",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737",
-   "status": "CheckIn",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-12-11T03:00:00Z",
-   "actual": "2026-12-11T03:00:00Z"
+   "actual": "2026-12-11T03:25:00Z"
   }
  },
  "fetched": [
   "2026-12-10T20:07:27Z",
   "2026-12-10T22:07:25Z",
   "2026-12-11T00:07:27Z",
-  "2026-12-11T02:07:26Z"
+  "2026-12-11T02:07:26Z",
+  "2026-12-11T04:07:22Z"
  ]
 }

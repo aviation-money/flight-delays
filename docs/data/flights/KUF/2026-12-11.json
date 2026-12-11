@@ -58,9 +58,9 @@
    "to": "RMZ",
    "to_name": "Tobolsk",
    "model": "Bombardier CRJ200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T02:50:00Z",
-   "actual": "2026-12-11T02:50:00Z"
+   "actual": "2026-12-11T03:07:00Z"
   },
   "WZ 5309|2026-12-11T03:00:00Z": {
    "number": "WZ 5309",
@@ -68,15 +68,36 @@
    "to": "MSQ",
    "to_name": "Minsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T03:00:00Z",
-   "actual": "2026-12-11T03:00:00Z"
+   "actual": "2026-12-11T03:41:00Z"
+  },
+  "WZ 1034|2026-12-11T04:00:00Z": {
+   "number": "WZ 1034",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T04:00:00Z",
+   "actual": "2026-12-11T04:00:00Z"
+  },
+  "U6 1869|2026-12-11T04:20:00Z": {
+   "number": "U6 1869",
+   "airline": "Ural",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-11T04:20:00Z",
+   "actual": "2026-12-11T04:30:00Z"
   }
  },
  "fetched": [
   "2026-12-10T20:07:27Z",
   "2026-12-10T22:07:25Z",
   "2026-12-11T00:07:27Z",
-  "2026-12-11T02:07:26Z"
+  "2026-12-11T02:07:26Z",
+  "2026-12-11T04:07:22Z"
  ]
 }

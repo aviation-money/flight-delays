@@ -158,9 +158,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300ER",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T02:20:00Z",
-   "actual": "2026-12-11T02:20:00Z"
+   "actual": "2026-12-11T02:44:00Z"
   },
   "АП 9224|2026-12-11T02:30:00Z": {
    "number": "АП 9224",
@@ -168,9 +168,9 @@
    "to": "Uorgalan",
    "to_name": "Uorgalan",
    "model": "An-26",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T02:30:00Z",
-   "actual": "2026-12-11T02:30:00Z"
+   "actual": "2026-12-11T02:54:00Z"
   },
   "НИ 411|2026-12-11T02:50:00Z": {
    "number": "НИ 411",
@@ -178,9 +178,9 @@
    "to": "Chegdomyn",
    "to_name": "Chegdomyn",
    "model": "Mil Mi-8",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T02:50:00Z",
-   "actual": "2026-12-11T02:50:00Z"
+   "actual": "2026-12-11T02:57:00Z"
   },
   "FV 2467|2026-12-11T02:55:00Z": {
    "number": "FV 2467",
@@ -188,9 +188,59 @@
    "to": "Neryungri",
    "to_name": "Neryungri",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T02:55:00Z",
-   "actual": "2026-12-11T02:55:00Z"
+   "actual": "2026-12-11T03:29:00Z"
+  },
+  "HZ 4004|2026-12-11T03:30:00Z": {
+   "number": "HZ 4004",
+   "airline": "Aurora",
+   "to": "Nogliki",
+   "to_name": "Nogliki",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Canceled",
+   "scheduled": "2026-12-11T03:30:00Z",
+   "actual": "2026-12-11T03:30:00Z"
+  },
+  "HZ 5619|2026-12-11T03:45:00Z": {
+   "number": "HZ 5619",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-11T03:45:00Z",
+   "actual": "2026-12-11T03:45:00Z"
+  },
+  "HZ 4008|2026-12-11T03:30:00Z": {
+   "number": "HZ 4008",
+   "airline": "Aurora",
+   "to": "OHH",
+   "to_name": "Okha",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Delayed",
+   "scheduled": "2026-12-11T03:30:00Z",
+   "actual": "2026-12-11T03:50:00Z"
+  },
+  "HZ 5628|2026-12-11T04:00:00Z": {
+   "number": "HZ 5628",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-11T04:00:00Z",
+   "actual": "2026-12-11T04:00:00Z"
+  },
+  "HZ 3102|2026-12-11T04:40:00Z": {
+   "number": "HZ 3102",
+   "airline": "Aurora",
+   "to": "Nikolayevsk-na-Amure Airport",
+   "to_name": "Nikolayevsk-na-Amure Airport",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Expected",
+   "scheduled": "2026-12-11T04:40:00Z",
+   "actual": "2026-12-11T04:40:00Z"
   }
  },
  "fetched": [
@@ -200,6 +250,7 @@
   "2026-12-10T20:07:27Z",
   "2026-12-10T22:07:25Z",
   "2026-12-11T00:07:27Z",
-  "2026-12-11T02:07:26Z"
+  "2026-12-11T02:07:26Z",
+  "2026-12-11T04:07:22Z"
  ]
 }

@@ -81,11 +81,32 @@
    "status": "Departed",
    "scheduled": "2026-12-11T00:05:00Z",
    "actual": "2026-12-11T00:41:00Z"
+  },
+  "U6 2127|2026-12-11T04:00:00Z": {
+   "number": "U6 2127",
+   "airline": "Ural",
+   "to": "KSQ",
+   "to_name": "Khanabad",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-11T04:00:00Z",
+   "actual": "2026-12-11T04:00:00Z"
+  },
+  "U6 279|2026-12-11T04:05:00Z": {
+   "number": "U6 279",
+   "airline": "Ural",
+   "to": "Sochi",
+   "to_name": "Sochi",
+   "model": "Airbus A320",
+   "status": "Unknown",
+   "scheduled": "2026-12-11T04:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-10T22:07:25Z",
   "2026-12-11T00:07:27Z",
-  "2026-12-11T02:07:26Z"
+  "2026-12-11T02:07:26Z",
+  "2026-12-11T04:07:22Z"
  ]
 }

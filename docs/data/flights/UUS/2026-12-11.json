@@ -58,9 +58,59 @@
    "to": "OHH",
    "to_name": "Okha",
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-11T02:35:00Z",
    "actual": "2026-12-11T02:35:00Z"
+  },
+  "FV 2472|2026-12-11T03:15:00Z": {
+   "number": "FV 2472",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-11T03:15:00Z",
+   "actual": "2026-12-11T03:04:00Z"
+  },
+  "SU 1743|2026-12-11T03:25:00Z": {
+   "number": "SU 1743",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Departed",
+   "scheduled": "2026-12-11T03:25:00Z",
+   "actual": "2026-12-11T03:24:00Z"
+  },
+  "HZ 5681|2026-12-11T03:30:00Z": {
+   "number": "HZ 5681",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-11T03:30:00Z",
+   "actual": "2026-12-11T03:28:00Z"
+  },
+  "TG 2661|2026-12-11T03:50:00Z": {
+   "number": "TG 2661",
+   "airline": "Thai  International",
+   "to": "GVN",
+   "to_name": "Sovetskaya Gavan",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T03:50:00Z",
+   "actual": "2026-12-11T03:50:00Z"
+  },
+  "HZ 3018|2026-12-11T04:15:00Z": {
+   "number": "HZ 3018",
+   "airline": "Aurora",
+   "to": "Kurilsk",
+   "to_name": "Kurilsk",
+   "model": "Bombardier Dash 8 Q400 / DHC-8-400",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T04:15:00Z",
+   "actual": "2026-12-11T04:15:00Z"
   }
  },
  "fetched": [
@@ -70,6 +120,7 @@
   "2026-12-10T20:07:27Z",
   "2026-12-10T22:07:25Z",
   "2026-12-11T00:07:27Z",
-  "2026-12-11T02:07:26Z"
+  "2026-12-11T02:07:26Z",
+  "2026-12-11T04:07:22Z"
  ]
 }
