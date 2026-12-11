@@ -17,7 +17,7 @@
    "airline": "flydubai",
    "to": "DXB",
    "to_name": "Dubai",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737 MAX 8",
    "status": "Departed",
    "scheduled": "2026-12-10T20:40:00Z",
    "actual": "2026-12-10T21:43:00Z"
@@ -48,14 +48,35 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-10T23:30:00Z",
-   "actual": "2026-12-10T23:30:00Z"
+   "actual": "2026-12-11T00:03:00Z"
+  },
+  "RT 275|2026-12-11T02:50:00Z": {
+   "number": "RT 275",
+   "airline": "UVT Aero",
+   "to": "RMZ",
+   "to_name": "Tobolsk",
+   "model": "Bombardier CRJ200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T02:50:00Z",
+   "actual": "2026-12-11T02:50:00Z"
+  },
+  "WZ 5309|2026-12-11T03:00:00Z": {
+   "number": "WZ 5309",
+   "airline": "Red Wings",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T03:00:00Z",
+   "actual": "2026-12-11T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-10T20:07:27Z",
   "2026-12-10T22:07:25Z",
-  "2026-12-11T00:07:27Z"
+  "2026-12-11T00:07:27Z",
+  "2026-12-11T02:07:26Z"
  ]
 }

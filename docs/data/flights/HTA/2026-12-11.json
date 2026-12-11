@@ -48,9 +48,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T00:20:00Z",
-   "actual": "2026-12-11T00:45:00Z"
+   "actual": "2026-12-11T00:58:00Z"
   },
   "АЯ 9185|2026-12-11T01:00:00Z": {
    "number": "АЯ 9185",
@@ -58,9 +58,9 @@
    "to": "Gazimurskiy Zavod",
    "to_name": "Gazimurskiy Zavod",
    "model": null,
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-11T01:00:00Z",
-   "actual": "2026-12-11T01:00:00Z"
+   "actual": "2026-12-11T02:00:00Z"
   },
   "S7 3046|2026-12-11T01:05:00Z": {
    "number": "S7 3046",
@@ -68,9 +68,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320 NEO",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T01:05:00Z",
-   "actual": "2026-12-11T01:05:00Z"
+   "actual": "2026-12-11T01:35:00Z"
   }
  },
  "fetched": [
@@ -78,6 +78,7 @@
   "2026-12-10T18:07:26Z",
   "2026-12-10T20:07:27Z",
   "2026-12-10T22:07:25Z",
-  "2026-12-11T00:07:27Z"
+  "2026-12-11T00:07:27Z",
+  "2026-12-11T02:07:26Z"
  ]
 }

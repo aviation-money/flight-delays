@@ -10,7 +10,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "GateClosed",
    "scheduled": "2026-12-10T21:25:00Z",
-   "actual": "2026-12-11T00:20:00Z"
+   "actual": "2026-12-11T01:20:00Z"
   },
   "FZ 978|2026-12-11T00:30:00Z": {
    "number": "FZ 978",
@@ -18,13 +18,24 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737",
-   "status": "Boarding",
+   "status": "GateClosed",
    "scheduled": "2026-12-11T00:30:00Z",
    "actual": "2026-12-11T00:30:00Z"
+  },
+  "A4 6217|2026-12-11T02:00:00Z": {
+   "number": "A4 6217",
+   "airline": "Azimuth",
+   "to": "AYT",
+   "to_name": "Antalya",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T02:00:00Z",
+   "actual": "2026-12-11T02:00:00Z"
   }
  },
  "fetched": [
   "2026-12-10T22:07:25Z",
-  "2026-12-11T00:07:27Z"
+  "2026-12-11T00:07:27Z",
+  "2026-12-11T02:07:26Z"
  ]
 }

@@ -78,7 +78,7 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-10T21:10:00Z",
    "actual": "2026-12-10T21:16:00Z"
   },
@@ -140,7 +140,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-11T00:20:00Z",
-   "actual": "2026-12-11T00:20:00Z"
+   "actual": "2026-12-11T00:54:00Z"
   },
   "HZ 5680|2026-12-11T00:40:00Z": {
    "number": "HZ 5680",
@@ -150,7 +150,47 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-11T00:40:00Z",
-   "actual": "2026-12-11T00:40:00Z"
+   "actual": "2026-12-11T01:04:00Z"
+  },
+  "JS 472|2026-12-11T01:50:00Z": {
+   "number": "JS 472",
+   "airline": "Air Koryo",
+   "to": "FNJ",
+   "to_name": "Pyongyang-si",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-11T01:50:00Z",
+   "actual": "2026-12-11T01:50:00Z"
+  },
+  "SU 1705|2026-12-11T02:05:00Z": {
+   "number": "SU 1705",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-11T02:05:00Z",
+   "actual": "2026-12-11T02:05:00Z"
+  },
+  "S7 5204|2026-12-10T22:50:00Z": {
+   "number": "S7 5204",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-10T22:50:00Z",
+   "actual": "2026-12-11T03:00:00Z"
+  },
+  "S7 6207|2026-12-11T03:10:00Z": {
+   "number": "S7 6207",
+   "airline": "S7",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-11T03:10:00Z",
+   "actual": "2026-12-11T03:00:00Z"
   }
  },
  "fetched": [
@@ -159,6 +199,7 @@
   "2026-12-10T18:07:26Z",
   "2026-12-10T20:07:27Z",
   "2026-12-10T22:07:25Z",
-  "2026-12-11T00:07:27Z"
+  "2026-12-11T00:07:27Z",
+  "2026-12-11T02:07:26Z"
  ]
 }

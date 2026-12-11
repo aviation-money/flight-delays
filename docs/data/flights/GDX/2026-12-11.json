@@ -58,9 +58,9 @@
    "to": "Keperveem",
    "to_name": "Keperveem",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T00:05:00Z",
-   "actual": "2026-12-11T00:05:00Z"
+   "actual": "2026-12-11T00:15:00Z"
   },
   "IO 9703|2026-12-11T00:30:00Z": {
    "number": "IO 9703",
@@ -68,9 +68,9 @@
    "to": "Keperveem",
    "to_name": "Keperveem",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T00:30:00Z",
-   "actual": "2026-12-11T00:30:00Z"
+   "actual": "2026-12-11T00:35:00Z"
   },
   "IO 2202|2026-12-11T01:00:00Z": {
    "number": "IO 2202",
@@ -78,9 +78,59 @@
    "to": "Keperveem",
    "to_name": "Keperveem",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T01:00:00Z",
-   "actual": "2026-12-11T01:00:00Z"
+   "actual": "2026-12-11T01:25:00Z"
+  },
+  "IO 2204|2026-12-11T01:35:00Z": {
+   "number": "IO 2204",
+   "airline": "IrAero",
+   "to": "Keperveem",
+   "to_name": "Keperveem",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T01:35:00Z",
+   "actual": "2026-12-11T01:35:00Z"
+  },
+  "СЛ 9479|2026-12-11T01:40:00Z": {
+   "number": "СЛ 9479",
+   "airline": "Sila",
+   "to": "Kubaka",
+   "to_name": "Kubaka",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-11T01:40:00Z",
+   "actual": "2026-12-11T01:40:00Z"
+  },
+  "IO 9705|2026-12-11T02:00:00Z": {
+   "number": "IO 9705",
+   "airline": "IrAero",
+   "to": "Baimskaya",
+   "to_name": "Baimskaya",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-11T02:00:00Z",
+   "actual": "2026-12-11T02:00:00Z"
+  },
+  "IO 9659|2026-12-11T01:30:00Z": {
+   "number": "IO 9659",
+   "airline": "IrAero",
+   "to": "Kupol",
+   "to_name": "Kupol",
+   "model": "An-24",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T01:30:00Z",
+   "actual": "2026-12-11T02:00:00Z"
+  },
+  "IO 9601|2026-12-11T01:15:00Z": {
+   "number": "IO 9601",
+   "airline": "IrAero",
+   "to": "Kupol",
+   "to_name": "Kupol",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-11T01:15:00Z",
+   "actual": "2026-12-11T02:15:00Z"
   }
  },
  "fetched": [
@@ -89,6 +139,7 @@
   "2026-12-10T18:07:26Z",
   "2026-12-10T20:07:27Z",
   "2026-12-10T22:07:25Z",
-  "2026-12-11T00:07:27Z"
+  "2026-12-11T00:07:27Z",
+  "2026-12-11T02:07:26Z"
  ]
 }
