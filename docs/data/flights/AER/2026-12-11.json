@@ -278,7 +278,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T14:10:00Z",
    "actual": "2026-12-11T15:39:00Z"
   },
@@ -298,9 +298,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T15:05:00Z",
-   "actual": "2026-12-11T16:00:00Z"
+   "actual": "2026-12-11T15:53:00Z"
   },
   "WZ 4311|2026-12-11T14:34:00Z": {
    "number": "WZ 4311",
@@ -318,7 +318,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T16:20:00Z",
    "actual": "2026-12-11T16:20:00Z"
   },
@@ -328,9 +328,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T15:15:00Z",
-   "actual": "2026-12-11T16:30:00Z"
+   "actual": "2026-12-11T16:21:00Z"
   },
   "FV 6560|2026-12-11T16:35:00Z": {
    "number": "FV 6560",
@@ -348,9 +348,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T16:30:00Z",
-   "actual": "2026-12-11T17:00:00Z"
+   "actual": "2026-12-11T17:05:00Z"
+  },
+  "FV 6560|2026-12-11T16:28:00Z": {
+   "number": "FV 6560",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-11T16:28:00Z",
+   "actual": "2026-12-11T16:28:00Z"
+  },
+  "FV 6876|2026-12-11T18:40:00Z": {
+   "number": "FV 6876",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-11T18:40:00Z",
+   "actual": "2026-12-11T18:40:00Z"
   }
  },
  "fetched": [
@@ -363,6 +383,7 @@
   "2026-12-11T10:07:23Z",
   "2026-12-11T12:07:31Z",
   "2026-12-11T14:07:26Z",
-  "2026-12-11T16:07:27Z"
+  "2026-12-11T16:07:27Z",
+  "2026-12-11T18:07:25Z"
  ]
 }

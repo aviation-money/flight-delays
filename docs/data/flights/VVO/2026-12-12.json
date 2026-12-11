@@ -20,7 +20,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-11T15:50:00Z",
-   "actual": "2026-12-11T15:50:00Z"
+   "actual": "2026-12-11T15:59:00Z"
   },
   "FV 6260|2026-12-12T04:10:00Z": {
    "number": "FV 6260",
@@ -40,11 +40,32 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-11T16:55:00Z",
-   "actual": "2026-12-11T16:55:00Z"
+   "actual": "2026-12-11T17:16:00Z"
+  },
+  "FV 5752|2026-12-11T17:30:00Z": {
+   "number": "FV 5752",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-11T17:30:00Z",
+   "actual": "2026-12-11T17:35:00Z"
+  },
+  "S7 6215|2026-12-11T17:10:00Z": {
+   "number": "S7 6215",
+   "airline": "S7",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-11T17:10:00Z",
+   "actual": "2026-12-11T17:40:00Z"
   }
  },
  "fetched": [
   "2026-12-11T14:07:26Z",
-  "2026-12-11T16:07:27Z"
+  "2026-12-11T16:07:27Z",
+  "2026-12-11T18:07:25Z"
  ]
 }

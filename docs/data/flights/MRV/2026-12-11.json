@@ -277,7 +277,7 @@
    "airline": "Azimuth",
    "to": "Nizhnevartovsk",
    "to_name": "Nizhnevartovsk",
-   "model": "Sukhoi Superjet 100",
+   "model": "Sukhoi Superjet 100-95",
    "status": "Departed",
    "scheduled": "2026-12-11T14:50:00Z",
    "actual": "2026-12-11T15:40:00Z"
@@ -288,9 +288,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T15:40:00Z",
-   "actual": "2026-12-11T15:40:00Z"
+   "actual": "2026-12-11T16:15:00Z"
   },
   "S7 2168|2026-12-11T15:10:00Z": {
    "number": "S7 2168",
@@ -298,9 +298,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T15:10:00Z",
-   "actual": "2026-12-11T15:45:00Z"
+   "actual": "2026-12-11T16:33:00Z"
   },
   "A4 1170|2026-12-11T15:10:00Z": {
    "number": "A4 1170",
@@ -318,9 +318,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T16:05:00Z",
-   "actual": "2026-12-11T16:05:00Z"
+   "actual": "2026-12-11T16:37:00Z"
+  },
+  "U6 1877|2026-12-11T16:50:00Z": {
+   "number": "U6 1877",
+   "airline": "Ural",
+   "to": "Sharm el Sheikh",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-11T16:50:00Z",
+   "actual": "2026-12-11T17:42:00Z"
   }
  },
  "fetched": [
@@ -333,6 +343,7 @@
   "2026-12-11T10:07:23Z",
   "2026-12-11T12:07:31Z",
   "2026-12-11T14:07:26Z",
-  "2026-12-11T16:07:27Z"
+  "2026-12-11T16:07:27Z",
+  "2026-12-11T18:07:25Z"
  ]
 }

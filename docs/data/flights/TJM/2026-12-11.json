@@ -300,7 +300,7 @@
    "model": "Boeing 737-800",
    "status": "Delayed",
    "scheduled": "2026-12-11T13:00:00Z",
-   "actual": "2026-12-11T17:00:00Z"
+   "actual": "2026-12-11T18:00:00Z"
   },
   "FV 6764|2026-12-11T15:05:00Z": {
    "number": "FV 6764",
@@ -308,19 +308,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T15:05:00Z",
-   "actual": "2026-12-11T15:45:00Z"
+   "actual": "2026-12-11T16:38:00Z"
   },
   "UT 543|2026-12-11T14:05:00Z": {
    "number": "UT 543",
    "airline": "UTAir",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-11T14:05:00Z",
-   "actual": "2026-12-11T16:10:00Z"
+   "actual": "2026-12-11T16:50:00Z"
   },
   "UT 9305|2026-12-11T16:25:00Z": {
    "number": "UT 9305",
@@ -328,9 +328,9 @@
    "to": "NJC",
    "to_name": "Nizhnevartovsk",
    "model": "Boeing 737-500",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-11T16:25:00Z",
-   "actual": "2026-12-11T16:25:00Z"
+   "actual": "2026-12-11T17:30:00Z"
   },
   "UT 102|2026-12-11T16:55:00Z": {
    "number": "UT 102",
@@ -338,9 +338,39 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T16:55:00Z",
-   "actual": "2026-12-11T16:55:00Z"
+   "actual": "2026-12-11T17:10:00Z"
+  },
+  "S7 5354|2026-12-11T17:30:00Z": {
+   "number": "S7 5354",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T17:30:00Z",
+   "actual": "2026-12-11T17:30:00Z"
+  },
+  "UT 299|2026-12-11T17:35:00Z": {
+   "number": "UT 299",
+   "airline": "UTAir",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T17:35:00Z",
+   "actual": "2026-12-11T17:35:00Z"
+  },
+  "FV 6468|2026-12-11T18:05:00Z": {
+   "number": "FV 6468",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-11T18:05:00Z",
+   "actual": "2026-12-11T18:05:00Z"
   }
  },
  "fetched": [
@@ -354,6 +384,7 @@
   "2026-12-11T10:07:23Z",
   "2026-12-11T12:07:31Z",
   "2026-12-11T14:07:26Z",
-  "2026-12-11T16:07:27Z"
+  "2026-12-11T16:07:27Z",
+  "2026-12-11T18:07:25Z"
  ]
 }
