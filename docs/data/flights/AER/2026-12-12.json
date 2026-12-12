@@ -315,9 +315,9 @@
   "A4 5069|2026-12-12T10:30:00Z": {
    "number": "A4 5069",
    "airline": "Azimuth",
-   "to": "Istanbul",
+   "to": "IST",
    "to_name": "Istanbul",
-   "model": "Sukhoi Superjet 100",
+   "model": "Sukhoi Superjet 100-95",
    "status": "Departed",
    "scheduled": "2026-12-12T10:30:00Z",
    "actual": "2026-12-12T14:42:00Z"
@@ -418,7 +418,7 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T12:10:00Z",
    "actual": "2026-12-12T15:53:00Z"
   },
@@ -428,9 +428,59 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T16:30:00Z",
-   "actual": "2026-12-12T17:00:00Z"
+   "actual": "2026-12-12T16:55:00Z"
+  },
+  "FV 6568|2026-12-12T17:04:00Z": {
+   "number": "FV 6568",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-12T17:04:00Z",
+   "actual": "2026-12-12T17:04:00Z"
+  },
+  "A4 6120|2026-12-12T16:45:00Z": {
+   "number": "A4 6120",
+   "airline": "Azimuth",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T16:45:00Z",
+   "actual": "2026-12-12T18:00:00Z"
+  },
+  "FV 6605|2026-12-12T15:55:00Z": {
+   "number": "FV 6605",
+   "airline": "Rossiya",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T15:55:00Z",
+   "actual": "2026-12-12T18:10:00Z"
+  },
+  "FV 6876|2026-12-12T18:40:00Z": {
+   "number": "FV 6876",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-12T18:40:00Z",
+   "actual": "2026-12-12T18:40:00Z"
+  },
+  "UT 512|2026-12-12T18:10:00Z": {
+   "number": "UT 512",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-12T18:10:00Z",
+   "actual": "2026-12-12T18:50:00Z"
   }
  },
  "fetched": [
@@ -443,6 +493,7 @@
   "2026-12-12T10:07:22Z",
   "2026-12-12T12:07:23Z",
   "2026-12-12T14:07:30Z",
-  "2026-12-12T16:07:33Z"
+  "2026-12-12T16:07:33Z",
+  "2026-12-12T18:07:23Z"
  ]
 }

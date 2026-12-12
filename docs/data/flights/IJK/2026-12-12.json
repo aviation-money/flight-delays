@@ -97,19 +97,39 @@
    "airline": "Rossiya",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-900",
-   "status": "Expected",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-12T15:55:00Z",
-   "actual": null
+   "actual": "2026-12-12T16:39:00Z"
   },
   "I8 307|2026-12-12T16:30:00Z": {
    "number": "I8 307",
    "airline": "Izhavia",
-   "to": "DME",
+   "to": "Moscow",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
    "status": "Unknown",
    "scheduled": "2026-12-12T16:30:00Z",
+   "actual": null
+  },
+  "FV 6886|2026-12-12T18:30:00Z": {
+   "number": "FV 6886",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-12T18:30:00Z",
+   "actual": null
+  },
+  "S7 7076|2026-12-12T18:50:00Z": {
+   "number": "S7 7076",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-12T18:50:00Z",
    "actual": null
   }
  },
@@ -124,6 +144,7 @@
   "2026-12-12T10:07:22Z",
   "2026-12-12T12:07:23Z",
   "2026-12-12T14:07:30Z",
-  "2026-12-12T16:07:33Z"
+  "2026-12-12T16:07:33Z",
+  "2026-12-12T18:07:23Z"
  ]
 }
