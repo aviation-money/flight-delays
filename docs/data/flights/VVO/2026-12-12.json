@@ -198,9 +198,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T05:30:00Z",
-   "actual": "2026-12-12T05:30:00Z"
+   "actual": "2026-12-12T06:00:00Z"
   },
   "S7 6201|2026-12-12T05:20:00Z": {
    "number": "S7 6201",
@@ -218,7 +218,7 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T06:35:00Z",
    "actual": "2026-12-12T06:35:00Z"
   },
@@ -230,7 +230,27 @@
    "model": "Airbus A321",
    "status": "Expected",
    "scheduled": "2026-12-12T06:45:00Z",
-   "actual": "2026-12-12T06:45:00Z"
+   "actual": "2026-12-12T07:00:00Z"
+  },
+  "HZ 5608|2026-12-12T07:55:00Z": {
+   "number": "HZ 5608",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-12T07:55:00Z",
+   "actual": "2026-12-12T07:55:00Z"
+  },
+  "S7 6207|2026-12-12T08:30:00Z": {
+   "number": "S7 6207",
+   "airline": "S7",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-12T08:30:00Z",
+   "actual": "2026-12-12T08:30:00Z"
   }
  },
  "fetched": [
@@ -242,6 +262,7 @@
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
   "2026-12-12T04:07:24Z",
-  "2026-12-12T06:07:24Z"
+  "2026-12-12T06:07:24Z",
+  "2026-12-12T08:07:28Z"
  ]
 }

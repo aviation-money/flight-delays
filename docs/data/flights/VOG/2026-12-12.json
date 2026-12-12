@@ -1,12 +1,44 @@
 {
  "airport": "VOG",
  "date": "2026-12-12",
- "flights": {},
+ "flights": {
+  "SU 1759|2026-12-12T07:30:00Z": {
+   "number": "SU 1759",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-12T07:30:00Z",
+   "actual": "2026-12-12T07:37:00Z"
+  },
+  "S7 7068|2026-12-12T07:45:00Z": {
+   "number": "S7 7068",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-12T07:45:00Z",
+   "actual": "2026-12-12T08:10:00Z"
+  },
+  "U6 9301|2026-12-12T10:00:00Z": {
+   "number": "U6 9301",
+   "airline": "Ural",
+   "to": "Rostov",
+   "to_name": "Rostov",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-12T10:00:00Z",
+   "actual": "2026-12-12T08:45:00Z"
+  }
+ },
  "fetched": [
   "2026-12-11T22:07:25Z",
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
   "2026-12-12T04:07:24Z",
-  "2026-12-12T06:07:24Z"
+  "2026-12-12T06:07:24Z",
+  "2026-12-12T08:07:28Z"
  ]
 }

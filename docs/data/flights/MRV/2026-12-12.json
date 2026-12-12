@@ -45,12 +45,12 @@
   "A4 6201|2026-12-12T02:00:00Z": {
    "number": "A4 6201",
    "airline": "Azimuth",
-   "to": "CSY",
-   "to_name": "Cheboksary",
+   "to": "SGC",
+   "to_name": "Surgut",
    "model": "Sukhoi Superjet 100",
    "status": "Departed",
    "scheduled": "2026-12-12T02:00:00Z",
-   "actual": "2026-12-12T06:00:00Z"
+   "actual": "2026-12-12T07:06:00Z"
   },
   "A4 6029|2026-12-12T04:00:00Z": {
    "number": "A4 6029",
@@ -88,9 +88,9 @@
    "to": "Sharm el Sheikh",
    "to_name": "Sharm el Sheikh",
    "model": null,
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-12T01:40:00Z",
-   "actual": "2026-12-12T06:30:00Z"
+   "actual": "2026-12-12T07:24:00Z"
   },
   "SU 612|2026-12-12T04:40:00Z": {
    "number": "SU 612",
@@ -108,9 +108,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Sukhoi Superjet 100",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-12T06:35:00Z",
-   "actual": "2026-12-12T06:35:00Z"
+   "actual": "2026-12-12T07:52:00Z"
   },
   "SU 1315|2026-12-12T06:45:00Z": {
    "number": "SU 1315",
@@ -118,9 +118,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T06:45:00Z",
    "actual": "2026-12-12T06:45:00Z"
+  },
+  "U6 206|2026-12-12T08:20:00Z": {
+   "number": "U6 206",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-12T08:20:00Z",
+   "actual": "2026-12-12T08:35:00Z"
+  },
+  "D2 94|2026-12-12T08:50:00Z": {
+   "number": "D2 94",
+   "airline": "Severstal Aircompany",
+   "to": "CEE",
+   "to_name": "Cherepovets",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-12T08:50:00Z",
+   "actual": "2026-12-12T08:50:00Z"
   }
  },
  "fetched": [
@@ -128,6 +148,7 @@
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
   "2026-12-12T04:07:24Z",
-  "2026-12-12T06:07:24Z"
+  "2026-12-12T06:07:24Z",
+  "2026-12-12T08:07:28Z"
  ]
 }

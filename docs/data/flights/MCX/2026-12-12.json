@@ -38,7 +38,7 @@
    "to": "NMA",
    "to_name": "Namangan",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T03:10:00Z",
    "actual": null
   },
@@ -51,6 +51,26 @@
    "status": "Expected",
    "scheduled": "2026-12-12T05:00:00Z",
    "actual": null
+  },
+  "DP 192|2026-12-12T07:40:00Z": {
+   "number": "DP 192",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-12T07:40:00Z",
+   "actual": null
+  },
+  "DP 761|2026-12-12T08:50:00Z": {
+   "number": "DP 761",
+   "airline": "Pobeda",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-12T08:50:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -58,6 +78,7 @@
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
   "2026-12-12T04:07:24Z",
-  "2026-12-12T06:07:24Z"
+  "2026-12-12T06:07:24Z",
+  "2026-12-12T08:07:28Z"
  ]
 }

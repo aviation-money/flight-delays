@@ -38,9 +38,39 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-12T06:25:00Z",
-   "actual": "2026-12-12T07:05:00Z"
+   "actual": "2026-12-12T07:45:00Z"
+  },
+  "ЛЩ 9651|2026-12-12T05:30:00Z": {
+   "number": "ЛЩ 9651",
+   "airline": "Mars Avia",
+   "to": "Korchagina-MLSP",
+   "to_name": "Korchagina-MLSP",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-12T05:30:00Z",
+   "actual": "2026-12-12T05:58:00Z"
+  },
+  "ЛЩ 9681|2026-12-12T08:00:00Z": {
+   "number": "ЛЩ 9681",
+   "airline": "Mars Avia",
+   "to": "Filanovskogo-2",
+   "to_name": "Filanovskogo-2",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T08:00:00Z",
+   "actual": "2026-12-12T08:00:00Z"
+  },
+  "DP 6962|2026-12-12T07:20:00Z": {
+   "number": "DP 6962",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T07:20:00Z",
+   "actual": "2026-12-12T08:45:00Z"
   }
  },
  "fetched": [
@@ -49,6 +79,7 @@
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
   "2026-12-12T04:07:24Z",
-  "2026-12-12T06:07:24Z"
+  "2026-12-12T06:07:24Z",
+  "2026-12-12T08:07:28Z"
  ]
 }

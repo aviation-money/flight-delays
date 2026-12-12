@@ -98,9 +98,19 @@
    "to": "HLD",
    "to_name": "Hailar",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T05:30:00Z",
-   "actual": "2026-12-12T06:00:00Z"
+   "actual": "2026-12-12T06:11:00Z"
+  },
+  "IO 168|2026-12-12T06:15:00Z": {
+   "number": "IO 168",
+   "airline": "IrAero",
+   "to": "Irkutsk",
+   "to_name": "Irkutsk",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-12T06:15:00Z",
+   "actual": "2026-12-12T07:57:00Z"
   }
  },
  "fetched": [
@@ -111,6 +121,7 @@
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
   "2026-12-12T04:07:24Z",
-  "2026-12-12T06:07:24Z"
+  "2026-12-12T06:07:24Z",
+  "2026-12-12T08:07:28Z"
  ]
 }

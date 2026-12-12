@@ -107,7 +107,7 @@
    "airline": "Almastria Airlines",
    "to": "Sharm el Sheikh",
    "to_name": "Sharm el Sheikh",
-   "model": null,
+   "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-12-12T04:00:00Z",
    "actual": "2026-12-12T04:46:00Z"
@@ -118,9 +118,39 @@
    "to": "URJ",
    "to_name": "Uray",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T05:50:00Z",
-   "actual": "2026-12-12T05:50:00Z"
+   "actual": "2026-12-12T06:06:00Z"
+  },
+  "YC 9741|2026-12-12T07:20:00Z": {
+   "number": "YC 9741",
+   "airline": "Yamal",
+   "to": "Sabetta",
+   "to_name": "Sabetta",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-12T07:20:00Z",
+   "actual": "2026-12-12T07:33:00Z"
+  },
+  "SU 1505|2026-12-12T08:25:00Z": {
+   "number": "SU 1505",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-12T08:25:00Z",
+   "actual": "2026-12-12T08:25:00Z"
+  },
+  "UT 541|2026-12-12T04:10:00Z": {
+   "number": "UT 541",
+   "airline": "UTAir",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Boeing 737-500",
+   "status": "Delayed",
+   "scheduled": "2026-12-12T04:10:00Z",
+   "actual": "2026-12-12T09:00:00Z"
   }
  },
  "fetched": [
@@ -129,6 +159,7 @@
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
   "2026-12-12T04:07:24Z",
-  "2026-12-12T06:07:24Z"
+  "2026-12-12T06:07:24Z",
+  "2026-12-12T08:07:28Z"
  ]
 }

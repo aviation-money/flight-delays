@@ -278,19 +278,19 @@
    "to": "Beloyarskij",
    "to_name": "Beloyarskij",
    "model": "Bombardier CRJ",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T05:55:00Z",
-   "actual": "2026-12-12T05:55:00Z"
+   "actual": "2026-12-12T06:22:00Z"
   },
   "HY 9662|2026-12-12T06:00:00Z": {
    "number": "HY 9662",
    "airline": "Uzbekistan",
    "to": "TAS",
    "to_name": "Tashkent",
-   "model": null,
-   "status": "GateClosed",
+   "model": "Airbus A320 NEO",
+   "status": "Departed",
    "scheduled": "2026-12-12T06:00:00Z",
-   "actual": "2026-12-12T06:00:00Z"
+   "actual": "2026-12-12T06:20:00Z"
   },
   "UT 105|2026-12-12T06:20:00Z": {
    "number": "UT 105",
@@ -298,9 +298,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T06:20:00Z",
-   "actual": "2026-12-12T06:20:00Z"
+   "actual": "2026-12-12T06:33:00Z"
   },
   "U6 623|2026-12-12T05:05:00Z": {
    "number": "U6 623",
@@ -308,9 +308,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A320",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-12T05:05:00Z",
-   "actual": "2026-12-12T06:20:00Z"
+   "actual": "2026-12-12T07:24:00Z"
   },
   "UT 302|2026-12-12T06:35:00Z": {
    "number": "UT 302",
@@ -318,7 +318,7 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "ATR 72",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-12T06:35:00Z",
    "actual": "2026-12-12T06:35:00Z"
   },
@@ -328,9 +328,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-12T06:50:00Z",
-   "actual": "2026-12-12T06:50:00Z"
+   "actual": "2026-12-12T07:13:00Z"
   },
   "U6 300|2026-12-12T07:00:00Z": {
    "number": "U6 300",
@@ -338,9 +338,89 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-12T07:00:00Z",
-   "actual": "2026-12-12T07:00:00Z"
+   "actual": "2026-12-12T07:43:00Z"
+  },
+  "FV 6210|2026-12-12T07:10:00Z": {
+   "number": "FV 6210",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-12T07:10:00Z",
+   "actual": "2026-12-12T07:30:00Z"
+  },
+  "FV 6792|2026-12-12T07:10:00Z": {
+   "number": "FV 6792",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-12T07:10:00Z",
+   "actual": "2026-12-12T07:35:00Z"
+  },
+  "WZ 1073|2026-12-12T07:40:00Z": {
+   "number": "WZ 1073",
+   "airline": "Red Wings",
+   "to": "ALA",
+   "to_name": "Almaty",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T07:40:00Z",
+   "actual": "2026-12-12T07:40:00Z"
+  },
+  "U6 773|2026-12-12T07:25:00Z": {
+   "number": "U6 773",
+   "airline": "Ural",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T07:25:00Z",
+   "actual": "2026-12-12T07:45:00Z"
+  },
+  "U6 219|2026-12-12T08:00:00Z": {
+   "number": "U6 219",
+   "airline": "Ural",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T08:00:00Z",
+   "actual": "2026-12-12T08:15:00Z"
+  },
+  "YK 866|2026-12-12T08:30:00Z": {
+   "number": "YK 866",
+   "airline": "Avia Traffic Company",
+   "to": "OSS",
+   "to_name": "Osh",
+   "model": "Boeing 737-300",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T08:30:00Z",
+   "actual": "2026-12-12T08:30:00Z"
+  },
+  "WZ 5053|2026-12-12T08:50:00Z": {
+   "number": "WZ 5053",
+   "airline": "Red Wings",
+   "to": "RGK",
+   "to_name": "Gorno-Altaysk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T08:50:00Z",
+   "actual": "2026-12-12T08:50:00Z"
+  },
+  "UT 262|2026-12-12T09:05:00Z": {
+   "number": "UT 262",
+   "airline": "UTAir",
+   "to": "URJ",
+   "to_name": "Uray",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T09:05:00Z",
+   "actual": "2026-12-12T09:05:00Z"
   }
  },
  "fetched": [
@@ -349,6 +429,7 @@
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
   "2026-12-12T04:07:24Z",
-  "2026-12-12T06:07:24Z"
+  "2026-12-12T06:07:24Z",
+  "2026-12-12T08:07:28Z"
  ]
 }

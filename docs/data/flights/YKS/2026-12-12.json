@@ -117,7 +117,7 @@
    "airline": "Yakutia",
    "to": "Moskva Vnk",
    "to_name": "Moskva Vnk",
-   "model": "Boeing 737-700",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-11T22:40:00Z",
    "actual": "2026-12-12T03:21:00Z"
@@ -128,9 +128,9 @@
    "to": "CYX",
    "to_name": "Cherskiy",
    "model": null,
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-11T20:30:00Z",
-   "actual": "2026-12-12T05:30:00Z"
+   "actual": "2026-12-12T06:07:00Z"
   },
   "IO 9127|2026-12-12T05:00:00Z": {
    "number": "IO 9127",
@@ -160,7 +160,17 @@
    "model": "An-24",
    "status": "Delayed",
    "scheduled": "2026-12-12T05:20:00Z",
-   "actual": "2026-12-12T06:30:00Z"
+   "actual": "2026-12-12T08:30:00Z"
+  },
+  "FV 2456|2026-12-12T07:10:00Z": {
+   "number": "FV 2456",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-12T07:10:00Z",
+   "actual": "2026-12-12T07:26:00Z"
   }
  },
  "fetched": [
@@ -171,6 +181,7 @@
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
   "2026-12-12T04:07:24Z",
-  "2026-12-12T06:07:24Z"
+  "2026-12-12T06:07:24Z",
+  "2026-12-12T08:07:28Z"
  ]
 }
