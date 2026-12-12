@@ -87,10 +87,10 @@
    "airline": "Nordwind",
    "to": "KUF",
    "to_name": "Samara",
-   "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-12T08:50:00Z",
-   "actual": "2026-12-12T09:50:00Z"
+   "actual": "2026-12-12T10:02:00Z"
   },
   "U6 372|2026-12-12T10:00:00Z": {
    "number": "U6 372",
@@ -98,19 +98,19 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T10:00:00Z",
-   "actual": "2026-12-12T10:00:00Z"
+   "actual": "2026-12-12T10:15:00Z"
   },
   "U6 392|2026-12-12T10:00:00Z": {
    "number": "U6 392",
    "airline": "Ural",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Airbus A320",
-   "status": "GateClosed",
+   "model": "Airbus",
+   "status": "Departed",
    "scheduled": "2026-12-12T10:00:00Z",
-   "actual": "2026-12-12T10:10:00Z"
+   "actual": "2026-12-12T10:11:00Z"
   },
   "N4 284|2026-12-12T10:20:00Z": {
    "number": "N4 284",
@@ -128,9 +128,59 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-12T10:50:00Z",
    "actual": "2026-12-12T10:50:00Z"
+  },
+  "DP 530|2026-12-12T06:40:00Z": {
+   "number": "DP 530",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T06:40:00Z",
+   "actual": "2026-12-12T12:00:00Z"
+  },
+  "N4 282|2026-12-12T10:20:00Z": {
+   "number": "N4 282",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T10:20:00Z",
+   "actual": "2026-12-12T12:00:00Z"
+  },
+  "5N 176|2026-12-12T12:00:00Z": {
+   "number": "5N 176",
+   "airline": "Smartavia",
+   "to": "ARH",
+   "to_name": "Arkhangelsk",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T12:00:00Z",
+   "actual": "2026-12-12T12:00:00Z"
+  },
+  "SU 1019|2026-12-12T12:00:00Z": {
+   "number": "SU 1019",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T12:00:00Z",
+   "actual": "2026-12-12T12:30:00Z"
+  },
+  "U6 628|2026-12-12T12:30:00Z": {
+   "number": "U6 628",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-12T12:30:00Z",
+   "actual": "2026-12-12T12:45:00Z"
   }
  },
  "fetched": [
@@ -140,6 +190,7 @@
   "2026-12-12T04:07:24Z",
   "2026-12-12T06:07:24Z",
   "2026-12-12T08:07:28Z",
-  "2026-12-12T10:07:22Z"
+  "2026-12-12T10:07:22Z",
+  "2026-12-12T12:07:23Z"
  ]
 }

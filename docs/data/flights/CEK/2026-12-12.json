@@ -101,6 +101,26 @@
    "status": "Unknown",
    "scheduled": "2026-12-12T09:55:00Z",
    "actual": null
+  },
+  "S7 5028|2026-12-12T12:00:00Z": {
+   "number": "S7 5028",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T12:00:00Z",
+   "actual": "2026-12-12T12:00:00Z"
+  },
+  "SU 1421|2026-12-12T12:30:00Z": {
+   "number": "SU 1421",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Expected",
+   "scheduled": "2026-12-12T12:30:00Z",
+   "actual": "2026-12-12T12:30:00Z"
   }
  },
  "fetched": [
@@ -111,6 +131,7 @@
   "2026-12-12T04:07:24Z",
   "2026-12-12T06:07:24Z",
   "2026-12-12T08:07:28Z",
-  "2026-12-12T10:07:22Z"
+  "2026-12-12T10:07:22Z",
+  "2026-12-12T12:07:23Z"
  ]
 }

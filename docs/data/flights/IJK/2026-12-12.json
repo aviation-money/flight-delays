@@ -35,12 +35,12 @@
   "SU 1295|2026-12-12T06:40:00Z": {
    "number": "SU 1295",
    "airline": "Aeroflot",
-   "to": "Moscow",
+   "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
-   "status": "Unknown",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Departed",
    "scheduled": "2026-12-12T06:40:00Z",
-   "actual": null
+   "actual": "2026-12-12T10:19:00Z"
   },
   "N4 352|2026-12-12T08:55:00Z": {
    "number": "N4 352",
@@ -55,7 +55,7 @@
   "I8 925|2026-12-12T09:30:00Z": {
    "number": "I8 925",
    "airline": "Izhavia",
-   "to": "LED",
+   "to": "Saint-Petersburg",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
    "status": "Unknown",
@@ -71,6 +71,16 @@
    "status": "Expected",
    "scheduled": "2026-12-12T10:05:00Z",
    "actual": null
+  },
+  "I8 305|2026-12-12T11:30:00Z": {
+   "number": "I8 305",
+   "airline": "Izhavia",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-12T11:30:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -81,6 +91,7 @@
   "2026-12-12T04:07:24Z",
   "2026-12-12T06:07:24Z",
   "2026-12-12T08:07:28Z",
-  "2026-12-12T10:07:22Z"
+  "2026-12-12T10:07:22Z",
+  "2026-12-12T12:07:23Z"
  ]
 }

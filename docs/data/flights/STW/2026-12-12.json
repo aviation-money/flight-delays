@@ -1,7 +1,28 @@
 {
  "airport": "STW",
  "date": "2026-12-12",
- "flights": {},
+ "flights": {
+  "SU 1367|2026-12-12T10:55:00Z": {
+   "number": "SU 1367",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Departed",
+   "scheduled": "2026-12-12T10:55:00Z",
+   "actual": "2026-12-12T11:35:00Z"
+  },
+  "DP 6920|2026-12-12T12:00:00Z": {
+   "number": "DP 6920",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Delayed",
+   "scheduled": "2026-12-12T12:00:00Z",
+   "actual": "2026-12-12T12:20:00Z"
+  }
+ },
  "fetched": [
   "2026-12-11T22:07:25Z",
   "2026-12-12T00:07:23Z",
@@ -9,6 +30,7 @@
   "2026-12-12T04:07:24Z",
   "2026-12-12T06:07:24Z",
   "2026-12-12T08:07:28Z",
-  "2026-12-12T10:07:22Z"
+  "2026-12-12T10:07:22Z",
+  "2026-12-12T12:07:23Z"
  ]
 }
