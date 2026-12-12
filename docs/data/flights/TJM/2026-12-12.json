@@ -137,10 +137,10 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
-   "status": "Boarding",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Departed",
    "scheduled": "2026-12-12T08:25:00Z",
-   "actual": "2026-12-12T08:25:00Z"
+   "actual": "2026-12-12T08:46:00Z"
   },
   "UT 541|2026-12-12T04:10:00Z": {
    "number": "UT 541",
@@ -151,6 +151,26 @@
    "status": "Delayed",
    "scheduled": "2026-12-12T04:10:00Z",
    "actual": "2026-12-12T09:00:00Z"
+  },
+  "YC 885|2026-12-12T09:10:00Z": {
+   "number": "YC 885",
+   "airline": "Yamal",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T09:10:00Z",
+   "actual": "2026-12-12T09:10:00Z"
+  },
+  "UT 701|2026-12-12T01:30:00Z": {
+   "number": "UT 701",
+   "airline": "UTAir",
+   "to": "Istanbul",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T01:30:00Z",
+   "actual": "2026-12-12T11:00:00Z"
   }
  },
  "fetched": [
@@ -160,6 +180,7 @@
   "2026-12-12T02:07:24Z",
   "2026-12-12T04:07:24Z",
   "2026-12-12T06:07:24Z",
-  "2026-12-12T08:07:28Z"
+  "2026-12-12T08:07:28Z",
+  "2026-12-12T10:07:22Z"
  ]
 }

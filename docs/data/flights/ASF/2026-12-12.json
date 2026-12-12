@@ -40,7 +40,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "GateClosed",
    "scheduled": "2026-12-12T06:25:00Z",
-   "actual": "2026-12-12T07:45:00Z"
+   "actual": "2026-12-12T09:50:00Z"
   },
   "ЛЩ 9651|2026-12-12T05:30:00Z": {
    "number": "ЛЩ 9651",
@@ -58,9 +58,9 @@
    "to": "Filanovskogo-2",
    "to_name": "Filanovskogo-2",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T08:00:00Z",
-   "actual": "2026-12-12T08:00:00Z"
+   "actual": "2026-12-12T08:05:00Z"
   },
   "DP 6962|2026-12-12T07:20:00Z": {
    "number": "DP 6962",
@@ -68,9 +68,49 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-12T07:20:00Z",
-   "actual": "2026-12-12T08:45:00Z"
+   "actual": "2026-12-12T09:16:00Z"
+  },
+  "ЛЩ 9671|2026-12-12T09:30:00Z": {
+   "number": "ЛЩ 9671",
+   "airline": "Mars Avia",
+   "to": "Filanovskogo-1",
+   "to_name": "Filanovskogo-1",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-12T09:30:00Z",
+   "actual": "2026-12-12T09:42:00Z"
+  },
+  "SU 1679|2026-12-12T09:40:00Z": {
+   "number": "SU 1679",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-12T09:40:00Z",
+   "actual": "2026-12-12T09:51:00Z"
+  },
+  "ЛЩ 9661|2026-12-12T10:30:00Z": {
+   "number": "ЛЩ 9661",
+   "airline": "Mars Avia",
+   "to": "Grayfer",
+   "to_name": "Grayfer",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-12T10:30:00Z",
+   "actual": "2026-12-12T10:30:00Z"
+  },
+  "A4 4057|2026-12-12T10:40:00Z": {
+   "number": "A4 4057",
+   "airline": "Azimuth",
+   "to": "Ufa",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "Canceled",
+   "scheduled": "2026-12-12T10:40:00Z",
+   "actual": "2026-12-12T10:40:00Z"
   }
  },
  "fetched": [
@@ -80,6 +120,7 @@
   "2026-12-12T02:07:24Z",
   "2026-12-12T04:07:24Z",
   "2026-12-12T06:07:24Z",
-  "2026-12-12T08:07:28Z"
+  "2026-12-12T08:07:28Z",
+  "2026-12-12T10:07:22Z"
  ]
 }
