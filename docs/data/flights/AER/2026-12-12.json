@@ -207,7 +207,7 @@
    "airline": "Oman Air",
    "to": "MCT",
    "to_name": "Muscat",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737 MAX 8",
    "status": "Departed",
    "scheduled": "2026-12-12T09:43:00Z",
    "actual": "2026-12-12T09:43:00Z"
@@ -287,7 +287,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A321",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-12T10:22:00Z",
    "actual": "2026-12-12T10:22:00Z"
@@ -295,7 +295,7 @@
   "EY 858|2026-12-12T10:31:00Z": {
    "number": "EY 858",
    "airline": "Etihad",
-   "to": "AUH",
+   "to": "Abu Dhabi",
    "to_name": "Abu Dhabi",
    "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
@@ -318,9 +318,9 @@
    "to": "Istanbul",
    "to_name": "Istanbul",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Boarding",
    "scheduled": "2026-12-12T10:30:00Z",
-   "actual": "2026-12-12T12:30:00Z"
+   "actual": "2026-12-12T14:15:00Z"
   },
   "FV 6570|2026-12-12T12:35:00Z": {
    "number": "FV 6570",
@@ -328,7 +328,7 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T12:35:00Z",
    "actual": "2026-12-12T12:35:00Z"
   },
@@ -338,9 +338,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T13:05:00Z",
-   "actual": "2026-12-12T13:05:00Z"
+   "actual": "2026-12-12T13:10:00Z"
+  },
+  "SU 1125|2026-12-12T14:05:00Z": {
+   "number": "SU 1125",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T14:05:00Z",
+   "actual": "2026-12-12T14:05:00Z"
+  },
+  "A4 5047|2026-12-12T14:35:00Z": {
+   "number": "A4 5047",
+   "airline": "Azimuth",
+   "to": "ASF",
+   "to_name": "Astrakhan",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T14:35:00Z",
+   "actual": "2026-12-12T14:35:00Z"
+  },
+  "YC 886|2026-12-12T14:20:00Z": {
+   "number": "YC 886",
+   "airline": "Yamal",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-12T14:20:00Z",
+   "actual": "2026-12-12T14:50:00Z"
   }
  },
  "fetched": [
@@ -351,6 +381,7 @@
   "2026-12-12T06:07:24Z",
   "2026-12-12T08:07:28Z",
   "2026-12-12T10:07:22Z",
-  "2026-12-12T12:07:23Z"
+  "2026-12-12T12:07:23Z",
+  "2026-12-12T14:07:30Z"
  ]
 }

@@ -188,9 +188,9 @@
    "to": "OSS",
    "to_name": "Osh",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T11:25:00Z",
-   "actual": "2026-12-12T11:25:00Z"
+   "actual": "2026-12-12T12:11:00Z"
   },
   "UT 213|2026-12-12T11:45:00Z": {
    "number": "UT 213",
@@ -208,9 +208,29 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-12T13:00:00Z",
-   "actual": "2026-12-12T13:00:00Z"
+   "actual": "2026-12-12T13:31:00Z"
+  },
+  "UT 119|2026-12-12T13:45:00Z": {
+   "number": "UT 119",
+   "airline": "UTAir",
+   "to": "Tyumen Roshchino",
+   "to_name": "Tyumen Roshchino",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-12-12T13:45:00Z",
+   "actual": "2026-12-12T13:53:00Z"
+  },
+  "A4 6202|2026-12-12T09:10:00Z": {
+   "number": "A4 6202",
+   "airline": "Azimuth",
+   "to": "CSY",
+   "to_name": "Cheboksary",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T09:10:00Z",
+   "actual": "2026-12-12T14:20:00Z"
   }
  },
  "fetched": [
@@ -222,6 +242,7 @@
   "2026-12-12T06:07:24Z",
   "2026-12-12T08:07:28Z",
   "2026-12-12T10:07:22Z",
-  "2026-12-12T12:07:23Z"
+  "2026-12-12T12:07:23Z",
+  "2026-12-12T14:07:30Z"
  ]
 }

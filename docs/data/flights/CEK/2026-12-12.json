@@ -108,9 +108,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T12:00:00Z",
-   "actual": "2026-12-12T12:00:00Z"
+   "actual": "2026-12-12T12:06:00Z"
   },
   "SU 1421|2026-12-12T12:30:00Z": {
    "number": "SU 1421",
@@ -118,9 +118,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T12:30:00Z",
-   "actual": "2026-12-12T12:30:00Z"
+   "actual": "2026-12-12T12:40:00Z"
+  },
+  "5N 3104|2026-12-12T14:10:00Z": {
+   "number": "5N 3104",
+   "airline": "Smartavia",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-12T14:10:00Z",
+   "actual": "2026-12-12T14:20:00Z"
+  },
+  "SU 1423|2026-12-12T14:30:00Z": {
+   "number": "SU 1423",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Expected",
+   "scheduled": "2026-12-12T14:30:00Z",
+   "actual": "2026-12-12T14:30:00Z"
   }
  },
  "fetched": [
@@ -132,6 +152,7 @@
   "2026-12-12T06:07:24Z",
   "2026-12-12T08:07:28Z",
   "2026-12-12T10:07:22Z",
-  "2026-12-12T12:07:23Z"
+  "2026-12-12T12:07:23Z",
+  "2026-12-12T14:07:30Z"
  ]
 }

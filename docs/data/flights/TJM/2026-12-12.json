@@ -168,9 +168,9 @@
    "to": "Istanbul",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T01:30:00Z",
-   "actual": "2026-12-12T11:35:00Z"
+   "actual": "2026-12-12T12:33:00Z"
   },
   "S7 5352|2026-12-12T12:35:00Z": {
    "number": "S7 5352",
@@ -178,9 +178,49 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T12:35:00Z",
-   "actual": "2026-12-12T12:35:00Z"
+   "actual": "2026-12-12T12:55:00Z"
+  },
+  "UT 513|2026-12-12T12:55:00Z": {
+   "number": "UT 513",
+   "airline": "UTAir",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-12T12:55:00Z",
+   "actual": "2026-12-12T13:54:00Z"
+  },
+  "UT 125|2026-12-12T14:15:00Z": {
+   "number": "UT 125",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T14:15:00Z",
+   "actual": "2026-12-12T14:15:00Z"
+  },
+  "SU 1783|2026-12-12T15:05:00Z": {
+   "number": "SU 1783",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T15:05:00Z",
+   "actual": "2026-12-12T15:05:00Z"
+  },
+  "FV 6764|2026-12-12T15:05:00Z": {
+   "number": "FV 6764",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Canceled",
+   "scheduled": "2026-12-12T15:05:00Z",
+   "actual": "2026-12-12T15:05:00Z"
   }
  },
  "fetched": [
@@ -192,6 +232,7 @@
   "2026-12-12T06:07:24Z",
   "2026-12-12T08:07:28Z",
   "2026-12-12T10:07:22Z",
-  "2026-12-12T12:07:23Z"
+  "2026-12-12T12:07:23Z",
+  "2026-12-12T14:07:30Z"
  ]
 }

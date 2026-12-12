@@ -191,6 +191,26 @@
    "status": "Departed",
    "scheduled": "2026-12-12T11:30:00Z",
    "actual": "2026-12-12T12:00:00Z"
+  },
+  "S7 6503|2026-12-12T13:20:00Z": {
+   "number": "S7 6503",
+   "airline": "S7",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-12T13:20:00Z",
+   "actual": "2026-12-12T13:52:00Z"
+  },
+  "R3 2102|2026-12-12T05:10:00Z": {
+   "number": "R3 2102",
+   "airline": "Yakutia",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-12T05:10:00Z",
+   "actual": "2026-12-12T14:00:00Z"
   }
  },
  "fetched": [
@@ -204,6 +224,7 @@
   "2026-12-12T06:07:24Z",
   "2026-12-12T08:07:28Z",
   "2026-12-12T10:07:22Z",
-  "2026-12-12T12:07:23Z"
+  "2026-12-12T12:07:23Z",
+  "2026-12-12T14:07:30Z"
  ]
 }

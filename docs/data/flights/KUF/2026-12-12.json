@@ -191,6 +191,26 @@
    "status": "Expected",
    "scheduled": "2026-12-12T12:55:00Z",
    "actual": "2026-12-12T12:55:00Z"
+  },
+  "DP 5582|2026-12-12T13:50:00Z": {
+   "number": "DP 5582",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T13:50:00Z",
+   "actual": "2026-12-12T13:50:00Z"
+  },
+  "N4 856|2026-12-12T13:25:00Z": {
+   "number": "N4 856",
+   "airline": "Nordwind",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-12T13:25:00Z",
+   "actual": "2026-12-12T14:10:00Z"
   }
  },
  "fetched": [
@@ -202,6 +222,7 @@
   "2026-12-12T06:07:24Z",
   "2026-12-12T08:07:28Z",
   "2026-12-12T10:07:22Z",
-  "2026-12-12T12:07:23Z"
+  "2026-12-12T12:07:23Z",
+  "2026-12-12T14:07:30Z"
  ]
 }
