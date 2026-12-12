@@ -18,9 +18,9 @@
    "to": "BEG",
    "to_name": "Belgrade",
    "model": "Airbus A319",
-   "status": "Delayed",
+   "status": "Boarding",
    "scheduled": "2026-12-12T00:25:00Z",
-   "actual": "2026-12-12T03:00:00Z"
+   "actual": "2026-12-12T16:00:00Z"
   },
   "FV 6169|2026-12-12T05:00:00Z": {
    "number": "FV 6169",
@@ -101,6 +101,16 @@
    "status": "Departed",
    "scheduled": "2026-12-12T12:50:00Z",
    "actual": "2026-12-12T12:58:00Z"
+  },
+  "SU 1225|2026-12-12T16:25:00Z": {
+   "number": "SU 1225",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T16:25:00Z",
+   "actual": "2026-12-12T16:25:00Z"
   }
  },
  "fetched": [
@@ -112,6 +122,7 @@
   "2026-12-12T08:07:28Z",
   "2026-12-12T10:07:22Z",
   "2026-12-12T12:07:23Z",
-  "2026-12-12T14:07:30Z"
+  "2026-12-12T14:07:30Z",
+  "2026-12-12T16:07:33Z"
  ]
 }
