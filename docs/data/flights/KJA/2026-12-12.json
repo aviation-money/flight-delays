@@ -228,7 +228,7 @@
    "to": "UUD",
    "to_name": "Ulan-Ude",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T02:50:00Z",
    "actual": null
   },
@@ -238,7 +238,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T03:00:00Z",
    "actual": null
   },
@@ -291,6 +291,16 @@
    "status": "Expected",
    "scheduled": "2026-12-12T05:05:00Z",
    "actual": null
+  },
+  "Y7 207|2026-12-12T07:00:00Z": {
+   "number": "Y7 207",
+   "airline": "NordStar",
+   "to": "Norilsk",
+   "to_name": "Norilsk",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-12T07:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -299,6 +309,7 @@
   "2026-12-11T22:07:25Z",
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
-  "2026-12-12T04:07:24Z"
+  "2026-12-12T04:07:24Z",
+  "2026-12-12T06:07:24Z"
  ]
 }

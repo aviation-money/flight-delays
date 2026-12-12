@@ -31,12 +31,33 @@
    "status": "Canceled",
    "scheduled": "2026-12-12T05:00:00Z",
    "actual": "2026-12-12T05:00:00Z"
+  },
+  "N4 860|2026-12-12T04:40:00Z": {
+   "number": "N4 860",
+   "airline": "Nordwind",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T04:40:00Z",
+   "actual": "2026-12-12T05:55:00Z"
+  },
+  "FV 6226|2026-12-12T06:00:00Z": {
+   "number": "FV 6226",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T06:00:00Z",
+   "actual": "2026-12-12T06:00:00Z"
   }
  },
  "fetched": [
   "2026-12-11T22:07:25Z",
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
-  "2026-12-12T04:07:24Z"
+  "2026-12-12T04:07:24Z",
+  "2026-12-12T06:07:24Z"
  ]
 }

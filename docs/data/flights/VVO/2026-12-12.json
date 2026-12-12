@@ -191,6 +191,46 @@
    "status": "Expected",
    "scheduled": "2026-12-12T04:50:00Z",
    "actual": "2026-12-12T04:50:00Z"
+  },
+  "S7 6219|2026-12-12T05:30:00Z": {
+   "number": "S7 6219",
+   "airline": "S7",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-12T05:30:00Z",
+   "actual": "2026-12-12T05:30:00Z"
+  },
+  "S7 6201|2026-12-12T05:20:00Z": {
+   "number": "S7 6201",
+   "airline": "S7",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-12T05:20:00Z",
+   "actual": "2026-12-12T05:31:00Z"
+  },
+  "HZ 5602|2026-12-12T06:35:00Z": {
+   "number": "HZ 5602",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-12T06:35:00Z",
+   "actual": "2026-12-12T06:35:00Z"
+  },
+  "CA 810|2026-12-12T06:45:00Z": {
+   "number": "CA 810",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-12T06:45:00Z",
+   "actual": "2026-12-12T06:45:00Z"
   }
  },
  "fetched": [
@@ -201,6 +241,7 @@
   "2026-12-11T22:07:25Z",
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
-  "2026-12-12T04:07:24Z"
+  "2026-12-12T04:07:24Z",
+  "2026-12-12T06:07:24Z"
  ]
 }

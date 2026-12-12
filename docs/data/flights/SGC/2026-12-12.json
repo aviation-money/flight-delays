@@ -87,7 +87,7 @@
    "airline": "UTAir",
    "to": "DWC",
    "to_name": "Jebel Ali",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-12-12T02:10:00Z",
    "actual": "2026-12-12T03:21:00Z"
@@ -128,9 +128,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T03:55:00Z",
-   "actual": "2026-12-12T03:55:00Z"
+   "actual": "2026-12-12T04:02:00Z"
   },
   "UT 1155|2026-12-12T03:45:00Z": {
    "number": "UT 1155",
@@ -148,9 +148,9 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-12T04:50:00Z",
-   "actual": "2026-12-12T04:50:00Z"
+   "actual": "2026-12-12T05:12:00Z"
   }
  },
  "fetched": [
@@ -158,6 +158,7 @@
   "2026-12-11T22:07:25Z",
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
-  "2026-12-12T04:07:24Z"
+  "2026-12-12T04:07:24Z",
+  "2026-12-12T06:07:24Z"
  ]
 }

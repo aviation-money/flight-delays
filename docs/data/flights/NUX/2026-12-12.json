@@ -8,9 +8,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T02:50:00Z",
-   "actual": "2026-12-12T03:20:00Z"
+   "actual": "2026-12-12T04:14:00Z"
   },
   "S7 5336|2026-12-12T03:35:00Z": {
    "number": "S7 5336",
@@ -38,9 +38,9 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": null,
-   "status": "CheckIn",
+   "status": "Delayed",
    "scheduled": "2026-12-12T03:30:00Z",
-   "actual": "2026-12-12T03:30:00Z"
+   "actual": "2026-12-12T06:00:00Z"
   },
   "S7 2572|2026-12-12T03:20:00Z": {
    "number": "S7 2572",
@@ -48,9 +48,49 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T03:20:00Z",
-   "actual": "2026-12-12T03:45:00Z"
+   "actual": "2026-12-12T04:09:00Z"
+  },
+  "4G 9814|2026-12-12T04:00:00Z": {
+   "number": "4G 9814",
+   "airline": "Gazpromavia",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-12T04:00:00Z",
+   "actual": "2026-12-12T05:00:00Z"
+  },
+  "UTH 9920|2026-12-12T05:30:00Z": {
+   "number": "UTH 9920",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "Tazovskiy",
+   "to_name": "Tazovskiy",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-12T05:30:00Z",
+   "actual": "2026-12-12T06:30:00Z"
+  },
+  "YC 917|2026-12-12T05:25:00Z": {
+   "number": "YC 917",
+   "airline": "Yamal",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-12T05:25:00Z",
+   "actual": "2026-12-12T06:30:00Z"
+  },
+  "ЯЛ 41|2026-12-12T07:00:00Z": {
+   "number": "ЯЛ 41",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "KKQ",
+   "to_name": "Krasnoselkup",
+   "model": "Mil Mi-8",
+   "status": "Expected",
+   "scheduled": "2026-12-12T07:00:00Z",
+   "actual": "2026-12-12T07:00:00Z"
   }
  },
  "fetched": [
@@ -58,6 +98,7 @@
   "2026-12-11T22:07:25Z",
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
-  "2026-12-12T04:07:24Z"
+  "2026-12-12T04:07:24Z",
+  "2026-12-12T06:07:24Z"
  ]
 }

@@ -115,8 +115,8 @@
   "R3 475|2026-12-11T22:40:00Z": {
    "number": "R3 475",
    "airline": "Yakutia",
-   "to": "VKO",
-   "to_name": "Moscow",
+   "to": "Moskva Vnk",
+   "to_name": "Moskva Vnk",
    "model": "Boeing 737-700",
    "status": "Departed",
    "scheduled": "2026-12-11T22:40:00Z",
@@ -130,7 +130,7 @@
    "model": null,
    "status": "Delayed",
    "scheduled": "2026-12-11T20:30:00Z",
-   "actual": "2026-12-12T02:15:00Z"
+   "actual": "2026-12-12T05:30:00Z"
   },
   "IO 9127|2026-12-12T05:00:00Z": {
    "number": "IO 9127",
@@ -141,6 +141,26 @@
    "status": "Expected",
    "scheduled": "2026-12-12T05:00:00Z",
    "actual": "2026-12-12T05:00:00Z"
+  },
+  "R3 491|2026-12-12T05:10:00Z": {
+   "number": "R3 491",
+   "airline": "Yakutia",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-12T05:10:00Z",
+   "actual": "2026-12-12T05:27:00Z"
+  },
+  "IO 181|2026-12-12T05:20:00Z": {
+   "number": "IO 181",
+   "airline": "IrAero",
+   "to": "ULK",
+   "to_name": "Lensk",
+   "model": "An-24",
+   "status": "Delayed",
+   "scheduled": "2026-12-12T05:20:00Z",
+   "actual": "2026-12-12T06:30:00Z"
   }
  },
  "fetched": [
@@ -150,6 +170,7 @@
   "2026-12-11T22:07:25Z",
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
-  "2026-12-12T04:07:24Z"
+  "2026-12-12T04:07:24Z",
+  "2026-12-12T06:07:24Z"
  ]
 }

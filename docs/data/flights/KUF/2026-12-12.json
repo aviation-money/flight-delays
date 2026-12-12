@@ -68,9 +68,9 @@
    "to": "HRG",
    "to_name": "Hurghada",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-12T04:25:00Z",
-   "actual": "2026-12-12T04:25:00Z"
+   "actual": "2026-12-12T05:10:00Z"
   },
   "WZ 1034|2026-12-12T04:30:00Z": {
    "number": "WZ 1034",
@@ -78,9 +78,39 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-12T04:30:00Z",
-   "actual": "2026-12-12T04:30:00Z"
+   "actual": "2026-12-12T05:00:00Z"
+  },
+  "SU 1603|2026-12-12T06:25:00Z": {
+   "number": "SU 1603",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T06:25:00Z",
+   "actual": "2026-12-12T06:25:00Z"
+  },
+  "DP 332|2026-12-12T06:25:00Z": {
+   "number": "DP 332",
+   "airline": "Pobeda",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T06:25:00Z",
+   "actual": "2026-12-12T06:25:00Z"
+  },
+  "UT 478|2026-12-11T21:35:00Z": {
+   "number": "UT 478",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-11T21:35:00Z",
+   "actual": "2026-12-12T07:00:00Z"
   }
  },
  "fetched": [
@@ -88,6 +118,7 @@
   "2026-12-11T22:07:25Z",
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
-  "2026-12-12T04:07:24Z"
+  "2026-12-12T04:07:24Z",
+  "2026-12-12T06:07:24Z"
  ]
 }

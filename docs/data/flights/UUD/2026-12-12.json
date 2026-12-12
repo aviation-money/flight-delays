@@ -55,7 +55,7 @@
   "S7 3034|2026-12-12T02:30:00Z": {
    "number": "S7 3034",
    "airline": "S7",
-   "to": "DME",
+   "to": "Moscow",
    "to_name": "Moscow",
    "model": "Airbus A320",
    "status": "Departed",
@@ -77,10 +77,30 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-8LJ",
    "status": "Departed",
    "scheduled": "2026-12-12T02:05:00Z",
    "actual": "2026-12-12T03:29:00Z"
+  },
+  "IO 306|2026-12-12T05:30:00Z": {
+   "number": "IO 306",
+   "airline": "IrAero",
+   "to": "Nizhneangarsk",
+   "to_name": "Nizhneangarsk",
+   "model": "An-24",
+   "status": "Departed",
+   "scheduled": "2026-12-12T05:30:00Z",
+   "actual": "2026-12-12T05:18:00Z"
+  },
+  "FV 2442|2026-12-12T05:45:00Z": {
+   "number": "FV 2442",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T05:45:00Z",
+   "actual": "2026-12-12T05:45:00Z"
   }
  },
  "fetched": [
@@ -90,6 +110,7 @@
   "2026-12-11T22:07:25Z",
   "2026-12-12T00:07:23Z",
   "2026-12-12T02:07:24Z",
-  "2026-12-12T04:07:24Z"
+  "2026-12-12T04:07:24Z",
+  "2026-12-12T06:07:24Z"
  ]
 }
