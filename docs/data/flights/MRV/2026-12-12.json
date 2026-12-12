@@ -28,9 +28,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T00:30:00Z",
-   "actual": "2026-12-12T01:30:00Z"
+   "actual": "2026-12-12T02:38:00Z"
   },
   "N4 806|2026-12-11T22:45:00Z": {
    "number": "N4 806",
@@ -38,9 +38,9 @@
    "to": "GOJ",
    "to_name": "Nizhniy Novgorod",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T22:45:00Z",
-   "actual": "2026-12-12T01:40:00Z"
+   "actual": "2026-12-12T01:55:00Z"
   },
   "A4 6201|2026-12-12T02:00:00Z": {
    "number": "A4 6201",
@@ -48,14 +48,65 @@
    "to": "Surgut",
    "to_name": "Surgut",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T02:00:00Z",
-   "actual": "2026-12-12T02:00:00Z"
+   "actual": "2026-12-12T04:00:00Z"
+  },
+  "A4 6029|2026-12-12T04:00:00Z": {
+   "number": "A4 6029",
+   "airline": "Azimuth",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T04:00:00Z",
+   "actual": "2026-12-12T04:00:00Z"
+  },
+  "YC 478|2026-12-12T04:00:00Z": {
+   "number": "YC 478",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T04:00:00Z",
+   "actual": "2026-12-12T04:00:00Z"
+  },
+  "A4 6157|2026-12-12T04:10:00Z": {
+   "number": "A4 6157",
+   "airline": "Azimuth",
+   "to": "ASF",
+   "to_name": "Astrakhan",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T04:10:00Z",
+   "actual": "2026-12-12T04:10:00Z"
+  },
+  "UJ 122|2026-12-12T01:40:00Z": {
+   "number": "UJ 122",
+   "airline": "Al Masria",
+   "to": "Sharm el Sheikh",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-12T01:40:00Z",
+   "actual": "2026-12-12T04:30:00Z"
+  },
+  "SU 612|2026-12-12T04:40:00Z": {
+   "number": "SU 612",
+   "airline": "Aeroflot",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T04:40:00Z",
+   "actual": "2026-12-12T04:40:00Z"
   }
  },
  "fetched": [
   "2026-12-11T22:07:25Z",
   "2026-12-12T00:07:23Z",
-  "2026-12-12T02:07:24Z"
+  "2026-12-12T02:07:24Z",
+  "2026-12-12T04:07:24Z"
  ]
 }

@@ -418,9 +418,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T01:05:00Z",
-   "actual": "2026-12-12T01:40:00Z"
+   "actual": "2026-12-12T02:06:00Z"
   },
   "FV 6642|2026-12-11T23:00:00Z": {
    "number": "FV 6642",
@@ -438,9 +438,9 @@
    "to": "TLK",
    "to_name": "Talakan",
    "model": "Boeing 737-700",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T02:05:00Z",
-   "actual": "2026-12-12T02:05:00Z"
+   "actual": "2026-12-12T02:13:00Z"
   },
   "S7 5231|2026-12-12T02:10:00Z": {
    "number": "S7 5231",
@@ -448,9 +448,9 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Embraer 170",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-12T02:10:00Z",
-   "actual": "2026-12-12T02:10:00Z"
+   "actual": "2026-12-12T02:22:00Z"
   },
   "S7 5701|2026-12-12T02:15:00Z": {
    "number": "S7 5701",
@@ -458,9 +458,9 @@
    "to": "BKK",
    "to_name": "Bangkok",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T02:15:00Z",
-   "actual": "2026-12-12T02:15:00Z"
+   "actual": "2026-12-12T02:31:00Z"
   },
   "S7 7001|2026-12-12T03:05:00Z": {
    "number": "S7 7001",
@@ -468,9 +468,159 @@
    "to": "BAX",
    "to_name": "Barnaul",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-12T03:05:00Z",
    "actual": "2026-12-12T03:05:00Z"
+  },
+  "S7 7009|2026-12-12T03:15:00Z": {
+   "number": "S7 7009",
+   "airline": "S7",
+   "to": "NOZ",
+   "to_name": "Novokuznetsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-12T03:15:00Z",
+   "actual": "2026-12-12T03:19:00Z"
+  },
+  "SU 1307|2026-12-12T03:15:00Z": {
+   "number": "SU 1307",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Departed",
+   "scheduled": "2026-12-12T03:15:00Z",
+   "actual": "2026-12-12T03:24:00Z"
+  },
+  "S7 7067|2026-12-12T02:25:00Z": {
+   "number": "S7 7067",
+   "airline": "S7",
+   "to": "VOG",
+   "to_name": "Volgograd",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-12T02:25:00Z",
+   "actual": "2026-12-12T03:45:00Z"
+  },
+  "S7 2504|2026-12-12T03:20:00Z": {
+   "number": "S7 2504",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T03:20:00Z",
+   "actual": "2026-12-12T03:50:00Z"
+  },
+  "S7 5103|2026-12-12T03:45:00Z": {
+   "number": "S7 5103",
+   "airline": "S7",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-12T03:45:00Z",
+   "actual": "2026-12-12T03:50:00Z"
+  },
+  "S7 7013|2026-12-12T03:50:00Z": {
+   "number": "S7 7013",
+   "airline": "S7",
+   "to": "TOF",
+   "to_name": "Tomsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T03:50:00Z",
+   "actual": "2026-12-12T03:51:00Z"
+  },
+  "S7 5367|2026-12-12T04:00:00Z": {
+   "number": "S7 5367",
+   "airline": "S7",
+   "to": "RGK",
+   "to_name": "Gorno-Altaysk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T04:00:00Z",
+   "actual": "2026-12-12T04:00:00Z"
+  },
+  "S7 7087|2026-12-12T01:25:00Z": {
+   "number": "S7 7087",
+   "airline": "S7",
+   "to": "NOJ",
+   "to_name": "Noyabrsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T01:25:00Z",
+   "actual": "2026-12-12T04:00:00Z"
+  },
+  "А4 1127|2026-12-12T04:25:00Z": {
+   "number": "А4 1127",
+   "airline": "Azimut",
+   "to": "Mineralnye Vody",
+   "to_name": "Mineralnye Vody",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-12T04:25:00Z",
+   "actual": "2026-12-12T04:25:00Z"
+  },
+  "S7 5003|2026-12-12T04:25:00Z": {
+   "number": "S7 5003",
+   "airline": "S7",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-12T04:25:00Z",
+   "actual": "2026-12-12T04:28:00Z"
+  },
+  "S7 5883|2026-12-12T04:30:00Z": {
+   "number": "S7 5883",
+   "airline": "S7",
+   "to": "AYT",
+   "to_name": "Antalya",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-12T04:30:00Z",
+   "actual": "2026-12-12T04:30:00Z"
+  },
+  "S7 5523|2026-12-12T04:40:00Z": {
+   "number": "S7 5523",
+   "airline": "S7",
+   "to": "UKK",
+   "to_name": "Ust Kamenogorsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T04:40:00Z",
+   "actual": "2026-12-12T04:40:00Z"
+  },
+  "S7 5501|2026-12-12T04:45:00Z": {
+   "number": "S7 5501",
+   "airline": "S7",
+   "to": "ALA",
+   "to_name": "Almaty",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T04:45:00Z",
+   "actual": "2026-12-12T04:45:00Z"
+  },
+  "UT 138|2026-12-12T05:00:00Z": {
+   "number": "UT 138",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T05:00:00Z",
+   "actual": "2026-12-12T05:00:00Z"
+  },
+  "S7 5515|2026-12-12T05:05:00Z": {
+   "number": "S7 5515",
+   "airline": "S7",
+   "to": "NQZ",
+   "to_name": "Astana",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T05:05:00Z",
+   "actual": "2026-12-12T05:05:00Z"
   }
  },
  "fetched": [
@@ -478,6 +628,7 @@
   "2026-12-11T20:07:25Z",
   "2026-12-11T22:07:25Z",
   "2026-12-12T00:07:23Z",
-  "2026-12-12T02:07:24Z"
+  "2026-12-12T02:07:24Z",
+  "2026-12-12T04:07:24Z"
  ]
 }
