@@ -1,9 +1,21 @@
 {
  "airport": "YKS",
  "date": "2026-12-13",
- "flights": {},
+ "flights": {
+  "R3 475|2026-12-12T20:00:00Z": {
+   "number": "R3 475",
+   "airline": "Yakutia",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-700",
+   "status": "Departed",
+   "scheduled": "2026-12-12T20:00:00Z",
+   "actual": "2026-12-12T20:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-12T16:07:33Z",
-  "2026-12-12T18:07:23Z"
+  "2026-12-12T18:07:23Z",
+  "2026-12-12T20:07:25Z"
  ]
 }

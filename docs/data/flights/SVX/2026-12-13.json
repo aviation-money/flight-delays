@@ -1,0 +1,39 @@
+{
+ "airport": "SVX",
+ "date": "2026-12-13",
+ "flights": {
+  "SU 632|2026-12-12T19:50:00Z": {
+   "number": "SU 632",
+   "airline": "Aeroflot",
+   "to": "GOI",
+   "to_name": "Vasco da Gama",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T19:50:00Z",
+   "actual": "2026-12-12T20:00:00Z"
+  },
+  "2S 126|2026-12-12T20:25:00Z": {
+   "number": "2S 126",
+   "airline": "Southwind",
+   "to": "AYT",
+   "to_name": "Antalya",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T20:25:00Z",
+   "actual": "2026-12-12T20:25:00Z"
+  },
+  "ZF 4337|2026-12-12T20:05:00Z": {
+   "number": "ZF 4337",
+   "airline": "AZUR Air",
+   "to": "HRI",
+   "to_name": "Mattala",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-12T20:05:00Z",
+   "actual": "2026-12-12T20:30:00Z"
+  }
+ },
+ "fetched": [
+  "2026-12-12T20:07:25Z"
+ ]
+}

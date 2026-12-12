@@ -138,9 +138,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T18:00:00Z",
-   "actual": "2026-12-12T18:00:00Z"
+   "actual": "2026-12-12T18:18:00Z"
   },
   "FV 6346|2026-12-12T17:55:00Z": {
    "number": "FV 6346",
@@ -150,7 +150,17 @@
    "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-12T17:55:00Z",
-   "actual": "2026-12-12T18:35:00Z"
+   "actual": "2026-12-12T18:48:00Z"
+  },
+  "DP 5856|2026-12-12T18:45:00Z": {
+   "number": "DP 5856",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T18:45:00Z",
+   "actual": "2026-12-12T19:30:00Z"
   }
  },
  "fetched": [
@@ -164,6 +174,7 @@
   "2026-12-12T12:07:23Z",
   "2026-12-12T14:07:30Z",
   "2026-12-12T16:07:33Z",
-  "2026-12-12T18:07:23Z"
+  "2026-12-12T18:07:23Z",
+  "2026-12-12T20:07:25Z"
  ]
 }
