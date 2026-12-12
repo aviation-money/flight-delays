@@ -48,9 +48,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T22:10:00Z",
-   "actual": "2026-12-11T22:10:00Z"
+   "actual": "2026-12-11T22:30:00Z"
   },
   "S7 6402|2026-12-11T21:25:00Z": {
    "number": "S7 6402",
@@ -58,9 +58,9 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-11T21:25:00Z",
-   "actual": "2026-12-11T22:45:00Z"
+   "actual": "2026-12-11T23:03:00Z"
   },
   "PI 9925|2026-12-11T23:00:00Z": {
    "number": "PI 9925",
@@ -68,15 +68,56 @@
    "to": "Okhotsk",
    "to_name": "Okhotsk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T23:00:00Z",
-   "actual": "2026-12-11T23:00:00Z"
+   "actual": "2026-12-11T23:14:00Z"
+  },
+  "S7 3008|2026-12-11T23:15:00Z": {
+   "number": "S7 3008",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Delayed",
+   "scheduled": "2026-12-11T23:15:00Z",
+   "actual": "2026-12-11T23:50:00Z"
+  },
+  "PI 9947|2026-12-11T23:30:00Z": {
+   "number": "PI 9947",
+   "airline": "Polar",
+   "to": "Srednekolymsk",
+   "to_name": "Srednekolymsk",
+   "model": "An-24",
+   "status": "Departed",
+   "scheduled": "2026-12-11T23:30:00Z",
+   "actual": "2026-12-11T23:56:00Z"
+  },
+  "S7 5264|2026-12-12T00:35:00Z": {
+   "number": "S7 5264",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-12T00:35:00Z",
+   "actual": "2026-12-12T00:35:00Z"
+  },
+  "SU 1751|2026-12-11T23:55:00Z": {
+   "number": "SU 1751",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-11T23:55:00Z",
+   "actual": "2026-12-12T00:55:00Z"
   }
  },
  "fetched": [
   "2026-12-11T16:07:27Z",
   "2026-12-11T18:07:25Z",
   "2026-12-11T20:07:25Z",
-  "2026-12-11T22:07:25Z"
+  "2026-12-11T22:07:25Z",
+  "2026-12-12T00:07:23Z"
  ]
 }

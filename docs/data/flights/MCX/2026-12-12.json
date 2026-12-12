@@ -1,8 +1,20 @@
 {
  "airport": "MCX",
  "date": "2026-12-12",
- "flights": {},
+ "flights": {
+  "FZ 994|2026-12-12T00:20:00Z": {
+   "number": "FZ 994",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-12T00:20:00Z",
+   "actual": null
+  }
+ },
  "fetched": [
-  "2026-12-11T22:07:25Z"
+  "2026-12-11T22:07:25Z",
+  "2026-12-12T00:07:23Z"
  ]
 }

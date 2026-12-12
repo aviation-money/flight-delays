@@ -18,9 +18,9 @@
    "to": "Baimskaya",
    "to_name": "Baimskaya",
    "model": null,
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-11T22:30:00Z",
-   "actual": "2026-12-11T22:30:00Z"
+   "actual": "2026-12-11T23:30:00Z"
   },
   "АЯ 1091|2026-12-11T22:55:00Z": {
    "number": "АЯ 1091",
@@ -28,9 +28,9 @@
    "to": "Yagodnoe",
    "to_name": "Yagodnoe",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-11T22:55:00Z",
-   "actual": "2026-12-11T22:55:00Z"
+   "actual": "2026-12-11T23:13:00Z"
   },
   "IO 9801|2026-12-11T23:00:00Z": {
    "number": "IO 9801",
@@ -38,9 +38,49 @@
    "to": "Kupol",
    "to_name": "Kupol",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-11T23:00:00Z",
-   "actual": "2026-12-11T23:00:00Z"
+   "actual": "2026-12-11T23:18:00Z"
+  },
+  "S7 5220|2026-12-11T23:10:00Z": {
+   "number": "S7 5220",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-11T23:10:00Z",
+   "actual": "2026-12-11T23:23:00Z"
+  },
+  "IO 9605|2026-12-11T23:30:00Z": {
+   "number": "IO 9605",
+   "airline": "IrAero",
+   "to": "Kupol",
+   "to_name": "Kupol",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-11T23:30:00Z",
+   "actual": "2026-12-11T23:55:00Z"
+  },
+  "IO 9701|2026-12-12T00:05:00Z": {
+   "number": "IO 9701",
+   "airline": "IrAero",
+   "to": "Baimskaya",
+   "to_name": "Baimskaya",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-12T00:05:00Z",
+   "actual": "2026-12-12T00:05:00Z"
+  },
+  "IO 9128|2026-12-12T01:00:00Z": {
+   "number": "IO 9128",
+   "airline": "IrAero",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-12T01:00:00Z",
+   "actual": "2026-12-12T01:00:00Z"
   }
  },
  "fetched": [
@@ -48,6 +88,7 @@
   "2026-12-11T16:07:27Z",
   "2026-12-11T18:07:25Z",
   "2026-12-11T20:07:25Z",
-  "2026-12-11T22:07:25Z"
+  "2026-12-11T22:07:25Z",
+  "2026-12-12T00:07:23Z"
  ]
 }

@@ -8,12 +8,23 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T21:30:00Z",
-   "actual": "2026-12-11T21:30:00Z"
+   "actual": "2026-12-11T22:10:00Z"
+  },
+  "JU 187|2026-12-12T00:25:00Z": {
+   "number": "JU 187",
+   "airline": "Air Serbia",
+   "to": "BEG",
+   "to_name": "Belgrade",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T00:25:00Z",
+   "actual": "2026-12-12T00:25:00Z"
   }
  },
  "fetched": [
-  "2026-12-11T22:07:25Z"
+  "2026-12-11T22:07:25Z",
+  "2026-12-12T00:07:23Z"
  ]
 }

@@ -38,9 +38,9 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "Yak 42",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T22:05:00Z",
-   "actual": "2026-12-11T22:05:00Z"
+   "actual": "2026-12-11T22:17:00Z"
   },
   "UT 6167|2026-12-11T22:10:00Z": {
    "number": "UT 6167",
@@ -58,9 +58,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-11T21:00:00Z",
-   "actual": "2026-12-11T22:15:00Z"
+   "actual": "2026-12-11T22:45:00Z"
   },
   "Y7 4011|2026-12-11T22:25:00Z": {
    "number": "Y7 4011",
@@ -68,13 +68,44 @@
    "to": "NSK",
    "to_name": "Norilsk",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-11T22:25:00Z",
-   "actual": "2026-12-11T22:25:00Z"
+   "actual": "2026-12-11T22:47:00Z"
+  },
+  "UT 6107|2026-12-11T23:40:00Z": {
+   "number": "UT 6107",
+   "airline": "UTAir",
+   "to": "IAA",
+   "to_name": "Igarka",
+   "model": "Boeing 737-800",
+   "status": "Canceled",
+   "scheduled": "2026-12-11T23:40:00Z",
+   "actual": "2026-12-11T23:40:00Z"
+  },
+  "FV 6412|2026-12-12T00:30:00Z": {
+   "number": "FV 6412",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T00:30:00Z",
+   "actual": "2026-12-12T00:30:00Z"
+  },
+  "UT 6577|2026-12-12T00:45:00Z": {
+   "number": "UT 6577",
+   "airline": "UTAir",
+   "to": "KGP",
+   "to_name": "Kogalym",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T00:45:00Z",
+   "actual": "2026-12-12T00:45:00Z"
   }
  },
  "fetched": [
   "2026-12-11T20:07:25Z",
-  "2026-12-11T22:07:25Z"
+  "2026-12-11T22:07:25Z",
+  "2026-12-12T00:07:23Z"
  ]
 }
