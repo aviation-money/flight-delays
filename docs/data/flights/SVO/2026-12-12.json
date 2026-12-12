@@ -127,7 +127,7 @@
    "airline": "Aeroflot",
    "to": "IKT",
    "to_name": "Irkutsk",
-   "model": "Boeing 737",
+   "model": "Boeing 737-8MC",
    "status": "Departed",
    "scheduled": "2026-12-11T21:55:00Z",
    "actual": "2026-12-11T21:58:00Z"
@@ -137,7 +137,7 @@
    "airline": "Aeroflot",
    "to": "OVB",
    "to_name": "Novosibirsk",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-11T21:55:00Z",
    "actual": "2026-12-11T21:59:00Z"
@@ -248,9 +248,9 @@
    "to": "HRG",
    "to_name": "Hurghada",
    "model": "Boeing 737",
-   "status": "Boarding",
+   "status": "CheckIn",
    "scheduled": "2026-12-11T21:35:00Z",
-   "actual": "2026-12-11T22:35:00Z"
+   "actual": "2026-12-12T03:00:00Z"
   },
   "AT 223|2026-12-11T22:35:00Z": {
    "number": "AT 223",
@@ -328,9 +328,9 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Airbus A320 NEO",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-12T00:05:00Z",
-   "actual": "2026-12-12T00:05:00Z"
+   "actual": "2026-12-12T00:21:00Z"
   },
   "JU 4133|2026-12-11T23:05:00Z": {
    "number": "JU 4133",
@@ -338,9 +338,9 @@
    "to": "BEG",
    "to_name": "Belgrade",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-11T23:05:00Z",
-   "actual": "2026-12-12T00:25:00Z"
+   "actual": "2026-12-12T00:35:00Z"
   },
   "SU 5822|2026-12-12T00:05:00Z": {
    "number": "SU 5822",
@@ -348,9 +348,9 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A330-300",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-12T00:05:00Z",
-   "actual": "2026-12-12T00:45:00Z"
+   "actual": "2026-12-12T00:50:00Z"
   },
   "SU 2132|2026-12-12T00:55:00Z": {
    "number": "SU 2132",
@@ -358,9 +358,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-12T00:55:00Z",
-   "actual": "2026-12-12T00:55:00Z"
+   "actual": "2026-12-12T00:54:00Z"
   },
   "JU 139|2026-12-12T01:00:00Z": {
    "number": "JU 139",
@@ -368,13 +368,34 @@
    "to": "BEG",
    "to_name": "Belgrade",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-12T01:00:00Z",
-   "actual": "2026-12-12T01:00:00Z"
+   "actual": "2026-12-12T01:08:00Z"
+  },
+  "SU 1264|2026-12-12T02:40:00Z": {
+   "number": "SU 1264",
+   "airline": "Aeroflot",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T02:40:00Z",
+   "actual": "2026-12-12T02:40:00Z"
+  },
+  "FV 6381|2026-12-12T02:55:00Z": {
+   "number": "FV 6381",
+   "airline": "Rossiya",
+   "to": "IJK",
+   "to_name": "Izhevsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T02:55:00Z",
+   "actual": "2026-12-12T02:55:00Z"
   }
  },
  "fetched": [
   "2026-12-11T22:07:25Z",
-  "2026-12-12T00:07:23Z"
+  "2026-12-12T00:07:23Z",
+  "2026-12-12T02:07:24Z"
  ]
 }

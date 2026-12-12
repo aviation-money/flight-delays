@@ -11,10 +11,31 @@
    "status": "Expected",
    "scheduled": "2026-12-12T00:20:00Z",
    "actual": null
+  },
+  "DP 596|2026-12-12T01:20:00Z": {
+   "number": "DP 596",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-12T01:20:00Z",
+   "actual": null
+  },
+  "UT 560|2026-12-12T03:00:00Z": {
+   "number": "UT 560",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-12T03:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-11T22:07:25Z",
-  "2026-12-12T00:07:23Z"
+  "2026-12-12T00:07:23Z",
+  "2026-12-12T02:07:24Z"
  ]
 }

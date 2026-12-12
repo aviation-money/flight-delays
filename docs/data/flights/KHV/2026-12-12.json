@@ -47,7 +47,7 @@
    "airline": "Aeroflot",
    "to": "BKK",
    "to_name": "Bangkok",
-   "model": "Airbus Industrie А330-300",
+   "model": "Airbus A330-300",
    "status": "Departed",
    "scheduled": "2026-12-11T23:10:00Z",
    "actual": "2026-12-11T23:30:00Z"
@@ -55,12 +55,12 @@
   "U6 174|2026-12-11T21:50:00Z": {
    "number": "U6 174",
    "airline": "Ural",
-   "to": "SVX",
-   "to_name": "Ekaterinburg",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
    "model": "Airbus A320 NEO",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-11T21:50:00Z",
-   "actual": "2026-12-11T23:45:00Z"
+   "actual": "2026-12-12T02:30:00Z"
   },
   "НИ 401|2026-12-11T23:20:00Z": {
    "number": "НИ 401",
@@ -68,9 +68,9 @@
    "to": "OHO",
    "to_name": "Okhotsk",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-11T23:20:00Z",
-   "actual": "2026-12-11T23:50:00Z"
+   "actual": "2026-12-11T23:59:00Z"
   },
   "S7 6222|2026-12-12T00:05:00Z": {
    "number": "S7 6222",
@@ -88,9 +88,9 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T00:30:00Z",
-   "actual": "2026-12-12T00:30:00Z"
+   "actual": "2026-12-12T00:31:00Z"
   },
   "АП 9224|2026-12-12T00:30:00Z": {
    "number": "АП 9224",
@@ -98,9 +98,9 @@
    "to": "Uorgalan",
    "to_name": "Uorgalan",
    "model": "An-26",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T00:30:00Z",
-   "actual": "2026-12-12T00:30:00Z"
+   "actual": "2026-12-12T00:43:00Z"
   },
   "HZ 5612|2026-12-12T00:55:00Z": {
    "number": "HZ 5612",
@@ -108,9 +108,19 @@
    "to": "GDX",
    "to_name": "Magadan",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T00:55:00Z",
-   "actual": "2026-12-12T00:55:00Z"
+   "actual": "2026-12-12T01:26:00Z"
+  },
+  "SU 1711|2026-12-12T02:20:00Z": {
+   "number": "SU 1711",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-12T02:20:00Z",
+   "actual": "2026-12-12T02:20:00Z"
   }
  },
  "fetched": [
@@ -119,6 +129,7 @@
   "2026-12-11T18:07:25Z",
   "2026-12-11T20:07:25Z",
   "2026-12-11T22:07:25Z",
-  "2026-12-12T00:07:23Z"
+  "2026-12-12T00:07:23Z",
+  "2026-12-12T02:07:24Z"
  ]
 }

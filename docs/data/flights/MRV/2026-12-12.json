@@ -28,13 +28,34 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-12T00:30:00Z",
-   "actual": "2026-12-12T00:45:00Z"
+   "actual": "2026-12-12T01:30:00Z"
+  },
+  "N4 806|2026-12-11T22:45:00Z": {
+   "number": "N4 806",
+   "airline": "Nordwind",
+   "to": "GOJ",
+   "to_name": "Nizhniy Novgorod",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-11T22:45:00Z",
+   "actual": "2026-12-12T01:40:00Z"
+  },
+  "A4 6201|2026-12-12T02:00:00Z": {
+   "number": "A4 6201",
+   "airline": "Azimuth",
+   "to": "Surgut",
+   "to_name": "Surgut",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T02:00:00Z",
+   "actual": "2026-12-12T02:00:00Z"
   }
  },
  "fetched": [
   "2026-12-11T22:07:25Z",
-  "2026-12-12T00:07:23Z"
+  "2026-12-12T00:07:23Z",
+  "2026-12-12T02:07:24Z"
  ]
 }
