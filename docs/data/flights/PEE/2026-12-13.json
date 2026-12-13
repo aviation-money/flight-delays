@@ -1,12 +1,34 @@
 {
  "airport": "PEE",
  "date": "2026-12-13",
- "flights": {},
+ "flights": {
+  "RT 255|2026-12-13T03:10:00Z": {
+   "number": "RT 255",
+   "airline": "UVT Aero",
+   "to": "RGK",
+   "to_name": "Gorno-Altaysk",
+   "model": "Bombardier",
+   "status": "GateClosed",
+   "scheduled": "2026-12-13T03:10:00Z",
+   "actual": "2026-12-13T05:40:00Z"
+  },
+  "DP 6512|2026-12-13T01:00:00Z": {
+   "number": "DP 6512",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T01:00:00Z",
+   "actual": "2026-12-13T06:50:00Z"
+  }
+ },
  "fetched": [
   "2026-12-12T20:07:25Z",
   "2026-12-12T22:07:31Z",
   "2026-12-13T00:07:23Z",
   "2026-12-13T02:07:25Z",
-  "2026-12-13T04:07:24Z"
+  "2026-12-13T04:07:24Z",
+  "2026-12-13T06:07:25Z"
  ]
 }

@@ -38,9 +38,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T03:50:00Z",
-   "actual": "2026-12-13T03:50:00Z"
+   "actual": "2026-12-13T04:10:00Z"
   },
   "4G 9814|2026-12-13T03:50:00Z": {
    "number": "4G 9814",
@@ -48,9 +48,9 @@
    "to": "Novyy Port",
    "to_name": "Novyy Port",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T03:50:00Z",
-   "actual": "2026-12-13T03:50:00Z"
+   "actual": "2026-12-13T04:19:00Z"
   },
   "RT 336|2026-12-13T03:35:00Z": {
    "number": "RT 336",
@@ -68,9 +68,9 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T03:30:00Z",
-   "actual": "2026-12-13T04:00:00Z"
+   "actual": "2026-12-13T04:27:00Z"
   },
   "UTH 9920|2026-12-13T04:31:00Z": {
    "number": "UTH 9920",
@@ -78,9 +78,79 @@
    "to": "Tazovskiy",
    "to_name": "Tazovskiy",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T04:31:00Z",
-   "actual": "2026-12-13T04:31:00Z"
+   "actual": "2026-12-13T04:44:00Z"
+  },
+  "YAL 41|2026-12-13T04:00:00Z": {
+   "number": "YAL 41",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "KKQ",
+   "to_name": "Krasnoselkup",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-13T04:00:00Z",
+   "actual": "2026-12-13T04:29:00Z"
+  },
+  "UT 542F|2026-12-13T04:05:00Z": {
+   "number": "UT 542F",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-13T04:05:00Z",
+   "actual": "2026-12-13T05:05:00Z"
+  },
+  "YC 945|2026-12-13T05:10:00Z": {
+   "number": "YC 945",
+   "airline": "Yamal",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-13T05:10:00Z",
+   "actual": "2026-12-13T05:25:00Z"
+  },
+  "YAL 44|2026-12-13T05:30:00Z": {
+   "number": "YAL 44",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "APU",
+   "to_name": "Apucarana",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-13T05:30:00Z",
+   "actual": "2026-12-13T05:30:00Z"
+  },
+  "YC 222|2026-12-13T05:25:00Z": {
+   "number": "YC 222",
+   "airline": "Yamal",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-13T05:25:00Z",
+   "actual": "2026-12-13T05:33:00Z"
+  },
+  "YC 187|2026-12-13T05:40:00Z": {
+   "number": "YC 187",
+   "airline": "Yamal",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-13T05:40:00Z",
+   "actual": "2026-12-13T05:45:00Z"
+  },
+  "YAL 24170|2026-12-13T05:55:00Z": {
+   "number": "YAL 24170",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "Tazovskiy",
+   "to_name": "Tazovskiy",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-13T05:55:00Z",
+   "actual": "2026-12-13T05:55:00Z"
   }
  },
  "fetched": [
@@ -88,6 +158,7 @@
   "2026-12-12T22:07:31Z",
   "2026-12-13T00:07:23Z",
   "2026-12-13T02:07:25Z",
-  "2026-12-13T04:07:24Z"
+  "2026-12-13T04:07:24Z",
+  "2026-12-13T06:07:25Z"
  ]
 }

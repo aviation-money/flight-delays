@@ -88,9 +88,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300ER",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T03:50:00Z",
-   "actual": "2026-12-13T03:50:00Z"
+   "actual": "2026-12-13T03:58:00Z"
+  },
+  "HZ 5629|2026-12-13T06:30:00Z": {
+   "number": "HZ 5629",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-13T06:30:00Z",
+   "actual": "2026-12-13T06:30:00Z"
   }
  },
  "fetched": [
@@ -101,6 +111,7 @@
   "2026-12-12T22:07:31Z",
   "2026-12-13T00:07:23Z",
   "2026-12-13T02:07:25Z",
-  "2026-12-13T04:07:24Z"
+  "2026-12-13T04:07:24Z",
+  "2026-12-13T06:07:25Z"
  ]
 }

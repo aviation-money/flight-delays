@@ -188,7 +188,7 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T01:35:00Z",
    "actual": null
   },
@@ -208,7 +208,7 @@
    "to": "UUD",
    "to_name": "Ulan-Ude",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T02:50:00Z",
    "actual": null
   },
@@ -228,7 +228,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T03:00:00Z",
    "actual": null
   },
@@ -251,6 +251,16 @@
    "status": "Expected",
    "scheduled": "2026-12-13T04:05:00Z",
    "actual": null
+  },
+  "S7 6434|2026-12-13T05:50:00Z": {
+   "number": "S7 6434",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Embraer 170",
+   "status": "Unknown",
+   "scheduled": "2026-12-13T05:50:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -259,6 +269,7 @@
   "2026-12-12T22:07:31Z",
   "2026-12-13T00:07:23Z",
   "2026-12-13T02:07:25Z",
-  "2026-12-13T04:07:24Z"
+  "2026-12-13T04:07:24Z",
+  "2026-12-13T06:07:25Z"
  ]
 }

@@ -1,11 +1,33 @@
 {
  "airport": "KGD",
  "date": "2026-12-13",
- "flights": {},
+ "flights": {
+  "SU 1009|2026-12-13T04:10:00Z": {
+   "number": "SU 1009",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321-211",
+   "status": "Departed",
+   "scheduled": "2026-12-13T04:10:00Z",
+   "actual": "2026-12-13T05:11:00Z"
+  },
+  "N4 282|2026-12-13T06:45:00Z": {
+   "number": "N4 282",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T06:45:00Z",
+   "actual": "2026-12-13T06:45:00Z"
+  }
+ },
  "fetched": [
   "2026-12-12T22:07:31Z",
   "2026-12-13T00:07:23Z",
   "2026-12-13T02:07:25Z",
-  "2026-12-13T04:07:24Z"
+  "2026-12-13T04:07:24Z",
+  "2026-12-13T06:07:25Z"
  ]
 }
