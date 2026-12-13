@@ -8,9 +8,9 @@
    "to": "YKS",
    "to_name": "Yakutsk",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-12T22:30:00Z",
-   "actual": "2026-12-12T22:30:00Z"
+   "actual": "2026-12-12T23:08:00Z"
   },
   "IO 9601|2026-12-12T23:00:00Z": {
    "number": "IO 9601",
@@ -20,7 +20,37 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-12T23:00:00Z",
-   "actual": "2026-12-12T23:00:00Z"
+   "actual": "2026-12-13T00:01:00Z"
+  },
+  "S7 5220|2026-12-12T23:10:00Z": {
+   "number": "S7 5220",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T23:10:00Z",
+   "actual": "2026-12-12T23:30:00Z"
+  },
+  "IO 9703|2026-12-12T23:30:00Z": {
+   "number": "IO 9703",
+   "airline": "IrAero",
+   "to": "Baimskaya",
+   "to_name": "Baimskaya",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-12T23:30:00Z",
+   "actual": "2026-12-12T23:54:00Z"
+  },
+  "IO 9701|2026-12-13T00:30:00Z": {
+   "number": "IO 9701",
+   "airline": "IrAero",
+   "to": "Baimskaya",
+   "to_name": "Baimskaya",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-13T00:30:00Z",
+   "actual": "2026-12-13T00:30:00Z"
   }
  },
  "fetched": [
@@ -28,6 +58,7 @@
   "2026-12-12T16:07:33Z",
   "2026-12-12T18:07:23Z",
   "2026-12-12T20:07:25Z",
-  "2026-12-12T22:07:31Z"
+  "2026-12-12T22:07:31Z",
+  "2026-12-13T00:07:23Z"
  ]
 }

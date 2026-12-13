@@ -1,9 +1,31 @@
 {
  "airport": "TJM",
  "date": "2026-12-13",
- "flights": {},
+ "flights": {
+  "UT 6357|2026-12-13T00:25:00Z": {
+   "number": "UT 6357",
+   "airline": "UTAir",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Boeing 737-500",
+   "status": "GateClosed",
+   "scheduled": "2026-12-13T00:25:00Z",
+   "actual": "2026-12-13T00:25:00Z"
+  },
+  "FV 6452|2026-12-13T00:45:00Z": {
+   "number": "FV 6452",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T00:45:00Z",
+   "actual": "2026-12-13T00:45:00Z"
+  }
+ },
  "fetched": [
   "2026-12-12T20:07:25Z",
-  "2026-12-12T22:07:31Z"
+  "2026-12-12T22:07:31Z",
+  "2026-12-13T00:07:23Z"
  ]
 }

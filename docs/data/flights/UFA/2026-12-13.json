@@ -31,10 +31,61 @@
    "status": "Canceled",
    "scheduled": "2026-12-12T22:10:00Z",
    "actual": "2026-12-12T22:10:00Z"
+  },
+  "FV 6606|2026-12-13T00:05:00Z": {
+   "number": "FV 6606",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-13T00:05:00Z",
+   "actual": "2026-12-13T00:05:00Z"
+  },
+  "Y7 4701|2026-12-13T00:20:00Z": {
+   "number": "Y7 4701",
+   "airline": "NordStar",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-13T00:20:00Z",
+   "actual": "2026-12-13T00:20:00Z"
+  },
+  "A4 4041|2026-12-12T20:30:00Z": {
+   "number": "A4 4041",
+   "airline": "Azimuth",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-12T20:30:00Z",
+   "actual": "2026-12-13T00:30:00Z"
+  },
+  "DP 775|2026-12-13T00:35:00Z": {
+   "number": "DP 775",
+   "airline": "Pobeda",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T00:35:00Z",
+   "actual": "2026-12-13T00:55:00Z"
+  },
+  "FV 6412|2026-12-13T00:30:00Z": {
+   "number": "FV 6412",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T00:30:00Z",
+   "actual": "2026-12-13T01:00:00Z"
   }
  },
  "fetched": [
   "2026-12-12T20:07:25Z",
-  "2026-12-12T22:07:31Z"
+  "2026-12-12T22:07:31Z",
+  "2026-12-13T00:07:23Z"
  ]
 }

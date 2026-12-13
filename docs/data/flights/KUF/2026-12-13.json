@@ -11,10 +11,31 @@
    "status": "Departed",
    "scheduled": "2026-12-12T20:40:00Z",
    "actual": "2026-12-12T21:43:00Z"
+  },
+  "RT 9993|2026-12-12T23:20:00Z": {
+   "number": "RT 9993",
+   "airline": "UVT Aero",
+   "to": "UUA",
+   "to_name": "Bugulma",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-12T23:20:00Z",
+   "actual": "2026-12-12T23:20:00Z"
+  },
+  "UT 418|2026-12-13T00:50:00Z": {
+   "number": "UT 418",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T00:50:00Z",
+   "actual": "2026-12-13T00:50:00Z"
   }
  },
  "fetched": [
   "2026-12-12T20:07:25Z",
-  "2026-12-12T22:07:31Z"
+  "2026-12-12T22:07:31Z",
+  "2026-12-13T00:07:23Z"
  ]
 }
