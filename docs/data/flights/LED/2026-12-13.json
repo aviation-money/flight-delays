@@ -118,9 +118,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T00:20:00Z",
-   "actual": "2026-12-13T00:20:00Z"
+   "actual": "2026-12-13T00:18:00Z"
   },
   "VF 292|2026-12-13T00:35:00Z": {
    "number": "VF 292",
@@ -128,13 +128,34 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T00:35:00Z",
-   "actual": "2026-12-13T00:35:00Z"
+   "actual": "2026-12-13T00:50:00Z"
+  },
+  "JU 125|2026-12-13T01:10:00Z": {
+   "number": "JU 125",
+   "airline": "Air Serbia",
+   "to": "BEG",
+   "to_name": "Belgrade",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-13T01:10:00Z",
+   "actual": "2026-12-13T01:38:00Z"
+  },
+  "U6 547|2026-12-13T03:00:00Z": {
+   "number": "U6 547",
+   "airline": "Ural",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A320",
+   "status": "Canceled",
+   "scheduled": "2026-12-13T03:00:00Z",
+   "actual": "2026-12-13T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-12T22:07:31Z",
-  "2026-12-13T00:07:23Z"
+  "2026-12-13T00:07:23Z",
+  "2026-12-13T02:07:25Z"
  ]
 }

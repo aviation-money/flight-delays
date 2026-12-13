@@ -88,9 +88,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-12T21:50:00Z",
-   "actual": "2026-12-12T23:50:00Z"
+   "actual": "2026-12-13T00:31:00Z"
   },
   "U6 174|2026-12-12T21:50:00Z": {
    "number": "U6 174",
@@ -98,19 +98,19 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320 NEO",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-12T21:50:00Z",
-   "actual": "2026-12-12T23:50:00Z"
+   "actual": "2026-12-13T00:43:00Z"
   },
   "S7 6220|2026-12-13T00:05:00Z": {
    "number": "S7 6220",
    "airline": "S7",
    "to": "VVO",
    "to_name": "Vladivostok",
-   "model": "del2",
-   "status": "Expected",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-12-13T00:05:00Z",
-   "actual": "2026-12-13T00:05:00Z"
+   "actual": "2026-12-13T00:20:00Z"
   },
   "SU 5807|2026-12-13T00:10:00Z": {
    "number": "SU 5807",
@@ -128,9 +128,9 @@
    "to": "Kherpuchi",
    "to_name": "Kherpuchi",
    "model": "LET L-410",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T00:10:00Z",
-   "actual": "2026-12-13T00:10:00Z"
+   "actual": "2026-12-13T01:37:00Z"
   },
   "S7 6515|2026-12-13T00:15:00Z": {
    "number": "S7 6515",
@@ -138,9 +138,9 @@
    "to": "GDX",
    "to_name": "Magadan",
    "model": "Airbus Industrie А320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T00:15:00Z",
-   "actual": "2026-12-13T00:15:00Z"
+   "actual": "2026-12-13T00:35:00Z"
   },
   "HZ 5684|2026-12-13T00:30:00Z": {
    "number": "HZ 5684",
@@ -148,9 +148,9 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T00:30:00Z",
-   "actual": "2026-12-13T00:30:00Z"
+   "actual": "2026-12-13T00:45:00Z"
   },
   "HZ 5612|2026-12-13T00:55:00Z": {
    "number": "HZ 5612",
@@ -158,9 +158,19 @@
    "to": "GDX",
    "to_name": "Magadan",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T00:55:00Z",
-   "actual": "2026-12-13T00:55:00Z"
+   "actual": "2026-12-13T01:17:00Z"
+  },
+  "ТГ 2657|2026-12-13T01:10:00Z": {
+   "number": "ТГ 2657",
+   "airline": "Taiga",
+   "to": "Amurzet",
+   "to_name": "Amurzet",
+   "model": "Mil Mi-8",
+   "status": "Departed",
+   "scheduled": "2026-12-13T01:10:00Z",
+   "actual": "2026-12-13T01:32:00Z"
   }
  },
  "fetched": [
@@ -169,6 +179,7 @@
   "2026-12-12T18:07:23Z",
   "2026-12-12T20:07:25Z",
   "2026-12-12T22:07:31Z",
-  "2026-12-13T00:07:23Z"
+  "2026-12-13T00:07:23Z",
+  "2026-12-13T02:07:25Z"
  ]
 }

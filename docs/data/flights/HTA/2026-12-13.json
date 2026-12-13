@@ -48,9 +48,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-12T23:30:00Z",
-   "actual": "2026-12-13T00:05:00Z"
+   "actual": "2026-12-13T00:20:00Z"
   },
   "АЯ 173|2026-12-13T00:30:00Z": {
    "number": "АЯ 173",
@@ -58,9 +58,9 @@
    "to": "Kyra",
    "to_name": "Kyra",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T00:30:00Z",
-   "actual": "2026-12-13T00:30:00Z"
+   "actual": "2026-12-13T00:35:00Z"
   },
   "U6 94|2026-12-13T00:20:00Z": {
    "number": "U6 94",
@@ -70,7 +70,17 @@
    "model": "Airbus A320",
    "status": "GateClosed",
    "scheduled": "2026-12-13T00:20:00Z",
-   "actual": "2026-12-13T00:40:00Z"
+   "actual": "2026-12-13T02:00:00Z"
+  },
+  "S7 3046|2026-12-13T01:05:00Z": {
+   "number": "S7 3046",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320 NEO",
+   "status": "Departed",
+   "scheduled": "2026-12-13T01:05:00Z",
+   "actual": "2026-12-13T01:56:00Z"
   }
  },
  "fetched": [
@@ -78,6 +88,7 @@
   "2026-12-12T18:07:23Z",
   "2026-12-12T20:07:25Z",
   "2026-12-12T22:07:31Z",
-  "2026-12-13T00:07:23Z"
+  "2026-12-13T00:07:23Z",
+  "2026-12-13T02:07:25Z"
  ]
 }
