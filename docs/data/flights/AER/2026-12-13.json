@@ -448,7 +448,7 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T17:15:00Z",
    "actual": "2026-12-13T17:44:00Z"
   },
@@ -461,6 +461,26 @@
    "status": "Expected",
    "scheduled": "2026-12-13T18:40:00Z",
    "actual": "2026-12-13T18:40:00Z"
+  },
+  "FV 6876|2026-12-13T18:28:00Z": {
+   "number": "FV 6876",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-13T18:28:00Z",
+   "actual": "2026-12-13T18:28:00Z"
+  },
+  "UT 268|2026-12-13T12:10:00Z": {
+   "number": "UT 268",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-13T12:10:00Z",
+   "actual": "2026-12-13T19:18:00Z"
   }
  },
  "fetched": [
@@ -474,6 +494,7 @@
   "2026-12-13T12:07:24Z",
   "2026-12-13T14:07:23Z",
   "2026-12-13T16:07:22Z",
-  "2026-12-13T18:07:24Z"
+  "2026-12-13T18:07:24Z",
+  "2026-12-13T20:07:24Z"
  ]
 }
