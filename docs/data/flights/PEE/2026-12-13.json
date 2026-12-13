@@ -41,6 +41,56 @@
    "status": "Departed",
    "scheduled": "2026-12-13T00:50:00Z",
    "actual": "2026-12-13T07:44:00Z"
+  },
+  "FV 6582|2026-12-13T01:30:00Z": {
+   "number": "FV 6582",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-13T01:30:00Z",
+   "actual": "2026-12-13T09:30:00Z"
+  },
+  "FV 6434|2026-12-13T07:50:00Z": {
+   "number": "FV 6434",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-13T07:50:00Z",
+   "actual": "2026-12-13T09:45:00Z"
+  },
+  "HY 9802|2026-12-13T10:10:00Z": {
+   "number": "HY 9802",
+   "airline": "Uzbekistan",
+   "to": "NMA",
+   "to_name": "Namangan",
+   "model": "Airbus",
+   "status": "GateClosed",
+   "scheduled": "2026-12-13T10:10:00Z",
+   "actual": "2026-12-13T10:10:00Z"
+  },
+  "SU 1395|2026-12-13T02:20:00Z": {
+   "number": "SU 1395",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Expected",
+   "scheduled": "2026-12-13T02:20:00Z",
+   "actual": "2026-12-13T10:30:00Z"
+  },
+  "SU 1203|2026-12-13T11:00:00Z": {
+   "number": "SU 1203",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T11:00:00Z",
+   "actual": "2026-12-13T11:00:00Z"
   }
  },
  "fetched": [
@@ -50,6 +100,7 @@
   "2026-12-13T02:07:25Z",
   "2026-12-13T04:07:24Z",
   "2026-12-13T06:07:25Z",
-  "2026-12-13T08:07:28Z"
+  "2026-12-13T08:07:28Z",
+  "2026-12-13T10:07:22Z"
  ]
 }

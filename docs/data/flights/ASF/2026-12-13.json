@@ -68,9 +68,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T07:40:00Z",
-   "actual": "2026-12-13T08:20:00Z"
+   "actual": "2026-12-13T08:33:00Z"
   },
   "ЛЩ 9665|2026-12-13T08:30:00Z": {
    "number": "ЛЩ 9665",
@@ -81,6 +81,26 @@
    "status": "Boarding",
    "scheduled": "2026-12-13T08:30:00Z",
    "actual": "2026-12-13T08:30:00Z"
+  },
+  "ЛЩ 9665|2026-12-13T08:35:00Z": {
+   "number": "ЛЩ 9665",
+   "airline": "Mars Avia",
+   "to": "Grayfer",
+   "to_name": "Grayfer",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-13T08:35:00Z",
+   "actual": "2026-12-13T08:38:00Z"
+  },
+  "SU 1679|2026-12-13T09:40:00Z": {
+   "number": "SU 1679",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Delayed",
+   "scheduled": "2026-12-13T09:40:00Z",
+   "actual": "2026-12-13T09:40:00Z"
   }
  },
  "fetched": [
@@ -90,6 +110,7 @@
   "2026-12-13T02:07:25Z",
   "2026-12-13T04:07:24Z",
   "2026-12-13T06:07:25Z",
-  "2026-12-13T08:07:28Z"
+  "2026-12-13T08:07:28Z",
+  "2026-12-13T10:07:22Z"
  ]
 }

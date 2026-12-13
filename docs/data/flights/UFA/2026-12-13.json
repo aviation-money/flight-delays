@@ -60,7 +60,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "CheckIn",
    "scheduled": "2026-12-12T20:30:00Z",
-   "actual": "2026-12-13T09:00:00Z"
+   "actual": "2026-12-13T10:00:00Z"
   },
   "DP 775|2026-12-13T00:35:00Z": {
    "number": "DP 775",
@@ -208,9 +208,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T07:55:00Z",
-   "actual": "2026-12-13T07:55:00Z"
+   "actual": "2026-12-13T08:17:00Z"
   },
   "SU 1237|2026-12-13T07:45:00Z": {
    "number": "SU 1237",
@@ -218,9 +218,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T07:45:00Z",
-   "actual": "2026-12-13T08:00:00Z"
+   "actual": "2026-12-13T08:11:00Z"
   },
   "KV 9517|2026-12-13T08:25:00Z": {
    "number": "KV 9517",
@@ -228,9 +228,49 @@
    "to": "KGP",
    "to_name": "Kogalym",
    "model": "Yak 42",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T08:25:00Z",
-   "actual": "2026-12-13T08:25:00Z"
+   "actual": "2026-12-13T08:34:00Z"
+  },
+  "YC 349|2026-12-13T09:15:00Z": {
+   "number": "YC 349",
+   "airline": "Yamal",
+   "to": "NOJ",
+   "to_name": "Noyabrsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-13T09:15:00Z",
+   "actual": "2026-12-13T09:20:00Z"
+  },
+  "SU 1231|2026-12-13T09:10:00Z": {
+   "number": "SU 1231",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-13T09:10:00Z",
+   "actual": "2026-12-13T09:36:00Z"
+  },
+  "S7 6420|2026-12-13T09:45:00Z": {
+   "number": "S7 6420",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-13T09:45:00Z",
+   "actual": "2026-12-13T09:51:00Z"
+  },
+  "SU 864|2026-12-13T11:00:00Z": {
+   "number": "SU 864",
+   "airline": "Aeroflot",
+   "to": "SYX",
+   "to_name": "Sanya",
+   "model": "Airbus A330-300",
+   "status": "Expected",
+   "scheduled": "2026-12-13T11:00:00Z",
+   "actual": "2026-12-13T11:00:00Z"
   }
  },
  "fetched": [
@@ -240,6 +280,7 @@
   "2026-12-13T02:07:25Z",
   "2026-12-13T04:07:24Z",
   "2026-12-13T06:07:25Z",
-  "2026-12-13T08:07:28Z"
+  "2026-12-13T08:07:28Z",
+  "2026-12-13T10:07:22Z"
  ]
 }

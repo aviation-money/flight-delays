@@ -18,9 +18,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-12T22:45:00Z",
-   "actual": "2026-12-13T08:10:00Z"
+   "actual": "2026-12-13T08:28:00Z"
   },
   "A4 7062|2026-12-13T06:20:00Z": {
    "number": "A4 7062",
@@ -38,9 +38,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T08:10:00Z",
-   "actual": "2026-12-13T08:10:00Z"
+   "actual": "2026-12-13T08:58:00Z"
+  },
+  "N4 342|2026-12-13T12:25:00Z": {
+   "number": "N4 342",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-13T12:25:00Z",
+   "actual": "2026-12-13T09:33:00Z"
   }
  },
  "fetched": [
@@ -50,6 +60,7 @@
   "2026-12-13T02:07:25Z",
   "2026-12-13T04:07:24Z",
   "2026-12-13T06:07:25Z",
-  "2026-12-13T08:07:28Z"
+  "2026-12-13T08:07:28Z",
+  "2026-12-13T10:07:22Z"
  ]
 }

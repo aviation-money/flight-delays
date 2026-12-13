@@ -8,9 +8,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T07:35:00Z",
-   "actual": "2026-12-13T07:35:00Z"
+   "actual": "2026-12-13T08:25:00Z"
   },
   "DP 6966|2026-12-13T06:50:00Z": {
    "number": "DP 6966",
@@ -21,6 +21,16 @@
    "status": "Departed",
    "scheduled": "2026-12-13T06:50:00Z",
    "actual": "2026-12-13T07:37:00Z"
+  },
+  "SU 1685|2026-12-13T11:05:00Z": {
+   "number": "SU 1685",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T11:05:00Z",
+   "actual": "2026-12-13T11:05:00Z"
   }
  },
  "fetched": [
@@ -29,6 +39,7 @@
   "2026-12-13T02:07:25Z",
   "2026-12-13T04:07:24Z",
   "2026-12-13T06:07:25Z",
-  "2026-12-13T08:07:28Z"
+  "2026-12-13T08:07:28Z",
+  "2026-12-13T10:07:22Z"
  ]
 }

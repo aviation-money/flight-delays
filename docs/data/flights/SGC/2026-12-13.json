@@ -108,9 +108,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T02:15:00Z",
-   "actual": "2026-12-13T08:00:00Z"
+   "actual": "2026-12-13T08:15:00Z"
   },
   "UT 103|2026-12-13T03:05:00Z": {
    "number": "UT 103",
@@ -168,9 +168,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T04:20:00Z",
-   "actual": "2026-12-13T08:00:00Z"
+   "actual": "2026-12-13T08:20:00Z"
   },
   "UT 139|2026-12-13T08:25:00Z": {
    "number": "UT 139",
@@ -178,7 +178,7 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T08:25:00Z",
    "actual": "2026-12-13T08:25:00Z"
   },
@@ -188,9 +188,9 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "Boeing 737-500",
-   "status": "Expected",
+   "status": "CheckIn",
    "scheduled": "2026-12-13T07:50:00Z",
-   "actual": "2026-12-13T08:30:00Z"
+   "actual": "2026-12-13T11:00:00Z"
   },
   "UT 205|2026-12-13T08:45:00Z": {
    "number": "UT 205",
@@ -198,7 +198,7 @@
    "to": "PEE",
    "to_name": "Perm",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T08:45:00Z",
    "actual": "2026-12-13T08:45:00Z"
   }
@@ -210,6 +210,7 @@
   "2026-12-13T02:07:25Z",
   "2026-12-13T04:07:24Z",
   "2026-12-13T06:07:25Z",
-  "2026-12-13T08:07:28Z"
+  "2026-12-13T08:07:28Z",
+  "2026-12-13T10:07:22Z"
  ]
 }
