@@ -168,9 +168,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-13T16:10:00Z",
-   "actual": "2026-12-13T16:30:00Z"
+   "actual": "2026-12-13T17:18:00Z"
   },
   "S7 1074|2026-12-13T16:50:00Z": {
    "number": "S7 1074",
@@ -178,9 +178,49 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T16:50:00Z",
-   "actual": "2026-12-13T16:50:00Z"
+   "actual": "2026-12-13T17:16:00Z"
+  },
+  "SU 1215|2026-12-13T16:55:00Z": {
+   "number": "SU 1215",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-13T16:55:00Z",
+   "actual": "2026-12-13T17:39:00Z"
+  },
+  "FV 6238|2026-12-13T18:20:00Z": {
+   "number": "FV 6238",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T18:20:00Z",
+   "actual": "2026-12-13T18:20:00Z"
+  },
+  "DP 572|2026-12-13T17:40:00Z": {
+   "number": "DP 572",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T17:40:00Z",
+   "actual": "2026-12-13T18:50:00Z"
+  },
+  "SU 1217|2026-12-13T18:55:00Z": {
+   "number": "SU 1217",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T18:55:00Z",
+   "actual": "2026-12-13T18:55:00Z"
   }
  },
  "fetched": [
@@ -194,6 +234,7 @@
   "2026-12-13T10:07:22Z",
   "2026-12-13T12:07:24Z",
   "2026-12-13T14:07:23Z",
-  "2026-12-13T16:07:22Z"
+  "2026-12-13T16:07:22Z",
+  "2026-12-13T18:07:24Z"
  ]
 }

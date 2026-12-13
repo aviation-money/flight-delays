@@ -118,9 +118,39 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T15:25:00Z",
-   "actual": "2026-12-13T16:05:00Z"
+   "actual": "2026-12-13T16:12:00Z"
+  },
+  "S7 7046|2026-12-13T17:55:00Z": {
+   "number": "S7 7046",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-13T17:55:00Z",
+   "actual": "2026-12-13T18:10:00Z"
+  },
+  "FV 6914|2026-12-13T18:30:00Z": {
+   "number": "FV 6914",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-13T18:30:00Z",
+   "actual": "2026-12-13T18:30:00Z"
+  },
+  "RT 582|2026-12-13T17:20:00Z": {
+   "number": "RT 582",
+   "airline": "UVT Aero",
+   "to": "GOJ",
+   "to_name": "Nizhniy Novgorod",
+   "model": "Bombardier",
+   "status": "Expected",
+   "scheduled": "2026-12-13T17:20:00Z",
+   "actual": "2026-12-13T18:30:00Z"
   }
  },
  "fetched": [
@@ -134,6 +164,7 @@
   "2026-12-13T10:07:22Z",
   "2026-12-13T12:07:24Z",
   "2026-12-13T14:07:23Z",
-  "2026-12-13T16:07:22Z"
+  "2026-12-13T16:07:22Z",
+  "2026-12-13T18:07:24Z"
  ]
 }
