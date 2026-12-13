@@ -8,9 +8,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T02:50:00Z",
-   "actual": "2026-12-13T02:50:00Z"
+   "actual": "2026-12-13T03:18:00Z"
   },
   "YC 189|2026-12-13T03:05:00Z": {
    "number": "YC 189",
@@ -18,15 +18,76 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T03:05:00Z",
-   "actual": "2026-12-13T03:05:00Z"
+   "actual": "2026-12-13T03:25:00Z"
+  },
+  "S7 2572|2026-12-13T03:20:00Z": {
+   "number": "S7 2572",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-13T03:20:00Z",
+   "actual": "2026-12-13T03:31:00Z"
+  },
+  "UT 542|2026-12-13T03:50:00Z": {
+   "number": "UT 542",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-500",
+   "status": "GateClosed",
+   "scheduled": "2026-12-13T03:50:00Z",
+   "actual": "2026-12-13T03:50:00Z"
+  },
+  "4G 9814|2026-12-13T03:50:00Z": {
+   "number": "4G 9814",
+   "airline": "Gazpromavia",
+   "to": "Novyy Port",
+   "to_name": "Novyy Port",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-13T03:50:00Z",
+   "actual": "2026-12-13T03:50:00Z"
+  },
+  "RT 336|2026-12-13T03:35:00Z": {
+   "number": "RT 336",
+   "airline": "UVT Aero",
+   "to": "UUA",
+   "to_name": "Bugulma",
+   "model": "Bombardier CRJ200",
+   "status": "Departed",
+   "scheduled": "2026-12-13T03:35:00Z",
+   "actual": "2026-12-13T03:51:00Z"
+  },
+  "4G 9843|2026-12-13T03:30:00Z": {
+   "number": "4G 9843",
+   "airline": "Gazpromavia",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-13T03:30:00Z",
+   "actual": "2026-12-13T04:00:00Z"
+  },
+  "UTH 9920|2026-12-13T04:31:00Z": {
+   "number": "UTH 9920",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "Tazovskiy",
+   "to_name": "Tazovskiy",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T04:31:00Z",
+   "actual": "2026-12-13T04:31:00Z"
   }
  },
  "fetched": [
   "2026-12-12T20:07:25Z",
   "2026-12-12T22:07:31Z",
   "2026-12-13T00:07:23Z",
-  "2026-12-13T02:07:25Z"
+  "2026-12-13T02:07:25Z",
+  "2026-12-13T04:07:24Z"
  ]
 }

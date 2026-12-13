@@ -8,9 +8,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T01:50:00Z",
-   "actual": "2026-12-13T01:50:00Z"
+   "actual": "2026-12-13T02:18:00Z"
   },
   "UT 300|2026-12-13T03:00:00Z": {
    "number": "UT 300",
@@ -18,15 +18,26 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T03:00:00Z",
    "actual": "2026-12-13T03:00:00Z"
+  },
+  "UT 301|2026-12-13T05:00:00Z": {
+   "number": "UT 301",
+   "airline": "UTAir",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T05:00:00Z",
+   "actual": "2026-12-13T05:00:00Z"
   }
  },
  "fetched": [
   "2026-12-12T20:07:25Z",
   "2026-12-12T22:07:31Z",
   "2026-12-13T00:07:23Z",
-  "2026-12-13T02:07:25Z"
+  "2026-12-13T02:07:25Z",
+  "2026-12-13T04:07:24Z"
  ]
 }
