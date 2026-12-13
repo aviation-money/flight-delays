@@ -190,7 +190,37 @@
    "model": "Sukhoi Superjet 100",
    "status": "Departed",
    "scheduled": "2026-12-13T09:30:00Z",
-   "actual": "2026-12-13T09:37:00Z"
+   "actual": "2026-12-13T09:53:00Z"
+  },
+  "UT 186|2026-12-13T11:30:00Z": {
+   "number": "UT 186",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-400",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T11:30:00Z",
+   "actual": "2026-12-13T11:30:00Z"
+  },
+  "YC 146|2026-12-13T11:45:00Z": {
+   "number": "YC 146",
+   "airline": "Yamal",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-13T11:45:00Z",
+   "actual": "2026-12-13T11:45:00Z"
+  },
+  "РФ 9625|2026-12-13T12:30:00Z": {
+   "number": "РФ 9625",
+   "airline": "Ministry of Emergency Situations (Russia)",
+   "to": "Sabetta",
+   "to_name": "Sabetta",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-13T12:30:00Z",
+   "actual": "2026-12-13T12:30:00Z"
   }
  },
  "fetched": [
@@ -201,6 +231,7 @@
   "2026-12-13T04:07:24Z",
   "2026-12-13T06:07:25Z",
   "2026-12-13T08:07:28Z",
-  "2026-12-13T10:07:22Z"
+  "2026-12-13T10:07:22Z",
+  "2026-12-13T12:07:24Z"
  ]
 }

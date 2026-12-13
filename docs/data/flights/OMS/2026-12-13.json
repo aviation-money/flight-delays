@@ -108,9 +108,9 @@
    "to": "NYM",
    "to_name": "Nadym",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T08:10:00Z",
-   "actual": "2026-12-13T08:10:00Z"
+   "actual": "2026-12-13T10:10:00Z"
   },
   "UT 187|2026-12-13T08:40:00Z": {
    "number": "UT 187",
@@ -148,9 +148,19 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T10:55:00Z",
-   "actual": "2026-12-13T10:55:00Z"
+   "actual": "2026-12-13T10:56:00Z"
+  },
+  "S7 5346|2026-12-13T13:05:00Z": {
+   "number": "S7 5346",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "EMB170",
+   "status": "Expected",
+   "scheduled": "2026-12-13T13:05:00Z",
+   "actual": "2026-12-13T13:05:00Z"
   }
  },
  "fetched": [
@@ -162,6 +172,7 @@
   "2026-12-13T04:07:24Z",
   "2026-12-13T06:07:25Z",
   "2026-12-13T08:07:28Z",
-  "2026-12-13T10:07:22Z"
+  "2026-12-13T10:07:22Z",
+  "2026-12-13T12:07:24Z"
  ]
 }

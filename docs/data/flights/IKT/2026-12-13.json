@@ -451,6 +451,56 @@
    "status": "Expected",
    "scheduled": "2026-12-13T10:00:00Z",
    "actual": null
+  },
+  "S7 6431|2026-12-13T11:20:00Z": {
+   "number": "S7 6431",
+   "airline": "S7",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Embraer 170",
+   "status": "Unknown",
+   "scheduled": "2026-12-13T11:20:00Z",
+   "actual": null
+  },
+  "S7 5226|2026-12-13T11:35:00Z": {
+   "number": "S7 5226",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-13T11:35:00Z",
+   "actual": null
+  },
+  "SU 1445|2026-12-13T11:45:00Z": {
+   "number": "SU 1445",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-13T11:45:00Z",
+   "actual": null
+  },
+  "IO 171|2026-12-13T12:25:00Z": {
+   "number": "IO 171",
+   "airline": "IrAero",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Bombardier CRJ",
+   "status": "Expected",
+   "scheduled": "2026-12-13T12:25:00Z",
+   "actual": null
+  },
+  "S7 6305|2026-12-13T13:05:00Z": {
+   "number": "S7 6305",
+   "airline": "S7",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-13T13:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -463,6 +513,7 @@
   "2026-12-13T04:07:24Z",
   "2026-12-13T06:07:25Z",
   "2026-12-13T08:07:28Z",
-  "2026-12-13T10:07:22Z"
+  "2026-12-13T10:07:22Z",
+  "2026-12-13T12:07:24Z"
  ]
 }

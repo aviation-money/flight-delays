@@ -21,6 +21,26 @@
    "status": "Departed",
    "scheduled": "2026-12-13T08:25:00Z",
    "actual": "2026-12-13T08:31:00Z"
+  },
+  "WLL 9731|2026-12-13T12:00:00Z": {
+   "number": "WLL 9731",
+   "airline": "WLL",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-13T12:00:00Z",
+   "actual": "2026-12-13T12:00:00Z"
+  },
+  "FV 6114|2026-12-13T12:50:00Z": {
+   "number": "FV 6114",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T12:50:00Z",
+   "actual": "2026-12-13T12:50:00Z"
   }
  },
  "fetched": [
@@ -30,6 +50,7 @@
   "2026-12-13T04:07:24Z",
   "2026-12-13T06:07:25Z",
   "2026-12-13T08:07:28Z",
-  "2026-12-13T10:07:22Z"
+  "2026-12-13T10:07:22Z",
+  "2026-12-13T12:07:24Z"
  ]
 }
