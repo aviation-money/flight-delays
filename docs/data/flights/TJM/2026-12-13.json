@@ -158,9 +158,9 @@
    "to": "Sabetta",
    "to_name": "Sabetta",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T07:00:00Z",
-   "actual": "2026-12-13T07:00:00Z"
+   "actual": "2026-12-13T07:21:00Z"
   },
   "UT 541|2026-12-13T07:05:00Z": {
    "number": "UT 541",
@@ -168,9 +168,49 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T07:05:00Z",
-   "actual": "2026-12-13T07:05:00Z"
+   "actual": "2026-12-13T07:17:00Z"
+  },
+  "UT 120|2026-12-13T02:10:00Z": {
+   "number": "UT 120",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-13T02:10:00Z",
+   "actual": "2026-12-13T08:10:00Z"
+  },
+  "SU 1505|2026-12-13T08:25:00Z": {
+   "number": "SU 1505",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-13T08:25:00Z",
+   "actual": "2026-12-13T08:25:00Z"
+  },
+  "S7 6438|2026-12-13T08:30:00Z": {
+   "number": "S7 6438",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T08:30:00Z",
+   "actual": "2026-12-13T08:45:00Z"
+  },
+  "UT 209|2026-12-13T08:50:00Z": {
+   "number": "UT 209",
+   "airline": "UTAir",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T08:50:00Z",
+   "actual": "2026-12-13T08:50:00Z"
   }
  },
  "fetched": [
@@ -179,6 +219,7 @@
   "2026-12-13T00:07:23Z",
   "2026-12-13T02:07:25Z",
   "2026-12-13T04:07:24Z",
-  "2026-12-13T06:07:25Z"
+  "2026-12-13T06:07:25Z",
+  "2026-12-13T08:07:28Z"
  ]
 }
