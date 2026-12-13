@@ -308,7 +308,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T13:05:00Z",
    "actual": "2026-12-13T14:01:00Z"
   },
@@ -328,9 +328,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T13:55:00Z",
-   "actual": "2026-12-13T14:30:00Z"
+   "actual": "2026-12-13T14:34:00Z"
   },
   "Y7 401|2026-12-13T14:10:00Z": {
    "number": "Y7 401",
@@ -338,7 +338,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T14:10:00Z",
    "actual": "2026-12-13T14:45:00Z"
   },
@@ -348,9 +348,79 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T14:05:00Z",
-   "actual": "2026-12-13T14:50:00Z"
+   "actual": "2026-12-13T15:10:00Z"
+  },
+  "FV 6121|2026-12-13T15:09:00Z": {
+   "number": "FV 6121",
+   "airline": "Rossiya",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-13T15:09:00Z",
+   "actual": "2026-12-13T15:09:00Z"
+  },
+  "SU 2831|2026-12-13T15:18:00Z": {
+   "number": "SU 2831",
+   "airline": "Aeroflot",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-13T15:18:00Z",
+   "actual": "2026-12-13T15:18:00Z"
+  },
+  "FV 6641|2026-12-13T15:33:00Z": {
+   "number": "FV 6641",
+   "airline": "Rossiya",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-13T15:33:00Z",
+   "actual": "2026-12-13T15:33:00Z"
+  },
+  "YC 186|2026-12-13T15:25:00Z": {
+   "number": "YC 186",
+   "airline": "Yamal",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-13T15:25:00Z",
+   "actual": "2026-12-13T15:42:00Z"
+  },
+  "DP 6942|2026-12-13T12:50:00Z": {
+   "number": "DP 6942",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-13T12:50:00Z",
+   "actual": "2026-12-13T15:47:00Z"
+  },
+  "SU 1127|2026-12-13T16:30:00Z": {
+   "number": "SU 1127",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-13T16:30:00Z",
+   "actual": "2026-12-13T16:30:00Z"
+  },
+  "FV 6560|2026-12-13T16:35:00Z": {
+   "number": "FV 6560",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-13T16:35:00Z",
+   "actual": "2026-12-13T16:35:00Z"
   }
  },
  "fetched": [
@@ -362,6 +432,7 @@
   "2026-12-13T08:07:28Z",
   "2026-12-13T10:07:22Z",
   "2026-12-13T12:07:24Z",
-  "2026-12-13T14:07:23Z"
+  "2026-12-13T14:07:23Z",
+  "2026-12-13T16:07:22Z"
  ]
 }

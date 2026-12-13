@@ -118,9 +118,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T11:55:00Z",
-   "actual": "2026-12-13T13:50:00Z"
+   "actual": "2026-12-13T14:18:00Z"
   },
   "EO 5493|2026-12-13T12:15:00Z": {
    "number": "EO 5493",
@@ -148,9 +148,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-13T13:20:00Z",
-   "actual": "2026-12-13T14:10:00Z"
+   "actual": "2026-12-13T14:32:00Z"
   },
   "SU 1211|2026-12-13T13:50:00Z": {
    "number": "SU 1211",
@@ -158,9 +158,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T13:50:00Z",
-   "actual": "2026-12-13T15:00:00Z"
+   "actual": "2026-12-13T15:15:00Z"
+  },
+  "5N 582|2026-12-13T16:10:00Z": {
+   "number": "5N 582",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-13T16:10:00Z",
+   "actual": "2026-12-13T16:30:00Z"
+  },
+  "S7 1074|2026-12-13T16:50:00Z": {
+   "number": "S7 1074",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T16:50:00Z",
+   "actual": "2026-12-13T16:50:00Z"
   }
  },
  "fetched": [
@@ -173,6 +193,7 @@
   "2026-12-13T08:07:28Z",
   "2026-12-13T10:07:22Z",
   "2026-12-13T12:07:24Z",
-  "2026-12-13T14:07:23Z"
+  "2026-12-13T14:07:23Z",
+  "2026-12-13T16:07:22Z"
  ]
 }

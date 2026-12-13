@@ -327,7 +327,7 @@
    "airline": "S7",
    "to": "OVB",
    "to_name": "Novosibirsk",
-   "model": "Airbus A320-200",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-13T10:40:00Z",
    "actual": "2026-12-13T11:26:00Z"
@@ -388,9 +388,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Airbus A380-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T13:25:00Z",
-   "actual": "2026-12-13T13:25:00Z"
+   "actual": "2026-12-13T14:47:00Z"
   },
   "U6 167|2026-12-13T13:55:00Z": {
    "number": "U6 167",
@@ -398,7 +398,7 @@
    "to": "KGD",
    "to_name": "Kaliningrad",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-13T13:55:00Z",
    "actual": "2026-12-13T13:55:00Z"
   },
@@ -408,9 +408,9 @@
    "to": "AMM",
    "to_name": "Amman",
    "model": "Airbus A321-200 (Sharklets)",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T14:05:00Z",
-   "actual": "2026-12-13T14:05:00Z"
+   "actual": "2026-12-13T14:53:00Z"
   },
   "S7 1073|2026-12-13T14:15:00Z": {
    "number": "S7 1073",
@@ -418,9 +418,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Airbus A320-200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T14:15:00Z",
-   "actual": "2026-12-13T14:15:00Z"
+   "actual": "2026-12-13T14:59:00Z"
   },
   "U6 267|2026-12-13T14:45:00Z": {
    "number": "U6 267",
@@ -428,9 +428,99 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320-200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T14:45:00Z",
-   "actual": "2026-12-13T14:45:00Z"
+   "actual": "2026-12-13T15:39:00Z"
+  },
+  "S7 3031|2026-12-13T15:50:00Z": {
+   "number": "S7 3031",
+   "airline": "S7",
+   "to": "UUD",
+   "to_name": "Ulan-Ude",
+   "model": "Airbus A320-200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-13T15:50:00Z",
+   "actual": "2026-12-13T15:50:00Z"
+  },
+  "S7 3007|2026-12-13T15:20:00Z": {
+   "number": "S7 3007",
+   "airline": "S7",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Airbus A321-200 (Sharklets)",
+   "status": "Departed",
+   "scheduled": "2026-12-13T15:20:00Z",
+   "actual": "2026-12-13T15:58:00Z"
+  },
+  "EK 132|2026-12-13T16:00:00Z": {
+   "number": "EK 132",
+   "airline": "Emirates",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Airbus A380-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-13T16:00:00Z",
+   "actual": "2026-12-13T16:00:00Z"
+  },
+  "U6 349|2026-12-13T16:15:00Z": {
+   "number": "U6 349",
+   "airline": "Ural",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Airbus A321-200 (Sharklets)",
+   "status": "Boarding",
+   "scheduled": "2026-12-13T16:15:00Z",
+   "actual": "2026-12-13T16:15:00Z"
+  },
+  "C6 492|2026-12-13T16:20:00Z": {
+   "number": "C6 492",
+   "airline": "Centrum Air",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320-200",
+   "status": "Boarding",
+   "scheduled": "2026-12-13T16:20:00Z",
+   "actual": "2026-12-13T16:20:00Z"
+  },
+  "U6 2909|2026-12-13T16:20:00Z": {
+   "number": "U6 2909",
+   "airline": "Ural",
+   "to": "OSS",
+   "to_name": "Osh",
+   "model": "Airbus A321",
+   "status": "Canceled",
+   "scheduled": "2026-12-13T16:20:00Z",
+   "actual": "2026-12-13T16:20:00Z"
+  },
+  "U6 93|2026-12-13T16:40:00Z": {
+   "number": "U6 93",
+   "airline": "Ural",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Airbus A320-200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T16:40:00Z",
+   "actual": "2026-12-13T16:40:00Z"
+  },
+  "U6 2771|2026-12-13T16:45:00Z": {
+   "number": "U6 2771",
+   "airline": "Ural",
+   "to": "SKD",
+   "to_name": "Samarkand",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T16:45:00Z",
+   "actual": "2026-12-13T16:45:00Z"
+  },
+  "B2 956|2026-12-13T16:55:00Z": {
+   "number": "B2 956",
+   "airline": "Belavia",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Embraer 195",
+   "status": "CheckIn",
+   "scheduled": "2026-12-13T16:55:00Z",
+   "actual": "2026-12-13T16:55:00Z"
   }
  },
  "fetched": [
@@ -442,6 +532,7 @@
   "2026-12-13T08:07:28Z",
   "2026-12-13T10:07:22Z",
   "2026-12-13T12:07:24Z",
-  "2026-12-13T14:07:23Z"
+  "2026-12-13T14:07:23Z",
+  "2026-12-13T16:07:22Z"
  ]
 }
