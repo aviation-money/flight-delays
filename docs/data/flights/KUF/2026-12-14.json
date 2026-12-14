@@ -228,9 +228,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T16:55:00Z",
-   "actual": "2026-12-14T16:55:00Z"
+   "actual": "2026-12-14T17:28:00Z"
   },
   "RT 586|2026-12-14T16:00:00Z": {
    "number": "RT 586",
@@ -238,9 +238,29 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Bombardier CRJ200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T16:00:00Z",
-   "actual": "2026-12-14T17:00:00Z"
+   "actual": "2026-12-14T17:17:00Z"
+  },
+  "S7 1074|2026-12-14T16:50:00Z": {
+   "number": "S7 1074",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-14T16:50:00Z",
+   "actual": "2026-12-14T17:50:00Z"
+  },
+  "SU 1217|2026-12-14T18:55:00Z": {
+   "number": "SU 1217",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T18:55:00Z",
+   "actual": "2026-12-14T18:55:00Z"
   }
  },
  "fetched": [
@@ -254,6 +274,7 @@
   "2026-12-14T10:07:23Z",
   "2026-12-14T12:07:24Z",
   "2026-12-14T14:07:28Z",
-  "2026-12-14T16:07:25Z"
+  "2026-12-14T16:07:25Z",
+  "2026-12-14T18:07:26Z"
  ]
 }
