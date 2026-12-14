@@ -8,7 +8,7 @@
    "to": "HKT",
    "to_name": "Phuket",
    "model": "Boeing 767-300",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-14T20:55:00Z",
    "actual": "2026-12-14T20:55:00Z"
   },
@@ -18,12 +18,43 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-14T20:40:00Z",
-   "actual": "2026-12-14T20:55:00Z"
+   "actual": "2026-12-14T21:41:00Z"
+  },
+  "IO 465|2026-12-14T22:30:00Z": {
+   "number": "IO 465",
+   "airline": "IrAero",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T22:30:00Z",
+   "actual": "2026-12-14T22:30:00Z"
+  },
+  "UT 6499|2026-12-14T22:35:00Z": {
+   "number": "UT 6499",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-500",
+   "status": "Expected",
+   "scheduled": "2026-12-14T22:35:00Z",
+   "actual": "2026-12-14T22:35:00Z"
+  },
+  "UT 478|2026-12-14T21:35:00Z": {
+   "number": "UT 478",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T21:35:00Z",
+   "actual": "2026-12-14T22:50:00Z"
   }
  },
  "fetched": [
-  "2026-12-14T20:07:25Z"
+  "2026-12-14T20:07:25Z",
+  "2026-12-14T22:07:35Z"
  ]
 }

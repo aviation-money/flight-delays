@@ -1,8 +1,20 @@
 {
  "airport": "SGC",
  "date": "2026-12-15",
- "flights": {},
+ "flights": {
+  "RT 334|2026-12-14T19:40:00Z": {
+   "number": "RT 334",
+   "airline": "Yuvtaero",
+   "to": "UUA",
+   "to_name": "Bugulma",
+   "model": "Bombardier CRJ200",
+   "status": "Expected",
+   "scheduled": "2026-12-14T19:40:00Z",
+   "actual": "2026-12-14T21:50:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-14T20:07:25Z"
+  "2026-12-14T20:07:25Z",
+  "2026-12-14T22:07:35Z"
  ]
 }

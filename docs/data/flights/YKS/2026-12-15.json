@@ -18,14 +18,55 @@
    "to": "Srednekolymsk",
    "to_name": "Srednekolymsk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T21:00:00Z",
-   "actual": "2026-12-14T21:00:00Z"
+   "actual": "2026-12-14T21:14:00Z"
+  },
+  "S7 6402|2026-12-14T21:25:00Z": {
+   "number": "S7 6402",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-14T21:25:00Z",
+   "actual": "2026-12-14T21:25:00Z"
+  },
+  "S7 5262|2026-12-14T22:10:00Z": {
+   "number": "S7 5262",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-14T22:10:00Z",
+   "actual": "2026-12-14T22:10:00Z"
+  },
+  "R3 735|2026-12-14T22:40:00Z": {
+   "number": "R3 735",
+   "airline": "Yakutia",
+   "to": "PWE",
+   "to_name": "Pevek",
+   "model": "Boeing 737-700",
+   "status": "Expected",
+   "scheduled": "2026-12-14T22:40:00Z",
+   "actual": "2026-12-14T22:40:00Z"
+  },
+  "PI 285|2026-12-14T23:00:00Z": {
+   "number": "PI 285",
+   "airline": "Polar",
+   "to": "ZKP",
+   "to_name": "Zyryanka",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-14T23:00:00Z",
+   "actual": "2026-12-14T23:00:00Z"
   }
  },
  "fetched": [
   "2026-12-14T16:07:25Z",
   "2026-12-14T18:07:26Z",
-  "2026-12-14T20:07:25Z"
+  "2026-12-14T20:07:25Z",
+  "2026-12-14T22:07:35Z"
  ]
 }

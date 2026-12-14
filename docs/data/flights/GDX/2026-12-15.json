@@ -1,11 +1,73 @@
 {
  "airport": "GDX",
  "date": "2026-12-15",
- "flights": {},
+ "flights": {
+  "СЛ 9477|2026-12-14T22:20:00Z": {
+   "number": "СЛ 9477",
+   "airline": "Sila",
+   "to": "Kubaka",
+   "to_name": "Kubaka",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-14T22:20:00Z",
+   "actual": "2026-12-14T22:20:00Z"
+  },
+  "IO 131|2026-12-14T22:30:00Z": {
+   "number": "IO 131",
+   "airline": "IrAero",
+   "to": "Severo-Evensk",
+   "to_name": "Severo-Evensk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-14T22:30:00Z",
+   "actual": "2026-12-14T22:30:00Z"
+  },
+  "АЯ 83|2026-12-14T22:55:00Z": {
+   "number": "АЯ 83",
+   "airline": "Aeroservis",
+   "to": "Seymchan",
+   "to_name": "Seymchan",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-14T22:55:00Z",
+   "actual": "2026-12-14T22:55:00Z"
+  },
+  "IO 9701|2026-12-14T23:00:00Z": {
+   "number": "IO 9701",
+   "airline": "IrAero",
+   "to": "Baimskaya",
+   "to_name": "Baimskaya",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T23:00:00Z",
+   "actual": "2026-12-14T23:00:00Z"
+  },
+  "IO 133|2026-12-14T23:00:00Z": {
+   "number": "IO 133",
+   "airline": "IrAero",
+   "to": "KPW",
+   "to_name": "Keperveem",
+   "model": "An-24",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T23:00:00Z",
+   "actual": "2026-12-14T23:00:00Z"
+  },
+  "СЛ 85|2026-12-14T23:05:00Z": {
+   "number": "СЛ 85",
+   "airline": "Sila",
+   "to": "Omolon",
+   "to_name": "Omolon",
+   "model": "An-28",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T23:05:00Z",
+   "actual": "2026-12-14T23:05:00Z"
+  }
+ },
  "fetched": [
   "2026-12-14T14:07:28Z",
   "2026-12-14T16:07:25Z",
   "2026-12-14T18:07:26Z",
-  "2026-12-14T20:07:25Z"
+  "2026-12-14T20:07:25Z",
+  "2026-12-14T22:07:35Z"
  ]
 }

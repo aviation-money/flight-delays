@@ -8,9 +8,9 @@
    "to": "TOF",
    "to_name": "Tomsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T19:50:00Z",
-   "actual": "2026-12-14T19:50:00Z"
+   "actual": "2026-12-14T20:14:00Z"
   },
   "Y7 918|2026-12-14T20:45:00Z": {
    "number": "Y7 918",
@@ -18,12 +18,23 @@
    "to": "NSK",
    "to_name": "Norilsk",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T20:45:00Z",
-   "actual": "2026-12-14T20:45:00Z"
+   "actual": "2026-12-14T21:10:00Z"
+  },
+  "FZ 980|2026-12-14T21:20:00Z": {
+   "number": "FZ 980",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-14T21:20:00Z",
+   "actual": "2026-12-14T21:45:00Z"
   }
  },
  "fetched": [
-  "2026-12-14T20:07:25Z"
+  "2026-12-14T20:07:25Z",
+  "2026-12-14T22:07:35Z"
  ]
 }

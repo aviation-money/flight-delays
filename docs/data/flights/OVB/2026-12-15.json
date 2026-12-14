@@ -98,9 +98,9 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Embraer 170",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-14T19:15:00Z",
-   "actual": "2026-12-14T20:11:00Z"
+   "actual": "2026-12-14T20:40:00Z"
   },
   "S7 5357|2026-12-14T20:45:00Z": {
    "number": "S7 5357",
@@ -108,19 +108,19 @@
    "to": "TLK",
    "to_name": "Talakan",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T20:45:00Z",
-   "actual": "2026-12-14T20:45:00Z"
+   "actual": "2026-12-14T20:50:00Z"
   },
   "N4 3657|2026-12-14T20:35:00Z": {
    "number": "N4 3657",
    "airline": "Nordwind",
    "to": "Cam Ranh",
    "to_name": "Cam Ranh",
-   "model": null,
-   "status": "CheckIn",
+   "model": "Boeing 777",
+   "status": "Departed",
    "scheduled": "2026-12-14T20:35:00Z",
-   "actual": "2026-12-14T20:50:00Z"
+   "actual": "2026-12-14T21:55:00Z"
   },
   "S7 5243|2026-12-14T20:55:00Z": {
    "number": "S7 5243",
@@ -128,9 +128,9 @@
    "to": "MJZ",
    "to_name": "Mirny",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T20:55:00Z",
-   "actual": "2026-12-14T20:55:00Z"
+   "actual": "2026-12-14T21:10:00Z"
   },
   "S7 5327|2026-12-14T20:55:00Z": {
    "number": "S7 5327",
@@ -138,23 +138,104 @@
    "to": "NJC",
    "to_name": "Nizhnevartovsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T20:55:00Z",
-   "actual": "2026-12-14T20:55:00Z"
+   "actual": "2026-12-14T20:58:00Z"
   },
   "6R 9807|2026-12-14T21:00:00Z": {
    "number": "6R 9807",
    "airline": "Alrosa",
    "to": "Elga",
    "to_name": "Elga",
-   "model": null,
-   "status": "CheckIn",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-12-14T21:00:00Z",
-   "actual": "2026-12-14T21:00:00Z"
+   "actual": "2026-12-14T21:03:00Z"
+  },
+  "S7 5229|2026-12-14T21:30:00Z": {
+   "number": "S7 5229",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-14T21:30:00Z",
+   "actual": "2026-12-14T21:32:00Z"
+  },
+  "FZ 964|2026-12-14T21:20:00Z": {
+   "number": "FZ 964",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737 MAX 8",
+   "status": "Departed",
+   "scheduled": "2026-12-14T21:20:00Z",
+   "actual": "2026-12-14T21:43:00Z"
+  },
+  "S7 5215|2026-12-14T21:50:00Z": {
+   "number": "S7 5215",
+   "airline": "S7",
+   "to": "BTK",
+   "to_name": "Bratsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-12-14T21:50:00Z",
+   "actual": "2026-12-14T22:06:00Z"
+  },
+  "S7 5359|2026-12-14T21:30:00Z": {
+   "number": "S7 5359",
+   "airline": "S7",
+   "to": "Talakan",
+   "to_name": "Talakan",
+   "model": "Embraer 170",
+   "status": "Boarding",
+   "scheduled": "2026-12-14T21:30:00Z",
+   "actual": "2026-12-14T22:18:00Z"
+  },
+  "S7 5871|2026-12-14T22:20:00Z": {
+   "number": "S7 5871",
+   "airline": "S7",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-14T22:20:00Z",
+   "actual": "2026-12-14T22:20:00Z"
+  },
+  "S7 5303|2026-12-14T21:35:00Z": {
+   "number": "S7 5303",
+   "airline": "S7",
+   "to": "NSK",
+   "to_name": "Norilsk",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-14T21:35:00Z",
+   "actual": "2026-12-14T22:20:00Z"
+  },
+  "S7 5017|2026-12-14T22:50:00Z": {
+   "number": "S7 5017",
+   "airline": "S7",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T22:50:00Z",
+   "actual": "2026-12-14T22:50:00Z"
+  },
+  "S7 5387|2026-12-14T23:00:00Z": {
+   "number": "S7 5387",
+   "airline": "S7",
+   "to": "KYZ",
+   "to_name": "Kyzyl",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T23:00:00Z",
+   "actual": "2026-12-14T23:00:00Z"
   }
  },
  "fetched": [
   "2026-12-14T18:07:26Z",
-  "2026-12-14T20:07:25Z"
+  "2026-12-14T20:07:25Z",
+  "2026-12-14T22:07:35Z"
  ]
 }
