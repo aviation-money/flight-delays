@@ -8,9 +8,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-14T02:20:00Z",
-   "actual": "2026-12-14T10:10:00Z"
+   "actual": "2026-12-14T11:37:00Z"
   },
   "DP 570|2026-12-14T00:20:00Z": {
    "number": "DP 570",
@@ -28,9 +28,49 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-14T01:10:00Z",
-   "actual": "2026-12-14T10:30:00Z"
+   "actual": "2026-12-14T11:03:00Z"
+  },
+  "RT 239|2026-12-14T12:20:00Z": {
+   "number": "RT 239",
+   "airline": "UVT Aero",
+   "to": "USK",
+   "to_name": "Usinsk",
+   "model": "Bombardier",
+   "status": "Boarding",
+   "scheduled": "2026-12-14T12:20:00Z",
+   "actual": "2026-12-14T12:20:00Z"
+  },
+  "S7 5040|2026-12-14T12:10:00Z": {
+   "number": "S7 5040",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-14T12:10:00Z",
+   "actual": "2026-12-14T12:30:00Z"
+  },
+  "DP 434|2026-12-14T00:50:00Z": {
+   "number": "DP 434",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Delayed",
+   "scheduled": "2026-12-14T00:50:00Z",
+   "actual": "2026-12-14T12:35:00Z"
+  },
+  "SU 1203|2026-12-14T11:00:00Z": {
+   "number": "SU 1203",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T11:00:00Z",
+   "actual": "2026-12-14T13:00:00Z"
   }
  },
  "fetched": [
@@ -41,6 +81,7 @@
   "2026-12-14T04:07:26Z",
   "2026-12-14T06:07:24Z",
   "2026-12-14T08:07:30Z",
-  "2026-12-14T10:07:23Z"
+  "2026-12-14T10:07:23Z",
+  "2026-12-14T12:07:24Z"
  ]
 }

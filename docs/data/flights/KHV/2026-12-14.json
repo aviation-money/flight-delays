@@ -318,9 +318,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T09:25:00Z",
-   "actual": "2026-12-14T09:25:00Z"
+   "actual": "2026-12-14T09:53:00Z"
   },
   "FV 5702|2026-12-14T10:30:00Z": {
    "number": "FV 5702",
@@ -328,9 +328,9 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T10:30:00Z",
-   "actual": "2026-12-14T10:30:00Z"
+   "actual": "2026-12-14T10:45:00Z"
   },
   "HZ 5456|2026-12-14T10:35:00Z": {
    "number": "HZ 5456",
@@ -338,9 +338,19 @@
    "to": "Harbin",
    "to_name": "Harbin",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T10:35:00Z",
-   "actual": "2026-12-14T10:35:00Z"
+   "actual": "2026-12-14T10:39:00Z"
+  },
+  "HZ 5652|2026-12-14T11:55:00Z": {
+   "number": "HZ 5652",
+   "airline": "Aurora",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-14T11:55:00Z",
+   "actual": "2026-12-14T11:55:00Z"
   }
  },
  "fetched": [
@@ -354,6 +364,7 @@
   "2026-12-14T04:07:26Z",
   "2026-12-14T06:07:24Z",
   "2026-12-14T08:07:30Z",
-  "2026-12-14T10:07:23Z"
+  "2026-12-14T10:07:23Z",
+  "2026-12-14T12:07:24Z"
  ]
 }

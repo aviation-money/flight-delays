@@ -118,9 +118,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T10:20:00Z",
-   "actual": "2026-12-14T10:20:00Z"
+   "actual": "2026-12-14T10:49:00Z"
   },
   "A4 6069|2026-12-14T10:20:00Z": {
    "number": "A4 6069",
@@ -128,9 +128,9 @@
    "to": "Istanbul",
    "to_name": "Istanbul",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T10:20:00Z",
-   "actual": "2026-12-14T10:20:00Z"
+   "actual": "2026-12-14T10:58:00Z"
   },
   "A4 1128|2026-12-14T10:35:00Z": {
    "number": "A4 1128",
@@ -148,9 +148,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T11:00:00Z",
-   "actual": "2026-12-14T11:00:00Z"
+   "actual": "2026-12-14T11:21:00Z"
+  },
+  "S7 5128|2026-12-14T10:35:00Z": {
+   "number": "S7 5128",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-14T10:35:00Z",
+   "actual": "2026-12-14T10:36:00Z"
+  },
+  "SU 1313|2026-12-14T12:35:00Z": {
+   "number": "SU 1313",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-14T12:35:00Z",
+   "actual": "2026-12-14T12:35:00Z"
+  },
+  "FV 6858|2026-12-14T13:00:00Z": {
+   "number": "FV 6858",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T13:00:00Z",
+   "actual": "2026-12-14T13:00:00Z"
   }
  },
  "fetched": [
@@ -160,6 +190,7 @@
   "2026-12-14T04:07:26Z",
   "2026-12-14T06:07:24Z",
   "2026-12-14T08:07:30Z",
-  "2026-12-14T10:07:23Z"
+  "2026-12-14T10:07:23Z",
+  "2026-12-14T12:07:24Z"
  ]
 }

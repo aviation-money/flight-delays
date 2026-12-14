@@ -18,9 +18,19 @@
    "to": "VOG",
    "to_name": "Volgograd",
    "model": null,
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-14T10:20:00Z",
-   "actual": "2026-12-14T10:20:00Z"
+   "actual": "2026-12-14T11:56:00Z"
+  },
+  "DP 6969|2026-12-14T11:30:00Z": {
+   "number": "DP 6969",
+   "airline": "Pobeda",
+   "to": "VOG",
+   "to_name": "Volgograd",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-14T11:30:00Z",
+   "actual": "2026-12-14T11:30:00Z"
   }
  },
  "fetched": [
@@ -31,6 +41,7 @@
   "2026-12-14T04:07:26Z",
   "2026-12-14T06:07:24Z",
   "2026-12-14T08:07:30Z",
-  "2026-12-14T10:07:23Z"
+  "2026-12-14T10:07:23Z",
+  "2026-12-14T12:07:24Z"
  ]
 }

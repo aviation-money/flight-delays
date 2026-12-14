@@ -168,9 +168,9 @@
    "to": "OVS",
    "to_name": "Sovetskiy",
    "model": "ATR 72",
-   "status": "Delayed",
+   "status": "GateClosed",
    "scheduled": "2026-12-14T04:30:00Z",
-   "actual": "2026-12-14T11:00:00Z"
+   "actual": "2026-12-14T11:40:00Z"
   },
   "DP 6562|2026-12-14T01:20:00Z": {
    "number": "DP 6562",
@@ -198,7 +198,7 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T10:10:00Z",
    "actual": "2026-12-14T10:10:00Z"
   },
@@ -208,9 +208,49 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T10:15:00Z",
-   "actual": "2026-12-14T10:15:00Z"
+   "actual": "2026-12-14T10:21:00Z"
+  },
+  "WZ 5306|2026-12-14T11:35:00Z": {
+   "number": "WZ 5306",
+   "airline": "Red Wings",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-14T11:35:00Z",
+   "actual": "2026-12-14T12:01:00Z"
+  },
+  "S7 5352|2026-12-14T12:35:00Z": {
+   "number": "S7 5352",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-14T12:35:00Z",
+   "actual": "2026-12-14T12:35:00Z"
+  },
+  "WZ 5934|2026-12-14T12:50:00Z": {
+   "number": "WZ 5934",
+   "airline": "Red Wings",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T12:50:00Z",
+   "actual": "2026-12-14T12:50:00Z"
+  },
+  "UT 464|2026-12-14T13:00:00Z": {
+   "number": "UT 464",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T13:00:00Z",
+   "actual": "2026-12-14T13:00:00Z"
   }
  },
  "fetched": [
@@ -221,6 +261,7 @@
   "2026-12-14T04:07:26Z",
   "2026-12-14T06:07:24Z",
   "2026-12-14T08:07:30Z",
-  "2026-12-14T10:07:23Z"
+  "2026-12-14T10:07:23Z",
+  "2026-12-14T12:07:24Z"
  ]
 }
