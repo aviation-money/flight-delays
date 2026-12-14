@@ -30,7 +30,7 @@
    "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-14T17:40:00Z",
-   "actual": "2026-12-14T17:40:00Z"
+   "actual": "2026-12-14T17:52:00Z"
   },
   "S7 5503|2026-12-14T17:30:00Z": {
    "number": "S7 5503",
@@ -41,9 +41,120 @@
    "status": "Departed",
    "scheduled": "2026-12-14T17:30:00Z",
    "actual": "2026-12-14T17:41:00Z"
+  },
+  "S7 5223|2026-12-14T19:15:00Z": {
+   "number": "S7 5223",
+   "airline": "S7",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-14T19:15:00Z",
+   "actual": "2026-12-14T19:23:00Z"
+  },
+  "S7 5247|2026-12-14T19:20:00Z": {
+   "number": "S7 5247",
+   "airline": "S7",
+   "to": "NER",
+   "to_name": "Neryungri",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-14T19:20:00Z",
+   "actual": "2026-12-14T19:29:00Z"
+  },
+  "S7 5213|2026-12-14T19:25:00Z": {
+   "number": "S7 5213",
+   "airline": "S7",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-14T19:25:00Z",
+   "actual": "2026-12-14T19:31:00Z"
+  },
+  "S7 5309|2026-12-14T19:20:00Z": {
+   "number": "S7 5309",
+   "airline": "S7",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-14T19:20:00Z",
+   "actual": "2026-12-14T19:48:00Z"
+  },
+  "6R 590|2026-12-14T19:30:00Z": {
+   "number": "6R 590",
+   "airline": "Alrosa",
+   "to": "MJZ",
+   "to_name": "Mirny",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-14T19:30:00Z",
+   "actual": "2026-12-14T19:52:00Z"
+  },
+  "S7 5225|2026-12-14T19:15:00Z": {
+   "number": "S7 5225",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Embraer 170",
+   "status": "Boarding",
+   "scheduled": "2026-12-14T19:15:00Z",
+   "actual": "2026-12-14T20:11:00Z"
+  },
+  "S7 5357|2026-12-14T20:45:00Z": {
+   "number": "S7 5357",
+   "airline": "S7",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T20:45:00Z",
+   "actual": "2026-12-14T20:45:00Z"
+  },
+  "N4 3657|2026-12-14T20:35:00Z": {
+   "number": "N4 3657",
+   "airline": "Nordwind",
+   "to": "Cam Ranh",
+   "to_name": "Cam Ranh",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T20:35:00Z",
+   "actual": "2026-12-14T20:50:00Z"
+  },
+  "S7 5243|2026-12-14T20:55:00Z": {
+   "number": "S7 5243",
+   "airline": "S7",
+   "to": "MJZ",
+   "to_name": "Mirny",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T20:55:00Z",
+   "actual": "2026-12-14T20:55:00Z"
+  },
+  "S7 5327|2026-12-14T20:55:00Z": {
+   "number": "S7 5327",
+   "airline": "S7",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T20:55:00Z",
+   "actual": "2026-12-14T20:55:00Z"
+  },
+  "6R 9807|2026-12-14T21:00:00Z": {
+   "number": "6R 9807",
+   "airline": "Alrosa",
+   "to": "Elga",
+   "to_name": "Elga",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T21:00:00Z",
+   "actual": "2026-12-14T21:00:00Z"
   }
  },
  "fetched": [
-  "2026-12-14T18:07:26Z"
+  "2026-12-14T18:07:26Z",
+  "2026-12-14T20:07:25Z"
  ]
 }

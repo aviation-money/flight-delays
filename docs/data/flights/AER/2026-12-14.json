@@ -457,7 +457,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A321",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-14T16:27:00Z",
    "actual": "2026-12-14T16:27:00Z"
@@ -478,9 +478,29 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T15:10:00Z",
-   "actual": "2026-12-14T18:30:00Z"
+   "actual": "2026-12-14T18:26:00Z"
+  },
+  "A4 5185|2026-12-14T19:55:00Z": {
+   "number": "A4 5185",
+   "airline": "Azimuth",
+   "to": "Samarkand",
+   "to_name": "Samarkand",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-14T19:55:00Z",
+   "actual": "2026-12-14T19:55:00Z"
+  },
+  "DP 323|2026-12-14T20:15:00Z": {
+   "number": "DP 323",
+   "airline": "Pobeda",
+   "to": "CEK",
+   "to_name": "Chelyabinsk",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-14T20:15:00Z",
+   "actual": "2026-12-14T20:15:00Z"
   }
  },
  "fetched": [
@@ -494,6 +514,7 @@
   "2026-12-14T12:07:24Z",
   "2026-12-14T14:07:28Z",
   "2026-12-14T16:07:25Z",
-  "2026-12-14T18:07:26Z"
+  "2026-12-14T18:07:26Z",
+  "2026-12-14T20:07:25Z"
  ]
 }
