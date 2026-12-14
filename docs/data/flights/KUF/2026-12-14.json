@@ -88,9 +88,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-14T06:25:00Z",
-   "actual": "2026-12-14T06:25:00Z"
+   "actual": "2026-12-14T06:26:00Z"
   },
   "RT 275|2026-12-14T05:50:00Z": {
    "number": "RT 275",
@@ -98,9 +98,39 @@
    "to": "RMZ",
    "to_name": "Tobolsk",
    "model": "Bombardier CRJ200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T05:50:00Z",
-   "actual": "2026-12-14T06:40:00Z"
+   "actual": "2026-12-14T07:28:00Z"
+  },
+  "FV 6232|2026-12-14T08:00:00Z": {
+   "number": "FV 6232",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-14T08:00:00Z",
+   "actual": "2026-12-14T08:00:00Z"
+  },
+  "WZ 5305|2026-12-14T08:50:00Z": {
+   "number": "WZ 5305",
+   "airline": "Red Wings",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T08:50:00Z",
+   "actual": "2026-12-14T08:50:00Z"
+  },
+  "U6 1869|2026-12-14T09:05:00Z": {
+   "number": "U6 1869",
+   "airline": "Ural",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T09:05:00Z",
+   "actual": "2026-12-14T09:05:00Z"
   }
  },
  "fetched": [
@@ -109,6 +139,7 @@
   "2026-12-14T00:07:25Z",
   "2026-12-14T02:07:24Z",
   "2026-12-14T04:07:26Z",
-  "2026-12-14T06:07:24Z"
+  "2026-12-14T06:07:24Z",
+  "2026-12-14T08:07:30Z"
  ]
 }

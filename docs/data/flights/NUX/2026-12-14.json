@@ -38,9 +38,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-14T03:50:00Z",
-   "actual": "2026-12-14T05:30:00Z"
+   "actual": "2026-12-14T07:30:00Z"
   },
   "UTH 9920|2026-12-14T04:30:00Z": {
    "number": "UTH 9920",
@@ -58,9 +58,9 @@
    "to": "NBC",
    "to_name": "Nizhnekamsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T03:35:00Z",
-   "actual": "2026-12-14T05:30:00Z"
+   "actual": "2026-12-14T06:12:00Z"
   },
   "YC 24|2026-12-14T05:10:00Z": {
    "number": "YC 24",
@@ -88,9 +88,9 @@
    "to": "APU",
    "to_name": "Apucarana",
    "model": "Mil Mi-8",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T05:30:00Z",
-   "actual": "2026-12-14T06:00:00Z"
+   "actual": "2026-12-14T06:19:00Z"
   },
   "4G 9826|2026-12-14T04:20:00Z": {
    "number": "4G 9826",
@@ -108,9 +108,49 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T06:40:00Z",
-   "actual": "2026-12-14T06:40:00Z"
+   "actual": "2026-12-14T06:44:00Z"
+  },
+  "UT 542|2026-12-14T07:30:00Z": {
+   "number": "UT 542",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-14T07:30:00Z",
+   "actual": "2026-12-14T07:44:00Z"
+  },
+  "4G 9814|2026-12-14T08:10:00Z": {
+   "number": "4G 9814",
+   "airline": "Gazpromavia",
+   "to": "Novyy Port",
+   "to_name": "Novyy Port",
+   "model": null,
+   "status": "Canceled",
+   "scheduled": "2026-12-14T08:10:00Z",
+   "actual": "2026-12-14T08:10:00Z"
+  },
+  "4G 271|2026-12-14T08:25:00Z": {
+   "number": "4G 271",
+   "airline": "Gazpromavia",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T08:25:00Z",
+   "actual": "2026-12-14T08:25:00Z"
+  },
+  "FV 6818|2026-12-14T08:40:00Z": {
+   "number": "FV 6818",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T08:40:00Z",
+   "actual": "2026-12-14T08:40:00Z"
   }
  },
  "fetched": [
@@ -119,6 +159,7 @@
   "2026-12-14T00:07:25Z",
   "2026-12-14T02:07:24Z",
   "2026-12-14T04:07:26Z",
-  "2026-12-14T06:07:24Z"
+  "2026-12-14T06:07:24Z",
+  "2026-12-14T08:07:30Z"
  ]
 }

@@ -28,9 +28,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T23:50:00Z",
-   "actual": "2026-12-13T23:50:00Z"
+   "actual": "2026-12-14T06:19:00Z"
   },
   "S7 2566|2026-12-14T00:25:00Z": {
    "number": "S7 2566",
@@ -111,6 +111,16 @@
    "status": "Canceled",
    "scheduled": "2026-12-14T05:45:00Z",
    "actual": "2026-12-14T05:45:00Z"
+  },
+  "UT 187|2026-12-14T08:40:00Z": {
+   "number": "UT 187",
+   "airline": "UTAir",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-14T08:40:00Z",
+   "actual": "2026-12-14T08:40:00Z"
   }
  },
  "fetched": [
@@ -120,6 +130,7 @@
   "2026-12-14T00:07:25Z",
   "2026-12-14T02:07:24Z",
   "2026-12-14T04:07:26Z",
-  "2026-12-14T06:07:24Z"
+  "2026-12-14T06:07:24Z",
+  "2026-12-14T08:07:30Z"
  ]
 }

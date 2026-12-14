@@ -178,9 +178,39 @@
    "to": "ZIX",
    "to_name": "Zhigansk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T06:50:00Z",
-   "actual": "2026-12-14T06:50:00Z"
+   "actual": "2026-12-14T07:18:00Z"
+  },
+  "FV 2456|2026-12-14T07:10:00Z": {
+   "number": "FV 2456",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-14T07:10:00Z",
+   "actual": "2026-12-14T07:23:00Z"
+  },
+  "S7 6208|2026-12-14T07:45:00Z": {
+   "number": "S7 6208",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-14T07:45:00Z",
+   "actual": "2026-12-14T07:45:00Z"
+  },
+  "PI 9921|2026-12-14T07:50:00Z": {
+   "number": "PI 9921",
+   "airline": "Polar",
+   "to": "Khandyga",
+   "to_name": "Khandyga",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-14T07:50:00Z",
+   "actual": "2026-12-14T07:50:00Z"
   }
  },
  "fetched": [
@@ -191,6 +221,7 @@
   "2026-12-14T00:07:25Z",
   "2026-12-14T02:07:24Z",
   "2026-12-14T04:07:26Z",
-  "2026-12-14T06:07:24Z"
+  "2026-12-14T06:07:24Z",
+  "2026-12-14T08:07:30Z"
  ]
 }

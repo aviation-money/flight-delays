@@ -78,9 +78,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100-95",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T03:50:00Z",
-   "actual": "2026-12-14T06:30:00Z"
+   "actual": "2026-12-14T07:36:00Z"
   },
   "UT 309|2026-12-14T05:00:00Z": {
    "number": "UT 309",
@@ -98,9 +98,39 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "Mil Mi",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T05:40:00Z",
-   "actual": "2026-12-14T05:40:00Z"
+   "actual": "2026-12-14T06:20:00Z"
+  },
+  "NF 975|2026-12-14T07:40:00Z": {
+   "number": "NF 975",
+   "airline": "Air Vanuatu",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Mil Mi",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T07:40:00Z",
+   "actual": "2026-12-14T07:40:00Z"
+  },
+  "A2 321|2026-12-14T07:40:00Z": {
+   "number": "A2 321",
+   "airline": "A2",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "An-24",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T07:40:00Z",
+   "actual": "2026-12-14T08:30:00Z"
+  },
+  "UT 305|2026-12-14T09:00:00Z": {
+   "number": "UT 305",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T09:00:00Z",
+   "actual": "2026-12-14T09:00:00Z"
   }
  },
  "fetched": [
@@ -109,6 +139,7 @@
   "2026-12-14T00:07:25Z",
   "2026-12-14T02:07:24Z",
   "2026-12-14T04:07:26Z",
-  "2026-12-14T06:07:24Z"
+  "2026-12-14T06:07:24Z",
+  "2026-12-14T08:07:30Z"
  ]
 }
