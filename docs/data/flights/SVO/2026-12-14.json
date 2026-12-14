@@ -10,7 +10,7 @@
    "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-12-13T21:25:00Z",
-   "actual": "2026-12-13T21:25:00Z"
+   "actual": "2026-12-13T23:10:00Z"
   },
   "SU 1638|2026-12-13T21:35:00Z": {
    "number": "SU 1638",
@@ -88,7 +88,7 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Boeing 737",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-13T22:00:00Z",
    "actual": "2026-12-13T22:00:00Z"
   },
@@ -98,9 +98,9 @@
    "to": "OSS",
    "to_name": "Osh",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-13T22:00:00Z",
-   "actual": "2026-12-13T22:00:00Z"
+   "actual": "2026-12-13T22:23:00Z"
   },
   "SU 1502|2026-12-13T21:50:00Z": {
    "number": "SU 1502",
@@ -127,10 +127,10 @@
    "airline": "Southwind",
    "to": "IST",
    "to_name": "Istanbul",
-   "model": "Boeing 737 MAX",
+   "model": "Boeing 737 MAX 8",
    "status": "Departed",
    "scheduled": "2026-12-13T21:55:00Z",
-   "actual": "2026-12-13T22:03:00Z"
+   "actual": "2026-12-13T21:58:00Z"
   },
   "SU 1482|2026-12-13T22:10:00Z": {
    "number": "SU 1482",
@@ -138,9 +138,9 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Airbus A321",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-13T22:10:00Z",
-   "actual": "2026-12-13T22:10:00Z"
+   "actual": "2026-12-13T22:08:00Z"
   },
   "AT 223|2026-12-13T22:35:00Z": {
    "number": "AT 223",
@@ -148,9 +148,9 @@
    "to": "CMN",
    "to_name": "Casablanca",
    "model": "Boeing 737",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-13T22:35:00Z",
-   "actual": "2026-12-13T22:35:00Z"
+   "actual": "2026-12-13T22:44:00Z"
   },
   "SU 1512|2026-12-13T22:35:00Z": {
    "number": "SU 1512",
@@ -158,7 +158,7 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-13T22:35:00Z",
    "actual": "2026-12-13T22:35:00Z"
   },
@@ -168,9 +168,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T22:45:00Z",
-   "actual": "2026-12-13T22:45:00Z"
+   "actual": "2026-12-13T23:04:00Z"
   },
   "SU 1936|2026-12-13T22:50:00Z": {
    "number": "SU 1936",
@@ -178,9 +178,9 @@
    "to": "KGF",
    "to_name": "Qaraghandy",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T22:50:00Z",
-   "actual": "2026-12-13T22:50:00Z"
+   "actual": "2026-12-13T22:48:00Z"
   },
   "FV 6223|2026-12-13T21:30:00Z": {
    "number": "FV 6223",
@@ -188,12 +188,33 @@
    "to": "CEK",
    "to_name": "Chelyabinsk",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T21:30:00Z",
-   "actual": "2026-12-13T22:55:00Z"
+   "actual": "2026-12-13T23:24:00Z"
+  },
+  "FV 6805|2026-12-13T23:05:00Z": {
+   "number": "FV 6805",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-13T23:05:00Z",
+   "actual": "2026-12-13T23:40:00Z"
+  },
+  "5G 710|2026-12-14T00:10:00Z": {
+   "number": "5G 710",
+   "airline": "Shirak Avia",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-12-14T00:10:00Z",
+   "actual": "2026-12-14T00:10:00Z"
   }
  },
  "fetched": [
-  "2026-12-13T22:07:24Z"
+  "2026-12-13T22:07:24Z",
+  "2026-12-14T00:07:25Z"
  ]
 }

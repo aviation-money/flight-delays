@@ -27,10 +27,10 @@
    "airline": "UTAir",
    "to": "SGC",
    "to_name": "Surgut",
-   "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-13T22:05:00Z",
-   "actual": "2026-12-13T22:05:00Z"
+   "actual": "2026-12-13T22:11:00Z"
   },
   "SU 1184|2026-12-13T21:30:00Z": {
    "number": "SU 1184",
@@ -48,13 +48,34 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-13T23:05:00Z",
-   "actual": "2026-12-13T23:05:00Z"
+   "actual": "2026-12-13T23:23:00Z"
+  },
+  "UT 478|2026-12-13T21:35:00Z": {
+   "number": "UT 478",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-400",
+   "status": "Departed",
+   "scheduled": "2026-12-13T21:35:00Z",
+   "actual": "2026-12-13T23:25:00Z"
+  },
+  "WZ 5303|2026-12-13T23:35:00Z": {
+   "number": "WZ 5303",
+   "airline": "Red Wings",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-13T23:35:00Z",
+   "actual": "2026-12-14T00:20:00Z"
   }
  },
  "fetched": [
   "2026-12-13T20:07:24Z",
-  "2026-12-13T22:07:24Z"
+  "2026-12-13T22:07:24Z",
+  "2026-12-14T00:07:25Z"
  ]
 }

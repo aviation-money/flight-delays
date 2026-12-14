@@ -1,8 +1,20 @@
 {
  "airport": "ZIA",
  "date": "2026-12-14",
- "flights": {},
+ "flights": {
+  "WZ 5151|2026-12-14T00:15:00Z": {
+   "number": "WZ 5151",
+   "airline": "Red Wings",
+   "to": "NYA",
+   "to_name": "Nyagan",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T00:15:00Z",
+   "actual": "2026-12-14T00:15:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-13T22:07:24Z"
+  "2026-12-13T22:07:24Z",
+  "2026-12-14T00:07:25Z"
  ]
 }

@@ -48,23 +48,34 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T21:20:00Z",
-   "actual": "2026-12-13T21:55:00Z"
+   "actual": "2026-12-13T22:10:00Z"
   },
   "J2 646|2026-12-13T21:50:00Z": {
    "number": "J2 646",
    "airline": "AZAL Azerbaijan",
    "to": "GYD",
    "to_name": "Baku",
-   "model": "Airbus A320",
-   "status": "Delayed",
+   "model": "Airbus A319",
+   "status": "Departed",
    "scheduled": "2026-12-13T21:50:00Z",
-   "actual": "2026-12-13T22:25:00Z"
+   "actual": "2026-12-13T22:39:00Z"
+  },
+  "FV 6122|2026-12-14T00:05:00Z": {
+   "number": "FV 6122",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-14T00:05:00Z",
+   "actual": "2026-12-14T00:05:00Z"
   }
  },
  "fetched": [
   "2026-12-13T20:07:24Z",
-  "2026-12-13T22:07:24Z"
+  "2026-12-13T22:07:24Z",
+  "2026-12-14T00:07:25Z"
  ]
 }

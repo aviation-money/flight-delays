@@ -88,7 +88,7 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-13T22:00:00Z",
    "actual": "2026-12-13T22:00:00Z"
   },
@@ -100,7 +100,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-13T22:20:00Z",
-   "actual": "2026-12-13T22:20:00Z"
+   "actual": "2026-12-13T22:49:00Z"
   },
   "HZ 5696|2026-12-13T22:30:00Z": {
    "number": "HZ 5696",
@@ -110,7 +110,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-13T22:30:00Z",
-   "actual": "2026-12-13T22:30:00Z"
+   "actual": "2026-12-13T22:53:00Z"
   },
   "S7 5204|2026-12-13T22:50:00Z": {
    "number": "S7 5204",
@@ -120,7 +120,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-13T22:50:00Z",
-   "actual": "2026-12-13T22:50:00Z"
+   "actual": "2026-12-13T23:38:00Z"
   },
   "FV 2463|2026-12-13T23:05:00Z": {
    "number": "FV 2463",
@@ -131,6 +131,36 @@
    "status": "Expected",
    "scheduled": "2026-12-13T23:05:00Z",
    "actual": "2026-12-13T23:05:00Z"
+  },
+  "HZ 513|2026-12-13T23:25:00Z": {
+   "number": "HZ 513",
+   "airline": "Aurora",
+   "to": "Preobrazhenie",
+   "to_name": "Preobrazhenie",
+   "model": "De Havilland Canada DHC-6 Twin Otter",
+   "status": "Expected",
+   "scheduled": "2026-12-13T23:25:00Z",
+   "actual": "2026-12-13T23:36:00Z"
+  },
+  "HZ 5680|2026-12-14T00:40:00Z": {
+   "number": "HZ 5680",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-14T00:40:00Z",
+   "actual": "2026-12-14T00:40:00Z"
+  },
+  "FV 5701|2026-12-14T01:00:00Z": {
+   "number": "FV 5701",
+   "airline": "Rossiya",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-14T01:00:00Z",
+   "actual": "2026-12-14T01:00:00Z"
   }
  },
  "fetched": [
@@ -138,6 +168,7 @@
   "2026-12-13T16:07:22Z",
   "2026-12-13T18:07:24Z",
   "2026-12-13T20:07:24Z",
-  "2026-12-13T22:07:24Z"
+  "2026-12-13T22:07:24Z",
+  "2026-12-14T00:07:25Z"
  ]
 }
