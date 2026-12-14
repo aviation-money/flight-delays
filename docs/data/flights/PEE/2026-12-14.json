@@ -18,9 +18,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:20:00Z",
-   "actual": "2026-12-14T13:35:00Z"
+   "actual": "2026-12-14T14:16:00Z"
   },
   "DP 366|2026-12-14T01:10:00Z": {
    "number": "DP 366",
@@ -58,9 +58,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:50:00Z",
-   "actual": "2026-12-14T13:50:00Z"
+   "actual": "2026-12-14T14:23:00Z"
   },
   "SU 1203|2026-12-14T11:00:00Z": {
    "number": "SU 1203",
@@ -68,9 +68,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T11:00:00Z",
-   "actual": "2026-12-14T14:10:00Z"
+   "actual": "2026-12-14T14:33:00Z"
   },
   "7R 844|2026-12-14T10:40:00Z": {
    "number": "7R 844",
@@ -88,9 +88,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T01:00:00Z",
-   "actual": "2026-12-14T14:35:00Z"
+   "actual": "2026-12-14T14:55:00Z"
+  },
+  "SU 1769|2026-12-14T15:25:00Z": {
+   "number": "SU 1769",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-14T15:25:00Z",
+   "actual": "2026-12-14T15:40:00Z"
+  },
+  "FV 6434|2026-12-14T08:00:00Z": {
+   "number": "FV 6434",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Boarding",
+   "scheduled": "2026-12-14T08:00:00Z",
+   "actual": "2026-12-14T16:00:00Z"
   }
  },
  "fetched": [
@@ -103,6 +123,7 @@
   "2026-12-14T08:07:30Z",
   "2026-12-14T10:07:23Z",
   "2026-12-14T12:07:24Z",
-  "2026-12-14T14:07:28Z"
+  "2026-12-14T14:07:28Z",
+  "2026-12-14T16:07:25Z"
  ]
 }

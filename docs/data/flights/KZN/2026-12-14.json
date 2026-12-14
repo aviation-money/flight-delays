@@ -248,9 +248,9 @@
    "to": "Istanbul (Havalimani New)",
    "to_name": "Istanbul (Havalimani New)",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-14T07:10:00Z",
-   "actual": "2026-12-14T13:40:00Z"
+   "actual": "2026-12-14T14:06:00Z"
   },
   "SU 862|2026-12-14T14:00:00Z": {
    "number": "SU 862",
@@ -258,9 +258,9 @@
    "to": "SYX",
    "to_name": "Sanya",
    "model": "Airbus A330-300",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-14T14:00:00Z",
-   "actual": "2026-12-14T14:00:00Z"
+   "actual": "2026-12-14T15:34:00Z"
   },
   "EO 769|2026-12-14T14:50:00Z": {
    "number": "EO 769",
@@ -268,9 +268,29 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Embraer 190",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T14:50:00Z",
-   "actual": "2026-12-14T14:50:00Z"
+   "actual": "2026-12-14T15:16:00Z"
+  },
+  "VJ 6854|2026-12-14T15:10:00Z": {
+   "number": "VJ 6854",
+   "airline": "VietJetAir",
+   "to": "Phy Quoc",
+   "to_name": "Phy Quoc",
+   "model": "Airbus A330",
+   "status": "Boarding",
+   "scheduled": "2026-12-14T15:10:00Z",
+   "actual": "2026-12-14T15:40:00Z"
+  },
+  "WZ 1501|2026-12-14T09:35:00Z": {
+   "number": "WZ 1501",
+   "airline": "Red Wings",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T09:35:00Z",
+   "actual": "2026-12-14T16:45:00Z"
   }
  },
  "fetched": [
@@ -282,6 +302,7 @@
   "2026-12-14T08:07:30Z",
   "2026-12-14T10:07:23Z",
   "2026-12-14T12:07:24Z",
-  "2026-12-14T14:07:28Z"
+  "2026-12-14T14:07:28Z",
+  "2026-12-14T16:07:25Z"
  ]
 }
