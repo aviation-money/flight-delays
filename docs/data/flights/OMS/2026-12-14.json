@@ -48,9 +48,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:35:00Z",
-   "actual": "2026-12-14T00:35:00Z"
+   "actual": "2026-12-14T02:32:00Z"
   },
   "DP 6522|2026-12-14T01:05:00Z": {
    "number": "DP 6522",
@@ -58,9 +58,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T01:05:00Z",
-   "actual": "2026-12-14T01:05:00Z"
+   "actual": "2026-12-14T03:51:00Z"
   },
   "A4 6186|2026-12-14T01:40:00Z": {
    "number": "A4 6186",
@@ -68,9 +68,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T01:40:00Z",
-   "actual": "2026-12-14T01:40:00Z"
+   "actual": "2026-12-14T03:36:00Z"
   },
   "N4 308|2026-12-14T01:45:00Z": {
    "number": "N4 308",
@@ -78,9 +78,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "B737-9",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T01:45:00Z",
-   "actual": "2026-12-14T01:45:00Z"
+   "actual": "2026-12-14T01:53:00Z"
   },
   "SU 1639|2026-12-14T02:05:00Z": {
    "number": "SU 1639",
@@ -88,9 +88,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T02:05:00Z",
-   "actual": "2026-12-14T02:05:00Z"
+   "actual": "2026-12-14T02:41:00Z"
+  },
+  "IQ 522|2026-12-14T04:00:00Z": {
+   "number": "IQ 522",
+   "airline": "Qazaq Air",
+   "to": "NQZ",
+   "to_name": "Astana",
+   "model": "Bombardier Dash 8 Q400 / DHC-8-400",
+   "status": "GateClosed",
+   "scheduled": "2026-12-14T04:00:00Z",
+   "actual": "2026-12-14T04:00:00Z"
   }
  },
  "fetched": [
@@ -98,6 +108,7 @@
   "2026-12-13T20:07:24Z",
   "2026-12-13T22:07:24Z",
   "2026-12-14T00:07:25Z",
-  "2026-12-14T02:07:24Z"
+  "2026-12-14T02:07:24Z",
+  "2026-12-14T04:07:26Z"
  ]
 }

@@ -78,9 +78,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300ER",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T01:25:00Z",
-   "actual": "2026-12-14T01:55:00Z"
+   "actual": "2026-12-14T02:09:00Z"
   },
   "TGA 2653|2026-12-13T22:20:00Z": {
    "number": "TGA 2653",
@@ -91,6 +91,16 @@
    "status": "Delayed",
    "scheduled": "2026-12-13T22:20:00Z",
    "actual": "2026-12-14T02:00:00Z"
+  },
+  "HZ 5685|2026-12-14T04:45:00Z": {
+   "number": "HZ 5685",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T04:45:00Z",
+   "actual": "2026-12-14T04:45:00Z"
   }
  },
  "fetched": [
@@ -101,6 +111,7 @@
   "2026-12-13T20:07:24Z",
   "2026-12-13T22:07:24Z",
   "2026-12-14T00:07:25Z",
-  "2026-12-14T02:07:24Z"
+  "2026-12-14T02:07:24Z",
+  "2026-12-14T04:07:26Z"
  ]
 }

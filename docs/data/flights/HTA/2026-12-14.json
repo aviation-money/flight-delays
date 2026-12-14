@@ -38,9 +38,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T23:30:00Z",
-   "actual": "2026-12-14T01:20:00Z"
+   "actual": "2026-12-14T02:04:00Z"
   },
   "U6 623|2026-12-13T23:00:00Z": {
    "number": "U6 623",
@@ -88,9 +88,29 @@
    "to": "BAX",
    "to_name": "Barnaul",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T02:05:00Z",
-   "actual": "2026-12-14T02:05:00Z"
+   "actual": "2026-12-14T02:09:00Z"
+  },
+  "IO 176|2026-12-14T04:15:00Z": {
+   "number": "IO 176",
+   "airline": "IrAero",
+   "to": "Chara",
+   "to_name": "Chara",
+   "model": "An-24",
+   "status": "GateClosed",
+   "scheduled": "2026-12-14T04:15:00Z",
+   "actual": "2026-12-14T04:15:00Z"
+  },
+  "АЯ 9185|2026-12-14T05:00:00Z": {
+   "number": "АЯ 9185",
+   "airline": "Aeroservis",
+   "to": "Gazimurskiy Zavod",
+   "to_name": "Gazimurskiy Zavod",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T05:00:00Z",
+   "actual": "2026-12-14T05:00:00Z"
   }
  },
  "fetched": [
@@ -99,6 +119,7 @@
   "2026-12-13T20:07:24Z",
   "2026-12-13T22:07:24Z",
   "2026-12-14T00:07:25Z",
-  "2026-12-14T02:07:24Z"
+  "2026-12-14T02:07:24Z",
+  "2026-12-14T04:07:26Z"
  ]
 }

@@ -148,9 +148,29 @@
    "to": "Olekminsk",
    "to_name": "Olekminsk",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T02:00:00Z",
-   "actual": "2026-12-14T02:00:00Z"
+   "actual": "2026-12-14T02:21:00Z"
+  },
+  "PI 271|2026-12-14T03:40:00Z": {
+   "number": "PI 271",
+   "airline": "Polar",
+   "to": "IKS",
+   "to_name": "Tiksi",
+   "model": "Dhc8-300",
+   "status": "Departed",
+   "scheduled": "2026-12-14T03:40:00Z",
+   "actual": "2026-12-14T03:42:00Z"
+  },
+  "IO 9191|2026-12-13T23:30:00Z": {
+   "number": "IO 9191",
+   "airline": "IrAero",
+   "to": "Deputatskiy",
+   "to_name": "Deputatskiy",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-13T23:30:00Z",
+   "actual": "2026-12-14T05:00:00Z"
   }
  },
  "fetched": [
@@ -159,6 +179,7 @@
   "2026-12-13T20:07:24Z",
   "2026-12-13T22:07:24Z",
   "2026-12-14T00:07:25Z",
-  "2026-12-14T02:07:24Z"
+  "2026-12-14T02:07:24Z",
+  "2026-12-14T04:07:26Z"
  ]
 }

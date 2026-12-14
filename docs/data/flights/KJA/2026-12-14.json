@@ -221,6 +221,46 @@
    "status": "Expected",
    "scheduled": "2026-12-14T03:00:00Z",
    "actual": null
+  },
+  "SU 1483|2026-12-14T04:05:00Z": {
+   "number": "SU 1483",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-14T04:05:00Z",
+   "actual": null
+  },
+  "FV 6791|2026-12-14T04:30:00Z": {
+   "number": "FV 6791",
+   "airline": "Rossiya",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-14T04:30:00Z",
+   "actual": null
+  },
+  "KV 145|2026-12-14T04:40:00Z": {
+   "number": "KV 145",
+   "airline": "KrasAvia",
+   "to": "HTG",
+   "to_name": "Khatanga",
+   "model": "Yak 42",
+   "status": "Unknown",
+   "scheduled": "2026-12-14T04:40:00Z",
+   "actual": null
+  },
+  "FV 6817|2026-12-14T05:05:00Z": {
+   "number": "FV 6817",
+   "airline": "Rossiya",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Expected",
+   "scheduled": "2026-12-14T05:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -228,6 +268,7 @@
   "2026-12-13T20:07:24Z",
   "2026-12-13T22:07:24Z",
   "2026-12-14T00:07:25Z",
-  "2026-12-14T02:07:24Z"
+  "2026-12-14T02:07:24Z",
+  "2026-12-14T04:07:26Z"
  ]
 }

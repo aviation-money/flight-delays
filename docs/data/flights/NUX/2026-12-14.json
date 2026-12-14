@@ -8,9 +8,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T02:50:00Z",
-   "actual": "2026-12-14T02:50:00Z"
+   "actual": "2026-12-14T03:02:00Z"
   },
   "YC 189|2026-12-14T03:05:00Z": {
    "number": "YC 189",
@@ -18,15 +18,56 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T03:05:00Z",
-   "actual": "2026-12-14T03:05:00Z"
+   "actual": "2026-12-14T03:43:00Z"
+  },
+  "S7 2572|2026-12-14T03:20:00Z": {
+   "number": "S7 2572",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-14T03:20:00Z",
+   "actual": "2026-12-14T03:55:00Z"
+  },
+  "WZ 1082|2026-12-14T03:50:00Z": {
+   "number": "WZ 1082",
+   "airline": "Red Wings",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-14T03:50:00Z",
+   "actual": "2026-12-14T04:30:00Z"
+  },
+  "UTH 9920|2026-12-14T04:30:00Z": {
+   "number": "UTH 9920",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "Novyy Port",
+   "to_name": "Novyy Port",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T04:30:00Z",
+   "actual": "2026-12-14T04:30:00Z"
+  },
+  "WZ 5505|2026-12-14T03:35:00Z": {
+   "number": "WZ 5505",
+   "airline": "Red Wings",
+   "to": "NBC",
+   "to_name": "Nizhnekamsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-14T03:35:00Z",
+   "actual": "2026-12-14T05:00:00Z"
   }
  },
  "fetched": [
   "2026-12-13T20:07:24Z",
   "2026-12-13T22:07:24Z",
   "2026-12-14T00:07:25Z",
-  "2026-12-14T02:07:24Z"
+  "2026-12-14T02:07:24Z",
+  "2026-12-14T04:07:26Z"
  ]
 }

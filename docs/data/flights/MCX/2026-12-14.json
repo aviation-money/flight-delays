@@ -38,7 +38,7 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:20:00Z",
    "actual": null
   },
@@ -61,11 +61,22 @@
    "status": "Expected",
    "scheduled": "2026-12-14T03:00:00Z",
    "actual": null
+  },
+  "DP 6926|2026-12-14T05:00:00Z": {
+   "number": "DP 6926",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-14T05:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-13T22:07:24Z",
   "2026-12-14T00:07:25Z",
-  "2026-12-14T02:07:24Z"
+  "2026-12-14T02:07:24Z",
+  "2026-12-14T04:07:26Z"
  ]
 }
