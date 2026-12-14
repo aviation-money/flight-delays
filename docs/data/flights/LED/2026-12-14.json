@@ -178,9 +178,9 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:05:00Z",
-   "actual": "2026-12-14T00:05:00Z"
+   "actual": "2026-12-14T00:50:00Z"
   },
   "YC 846|2026-12-14T00:20:00Z": {
    "number": "YC 846",
@@ -188,9 +188,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:20:00Z",
-   "actual": "2026-12-14T00:20:00Z"
+   "actual": "2026-12-14T00:28:00Z"
   },
   "VF 292|2026-12-14T00:35:00Z": {
    "number": "VF 292",
@@ -198,13 +198,34 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:35:00Z",
-   "actual": "2026-12-14T00:35:00Z"
+   "actual": "2026-12-14T00:30:00Z"
+  },
+  "SM 902|2026-12-14T02:30:00Z": {
+   "number": "SM 902",
+   "airline": "Air Cairo",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A320 NEO",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T02:30:00Z",
+   "actual": "2026-12-14T02:30:00Z"
+  },
+  "FV 6810|2026-12-14T03:00:00Z": {
+   "number": "FV 6810",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T03:00:00Z",
+   "actual": "2026-12-14T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-13T22:07:24Z",
-  "2026-12-14T00:07:25Z"
+  "2026-12-14T00:07:25Z",
+  "2026-12-14T02:07:24Z"
  ]
 }

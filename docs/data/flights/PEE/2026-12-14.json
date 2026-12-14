@@ -1,10 +1,32 @@
 {
  "airport": "PEE",
  "date": "2026-12-14",
- "flights": {},
+ "flights": {
+  "SU 1395|2026-12-14T02:20:00Z": {
+   "number": "SU 1395",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Expected",
+   "scheduled": "2026-12-14T02:20:00Z",
+   "actual": "2026-12-14T02:20:00Z"
+  },
+  "DP 570|2026-12-14T00:20:00Z": {
+   "number": "DP 570",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T00:20:00Z",
+   "actual": "2026-12-14T02:50:00Z"
+  }
+ },
  "fetched": [
   "2026-12-13T20:07:24Z",
   "2026-12-13T22:07:24Z",
-  "2026-12-14T00:07:25Z"
+  "2026-12-14T00:07:25Z",
+  "2026-12-14T02:07:24Z"
  ]
 }

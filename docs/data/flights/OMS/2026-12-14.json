@@ -38,9 +38,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:25:00Z",
-   "actual": "2026-12-14T00:25:00Z"
+   "actual": "2026-12-14T00:46:00Z"
   },
   "U6 388|2026-12-14T00:35:00Z": {
    "number": "U6 388",
@@ -61,12 +61,43 @@
    "status": "Expected",
    "scheduled": "2026-12-14T01:05:00Z",
    "actual": "2026-12-14T01:05:00Z"
+  },
+  "A4 6186|2026-12-14T01:40:00Z": {
+   "number": "A4 6186",
+   "airline": "Azimuth",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-14T01:40:00Z",
+   "actual": "2026-12-14T01:40:00Z"
+  },
+  "N4 308|2026-12-14T01:45:00Z": {
+   "number": "N4 308",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "B737-9",
+   "status": "Expected",
+   "scheduled": "2026-12-14T01:45:00Z",
+   "actual": "2026-12-14T01:45:00Z"
+  },
+  "SU 1639|2026-12-14T02:05:00Z": {
+   "number": "SU 1639",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-14T02:05:00Z",
+   "actual": "2026-12-14T02:05:00Z"
   }
  },
  "fetched": [
   "2026-12-13T18:07:24Z",
   "2026-12-13T20:07:24Z",
   "2026-12-13T22:07:24Z",
-  "2026-12-14T00:07:25Z"
+  "2026-12-14T00:07:25Z",
+  "2026-12-14T02:07:24Z"
  ]
 }

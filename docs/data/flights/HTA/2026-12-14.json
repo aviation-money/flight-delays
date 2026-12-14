@@ -28,9 +28,9 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-13T22:00:00Z",
-   "actual": "2026-12-13T23:40:00Z"
+   "actual": "2026-12-13T23:42:00Z"
   },
   "S7 5224|2026-12-13T23:30:00Z": {
    "number": "S7 5224",
@@ -40,17 +40,17 @@
    "model": "Airbus A321",
    "status": "GateClosed",
    "scheduled": "2026-12-13T23:30:00Z",
-   "actual": "2026-12-13T23:50:00Z"
+   "actual": "2026-12-14T01:20:00Z"
   },
   "U6 623|2026-12-13T23:00:00Z": {
    "number": "U6 623",
    "airline": "Ural",
    "to": "SVX",
    "to_name": "Ekaterinburg",
-   "model": "Airbus A319",
-   "status": "GateClosed",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-12-13T23:00:00Z",
-   "actual": "2026-12-14T00:00:00Z"
+   "actual": "2026-12-14T00:25:00Z"
   },
   "U6 94|2026-12-14T00:20:00Z": {
    "number": "U6 94",
@@ -58,9 +58,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:20:00Z",
-   "actual": "2026-12-14T00:20:00Z"
+   "actual": "2026-12-14T01:07:00Z"
   },
   "АЯ 175|2026-12-14T00:30:00Z": {
    "number": "АЯ 175",
@@ -68,9 +68,9 @@
    "to": "Krasnyy Chikoy",
    "to_name": "Krasnyy Chikoy",
    "model": null,
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:30:00Z",
-   "actual": "2026-12-14T00:30:00Z"
+   "actual": "2026-12-14T00:31:00Z"
   },
   "S7 3046|2026-12-14T01:05:00Z": {
    "number": "S7 3046",
@@ -78,9 +78,19 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320 NEO",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T01:05:00Z",
-   "actual": "2026-12-14T01:05:00Z"
+   "actual": "2026-12-14T01:39:00Z"
+  },
+  "WZ 5086|2026-12-14T02:05:00Z": {
+   "number": "WZ 5086",
+   "airline": "Red Wings",
+   "to": "BAX",
+   "to_name": "Barnaul",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-14T02:05:00Z",
+   "actual": "2026-12-14T02:05:00Z"
   }
  },
  "fetched": [
@@ -88,6 +98,7 @@
   "2026-12-13T18:07:24Z",
   "2026-12-13T20:07:24Z",
   "2026-12-13T22:07:24Z",
-  "2026-12-14T00:07:25Z"
+  "2026-12-14T00:07:25Z",
+  "2026-12-14T02:07:24Z"
  ]
 }

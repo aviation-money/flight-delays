@@ -38,9 +38,9 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:20:00Z",
-   "actual": "2026-12-14T00:20:00Z"
+   "actual": "2026-12-14T00:55:00Z"
   },
   "NE 455|2026-12-14T00:25:00Z": {
    "number": "NE 455",
@@ -48,9 +48,9 @@
    "to": "HRG",
    "to_name": "Hurghada",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:25:00Z",
-   "actual": "2026-12-14T00:25:00Z"
+   "actual": "2026-12-14T00:37:00Z"
   },
   "FV 6412|2026-12-14T00:30:00Z": {
    "number": "FV 6412",
@@ -58,9 +58,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A319",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:30:00Z",
-   "actual": "2026-12-14T00:30:00Z"
+   "actual": "2026-12-14T00:42:00Z"
   },
   "DP 438|2026-12-14T00:35:00Z": {
    "number": "DP 438",
@@ -68,9 +68,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:35:00Z",
-   "actual": "2026-12-14T00:35:00Z"
+   "actual": "2026-12-14T00:47:00Z"
   },
   "DP 560|2026-12-14T00:40:00Z": {
    "number": "DP 560",
@@ -78,9 +78,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:40:00Z",
-   "actual": "2026-12-14T00:40:00Z"
+   "actual": "2026-12-14T00:49:00Z"
   },
   "UT 6561|2026-12-14T00:45:00Z": {
    "number": "UT 6561",
@@ -88,14 +88,55 @@
    "to": "KGP",
    "to_name": "Kogalym",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T00:45:00Z",
-   "actual": "2026-12-14T00:45:00Z"
+   "actual": "2026-12-14T00:59:00Z"
+  },
+  "N4 256|2026-12-14T01:25:00Z": {
+   "number": "N4 256",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-14T01:25:00Z",
+   "actual": "2026-12-14T01:31:00Z"
+  },
+  "5N 592|2026-12-14T02:15:00Z": {
+   "number": "5N 592",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-700",
+   "status": "Boarding",
+   "scheduled": "2026-12-14T02:15:00Z",
+   "actual": "2026-12-14T02:15:00Z"
+  },
+  "UT 364|2026-12-14T03:00:00Z": {
+   "number": "UT 364",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T03:00:00Z",
+   "actual": "2026-12-14T03:00:00Z"
+  },
+  "RT 332|2026-12-14T03:00:00Z": {
+   "number": "RT 332",
+   "airline": "UVT Aero",
+   "to": "UUA",
+   "to_name": "Bugulma",
+   "model": "Bombardier CRJ2",
+   "status": "Expected",
+   "scheduled": "2026-12-14T03:00:00Z",
+   "actual": "2026-12-14T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-13T20:07:24Z",
   "2026-12-13T22:07:24Z",
-  "2026-12-14T00:07:25Z"
+  "2026-12-14T00:07:25Z",
+  "2026-12-14T02:07:24Z"
  ]
 }
