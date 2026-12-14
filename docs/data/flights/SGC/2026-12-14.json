@@ -98,9 +98,9 @@
    "to": "KRR",
    "to_name": "Krasnodar",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T03:40:00Z",
-   "actual": "2026-12-14T03:40:00Z"
+   "actual": "2026-12-14T04:00:00Z"
   },
   "UT 511|2026-12-14T03:50:00Z": {
    "number": "UT 511",
@@ -108,9 +108,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T03:50:00Z",
-   "actual": "2026-12-14T03:50:00Z"
+   "actual": "2026-12-14T04:10:00Z"
   },
   "S7 5348|2026-12-14T03:55:00Z": {
    "number": "S7 5348",
@@ -118,9 +118,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T03:55:00Z",
-   "actual": "2026-12-14T04:30:00Z"
+   "actual": "2026-12-14T04:52:00Z"
   },
   "UT 259|2026-12-14T04:45:00Z": {
    "number": "UT 259",
@@ -128,9 +128,19 @@
    "to": "CEK",
    "to_name": "Chelyabinsk",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T04:45:00Z",
    "actual": "2026-12-14T04:45:00Z"
+  },
+  "FV 6514|2026-12-13T23:30:00Z": {
+   "number": "FV 6514",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-13T23:30:00Z",
+   "actual": "2026-12-14T05:35:00Z"
   }
  },
  "fetched": [
@@ -138,6 +148,7 @@
   "2026-12-13T22:07:24Z",
   "2026-12-14T00:07:25Z",
   "2026-12-14T02:07:24Z",
-  "2026-12-14T04:07:26Z"
+  "2026-12-14T04:07:26Z",
+  "2026-12-14T06:07:24Z"
  ]
 }

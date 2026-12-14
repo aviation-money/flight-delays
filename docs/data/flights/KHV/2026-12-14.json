@@ -218,9 +218,9 @@
    "to": "EKS",
    "to_name": "Shakhtersk",
    "model": "De Havilland DHC-8-400 Dash 8",
-   "status": "Delayed",
+   "status": "Canceled",
    "scheduled": "2026-12-14T03:30:00Z",
-   "actual": "2026-12-14T04:30:00Z"
+   "actual": "2026-12-14T03:50:00Z"
   },
   "FV 2477|2026-12-14T04:45:00Z": {
    "number": "FV 2477",
@@ -228,9 +228,9 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T04:45:00Z",
-   "actual": "2026-12-14T04:45:00Z"
+   "actual": "2026-12-14T04:56:00Z"
   },
   "S7 6220|2026-12-14T04:50:00Z": {
    "number": "S7 6220",
@@ -241,6 +241,46 @@
    "status": "Canceled",
    "scheduled": "2026-12-14T04:50:00Z",
    "actual": "2026-12-14T04:50:00Z"
+  },
+  "HZ 3102|2026-12-14T05:10:00Z": {
+   "number": "HZ 3102",
+   "airline": "Aurora",
+   "to": "Nikolayevsk-na-Amure Airport",
+   "to_name": "Nikolayevsk-na-Amure Airport",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Departed",
+   "scheduled": "2026-12-14T05:10:00Z",
+   "actual": "2026-12-14T05:20:00Z"
+  },
+  "S7 8317|2026-12-14T05:10:00Z": {
+   "number": "S7 8317",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-14T05:10:00Z",
+   "actual": "2026-12-14T05:28:00Z"
+  },
+  "SU 5807|2026-12-14T05:15:00Z": {
+   "number": "SU 5807",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus Industrie А330-200",
+   "status": "Delayed",
+   "scheduled": "2026-12-14T05:15:00Z",
+   "actual": "2026-12-14T06:45:00Z"
+  },
+  "FV 6280|2026-12-14T07:05:00Z": {
+   "number": "FV 6280",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 747-400",
+   "status": "Canceled",
+   "scheduled": "2026-12-14T07:05:00Z",
+   "actual": "2026-12-14T07:05:00Z"
   }
  },
  "fetched": [
@@ -251,6 +291,7 @@
   "2026-12-13T22:07:24Z",
   "2026-12-14T00:07:25Z",
   "2026-12-14T02:07:24Z",
-  "2026-12-14T04:07:26Z"
+  "2026-12-14T04:07:26Z",
+  "2026-12-14T06:07:24Z"
  ]
 }

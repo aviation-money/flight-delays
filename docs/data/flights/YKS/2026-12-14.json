@@ -167,10 +167,20 @@
    "airline": "IrAero",
    "to": "Deputatskiy",
    "to_name": "Deputatskiy",
-   "model": null,
-   "status": "Delayed",
+   "model": "An-26",
+   "status": "Departed",
    "scheduled": "2026-12-13T23:30:00Z",
-   "actual": "2026-12-14T05:00:00Z"
+   "actual": "2026-12-14T05:49:00Z"
+  },
+  "PI 243|2026-12-14T06:50:00Z": {
+   "number": "PI 243",
+   "airline": "Polar",
+   "to": "ZIX",
+   "to_name": "Zhigansk",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-14T06:50:00Z",
+   "actual": "2026-12-14T06:50:00Z"
   }
  },
  "fetched": [
@@ -180,6 +190,7 @@
   "2026-12-13T22:07:24Z",
   "2026-12-14T00:07:25Z",
   "2026-12-14T02:07:24Z",
-  "2026-12-14T04:07:26Z"
+  "2026-12-14T04:07:26Z",
+  "2026-12-14T06:07:24Z"
  ]
 }

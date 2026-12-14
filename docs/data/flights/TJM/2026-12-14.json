@@ -50,7 +50,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "Delayed",
    "scheduled": "2026-12-14T02:05:00Z",
-   "actual": "2026-12-14T04:00:00Z"
+   "actual": "2026-12-14T06:00:00Z"
   },
   "A4 6134|2026-12-14T01:35:00Z": {
    "number": "A4 6134",
@@ -158,9 +158,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T04:10:00Z",
-   "actual": "2026-12-14T04:10:00Z"
+   "actual": "2026-12-14T04:40:00Z"
   },
   "UT 229|2026-12-14T04:30:00Z": {
    "number": "UT 229",
@@ -171,6 +171,16 @@
    "status": "Boarding",
    "scheduled": "2026-12-14T04:30:00Z",
    "actual": "2026-12-14T04:30:00Z"
+  },
+  "DP 6562|2026-12-14T01:20:00Z": {
+   "number": "DP 6562",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-14T01:20:00Z",
+   "actual": "2026-12-14T06:00:00Z"
   }
  },
  "fetched": [
@@ -178,6 +188,7 @@
   "2026-12-13T22:07:24Z",
   "2026-12-14T00:07:25Z",
   "2026-12-14T02:07:24Z",
-  "2026-12-14T04:07:26Z"
+  "2026-12-14T04:07:26Z",
+  "2026-12-14T06:07:24Z"
  ]
 }

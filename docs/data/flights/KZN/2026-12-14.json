@@ -40,7 +40,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "CheckIn",
    "scheduled": "2026-12-14T00:15:00Z",
-   "actual": "2026-12-14T05:00:00Z"
+   "actual": "2026-12-14T06:00:00Z"
   },
   "RT 585|2026-12-14T04:15:00Z": {
    "number": "RT 585",
@@ -48,15 +48,26 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Canadair CRJ 200",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-14T04:15:00Z",
-   "actual": "2026-12-14T04:45:00Z"
+   "actual": "2026-12-14T06:00:00Z"
+  },
+  "N4 250|2026-12-14T06:30:00Z": {
+   "number": "N4 250",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-14T06:30:00Z",
+   "actual": "2026-12-14T06:30:00Z"
   }
  },
  "fetched": [
   "2026-12-13T22:07:24Z",
   "2026-12-14T00:07:25Z",
   "2026-12-14T02:07:24Z",
-  "2026-12-14T04:07:26Z"
+  "2026-12-14T04:07:26Z",
+  "2026-12-14T06:07:24Z"
  ]
 }

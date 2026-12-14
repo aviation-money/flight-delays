@@ -58,15 +58,36 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-14T04:25:00Z",
-   "actual": "2026-12-14T04:25:00Z"
+   "actual": "2026-12-14T04:55:00Z"
+  },
+  "A4 6081|2026-12-14T05:30:00Z": {
+   "number": "A4 6081",
+   "airline": "Azimuth",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-14T05:30:00Z",
+   "actual": "2026-12-14T05:30:00Z"
+  },
+  "SU 1315|2026-12-14T06:45:00Z": {
+   "number": "SU 1315",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-14T06:45:00Z",
+   "actual": "2026-12-14T06:45:00Z"
   }
  },
  "fetched": [
   "2026-12-13T22:07:24Z",
   "2026-12-14T00:07:25Z",
   "2026-12-14T02:07:24Z",
-  "2026-12-14T04:07:26Z"
+  "2026-12-14T04:07:26Z",
+  "2026-12-14T06:07:24Z"
  ]
 }
