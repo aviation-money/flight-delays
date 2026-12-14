@@ -128,9 +128,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T07:50:00Z",
-   "actual": "2026-12-14T07:50:00Z"
+   "actual": "2026-12-14T07:59:00Z"
   },
   "IO 9351|2026-12-14T08:40:00Z": {
    "number": "IO 9351",
@@ -138,9 +138,19 @@
    "to": "Irkutsk",
    "to_name": "Irkutsk",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T08:40:00Z",
-   "actual": "2026-12-14T08:40:00Z"
+   "actual": "2026-12-14T08:28:00Z"
+  },
+  "IO 106|2026-12-14T09:50:00Z": {
+   "number": "IO 106",
+   "airline": "IrAero",
+   "to": "Irkutsk",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-14T09:50:00Z",
+   "actual": "2026-12-14T11:05:00Z"
   }
  },
  "fetched": [
@@ -152,6 +162,7 @@
   "2026-12-14T02:07:24Z",
   "2026-12-14T04:07:26Z",
   "2026-12-14T06:07:24Z",
-  "2026-12-14T08:07:30Z"
+  "2026-12-14T08:07:30Z",
+  "2026-12-14T10:07:23Z"
  ]
 }

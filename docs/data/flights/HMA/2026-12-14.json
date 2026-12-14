@@ -77,7 +77,7 @@
    "airline": "Azimuth",
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
-   "model": "Sukhoi Superjet 100-95",
+   "model": "Sukhoi Superjet 100",
    "status": "Departed",
    "scheduled": "2026-12-14T03:50:00Z",
    "actual": "2026-12-14T07:36:00Z"
@@ -108,9 +108,9 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "Mil Mi",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T07:40:00Z",
-   "actual": "2026-12-14T07:40:00Z"
+   "actual": "2026-12-14T08:35:00Z"
   },
   "A2 321|2026-12-14T07:40:00Z": {
    "number": "A2 321",
@@ -118,9 +118,9 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "An-24",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T07:40:00Z",
-   "actual": "2026-12-14T08:30:00Z"
+   "actual": "2026-12-14T09:27:00Z"
   },
   "UT 305|2026-12-14T09:00:00Z": {
    "number": "UT 305",
@@ -128,9 +128,19 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-14T09:00:00Z",
-   "actual": "2026-12-14T09:00:00Z"
+   "actual": "2026-12-14T09:22:00Z"
+  },
+  "NF 979|2026-12-14T09:40:00Z": {
+   "number": "NF 979",
+   "airline": "Air Vanuatu",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Mil Mi",
+   "status": "Expected",
+   "scheduled": "2026-12-14T09:40:00Z",
+   "actual": "2026-12-14T09:40:00Z"
   }
  },
  "fetched": [
@@ -140,6 +150,7 @@
   "2026-12-14T02:07:24Z",
   "2026-12-14T04:07:26Z",
   "2026-12-14T06:07:24Z",
-  "2026-12-14T08:07:30Z"
+  "2026-12-14T08:07:30Z",
+  "2026-12-14T10:07:23Z"
  ]
 }
