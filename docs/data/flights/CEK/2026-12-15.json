@@ -37,7 +37,7 @@
    "airline": "Pobeda",
    "to": "AER",
    "to_name": "Sochi",
-   "model": "Boeing 737",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-15T00:50:00Z",
    "actual": "2026-12-15T01:39:00Z"
@@ -47,7 +47,7 @@
    "airline": "Pobeda",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-15T01:30:00Z",
    "actual": "2026-12-15T01:43:00Z"
@@ -58,9 +58,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-15T01:25:00Z",
-   "actual": "2026-12-15T01:45:00Z"
+   "actual": "2026-12-15T02:06:00Z"
   },
   "А4 6024|2026-12-15T01:20:00Z": {
    "number": "А4 6024",
@@ -70,13 +70,24 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-15T01:20:00Z",
-   "actual": "2026-12-15T02:05:00Z"
+   "actual": "2026-12-15T04:35:00Z"
+  },
+  "FV 6224|2026-12-15T01:05:00Z": {
+   "number": "FV 6224",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-15T01:05:00Z",
+   "actual": "2026-12-15T03:54:00Z"
   }
  },
  "fetched": [
   "2026-12-14T20:07:25Z",
   "2026-12-14T22:07:35Z",
   "2026-12-15T00:07:24Z",
-  "2026-12-15T02:07:24Z"
+  "2026-12-15T02:07:24Z",
+  "2026-12-15T04:07:33Z"
  ]
 }

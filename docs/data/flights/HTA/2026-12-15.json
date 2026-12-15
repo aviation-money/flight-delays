@@ -78,9 +78,29 @@
    "to": "TOF",
    "to_name": "Tomsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-15T03:00:00Z",
-   "actual": "2026-12-15T03:00:00Z"
+   "actual": "2026-12-15T03:26:00Z"
+  },
+  "IO 176|2026-12-15T04:15:00Z": {
+   "number": "IO 176",
+   "airline": "IrAero",
+   "to": "Chara",
+   "to_name": "Chara",
+   "model": "An-24",
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T04:15:00Z",
+   "actual": "2026-12-15T04:15:00Z"
+  },
+  "АЯ 171|2026-12-15T05:00:00Z": {
+   "number": "АЯ 171",
+   "airline": "Aeroservis",
+   "to": "Gazimurskiy Zavod",
+   "to_name": "Gazimurskiy Zavod",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T05:00:00Z",
+   "actual": "2026-12-15T05:00:00Z"
   }
  },
  "fetched": [
@@ -89,6 +109,7 @@
   "2026-12-14T20:07:25Z",
   "2026-12-14T22:07:35Z",
   "2026-12-15T00:07:24Z",
-  "2026-12-15T02:07:24Z"
+  "2026-12-15T02:07:24Z",
+  "2026-12-15T04:07:33Z"
  ]
 }

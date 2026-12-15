@@ -7,10 +7,10 @@
    "airline": "S7",
    "to": "OVB",
    "to_name": "Novosibirsk",
-   "model": "Airbus A320",
-   "status": "CheckIn",
+   "model": "Embraer 170",
+   "status": "Departed",
    "scheduled": "2026-12-15T02:50:00Z",
-   "actual": "2026-12-15T02:50:00Z"
+   "actual": "2026-12-15T03:24:00Z"
   },
   "YC 189|2026-12-15T03:05:00Z": {
    "number": "YC 189",
@@ -18,15 +18,56 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T03:05:00Z",
-   "actual": "2026-12-15T03:05:00Z"
+   "actual": "2026-12-15T03:28:00Z"
+  },
+  "S7 2572|2026-12-15T03:20:00Z": {
+   "number": "S7 2572",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T03:20:00Z",
+   "actual": "2026-12-15T03:50:00Z"
+  },
+  "UTH 9920|2026-12-15T04:20:00Z": {
+   "number": "UTH 9920",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "Novyy Port",
+   "to_name": "Novyy Port",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T04:20:00Z",
+   "actual": "2026-12-15T04:20:00Z"
+  },
+  "IO 218|2026-12-15T04:35:00Z": {
+   "number": "IO 218",
+   "airline": "IrAero",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T04:35:00Z",
+   "actual": "2026-12-15T04:35:00Z"
+  },
+  "4G 260|2026-12-15T05:00:00Z": {
+   "number": "4G 260",
+   "airline": "Gazpromavia",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T05:00:00Z",
+   "actual": "2026-12-15T05:00:00Z"
   }
  },
  "fetched": [
   "2026-12-14T20:07:25Z",
   "2026-12-14T22:07:35Z",
   "2026-12-15T00:07:24Z",
-  "2026-12-15T02:07:24Z"
+  "2026-12-15T02:07:24Z",
+  "2026-12-15T04:07:33Z"
  ]
 }

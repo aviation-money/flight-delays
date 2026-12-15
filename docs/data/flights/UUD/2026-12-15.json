@@ -37,7 +37,7 @@
    "airline": "Red Wings",
    "to": "NOZ",
    "to_name": "Novokuznetsk",
-   "model": "Sukhoi Superjet 100",
+   "model": "Sukhoi Superjet 100-95",
    "status": "Departed",
    "scheduled": "2026-12-15T00:25:00Z",
    "actual": "2026-12-15T00:36:00Z"
@@ -48,9 +48,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-15T02:30:00Z",
-   "actual": "2026-12-15T02:05:00Z"
+   "actual": "2026-12-15T02:45:00Z"
   },
   "SU 1455|2026-12-15T02:05:00Z": {
    "number": "SU 1455",
@@ -58,9 +58,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-15T02:05:00Z",
-   "actual": "2026-12-15T02:05:00Z"
+   "actual": "2026-12-15T03:12:00Z"
+  },
+  "FV 2445|2026-12-15T03:55:00Z": {
+   "number": "FV 2445",
+   "airline": "Rossiya",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-15T03:55:00Z",
+   "actual": "2026-12-15T03:55:00Z"
+  },
+  "R3 2113|2026-12-15T05:00:00Z": {
+   "number": "R3 2113",
+   "airline": "Yakutia",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T05:00:00Z",
+   "actual": "2026-12-15T05:00:00Z"
   }
  },
  "fetched": [
@@ -69,6 +89,7 @@
   "2026-12-14T20:07:25Z",
   "2026-12-14T22:07:35Z",
   "2026-12-15T00:07:24Z",
-  "2026-12-15T02:07:24Z"
+  "2026-12-15T02:07:24Z",
+  "2026-12-15T04:07:33Z"
  ]
 }
