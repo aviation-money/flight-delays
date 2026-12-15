@@ -27,10 +27,10 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
-   "status": "Boarding",
+   "model": "Airbus A321",
+   "status": "Departed",
    "scheduled": "2026-12-15T15:55:00Z",
-   "actual": "2026-12-15T16:25:00Z"
+   "actual": "2026-12-15T16:33:00Z"
   },
   "UT 6420|2026-12-15T16:45:00Z": {
    "number": "UT 6420",
@@ -38,9 +38,19 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T16:45:00Z",
-   "actual": "2026-12-15T16:45:00Z"
+   "actual": "2026-12-15T17:18:00Z"
+  },
+  "DP 578|2026-12-15T17:55:00Z": {
+   "number": "DP 578",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T17:55:00Z",
+   "actual": "2026-12-15T18:10:00Z"
   }
  },
  "fetched": [
@@ -54,6 +64,7 @@
   "2026-12-15T10:07:37Z",
   "2026-12-15T12:07:26Z",
   "2026-12-15T14:07:27Z",
-  "2026-12-15T16:07:24Z"
+  "2026-12-15T16:07:24Z",
+  "2026-12-15T18:07:27Z"
  ]
 }

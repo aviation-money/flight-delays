@@ -228,9 +228,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T16:10:00Z",
-   "actual": "2026-12-15T16:30:00Z"
+   "actual": "2026-12-15T17:10:00Z"
   },
   "S7 1074|2026-12-15T16:50:00Z": {
    "number": "S7 1074",
@@ -238,9 +238,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T16:50:00Z",
-   "actual": "2026-12-15T16:50:00Z"
+   "actual": "2026-12-15T17:43:00Z"
   },
   "SU 1215|2026-12-15T16:55:00Z": {
    "number": "SU 1215",
@@ -248,9 +248,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T16:55:00Z",
-   "actual": "2026-12-15T16:55:00Z"
+   "actual": "2026-12-15T17:40:00Z"
+  },
+  "C6 468|2026-12-15T17:35:00Z": {
+   "number": "C6 468",
+   "airline": "Centrum Air",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T17:35:00Z",
+   "actual": "2026-12-15T17:35:00Z"
+  },
+  "SU 1217|2026-12-15T18:55:00Z": {
+   "number": "SU 1217",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T18:55:00Z",
+   "actual": "2026-12-15T18:55:00Z"
   }
  },
  "fetched": [
@@ -264,6 +284,7 @@
   "2026-12-15T10:07:37Z",
   "2026-12-15T12:07:26Z",
   "2026-12-15T14:07:27Z",
-  "2026-12-15T16:07:24Z"
+  "2026-12-15T16:07:24Z",
+  "2026-12-15T18:07:27Z"
  ]
 }

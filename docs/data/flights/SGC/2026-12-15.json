@@ -234,7 +234,7 @@
   },
   "А4 6202|2026-12-15T14:15:00Z": {
    "number": "А4 6202",
-   "airline": "Azimut",
+   "airline": "Azimuth",
    "to": "Cheboksary",
    "to_name": "Cheboksary",
    "model": "Sukhoi Superjet 100",
@@ -260,7 +260,27 @@
    "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-15T16:55:00Z",
-   "actual": "2026-12-15T16:55:00Z"
+   "actual": "2026-12-15T16:58:00Z"
+  },
+  "KV 9912|2026-12-15T18:00:00Z": {
+   "number": "KV 9912",
+   "airline": "KrasAvia",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Yak 42",
+   "status": "Expected",
+   "scheduled": "2026-12-15T18:00:00Z",
+   "actual": "2026-12-15T18:00:00Z"
+  },
+  "IO 1222|2026-12-15T18:35:00Z": {
+   "number": "IO 1222",
+   "airline": "IrAero",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T18:35:00Z",
+   "actual": "2026-12-15T18:35:00Z"
   }
  },
  "fetched": [
@@ -274,6 +294,7 @@
   "2026-12-15T10:07:37Z",
   "2026-12-15T12:07:26Z",
   "2026-12-15T14:07:27Z",
-  "2026-12-15T16:07:24Z"
+  "2026-12-15T16:07:24Z",
+  "2026-12-15T18:07:27Z"
  ]
 }
