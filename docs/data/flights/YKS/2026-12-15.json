@@ -60,14 +60,14 @@
    "model": "An-24",
    "status": "Delayed",
    "scheduled": "2026-12-14T23:00:00Z",
-   "actual": "2026-12-15T02:15:00Z"
+   "actual": "2026-12-15T06:10:00Z"
   },
   "S7 3008|2026-12-14T23:15:00Z": {
    "number": "S7 3008",
    "airline": "S7",
    "to": "DME",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A320 NEO",
    "status": "Departed",
    "scheduled": "2026-12-14T23:15:00Z",
    "actual": "2026-12-15T01:22:00Z"
@@ -171,6 +171,26 @@
    "status": "Expected",
    "scheduled": "2026-12-15T05:00:00Z",
    "actual": "2026-12-15T05:00:00Z"
+  },
+  "PI 287|2026-12-15T06:20:00Z": {
+   "number": "PI 287",
+   "airline": "Polar",
+   "to": "Olekminsk",
+   "to_name": "Olekminsk",
+   "model": "Dhc8-300",
+   "status": "Expected",
+   "scheduled": "2026-12-15T06:20:00Z",
+   "actual": "2026-12-15T06:20:00Z"
+  },
+  "R3 415|2026-12-15T05:30:00Z": {
+   "number": "R3 415",
+   "airline": "Yakutia",
+   "to": "Deputatskiy",
+   "to_name": "Deputatskiy",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-15T05:30:00Z",
+   "actual": "2026-12-15T07:00:00Z"
   }
  },
  "fetched": [
@@ -180,6 +200,7 @@
   "2026-12-14T22:07:35Z",
   "2026-12-15T00:07:24Z",
   "2026-12-15T02:07:24Z",
-  "2026-12-15T04:07:33Z"
+  "2026-12-15T04:07:33Z",
+  "2026-12-15T06:07:24Z"
  ]
 }

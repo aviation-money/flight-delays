@@ -57,7 +57,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-8LJ",
    "status": "Departed",
    "scheduled": "2026-12-15T02:05:00Z",
    "actual": "2026-12-15T03:12:00Z"
@@ -78,9 +78,29 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T05:00:00Z",
-   "actual": "2026-12-15T05:00:00Z"
+   "actual": "2026-12-15T05:02:00Z"
+  },
+  "IO 306|2026-12-15T05:25:00Z": {
+   "number": "IO 306",
+   "airline": "IrAero",
+   "to": "Nizhneangarsk",
+   "to_name": "Nizhneangarsk",
+   "model": "An-24",
+   "status": "Departed",
+   "scheduled": "2026-12-15T05:25:00Z",
+   "actual": "2026-12-15T05:52:00Z"
+  },
+  "IO 314|2026-12-15T05:05:00Z": {
+   "number": "IO 314",
+   "airline": "IrAero",
+   "to": "Irkutsk",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T05:05:00Z",
+   "actual": "2026-12-15T06:05:00Z"
   }
  },
  "fetched": [
@@ -90,6 +110,7 @@
   "2026-12-14T22:07:35Z",
   "2026-12-15T00:07:24Z",
   "2026-12-15T02:07:24Z",
-  "2026-12-15T04:07:33Z"
+  "2026-12-15T04:07:33Z",
+  "2026-12-15T06:07:24Z"
  ]
 }

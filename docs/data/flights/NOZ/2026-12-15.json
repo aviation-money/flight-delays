@@ -47,10 +47,10 @@
    "airline": "Red Wings",
    "to": "SVX",
    "to_name": "Ekaterinburg",
-   "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Departed",
    "scheduled": "2026-12-15T04:00:00Z",
-   "actual": "2026-12-15T04:00:00Z"
+   "actual": "2026-12-15T03:46:00Z"
   },
   "KV 106|2026-12-15T04:40:00Z": {
    "number": "KV 106",
@@ -58,9 +58,9 @@
    "to": "KCY",
    "to_name": "Krasnoyarsk",
    "model": "ATR 42-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T04:40:00Z",
-   "actual": "2026-12-15T04:40:00Z"
+   "actual": "2026-12-15T04:32:00Z"
   },
   "S7 7010|2026-12-15T04:45:00Z": {
    "number": "S7 7010",
@@ -68,9 +68,19 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T04:45:00Z",
-   "actual": "2026-12-15T04:45:00Z"
+   "actual": "2026-12-15T04:47:00Z"
+  },
+  "2F 72015|2026-12-15T07:00:00Z": {
+   "number": "2F 72015",
+   "airline": "Two Taxi Aereo",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-15T07:00:00Z",
+   "actual": "2026-12-15T07:00:00Z"
   }
  },
  "fetched": [
@@ -79,6 +89,7 @@
   "2026-12-14T22:07:35Z",
   "2026-12-15T00:07:24Z",
   "2026-12-15T02:07:24Z",
-  "2026-12-15T04:07:33Z"
+  "2026-12-15T04:07:33Z",
+  "2026-12-15T06:07:24Z"
  ]
 }

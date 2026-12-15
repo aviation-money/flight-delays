@@ -28,9 +28,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-15T03:20:00Z",
-   "actual": "2026-12-15T03:50:00Z"
+   "actual": "2026-12-15T04:25:00Z"
   },
   "UTH 9920|2026-12-15T04:20:00Z": {
    "number": "UTH 9920",
@@ -38,9 +38,9 @@
    "to": "Novyy Port",
    "to_name": "Novyy Port",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T04:20:00Z",
-   "actual": "2026-12-15T04:20:00Z"
+   "actual": "2026-12-15T04:54:00Z"
   },
   "IO 218|2026-12-15T04:35:00Z": {
    "number": "IO 218",
@@ -48,9 +48,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T04:35:00Z",
-   "actual": "2026-12-15T04:35:00Z"
+   "actual": "2026-12-15T05:07:00Z"
   },
   "4G 260|2026-12-15T05:00:00Z": {
    "number": "4G 260",
@@ -61,6 +61,56 @@
    "status": "CheckIn",
    "scheduled": "2026-12-15T05:00:00Z",
    "actual": "2026-12-15T05:00:00Z"
+  },
+  "YC 317|2026-12-15T05:25:00Z": {
+   "number": "YC 317",
+   "airline": "Yamal",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-15T05:25:00Z",
+   "actual": "2026-12-15T05:27:00Z"
+  },
+  "UT 542|2026-12-15T05:45:00Z": {
+   "number": "UT 542",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-15T05:45:00Z",
+   "actual": "2026-12-15T05:49:00Z"
+  },
+  "4G 9845|2026-12-15T06:00:00Z": {
+   "number": "4G 9845",
+   "airline": "Gazpromavia",
+   "to": "NYM",
+   "to_name": "Nadym",
+   "model": "Mil Mi-8",
+   "status": "Expected",
+   "scheduled": "2026-12-15T06:00:00Z",
+   "actual": "2026-12-15T06:00:00Z"
+  },
+  "S7 7083|2026-12-15T06:10:00Z": {
+   "number": "S7 7083",
+   "airline": "S7",
+   "to": "NYM",
+   "to_name": "Nadym",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-15T06:10:00Z",
+   "actual": "2026-12-15T06:10:00Z"
+  },
+  "ЯЛ 41|2026-12-15T07:00:00Z": {
+   "number": "ЯЛ 41",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "KKQ",
+   "to_name": "Krasnoselkup",
+   "model": "Mil Mi-8",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T07:00:00Z",
+   "actual": "2026-12-15T07:00:00Z"
   }
  },
  "fetched": [
@@ -68,6 +118,7 @@
   "2026-12-14T22:07:35Z",
   "2026-12-15T00:07:24Z",
   "2026-12-15T02:07:24Z",
-  "2026-12-15T04:07:33Z"
+  "2026-12-15T04:07:33Z",
+  "2026-12-15T06:07:24Z"
  ]
 }

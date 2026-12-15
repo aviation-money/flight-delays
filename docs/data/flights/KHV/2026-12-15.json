@@ -168,7 +168,7 @@
    "to": "JMU",
    "to_name": "Jiamusi",
    "model": "Comac C909/ARJ21-700",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-15T03:55:00Z",
    "actual": "2026-12-15T03:55:00Z"
   },
@@ -178,7 +178,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-15T04:00:00Z",
    "actual": "2026-12-15T04:00:00Z"
   },
@@ -191,6 +191,26 @@
    "status": "Canceled",
    "scheduled": "2026-12-15T04:55:00Z",
    "actual": "2026-12-15T04:55:00Z"
+  },
+  "HZ 3102|2026-12-15T05:10:00Z": {
+   "number": "HZ 3102",
+   "airline": "Aurora",
+   "to": "Nikolayevsk-na-Amure Airport",
+   "to_name": "Nikolayevsk-na-Amure Airport",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Departed",
+   "scheduled": "2026-12-15T05:10:00Z",
+   "actual": "2026-12-15T05:24:00Z"
+  },
+  "S7 6513|2026-12-15T06:00:00Z": {
+   "number": "S7 6513",
+   "airline": "S7",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus Industrie А320",
+   "status": "Canceled",
+   "scheduled": "2026-12-15T06:00:00Z",
+   "actual": "2026-12-15T06:00:00Z"
   }
  },
  "fetched": [
@@ -201,6 +221,7 @@
   "2026-12-14T22:07:35Z",
   "2026-12-15T00:07:24Z",
   "2026-12-15T02:07:24Z",
-  "2026-12-15T04:07:33Z"
+  "2026-12-15T04:07:33Z",
+  "2026-12-15T06:07:24Z"
  ]
 }

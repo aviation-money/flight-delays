@@ -18,9 +18,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-15T04:10:00Z",
-   "actual": "2026-12-15T04:10:00Z"
+   "actual": "2026-12-15T04:40:00Z"
   },
   "SM 926|2026-12-15T05:05:00Z": {
    "number": "SM 926",
@@ -31,12 +31,23 @@
    "status": "Expected",
    "scheduled": "2026-12-15T05:05:00Z",
    "actual": "2026-12-15T05:05:00Z"
+  },
+  "DP 530|2026-12-15T06:50:00Z": {
+   "number": "DP 530",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Canceled",
+   "scheduled": "2026-12-15T06:50:00Z",
+   "actual": "2026-12-15T06:50:00Z"
   }
  },
  "fetched": [
   "2026-12-14T22:07:35Z",
   "2026-12-15T00:07:24Z",
   "2026-12-15T02:07:24Z",
-  "2026-12-15T04:07:33Z"
+  "2026-12-15T04:07:33Z",
+  "2026-12-15T06:07:24Z"
  ]
 }
