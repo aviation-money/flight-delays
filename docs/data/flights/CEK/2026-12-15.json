@@ -68,9 +68,9 @@
    "to": "Mineralnyye Vody",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-15T01:20:00Z",
-   "actual": "2026-12-15T10:00:00Z"
+   "actual": "2026-12-15T10:31:00Z"
   },
   "FV 6224|2026-12-15T01:05:00Z": {
    "number": "FV 6224",
@@ -87,7 +87,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-15T07:30:00Z",
    "actual": "2026-12-15T08:12:00Z"
@@ -98,9 +98,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-15T09:55:00Z",
-   "actual": "2026-12-15T10:25:00Z"
+   "actual": "2026-12-15T10:40:00Z"
+  },
+  "S7 5028|2026-12-15T12:15:00Z": {
+   "number": "S7 5028",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus",
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T12:15:00Z",
+   "actual": "2026-12-15T12:15:00Z"
+  },
+  "SU 1421|2026-12-15T12:30:00Z": {
+   "number": "SU 1421",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T12:30:00Z",
+   "actual": "2026-12-15T12:50:00Z"
   }
  },
  "fetched": [
@@ -111,6 +131,7 @@
   "2026-12-15T04:07:33Z",
   "2026-12-15T06:07:24Z",
   "2026-12-15T08:07:23Z",
-  "2026-12-15T10:07:37Z"
+  "2026-12-15T10:07:37Z",
+  "2026-12-15T12:07:26Z"
  ]
 }

@@ -158,14 +158,14 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Embraer 190",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-15T09:45:00Z",
-   "actual": "2026-12-15T09:45:00Z"
+   "actual": "2026-12-15T10:16:00Z"
   },
   "N4 731|2026-12-15T09:10:00Z": {
    "number": "N4 731",
    "airline": "Nordwind",
-   "to": "Kaliningrad",
+   "to": "KGD",
    "to_name": "Kaliningrad",
    "model": "Airbus A321",
    "status": "Departed",
@@ -178,9 +178,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T10:10:00Z",
-   "actual": "2026-12-15T10:10:00Z"
+   "actual": "2026-12-15T11:01:00Z"
   },
   "N4 250|2026-12-15T10:30:00Z": {
    "number": "N4 250",
@@ -188,9 +188,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-900",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T10:30:00Z",
-   "actual": "2026-12-15T10:30:00Z"
+   "actual": "2026-12-15T10:50:00Z"
   },
   "SU 1191|2026-12-15T10:20:00Z": {
    "number": "SU 1191",
@@ -198,9 +198,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T10:20:00Z",
-   "actual": "2026-12-15T11:00:00Z"
+   "actual": "2026-12-15T11:18:00Z"
   },
   "S7 5036|2026-12-15T11:05:00Z": {
    "number": "S7 5036",
@@ -208,9 +208,19 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T11:05:00Z",
-   "actual": "2026-12-15T11:05:00Z"
+   "actual": "2026-12-15T11:38:00Z"
+  },
+  "TK 430|2026-12-15T12:05:00Z": {
+   "number": "TK 430",
+   "airline": "Turkish",
+   "to": "Istanbul (Havalimani New)",
+   "to_name": "Istanbul (Havalimani New)",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-12-15T12:05:00Z",
+   "actual": "2026-12-15T11:58:00Z"
   }
  },
  "fetched": [
@@ -220,6 +230,7 @@
   "2026-12-15T04:07:33Z",
   "2026-12-15T06:07:24Z",
   "2026-12-15T08:07:23Z",
-  "2026-12-15T10:07:37Z"
+  "2026-12-15T10:07:37Z",
+  "2026-12-15T12:07:26Z"
  ]
 }
