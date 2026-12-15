@@ -357,10 +357,30 @@
    "airline": "Uzbekistan",
    "to": "TAS",
    "to_name": "Tashkent",
-   "model": null,
-   "status": "Expected",
+   "model": "Airbus A320 NEO",
+   "status": "Departed",
    "scheduled": "2026-12-15T17:00:00Z",
    "actual": "2026-12-15T17:51:00Z"
+  },
+  "A4 5087|2026-12-15T19:30:00Z": {
+   "number": "A4 5087",
+   "airline": "Azimuth",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T19:30:00Z",
+   "actual": "2026-12-15T19:30:00Z"
+  },
+  "DP 343|2026-12-15T19:55:00Z": {
+   "number": "DP 343",
+   "airline": "Pobeda",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-15T19:55:00Z",
+   "actual": "2026-12-15T19:55:00Z"
   }
  },
  "fetched": [
@@ -374,6 +394,7 @@
   "2026-12-15T12:07:26Z",
   "2026-12-15T14:07:27Z",
   "2026-12-15T16:07:24Z",
-  "2026-12-15T18:07:27Z"
+  "2026-12-15T18:07:27Z",
+  "2026-12-15T20:07:26Z"
  ]
 }
