@@ -58,9 +58,9 @@
    "to": "ZKP",
    "to_name": "Zyryanka",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-14T23:00:00Z",
-   "actual": "2026-12-15T06:10:00Z"
+   "actual": "2026-12-15T06:44:00Z"
   },
   "S7 3008|2026-12-14T23:15:00Z": {
    "number": "S7 3008",
@@ -178,9 +178,9 @@
    "to": "Olekminsk",
    "to_name": "Olekminsk",
    "model": "Dhc8-300",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-15T06:20:00Z",
-   "actual": "2026-12-15T06:20:00Z"
+   "actual": "2026-12-15T06:36:00Z"
   },
   "R3 415|2026-12-15T05:30:00Z": {
    "number": "R3 415",
@@ -188,9 +188,29 @@
    "to": "Deputatskiy",
    "to_name": "Deputatskiy",
    "model": null,
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-15T05:30:00Z",
-   "actual": "2026-12-15T07:00:00Z"
+   "actual": "2026-12-15T07:10:00Z"
+  },
+  "PI 9921|2026-12-15T07:50:00Z": {
+   "number": "PI 9921",
+   "airline": "Polar",
+   "to": "Khandyga",
+   "to_name": "Khandyga",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-15T07:50:00Z",
+   "actual": "2026-12-15T07:50:00Z"
+  },
+  "R3 736|2026-12-15T08:40:00Z": {
+   "number": "R3 736",
+   "airline": "Yakutia",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-700",
+   "status": "Expected",
+   "scheduled": "2026-12-15T08:40:00Z",
+   "actual": "2026-12-15T08:40:00Z"
   }
  },
  "fetched": [
@@ -201,6 +221,7 @@
   "2026-12-15T00:07:24Z",
   "2026-12-15T02:07:24Z",
   "2026-12-15T04:07:33Z",
-  "2026-12-15T06:07:24Z"
+  "2026-12-15T06:07:24Z",
+  "2026-12-15T08:07:23Z"
  ]
 }

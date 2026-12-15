@@ -177,10 +177,30 @@
    "airline": "Nordwind",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Airbus A321",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-15T05:20:00Z",
    "actual": "2026-12-15T05:23:00Z"
+  },
+  "SU 1505|2026-12-15T08:25:00Z": {
+   "number": "SU 1505",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-15T08:25:00Z",
+   "actual": "2026-12-15T08:25:00Z"
+  },
+  "UT 6327|2026-12-15T09:05:00Z": {
+   "number": "UT 6327",
+   "airline": "UTAir",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T09:05:00Z",
+   "actual": "2026-12-15T09:05:00Z"
   }
  },
  "fetched": [
@@ -189,6 +209,7 @@
   "2026-12-15T00:07:24Z",
   "2026-12-15T02:07:24Z",
   "2026-12-15T04:07:33Z",
-  "2026-12-15T06:07:24Z"
+  "2026-12-15T06:07:24Z",
+  "2026-12-15T08:07:23Z"
  ]
 }

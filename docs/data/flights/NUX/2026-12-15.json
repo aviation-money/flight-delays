@@ -108,9 +108,29 @@
    "to": "KKQ",
    "to_name": "Krasnoselkup",
    "model": "Mil Mi-8",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T07:00:00Z",
    "actual": "2026-12-15T07:00:00Z"
+  },
+  "S7 7083|2026-12-15T07:10:00Z": {
+   "number": "S7 7083",
+   "airline": "S7",
+   "to": "NYM",
+   "to_name": "Nadym",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-15T07:10:00Z",
+   "actual": "2026-12-15T07:20:00Z"
+  },
+  "РФ 9625|2026-12-15T08:00:00Z": {
+   "number": "РФ 9625",
+   "airline": "Ministry of Emergency Situations (Russia)",
+   "to": "Sabetta",
+   "to_name": "Sabetta",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-15T08:00:00Z",
+   "actual": "2026-12-15T08:00:00Z"
   }
  },
  "fetched": [
@@ -119,6 +139,7 @@
   "2026-12-15T00:07:24Z",
   "2026-12-15T02:07:24Z",
   "2026-12-15T04:07:33Z",
-  "2026-12-15T06:07:24Z"
+  "2026-12-15T06:07:24Z",
+  "2026-12-15T08:07:23Z"
  ]
 }
