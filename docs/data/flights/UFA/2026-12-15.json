@@ -308,9 +308,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T14:40:00Z",
-   "actual": "2026-12-15T14:40:00Z"
+   "actual": "2026-12-15T15:06:00Z"
   },
   "S7 5048|2026-12-15T14:55:00Z": {
    "number": "S7 5048",
@@ -318,9 +318,39 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T14:55:00Z",
    "actual": "2026-12-15T14:55:00Z"
+  },
+  "U6 2915|2026-12-15T15:25:00Z": {
+   "number": "U6 2915",
+   "airline": "Ural",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-15T15:25:00Z",
+   "actual": "2026-12-15T15:40:00Z"
+  },
+  "IO 1221|2026-12-15T15:20:00Z": {
+   "number": "IO 1221",
+   "airline": "IrAero",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-15T15:20:00Z",
+   "actual": "2026-12-15T15:46:00Z"
+  },
+  "UT 104|2026-12-15T15:45:00Z": {
+   "number": "UT 104",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-400",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T15:45:00Z",
+   "actual": "2026-12-15T16:30:00Z"
   }
  },
  "fetched": [
@@ -333,6 +363,7 @@
   "2026-12-15T08:07:23Z",
   "2026-12-15T10:07:37Z",
   "2026-12-15T12:07:26Z",
-  "2026-12-15T14:07:27Z"
+  "2026-12-15T14:07:27Z",
+  "2026-12-15T16:07:24Z"
  ]
 }

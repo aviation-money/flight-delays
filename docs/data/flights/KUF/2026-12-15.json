@@ -167,7 +167,7 @@
    "airline": "S7",
    "to": "OVB",
    "to_name": "Novosibirsk",
-   "model": "Embraer 170",
+   "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-12-15T11:25:00Z",
    "actual": "2026-12-15T11:46:00Z"
@@ -198,9 +198,9 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-15T14:00:00Z",
-   "actual": "2026-12-15T14:00:00Z"
+   "actual": "2026-12-15T14:08:00Z"
   },
   "SU 1211|2026-12-15T13:50:00Z": {
    "number": "SU 1211",
@@ -208,9 +208,49 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-15T13:50:00Z",
-   "actual": "2026-12-15T14:10:00Z"
+   "actual": "2026-12-15T14:39:00Z"
+  },
+  "DP 5582|2026-12-15T14:40:00Z": {
+   "number": "DP 5582",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-15T14:40:00Z",
+   "actual": "2026-12-15T15:49:00Z"
+  },
+  "5N 582|2026-12-15T16:10:00Z": {
+   "number": "5N 582",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T16:10:00Z",
+   "actual": "2026-12-15T16:30:00Z"
+  },
+  "S7 1074|2026-12-15T16:50:00Z": {
+   "number": "S7 1074",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T16:50:00Z",
+   "actual": "2026-12-15T16:50:00Z"
+  },
+  "SU 1215|2026-12-15T16:55:00Z": {
+   "number": "SU 1215",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T16:55:00Z",
+   "actual": "2026-12-15T16:55:00Z"
   }
  },
  "fetched": [
@@ -223,6 +263,7 @@
   "2026-12-15T08:07:23Z",
   "2026-12-15T10:07:37Z",
   "2026-12-15T12:07:26Z",
-  "2026-12-15T14:07:27Z"
+  "2026-12-15T14:07:27Z",
+  "2026-12-15T16:07:24Z"
  ]
 }

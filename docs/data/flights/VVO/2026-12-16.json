@@ -11,9 +11,30 @@
    "status": "Expected",
    "scheduled": "2026-12-15T18:10:00Z",
    "actual": "2026-12-15T14:00:00Z"
+  },
+  "S7 8318|2026-12-15T14:05:00Z": {
+   "number": "S7 8318",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-15T14:05:00Z",
+   "actual": "2026-12-15T14:14:00Z"
+  },
+  "HZ 5472|2026-12-15T15:50:00Z": {
+   "number": "HZ 5472",
+   "airline": "Aurora",
+   "to": "HRB",
+   "to_name": "Harbin",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-15T15:50:00Z",
+   "actual": "2026-12-15T15:50:00Z"
   }
  },
  "fetched": [
-  "2026-12-15T14:07:27Z"
+  "2026-12-15T14:07:27Z",
+  "2026-12-15T16:07:24Z"
  ]
 }
