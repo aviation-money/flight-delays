@@ -87,10 +87,10 @@
    "airline": "Turkish",
    "to": "IST",
    "to_name": "Istanbul",
-   "model": "Airbus A321",
-   "status": "GateClosed",
+   "model": "Airbus A330-300",
+   "status": "Departed",
    "scheduled": "2026-12-14T23:40:00Z",
-   "actual": "2026-12-14T23:55:00Z"
+   "actual": "2026-12-15T00:39:00Z"
   },
   "DP 731|2026-12-15T00:15:00Z": {
    "number": "DP 731",
@@ -98,9 +98,9 @@
    "to": "NCU",
    "to_name": "Nukus",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-15T00:15:00Z",
-   "actual": "2026-12-15T00:15:00Z"
+   "actual": "2026-12-15T00:47:00Z"
   },
   "PC 387|2026-12-15T00:10:00Z": {
    "number": "PC 387",
@@ -108,13 +108,54 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Airbus A321 NEO",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-15T00:10:00Z",
-   "actual": "2026-12-15T00:40:00Z"
+   "actual": "2026-12-15T01:50:00Z"
+  },
+  "VF 276|2026-12-14T23:50:00Z": {
+   "number": "VF 276",
+   "airline": "AJet",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-14T23:50:00Z",
+   "actual": "2026-12-15T01:35:00Z"
+  },
+  "PC 1577|2026-12-15T01:10:00Z": {
+   "number": "PC 1577",
+   "airline": "Pegasus",
+   "to": "AYT",
+   "to_name": "Antalya",
+   "model": "Airbus A320 NEO",
+   "status": "Departed",
+   "scheduled": "2026-12-15T01:10:00Z",
+   "actual": "2026-12-15T01:38:00Z"
+  },
+  "VF 588|2026-12-15T02:30:00Z": {
+   "number": "VF 588",
+   "airline": "AJet",
+   "to": "ESB",
+   "to_name": "Ankara",
+   "model": "Boeing 737 MAX 8",
+   "status": "Boarding",
+   "scheduled": "2026-12-15T02:30:00Z",
+   "actual": "2026-12-15T02:30:00Z"
+  },
+  "VF 278|2026-12-15T03:00:00Z": {
+   "number": "VF 278",
+   "airline": "AJet",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Boeing 737 MAX 8",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T03:00:00Z",
+   "actual": "2026-12-15T03:05:00Z"
   }
  },
  "fetched": [
   "2026-12-14T22:07:35Z",
-  "2026-12-15T00:07:24Z"
+  "2026-12-15T00:07:24Z",
+  "2026-12-15T02:07:24Z"
  ]
 }

@@ -31,12 +31,33 @@
    "status": "Expected",
    "scheduled": "2026-12-15T00:45:00Z",
    "actual": "2026-12-15T00:45:00Z"
+  },
+  "SU 1531|2026-12-15T02:00:00Z": {
+   "number": "SU 1531",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-15T02:00:00Z",
+   "actual": "2026-12-15T02:00:00Z"
+  },
+  "RT 548|2026-12-15T02:30:00Z": {
+   "number": "RT 548",
+   "airline": "UVT Aero",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Bombardier CRJ200",
+   "status": "Expected",
+   "scheduled": "2026-12-15T02:30:00Z",
+   "actual": "2026-12-15T02:30:00Z"
   }
  },
  "fetched": [
   "2026-12-14T18:07:26Z",
   "2026-12-14T20:07:25Z",
   "2026-12-14T22:07:35Z",
-  "2026-12-15T00:07:24Z"
+  "2026-12-15T00:07:24Z",
+  "2026-12-15T02:07:24Z"
  ]
 }

@@ -38,9 +38,49 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T23:30:00Z",
-   "actual": "2026-12-15T00:00:00Z"
+   "actual": "2026-12-15T01:12:00Z"
+  },
+  "SU 1731|2026-12-15T01:25:00Z": {
+   "number": "SU 1731",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A350-900",
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T01:25:00Z",
+   "actual": "2026-12-15T01:45:00Z"
+  },
+  "PTK 107|2026-12-14T22:00:00Z": {
+   "number": "PTK 107",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "An-26",
+   "status": "Delayed",
+   "scheduled": "2026-12-14T22:00:00Z",
+   "actual": "2026-12-15T03:00:00Z"
+  },
+  "PTK 139|2026-12-14T21:30:00Z": {
+   "number": "PTK 139",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Mil Mi-8",
+   "status": "Delayed",
+   "scheduled": "2026-12-14T21:30:00Z",
+   "actual": "2026-12-15T03:00:00Z"
+  },
+  "PTK 251|2026-12-14T23:15:00Z": {
+   "number": "PTK 251",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Yak 40",
+   "status": "Delayed",
+   "scheduled": "2026-12-14T23:15:00Z",
+   "actual": "2026-12-15T03:00:00Z"
   }
  },
  "fetched": [
@@ -50,6 +90,7 @@
   "2026-12-14T18:07:26Z",
   "2026-12-14T20:07:25Z",
   "2026-12-14T22:07:35Z",
-  "2026-12-15T00:07:24Z"
+  "2026-12-15T00:07:24Z",
+  "2026-12-15T02:07:24Z"
  ]
 }

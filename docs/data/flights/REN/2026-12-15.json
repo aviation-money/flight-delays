@@ -8,14 +8,25 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T01:05:00Z",
-   "actual": "2026-12-15T01:05:00Z"
+   "actual": "2026-12-15T01:15:00Z"
+  },
+  "FV 6454|2026-12-15T01:25:00Z": {
+   "number": "FV 6454",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-15T01:25:00Z",
+   "actual": "2026-12-15T01:52:00Z"
   }
  },
  "fetched": [
   "2026-12-14T20:07:25Z",
   "2026-12-14T22:07:35Z",
-  "2026-12-15T00:07:24Z"
+  "2026-12-15T00:07:24Z",
+  "2026-12-15T02:07:24Z"
  ]
 }

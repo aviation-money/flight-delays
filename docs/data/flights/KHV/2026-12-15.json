@@ -78,7 +78,7 @@
    "to": "OHO",
    "to_name": "Okhotsk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-12-14T23:20:00Z",
    "actual": "2026-12-14T23:20:00Z"
   },
@@ -98,9 +98,9 @@
    "to": "UUD",
    "to_name": "Ulan-Ude",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-15T00:10:00Z",
-   "actual": "2026-12-15T00:10:00Z"
+   "actual": "2026-12-15T00:15:00Z"
   },
   "АП 9224|2026-12-15T00:30:00Z": {
    "number": "АП 9224",
@@ -108,9 +108,9 @@
    "to": "Uorgalan",
    "to_name": "Uorgalan",
    "model": "An-26",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-15T00:30:00Z",
-   "actual": "2026-12-15T00:30:00Z"
+   "actual": "2026-12-15T00:38:00Z"
   },
   "S7 6220|2026-12-15T00:40:00Z": {
    "number": "S7 6220",
@@ -118,9 +118,9 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Airbus Industrie А320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-15T00:40:00Z",
-   "actual": "2026-12-15T00:40:00Z"
+   "actual": "2026-12-15T00:43:00Z"
   },
   "HZ 5612|2026-12-15T00:55:00Z": {
    "number": "HZ 5612",
@@ -131,6 +131,26 @@
    "status": "Expected",
    "scheduled": "2026-12-15T00:55:00Z",
    "actual": "2026-12-15T00:55:00Z"
+  },
+  "HZ 5684|2026-12-15T01:30:00Z": {
+   "number": "HZ 5684",
+   "airline": "Aurora",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-15T01:30:00Z",
+   "actual": "2026-12-15T01:42:00Z"
+  },
+  "SU 1711|2026-12-15T02:20:00Z": {
+   "number": "SU 1711",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-15T02:20:00Z",
+   "actual": "2026-12-15T02:20:00Z"
   }
  },
  "fetched": [
@@ -139,6 +159,7 @@
   "2026-12-14T18:07:26Z",
   "2026-12-14T20:07:25Z",
   "2026-12-14T22:07:35Z",
-  "2026-12-15T00:07:24Z"
+  "2026-12-15T00:07:24Z",
+  "2026-12-15T02:07:24Z"
  ]
 }

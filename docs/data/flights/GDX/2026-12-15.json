@@ -48,9 +48,9 @@
    "to": "KPW",
    "to_name": "Keperveem",
    "model": "An-24",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T23:00:00Z",
-   "actual": "2026-12-14T23:00:00Z"
+   "actual": "2026-12-15T00:13:00Z"
   },
   "СЛ 85|2026-12-14T23:05:00Z": {
    "number": "СЛ 85",
@@ -78,9 +78,9 @@
    "to": "Baimskaya",
    "to_name": "Baimskaya",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-14T23:45:00Z",
-   "actual": "2026-12-14T23:45:00Z"
+   "actual": "2026-12-15T00:20:00Z"
   },
   "IO 9703|2026-12-15T00:05:00Z": {
    "number": "IO 9703",
@@ -88,9 +88,9 @@
    "to": "Keperveem",
    "to_name": "Keperveem",
    "model": null,
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-15T00:05:00Z",
-   "actual": "2026-12-15T00:05:00Z"
+   "actual": "2026-12-15T01:05:00Z"
   },
   "IO 9705|2026-12-15T00:30:00Z": {
    "number": "IO 9705",
@@ -98,7 +98,7 @@
    "to": "Keperveem",
    "to_name": "Keperveem",
    "model": null,
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-15T00:30:00Z",
    "actual": "2026-12-15T00:30:00Z"
   },
@@ -108,9 +108,29 @@
    "to": "Keperveem",
    "to_name": "Keperveem",
    "model": null,
-   "status": "Expected",
+   "status": "Boarding",
    "scheduled": "2026-12-15T01:00:00Z",
    "actual": "2026-12-15T01:00:00Z"
+  },
+  "IO 9709|2026-12-15T01:30:00Z": {
+   "number": "IO 9709",
+   "airline": "IrAero",
+   "to": "Keperveem",
+   "to_name": "Keperveem",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-15T01:30:00Z",
+   "actual": "2026-12-15T01:30:00Z"
+  },
+  "IO 9659|2026-12-15T01:30:00Z": {
+   "number": "IO 9659",
+   "airline": "IrAero",
+   "to": "Kupol",
+   "to_name": "Kupol",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-15T01:30:00Z",
+   "actual": "2026-12-15T01:30:00Z"
   }
  },
  "fetched": [
@@ -119,6 +139,7 @@
   "2026-12-14T18:07:26Z",
   "2026-12-14T20:07:25Z",
   "2026-12-14T22:07:35Z",
-  "2026-12-15T00:07:24Z"
+  "2026-12-15T00:07:24Z",
+  "2026-12-15T02:07:24Z"
  ]
 }

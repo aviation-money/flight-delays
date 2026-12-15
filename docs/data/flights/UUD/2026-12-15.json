@@ -38,9 +38,29 @@
    "to": "NOZ",
    "to_name": "Novokuznetsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-15T00:25:00Z",
-   "actual": "2026-12-15T00:25:00Z"
+   "actual": "2026-12-15T00:36:00Z"
+  },
+  "S7 3034|2026-12-15T02:30:00Z": {
+   "number": "S7 3034",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-15T02:30:00Z",
+   "actual": "2026-12-15T02:05:00Z"
+  },
+  "SU 1455|2026-12-15T02:05:00Z": {
+   "number": "SU 1455",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T02:05:00Z",
+   "actual": "2026-12-15T02:05:00Z"
   }
  },
  "fetched": [
@@ -48,6 +68,7 @@
   "2026-12-14T18:07:26Z",
   "2026-12-14T20:07:25Z",
   "2026-12-14T22:07:35Z",
-  "2026-12-15T00:07:24Z"
+  "2026-12-15T00:07:24Z",
+  "2026-12-15T02:07:24Z"
  ]
 }
