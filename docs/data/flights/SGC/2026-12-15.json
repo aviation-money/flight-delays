@@ -8,13 +8,34 @@
    "to": "UUA",
    "to_name": "Bugulma",
    "model": "Bombardier CRJ200",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-14T19:40:00Z",
-   "actual": "2026-12-14T21:50:00Z"
+   "actual": "2026-12-14T22:10:00Z"
+  },
+  "FV 6442|2026-12-15T00:10:00Z": {
+   "number": "FV 6442",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T00:10:00Z",
+   "actual": "2026-12-15T00:10:00Z"
+  },
+  "UT 6487|2026-12-15T00:35:00Z": {
+   "number": "UT 6487",
+   "airline": "UTAir",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T00:35:00Z",
+   "actual": "2026-12-15T00:35:00Z"
   }
  },
  "fetched": [
   "2026-12-14T20:07:25Z",
-  "2026-12-14T22:07:35Z"
+  "2026-12-14T22:07:35Z",
+  "2026-12-15T00:07:24Z"
  ]
 }

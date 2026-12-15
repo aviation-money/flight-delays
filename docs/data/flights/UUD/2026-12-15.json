@@ -21,12 +21,33 @@
    "status": "Departed",
    "scheduled": "2026-12-14T21:40:00Z",
    "actual": "2026-12-14T21:43:00Z"
+  },
+  "S7 3032|2026-12-14T23:00:00Z": {
+   "number": "S7 3032",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-14T23:00:00Z",
+   "actual": "2026-12-14T23:30:00Z"
+  },
+  "WZ 5038|2026-12-15T00:25:00Z": {
+   "number": "WZ 5038",
+   "airline": "Red Wings",
+   "to": "NOZ",
+   "to_name": "Novokuznetsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T00:25:00Z",
+   "actual": "2026-12-15T00:25:00Z"
   }
  },
  "fetched": [
   "2026-12-14T16:07:25Z",
   "2026-12-14T18:07:26Z",
   "2026-12-14T20:07:25Z",
-  "2026-12-14T22:07:35Z"
+  "2026-12-14T22:07:35Z",
+  "2026-12-15T00:07:24Z"
  ]
 }

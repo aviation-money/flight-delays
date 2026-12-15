@@ -1,10 +1,32 @@
 {
  "airport": "BAX",
  "date": "2026-12-15",
- "flights": {},
+ "flights": {
+  "DP 6532|2026-12-14T22:45:00Z": {
+   "number": "DP 6532",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-14T22:45:00Z",
+   "actual": "2026-12-15T00:40:00Z"
+  },
+  "S7 2602|2026-12-15T00:50:00Z": {
+   "number": "S7 2602",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-15T00:50:00Z",
+   "actual": "2026-12-15T01:05:00Z"
+  }
+ },
  "fetched": [
   "2026-12-14T18:07:26Z",
   "2026-12-14T20:07:25Z",
-  "2026-12-14T22:07:35Z"
+  "2026-12-14T22:07:35Z",
+  "2026-12-15T00:07:24Z"
  ]
 }
