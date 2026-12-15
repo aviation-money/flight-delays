@@ -1,10 +1,62 @@
 {
  "airport": "YKS",
  "date": "2026-12-16",
- "flights": {},
+ "flights": {
+  "S7 6402|2026-12-15T21:25:00Z": {
+   "number": "S7 6402",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-15T21:25:00Z",
+   "actual": "2026-12-15T21:32:00Z"
+  },
+  "IO 9195|2026-12-15T22:00:00Z": {
+   "number": "IO 9195",
+   "airline": "IrAero",
+   "to": "Belaya Gora",
+   "to_name": "Belaya Gora",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-15T22:00:00Z",
+   "actual": "2026-12-15T22:00:00Z"
+  },
+  "PI 213|2026-12-15T22:20:00Z": {
+   "number": "PI 213",
+   "airline": "Polar",
+   "to": "BQJ",
+   "to_name": "Batagay",
+   "model": "Dhc8-300",
+   "status": "Expected",
+   "scheduled": "2026-12-15T22:20:00Z",
+   "actual": "2026-12-15T22:20:00Z"
+  },
+  "R3 479|2026-12-15T22:40:00Z": {
+   "number": "R3 479",
+   "airline": "Yakutia",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-700",
+   "status": "Expected",
+   "scheduled": "2026-12-15T22:40:00Z",
+   "actual": "2026-12-15T22:40:00Z"
+  },
+  "IO 9718|2026-12-15T23:00:00Z": {
+   "number": "IO 9718",
+   "airline": "IrAero",
+   "to": "Chokurdakh",
+   "to_name": "Chokurdakh",
+   "model": null,
+   "status": "Canceled",
+   "scheduled": "2026-12-15T23:00:00Z",
+   "actual": "2026-12-15T23:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-15T16:07:24Z",
   "2026-12-15T18:07:27Z",
-  "2026-12-15T20:07:26Z"
+  "2026-12-15T20:07:26Z",
+  "2026-12-15T22:07:24Z"
  ]
 }

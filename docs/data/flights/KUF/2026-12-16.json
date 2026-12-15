@@ -1,8 +1,30 @@
 {
  "airport": "KUF",
  "date": "2026-12-16",
- "flights": {},
+ "flights": {
+  "UT 478|2026-12-15T21:35:00Z": {
+   "number": "UT 478",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-15T21:35:00Z",
+   "actual": "2026-12-15T21:55:00Z"
+  },
+  "NE 441|2026-12-15T22:05:00Z": {
+   "number": "NE 441",
+   "airline": "Nesma",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T22:05:00Z",
+   "actual": "2026-12-15T22:05:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-15T20:07:26Z"
+  "2026-12-15T20:07:26Z",
+  "2026-12-15T22:07:24Z"
  ]
 }
