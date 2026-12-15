@@ -88,7 +88,7 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-15T07:20:00Z",
    "actual": "2026-12-15T07:50:00Z"
   },
@@ -98,9 +98,49 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-15T05:35:00Z",
-   "actual": "2026-12-15T08:45:00Z"
+   "actual": "2026-12-15T08:43:00Z"
+  },
+  "SU 1123|2026-12-15T09:16:00Z": {
+   "number": "SU 1123",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-15T09:16:00Z",
+   "actual": "2026-12-15T09:16:00Z"
+  },
+  "FV 6729|2026-12-15T10:00:00Z": {
+   "number": "FV 6729",
+   "airline": "Rossiya",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T10:00:00Z",
+   "actual": "2026-12-15T10:00:00Z"
+  },
+  "S7 5104|2026-12-15T10:10:00Z": {
+   "number": "S7 5104",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-15T10:10:00Z",
+   "actual": "2026-12-15T10:10:00Z"
+  },
+  "EY 858|2026-12-15T10:25:00Z": {
+   "number": "EY 858",
+   "airline": "Etihad",
+   "to": "AUH",
+   "to_name": "Abu Dhabi",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-15T10:25:00Z",
+   "actual": "2026-12-15T10:25:00Z"
   }
  },
  "fetched": [
@@ -109,6 +149,7 @@
   "2026-12-15T02:07:24Z",
   "2026-12-15T04:07:33Z",
   "2026-12-15T06:07:24Z",
-  "2026-12-15T08:07:23Z"
+  "2026-12-15T08:07:23Z",
+  "2026-12-15T10:07:37Z"
  ]
 }

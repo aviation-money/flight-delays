@@ -98,9 +98,69 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-15T08:00:00Z",
-   "actual": "2026-12-15T08:00:00Z"
+   "actual": "2026-12-15T08:22:00Z"
+  },
+  "UT 6190|2026-12-15T09:40:00Z": {
+   "number": "UT 6190",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T09:40:00Z",
+   "actual": "2026-12-15T09:40:00Z"
+  },
+  "U6 9875|2026-12-15T08:15:00Z": {
+   "number": "U6 9875",
+   "airline": "Ural",
+   "to": "NOJ",
+   "to_name": "Noyabrsk",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T08:15:00Z",
+   "actual": "2026-12-15T09:40:00Z"
+  },
+  "5N 532|2026-12-15T09:50:00Z": {
+   "number": "5N 532",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-15T09:50:00Z",
+   "actual": "2026-12-15T09:50:00Z"
+  },
+  "SU 1605|2026-12-15T09:55:00Z": {
+   "number": "SU 1605",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-15T09:55:00Z",
+   "actual": "2026-12-15T10:15:00Z"
+  },
+  "FV 6390|2026-12-15T08:25:00Z": {
+   "number": "FV 6390",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-900",
+   "status": "Boarding",
+   "scheduled": "2026-12-15T08:25:00Z",
+   "actual": "2026-12-15T10:25:00Z"
+  },
+  "S7 5044|2026-12-15T10:25:00Z": {
+   "number": "S7 5044",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Canceled",
+   "scheduled": "2026-12-15T10:25:00Z",
+   "actual": "2026-12-15T10:25:00Z"
   }
  },
  "fetched": [
@@ -110,6 +170,7 @@
   "2026-12-15T02:07:24Z",
   "2026-12-15T04:07:33Z",
   "2026-12-15T06:07:24Z",
-  "2026-12-15T08:07:23Z"
+  "2026-12-15T08:07:23Z",
+  "2026-12-15T10:07:37Z"
  ]
 }
