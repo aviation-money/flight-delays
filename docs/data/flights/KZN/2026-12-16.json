@@ -18,9 +18,9 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "Embraer 190",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-15T22:00:00Z",
-   "actual": "2026-12-15T22:00:00Z"
+   "actual": "2026-12-15T22:07:00Z"
   },
   "FZ 974|2026-12-15T22:10:00Z": {
    "number": "FZ 974",
@@ -28,12 +28,23 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-15T22:10:00Z",
-   "actual": "2026-12-15T22:30:00Z"
+   "actual": "2026-12-15T23:23:00Z"
+  },
+  "NE 651|2026-12-16T00:50:00Z": {
+   "number": "NE 651",
+   "airline": "Nesma",
+   "to": "Hurghada",
+   "to_name": "Hurghada",
+   "model": "Airbus A320",
+   "status": "Canceled",
+   "scheduled": "2026-12-16T00:50:00Z",
+   "actual": "2026-12-16T00:50:00Z"
   }
  },
  "fetched": [
-  "2026-12-15T22:07:24Z"
+  "2026-12-15T22:07:24Z",
+  "2026-12-16T00:07:33Z"
  ]
 }
