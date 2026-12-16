@@ -108,9 +108,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T12:10:00Z",
-   "actual": "2026-12-16T12:10:00Z"
+   "actual": "2026-12-16T12:54:00Z"
   },
   "RT 231|2026-12-16T09:30:00Z": {
    "number": "RT 231",
@@ -118,9 +118,29 @@
    "to": "KGP",
    "to_name": "Kogalym",
    "model": "Bombardier",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T09:30:00Z",
-   "actual": "2026-12-16T12:50:00Z"
+   "actual": "2026-12-16T13:00:00Z"
+  },
+  "5G 777|2026-12-16T13:15:00Z": {
+   "number": "5G 777",
+   "airline": "Shirak Avia",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-16T13:15:00Z",
+   "actual": "2026-12-16T13:29:00Z"
+  },
+  "N4 883|2026-12-16T13:25:00Z": {
+   "number": "N4 883",
+   "airline": "Nordwind",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-16T13:25:00Z",
+   "actual": "2026-12-16T13:40:00Z"
   }
  },
  "fetched": [
@@ -132,6 +152,7 @@
   "2026-12-16T06:07:30Z",
   "2026-12-16T08:07:27Z",
   "2026-12-16T10:07:29Z",
-  "2026-12-16T12:07:32Z"
+  "2026-12-16T12:07:32Z",
+  "2026-12-16T14:07:25Z"
  ]
 }

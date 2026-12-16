@@ -78,9 +78,19 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T13:00:00Z",
-   "actual": "2026-12-16T13:00:00Z"
+   "actual": "2026-12-16T12:56:00Z"
+  },
+  "D2 9770|2026-12-16T14:30:00Z": {
+   "number": "D2 9770",
+   "airline": "Severstal Aircompany",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "CRJ200LR",
+   "status": "Expected",
+   "scheduled": "2026-12-16T14:30:00Z",
+   "actual": "2026-12-16T14:30:00Z"
   }
  },
  "fetched": [
@@ -91,6 +101,7 @@
   "2026-12-16T06:07:30Z",
   "2026-12-16T08:07:27Z",
   "2026-12-16T10:07:29Z",
-  "2026-12-16T12:07:32Z"
+  "2026-12-16T12:07:32Z",
+  "2026-12-16T14:07:25Z"
  ]
 }

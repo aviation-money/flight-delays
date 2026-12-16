@@ -148,9 +148,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T11:30:00Z",
-   "actual": "2026-12-16T11:30:00Z"
+   "actual": "2026-12-16T12:10:00Z"
   },
   "UT 352|2026-12-16T13:00:00Z": {
    "number": "UT 352",
@@ -158,9 +158,19 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T13:00:00Z",
-   "actual": "2026-12-16T13:00:00Z"
+   "actual": "2026-12-16T13:13:00Z"
+  },
+  "UT 315|2026-12-16T13:40:00Z": {
+   "number": "UT 315",
+   "airline": "UTAir",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-12-16T13:40:00Z",
+   "actual": "2026-12-16T13:44:00Z"
   }
  },
  "fetched": [
@@ -172,6 +182,7 @@
   "2026-12-16T06:07:30Z",
   "2026-12-16T08:07:27Z",
   "2026-12-16T10:07:29Z",
-  "2026-12-16T12:07:32Z"
+  "2026-12-16T12:07:32Z",
+  "2026-12-16T14:07:25Z"
  ]
 }
