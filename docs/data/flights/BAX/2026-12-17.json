@@ -1,9 +1,21 @@
 {
  "airport": "BAX",
  "date": "2026-12-17",
- "flights": {},
+ "flights": {
+  "DP 6532|2026-12-16T22:45:00Z": {
+   "number": "DP 6532",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T22:45:00Z",
+   "actual": "2026-12-16T22:45:00Z"
+  }
+ },
  "fetched": [
   "2026-12-16T18:07:25Z",
-  "2026-12-16T20:08:14Z"
+  "2026-12-16T20:08:14Z",
+  "2026-12-16T22:07:26Z"
  ]
 }

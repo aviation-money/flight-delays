@@ -18,9 +18,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-16T20:05:00Z",
-   "actual": "2026-12-16T20:05:00Z"
+   "actual": "2026-12-16T20:49:00Z"
   },
   "UT 6113|2026-12-16T20:25:00Z": {
    "number": "UT 6113",
@@ -28,12 +28,33 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "Boeing 737-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-16T20:25:00Z",
-   "actual": "2026-12-16T20:25:00Z"
+   "actual": "2026-12-16T20:30:00Z"
+  },
+  "HY 9858|2026-12-16T19:35:00Z": {
+   "number": "HY 9858",
+   "airline": "Uzbekistan",
+   "to": "NMA",
+   "to_name": "Namangan",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-16T19:35:00Z",
+   "actual": "2026-12-16T21:56:00Z"
+  },
+  "Y7 4011|2026-12-16T22:15:00Z": {
+   "number": "Y7 4011",
+   "airline": "NordStar",
+   "to": "NSK",
+   "to_name": "Norilsk",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-16T22:15:00Z",
+   "actual": "2026-12-16T22:15:00Z"
   }
  },
  "fetched": [
-  "2026-12-16T20:08:14Z"
+  "2026-12-16T20:08:14Z",
+  "2026-12-16T22:07:26Z"
  ]
 }

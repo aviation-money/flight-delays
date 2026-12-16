@@ -28,7 +28,7 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T16:55:00Z",
    "actual": "2026-12-16T17:20:00Z"
   },
@@ -38,7 +38,7 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T17:10:00Z",
    "actual": "2026-12-16T17:14:00Z"
   },
@@ -70,7 +70,7 @@
    "model": "Airbus A320 NEO",
    "status": "Expected",
    "scheduled": "2026-12-16T20:15:00Z",
-   "actual": "2026-12-16T20:15:00Z"
+   "actual": "2026-12-16T20:20:00Z"
   },
   "S7 5202|2026-12-16T20:35:00Z": {
    "number": "S7 5202",
@@ -80,7 +80,7 @@
    "model": "Airbus A320",
    "status": "Expected",
    "scheduled": "2026-12-16T20:35:00Z",
-   "actual": "2026-12-16T20:35:00Z"
+   "actual": "2026-12-16T20:55:00Z"
   },
   "SU 644|2026-12-16T21:00:00Z": {
    "number": "SU 644",
@@ -90,13 +90,64 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-16T21:00:00Z",
-   "actual": "2026-12-16T21:00:00Z"
+   "actual": "2026-12-16T21:06:00Z"
+  },
+  "S7 6404|2026-12-16T21:45:00Z": {
+   "number": "S7 6404",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-16T21:45:00Z",
+   "actual": "2026-12-16T21:45:00Z"
+  },
+  "HZ 5600|2026-12-16T22:00:00Z": {
+   "number": "HZ 5600",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-16T22:00:00Z",
+   "actual": "2026-12-16T22:00:00Z"
+  },
+  "U6 572|2026-12-16T22:20:00Z": {
+   "number": "U6 572",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-16T22:20:00Z",
+   "actual": "2026-12-16T22:20:00Z"
+  },
+  "HZ 517|2026-12-16T23:00:00Z": {
+   "number": "HZ 517",
+   "airline": "Aurora",
+   "to": "KVR",
+   "to_name": "Kavalerovo",
+   "model": "De Havilland Canada DHC-6 Twin Otter",
+   "status": "Expected",
+   "scheduled": "2026-12-16T23:00:00Z",
+   "actual": "2026-12-16T23:00:00Z"
+  },
+  "S7 6203|2026-12-16T23:05:00Z": {
+   "number": "S7 6203",
+   "airline": "S7",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-16T23:05:00Z",
+   "actual": "2026-12-16T23:05:00Z"
   }
  },
  "fetched": [
   "2026-12-16T14:07:25Z",
   "2026-12-16T16:07:32Z",
   "2026-12-16T18:07:25Z",
-  "2026-12-16T20:08:14Z"
+  "2026-12-16T20:08:14Z",
+  "2026-12-16T22:07:26Z"
  ]
 }
