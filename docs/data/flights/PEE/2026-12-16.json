@@ -8,9 +8,9 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-15T23:10:00Z",
-   "actual": "2026-12-16T00:05:00Z"
+   "actual": "2026-12-16T00:34:00Z"
   },
   "DP 434|2026-12-16T00:50:00Z": {
    "number": "DP 434",
@@ -18,9 +18,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Delayed",
    "scheduled": "2026-12-16T00:50:00Z",
-   "actual": "2026-12-16T00:50:00Z"
+   "actual": "2026-12-16T02:30:00Z"
   },
   "DP 6512|2026-12-16T01:00:00Z": {
    "number": "DP 6512",
@@ -28,14 +28,25 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Delayed",
    "scheduled": "2026-12-16T01:00:00Z",
-   "actual": "2026-12-16T01:00:00Z"
+   "actual": "2026-12-16T02:30:00Z"
+  },
+  "SU 1395|2026-12-16T02:20:00Z": {
+   "number": "SU 1395",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Expected",
+   "scheduled": "2026-12-16T02:20:00Z",
+   "actual": "2026-12-16T02:20:00Z"
   }
  },
  "fetched": [
   "2026-12-15T20:07:26Z",
   "2026-12-15T22:07:24Z",
-  "2026-12-16T00:07:33Z"
+  "2026-12-16T00:07:33Z",
+  "2026-12-16T02:07:23Z"
  ]
 }

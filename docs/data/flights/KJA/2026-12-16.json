@@ -38,7 +38,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-15T21:15:00Z",
    "actual": null
   },
@@ -58,7 +58,7 @@
    "to": "BKK",
    "to_name": "Bangkok",
    "model": "Boeing 737-800",
-   "status": "Unknown",
+   "status": "Expected",
    "scheduled": "2026-12-15T23:10:00Z",
    "actual": null
   },
@@ -67,7 +67,7 @@
    "airline": "Aeroflot",
    "to": "KRR",
    "to_name": "Krasnodar",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-8MC",
    "status": "Unknown",
    "scheduled": "2026-12-15T23:45:00Z",
    "actual": null
@@ -87,7 +87,7 @@
    "airline": "UTAir",
    "to": "VKO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737",
    "status": "Expected",
    "scheduled": "2026-12-16T00:10:00Z",
    "actual": null
@@ -161,12 +161,93 @@
    "status": "Expected",
    "scheduled": "2026-12-16T01:05:00Z",
    "actual": null
+  },
+  "FV 6881|2026-12-16T01:20:00Z": {
+   "number": "FV 6881",
+   "airline": "Rossiya",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Unknown",
+   "scheduled": "2026-12-16T01:20:00Z",
+   "actual": null
+  },
+  "KV 107|2026-12-16T01:35:00Z": {
+   "number": "KV 107",
+   "airline": "KrasAvia",
+   "to": "RGK",
+   "to_name": "Gorno-Altaysk",
+   "model": "ATR 42-500",
+   "status": "Unknown",
+   "scheduled": "2026-12-16T01:35:00Z",
+   "actual": null
+  },
+  "FV 6879|2026-12-16T01:35:00Z": {
+   "number": "FV 6879",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-16T01:35:00Z",
+   "actual": null
+  },
+  "UT 6161|2026-12-16T01:40:00Z": {
+   "number": "UT 6161",
+   "airline": "UTAir",
+   "to": "Norilsk",
+   "to_name": "Norilsk",
+   "model": "Boeing 737-400",
+   "status": "Unknown",
+   "scheduled": "2026-12-16T01:40:00Z",
+   "actual": null
+  },
+  "FV 5755|2026-12-16T02:00:00Z": {
+   "number": "FV 5755",
+   "airline": "Rossiya",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-16T02:00:00Z",
+   "actual": null
+  },
+  "FV 2455|2026-12-16T02:45:00Z": {
+   "number": "FV 2455",
+   "airline": "Rossiya",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-16T02:45:00Z",
+   "actual": null
+  },
+  "KV 215|2026-12-16T02:45:00Z": {
+   "number": "KV 215",
+   "airline": "KrasAvia",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Yak 42",
+   "status": "Unknown",
+   "scheduled": "2026-12-16T02:45:00Z",
+   "actual": null
+  },
+  "S7 5306|2026-12-16T03:00:00Z": {
+   "number": "S7 5306",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-16T03:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-15T18:07:27Z",
   "2026-12-15T20:07:26Z",
   "2026-12-15T22:07:24Z",
-  "2026-12-16T00:07:33Z"
+  "2026-12-16T00:07:33Z",
+  "2026-12-16T02:07:23Z"
  ]
 }

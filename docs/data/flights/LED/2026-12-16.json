@@ -15,8 +15,8 @@
   "FV 6453|2026-12-15T21:35:00Z": {
    "number": "FV 6453",
    "airline": "Rossiya",
-   "to": "REN",
-   "to_name": "Orenburg",
+   "to": "MQF",
+   "to_name": "Magnitogorsk",
    "model": "Airbus A319",
    "status": "Departed",
    "scheduled": "2026-12-15T21:35:00Z",
@@ -128,9 +128,9 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Airbus A330-300",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-15T22:10:00Z",
-   "actual": "2026-12-15T23:40:00Z"
+   "actual": "2026-12-16T00:06:00Z"
   },
   "PC 397|2026-12-15T23:30:00Z": {
    "number": "PC 397",
@@ -138,9 +138,9 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-15T23:30:00Z",
-   "actual": "2026-12-15T23:55:00Z"
+   "actual": "2026-12-16T00:06:00Z"
   },
   "NE 691|2026-12-16T00:05:00Z": {
    "number": "NE 691",
@@ -148,9 +148,9 @@
    "to": "HRG",
    "to_name": "Hurghada",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T00:05:00Z",
-   "actual": "2026-12-16T00:05:00Z"
+   "actual": "2026-12-16T00:31:00Z"
   },
   "YC 846|2026-12-16T00:20:00Z": {
    "number": "YC 846",
@@ -158,9 +158,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T00:20:00Z",
-   "actual": "2026-12-16T00:20:00Z"
+   "actual": "2026-12-16T00:27:00Z"
   },
   "VF 292|2026-12-16T00:35:00Z": {
    "number": "VF 292",
@@ -168,13 +168,34 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T00:35:00Z",
-   "actual": "2026-12-16T00:35:00Z"
+   "actual": "2026-12-16T00:37:00Z"
+  },
+  "SZ 204|2026-12-16T01:20:00Z": {
+   "number": "SZ 204",
+   "airline": "Somon Air",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-16T01:20:00Z",
+   "actual": "2026-12-16T01:04:00Z"
+  },
+  "7R 297|2026-12-16T01:10:00Z": {
+   "number": "7R 297",
+   "airline": "RusLine",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Canadair CRJ 200",
+   "status": "Departed",
+   "scheduled": "2026-12-16T01:10:00Z",
+   "actual": "2026-12-16T01:07:00Z"
   }
  },
  "fetched": [
   "2026-12-15T22:07:24Z",
-  "2026-12-16T00:07:33Z"
+  "2026-12-16T00:07:33Z",
+  "2026-12-16T02:07:23Z"
  ]
 }

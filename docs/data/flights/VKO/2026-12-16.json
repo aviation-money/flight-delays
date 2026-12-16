@@ -97,10 +97,10 @@
    "airline": "Turkish",
    "to": "IST",
    "to_name": "Istanbul",
-   "model": "Airbus A321",
-   "status": "GateClosed",
+   "model": "Airbus A330",
+   "status": "Departed",
    "scheduled": "2026-12-15T23:40:00Z",
-   "actual": "2026-12-15T23:45:00Z"
+   "actual": "2026-12-16T00:24:00Z"
   },
   "VF 276|2026-12-15T23:50:00Z": {
    "number": "VF 276",
@@ -108,9 +108,9 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-15T23:50:00Z",
-   "actual": "2026-12-16T00:05:00Z"
+   "actual": "2026-12-16T00:42:00Z"
   },
   "PC 387|2026-12-16T00:10:00Z": {
    "number": "PC 387",
@@ -118,9 +118,9 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Airbus A321 NEO",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-16T00:10:00Z",
-   "actual": "2026-12-16T00:10:00Z"
+   "actual": "2026-12-16T00:48:00Z"
   },
   "UT 559B|2026-12-15T23:00:00Z": {
    "number": "UT 559B",
@@ -128,9 +128,9 @@
    "to": "MCX",
    "to_name": "Makhachkala",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Canceled",
    "scheduled": "2026-12-15T23:00:00Z",
-   "actual": "2026-12-16T00:15:00Z"
+   "actual": "2026-12-16T03:00:00Z"
   },
   "DP 731|2026-12-16T00:15:00Z": {
    "number": "DP 731",
@@ -138,13 +138,54 @@
    "to": "NCU",
    "to_name": "Nukus",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-16T00:15:00Z",
-   "actual": "2026-12-16T00:15:00Z"
+   "actual": "2026-12-16T00:44:00Z"
+  },
+  "PC 1577|2026-12-16T01:10:00Z": {
+   "number": "PC 1577",
+   "airline": "Pegasus",
+   "to": "AYT",
+   "to_name": "Antalya",
+   "model": "Airbus A320 NEO",
+   "status": "Departed",
+   "scheduled": "2026-12-16T01:10:00Z",
+   "actual": "2026-12-16T01:17:00Z"
+  },
+  "PC 1521|2026-12-16T01:10:00Z": {
+   "number": "PC 1521",
+   "airline": "Pegasus",
+   "to": "ADB",
+   "to_name": "İzmir",
+   "model": "Airbus A320 NEO",
+   "status": "GateClosed",
+   "scheduled": "2026-12-16T01:10:00Z",
+   "actual": "2026-12-16T01:45:00Z"
+  },
+  "VF 588|2026-12-16T02:30:00Z": {
+   "number": "VF 588",
+   "airline": "AJet",
+   "to": "ESB",
+   "to_name": "Ankara",
+   "model": "Boeing 737 MAX 8",
+   "status": "Boarding",
+   "scheduled": "2026-12-16T02:30:00Z",
+   "actual": "2026-12-16T02:30:00Z"
+  },
+  "VF 278|2026-12-16T03:00:00Z": {
+   "number": "VF 278",
+   "airline": "AJet",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Boeing 737 MAX 8",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T03:00:00Z",
+   "actual": "2026-12-16T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-15T22:07:24Z",
-  "2026-12-16T00:07:33Z"
+  "2026-12-16T00:07:33Z",
+  "2026-12-16T02:07:23Z"
  ]
 }

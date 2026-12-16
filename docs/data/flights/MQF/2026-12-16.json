@@ -21,11 +21,42 @@
    "status": "Departed",
    "scheduled": "2026-12-15T20:10:00Z",
    "actual": "2026-12-15T20:13:00Z"
+  },
+  "SU 1429|2026-12-16T01:15:00Z": {
+   "number": "SU 1429",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Delayed",
+   "scheduled": "2026-12-16T01:15:00Z",
+   "actual": "2026-12-16T01:45:00Z"
+  },
+  "FV 6453|2026-12-16T01:55:00Z": {
+   "number": "FV 6453",
+   "airline": "Rossiya",
+   "to": "REN",
+   "to_name": "Orenburg",
+   "model": "Airbus",
+   "status": "Expected",
+   "scheduled": "2026-12-16T01:55:00Z",
+   "actual": "2026-12-16T01:55:00Z"
+  },
+  "A4 6204|2026-12-16T02:30:00Z": {
+   "number": "A4 6204",
+   "airline": "Azimut",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-16T02:30:00Z",
+   "actual": "2026-12-16T02:30:00Z"
   }
  },
  "fetched": [
   "2026-12-15T20:07:26Z",
   "2026-12-15T22:07:24Z",
-  "2026-12-16T00:07:33Z"
+  "2026-12-16T00:07:33Z",
+  "2026-12-16T02:07:23Z"
  ]
 }
