@@ -28,9 +28,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-16T13:30:00Z",
-   "actual": "2026-12-16T13:50:00Z"
+   "actual": "2026-12-16T14:23:00Z"
+  },
+  "WZ 5048|2026-12-16T16:10:00Z": {
+   "number": "WZ 5048",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T16:10:00Z",
+   "actual": "2026-12-16T17:00:00Z"
   }
  },
  "fetched": [
@@ -43,6 +53,7 @@
   "2026-12-16T08:07:27Z",
   "2026-12-16T10:07:29Z",
   "2026-12-16T12:07:32Z",
-  "2026-12-16T14:07:25Z"
+  "2026-12-16T14:07:25Z",
+  "2026-12-16T16:07:32Z"
  ]
 }

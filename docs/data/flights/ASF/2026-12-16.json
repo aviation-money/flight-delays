@@ -108,9 +108,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-16T12:25:00Z",
-   "actual": "2026-12-16T13:50:00Z"
+   "actual": "2026-12-16T14:47:00Z"
+  },
+  "SU 1175|2026-12-16T16:20:00Z": {
+   "number": "SU 1175",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-16T16:20:00Z",
+   "actual": "2026-12-16T16:20:00Z"
   }
  },
  "fetched": [
@@ -123,6 +133,7 @@
   "2026-12-16T08:07:27Z",
   "2026-12-16T10:07:29Z",
   "2026-12-16T12:07:32Z",
-  "2026-12-16T14:07:25Z"
+  "2026-12-16T14:07:25Z",
+  "2026-12-16T16:07:32Z"
  ]
 }
