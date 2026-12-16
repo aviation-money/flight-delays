@@ -138,9 +138,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-16T04:10:00Z",
-   "actual": "2026-12-16T04:10:00Z"
+   "actual": "2026-12-16T04:22:00Z"
   },
   "UT 167|2026-12-16T04:35:00Z": {
    "number": "UT 167",
@@ -148,9 +148,9 @@
    "to": "TOF",
    "to_name": "Tomsk",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T04:35:00Z",
-   "actual": "2026-12-16T04:35:00Z"
+   "actual": "2026-12-16T04:40:00Z"
   },
   "UT 225|2026-12-16T04:50:00Z": {
    "number": "UT 225",
@@ -158,9 +158,9 @@
    "to": "URJ",
    "to_name": "Uray",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T04:50:00Z",
-   "actual": "2026-12-16T04:50:00Z"
+   "actual": "2026-12-16T04:54:00Z"
   },
   "4G 265|2026-12-16T04:55:00Z": {
    "number": "4G 265",
@@ -168,9 +168,9 @@
    "to": "Yamburg",
    "to_name": "Yamburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T04:55:00Z",
-   "actual": "2026-12-16T04:55:00Z"
+   "actual": "2026-12-16T05:15:00Z"
   },
   "FV 6822|2026-12-16T05:00:00Z": {
    "number": "FV 6822",
@@ -178,9 +178,59 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T05:00:00Z",
-   "actual": "2026-12-16T05:00:00Z"
+   "actual": "2026-12-16T05:22:00Z"
+  },
+  "4G 250|2026-12-16T05:35:00Z": {
+   "number": "4G 250",
+   "airline": "Gazpromavia",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-16T05:35:00Z",
+   "actual": "2026-12-16T05:39:00Z"
+  },
+  "N4 334|2026-12-16T05:40:00Z": {
+   "number": "N4 334",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-16T05:40:00Z",
+   "actual": "2026-12-16T05:40:00Z"
+  },
+  "WZ 4539|2026-12-16T06:00:00Z": {
+   "number": "WZ 4539",
+   "airline": "Red Wings",
+   "to": "Surgut",
+   "to_name": "Surgut",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-16T06:00:00Z",
+   "actual": "2026-12-16T06:00:00Z"
+  },
+  "YC 9741|2026-12-16T06:35:00Z": {
+   "number": "YC 9741",
+   "airline": "Yamal",
+   "to": "Sabetta",
+   "to_name": "Sabetta",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-16T06:35:00Z",
+   "actual": "2026-12-16T06:35:00Z"
+  },
+  "4G 293|2026-12-16T05:10:00Z": {
+   "number": "4G 293",
+   "airline": "Gazpromavia",
+   "to": "Talakan",
+   "to_name": "Talakan",
+   "model": "Boeing 737-700",
+   "status": "Delayed",
+   "scheduled": "2026-12-16T05:10:00Z",
+   "actual": "2026-12-16T06:40:00Z"
   }
  },
  "fetched": [
@@ -188,6 +238,7 @@
   "2026-12-15T22:07:24Z",
   "2026-12-16T00:07:33Z",
   "2026-12-16T02:07:23Z",
-  "2026-12-16T04:07:25Z"
+  "2026-12-16T04:07:25Z",
+  "2026-12-16T06:07:30Z"
  ]
 }

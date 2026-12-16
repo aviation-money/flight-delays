@@ -148,9 +148,9 @@
    "to": "IKS",
    "to_name": "Tiksi",
    "model": "Dhc8-300",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T04:00:00Z",
-   "actual": "2026-12-16T04:00:00Z"
+   "actual": "2026-12-16T04:02:00Z"
   },
   "IO 103|2026-12-16T01:20:00Z": {
    "number": "IO 103",
@@ -160,7 +160,27 @@
    "model": "An-24",
    "status": "Delayed",
    "scheduled": "2026-12-16T01:20:00Z",
-   "actual": "2026-12-16T05:00:00Z"
+   "actual": "2026-12-16T05:48:00Z"
+  },
+  "6R 9928|2026-12-16T06:00:00Z": {
+   "number": "6R 9928",
+   "airline": "Alrosa",
+   "to": "Sobolokh",
+   "to_name": "Sobolokh",
+   "model": "Mil Mi-8",
+   "status": "Expected",
+   "scheduled": "2026-12-16T06:00:00Z",
+   "actual": "2026-12-16T06:00:00Z"
+  },
+  "FV 2456|2026-12-16T07:00:00Z": {
+   "number": "FV 2456",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-16T07:00:00Z",
+   "actual": "2026-12-16T07:00:00Z"
   }
  },
  "fetched": [
@@ -170,6 +190,7 @@
   "2026-12-15T22:07:24Z",
   "2026-12-16T00:07:33Z",
   "2026-12-16T02:07:23Z",
-  "2026-12-16T04:07:25Z"
+  "2026-12-16T04:07:25Z",
+  "2026-12-16T06:07:30Z"
  ]
 }

@@ -188,7 +188,7 @@
    "to": "BQG",
    "to_name": "Bogorodskoye",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-12-16T04:00:00Z",
    "actual": "2026-12-16T04:00:00Z"
   },
@@ -198,9 +198,9 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T04:00:00Z",
-   "actual": "2026-12-16T04:00:00Z"
+   "actual": "2026-12-16T04:15:00Z"
   },
   "HZ 5628|2026-12-16T04:00:00Z": {
    "number": "HZ 5628",
@@ -221,6 +221,36 @@
    "status": "Canceled",
    "scheduled": "2026-12-16T05:00:00Z",
    "actual": "2026-12-16T05:00:00Z"
+  },
+  "HZ 3102|2026-12-16T05:10:00Z": {
+   "number": "HZ 3102",
+   "airline": "Aurora",
+   "to": "Nikolayevsk-na-Amure Airport",
+   "to_name": "Nikolayevsk-na-Amure Airport",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Departed",
+   "scheduled": "2026-12-16T05:10:00Z",
+   "actual": "2026-12-16T05:23:00Z"
+  },
+  "SU 5919|2026-12-16T04:35:00Z": {
+   "number": "SU 5919",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus Industrie А330-300",
+   "status": "Delayed",
+   "scheduled": "2026-12-16T04:35:00Z",
+   "actual": "2026-12-16T05:40:00Z"
+  },
+  "HZ 4008|2026-12-16T03:30:00Z": {
+   "number": "HZ 4008",
+   "airline": "Aurora",
+   "to": "OHH",
+   "to_name": "Okha",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Delayed",
+   "scheduled": "2026-12-16T03:30:00Z",
+   "actual": "2026-12-16T06:30:00Z"
   }
  },
  "fetched": [
@@ -231,6 +261,7 @@
   "2026-12-15T22:07:24Z",
   "2026-12-16T00:07:33Z",
   "2026-12-16T02:07:23Z",
-  "2026-12-16T04:07:25Z"
+  "2026-12-16T04:07:25Z",
+  "2026-12-16T06:07:30Z"
  ]
 }
