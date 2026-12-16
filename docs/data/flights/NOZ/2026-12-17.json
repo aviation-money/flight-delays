@@ -1,8 +1,30 @@
 {
  "airport": "NOZ",
  "date": "2026-12-17",
- "flights": {},
+ "flights": {
+  "WZ 5092|2026-12-16T20:05:00Z": {
+   "number": "WZ 5092",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-16T20:05:00Z",
+   "actual": "2026-12-16T20:05:00Z"
+  },
+  "VJ 6869|2026-12-16T19:15:00Z": {
+   "number": "VJ 6869",
+   "airline": "VietJetAir",
+   "to": "CXR",
+   "to_name": "Nha Trang",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T19:15:00Z",
+   "actual": "2026-12-16T20:40:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-16T18:07:25Z"
+  "2026-12-16T18:07:25Z",
+  "2026-12-16T20:08:14Z"
  ]
 }

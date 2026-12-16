@@ -438,7 +438,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T16:00:00Z",
    "actual": "2026-12-16T17:41:00Z"
   },
@@ -448,9 +448,19 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-16T15:10:00Z",
-   "actual": "2026-12-16T18:30:00Z"
+   "actual": "2026-12-16T18:39:00Z"
+  },
+  "DP 365|2026-12-16T20:30:00Z": {
+   "number": "DP 365",
+   "airline": "Pobeda",
+   "to": "PEE",
+   "to_name": "Perm",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-16T20:30:00Z",
+   "actual": "2026-12-16T20:30:00Z"
   }
  },
  "fetched": [
@@ -464,6 +474,7 @@
   "2026-12-16T12:07:32Z",
   "2026-12-16T14:07:25Z",
   "2026-12-16T16:07:32Z",
-  "2026-12-16T18:07:25Z"
+  "2026-12-16T18:07:25Z",
+  "2026-12-16T20:08:14Z"
  ]
 }
