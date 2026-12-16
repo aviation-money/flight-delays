@@ -158,9 +158,29 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T07:05:00Z",
-   "actual": "2026-12-16T07:05:00Z"
+   "actual": "2026-12-16T07:08:00Z"
+  },
+  "KV 9920|2026-12-16T07:40:00Z": {
+   "number": "KV 9920",
+   "airline": "KrasAvia",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Yak 42",
+   "status": "Departed",
+   "scheduled": "2026-12-16T07:40:00Z",
+   "actual": "2026-12-16T07:54:00Z"
+  },
+  "UT 139|2026-12-16T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T08:25:00Z",
+   "actual": "2026-12-16T08:25:00Z"
   }
  },
  "fetched": [
@@ -169,6 +189,7 @@
   "2026-12-16T00:07:33Z",
   "2026-12-16T02:07:23Z",
   "2026-12-16T04:07:25Z",
-  "2026-12-16T06:07:30Z"
+  "2026-12-16T06:07:30Z",
+  "2026-12-16T08:07:27Z"
  ]
 }

@@ -88,9 +88,9 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-16T05:50:00Z",
-   "actual": "2026-12-16T07:00:00Z"
+   "actual": "2026-12-16T07:25:00Z"
   },
   "N4 60|2026-12-16T07:05:00Z": {
    "number": "N4 60",
@@ -98,9 +98,69 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-900",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T07:05:00Z",
-   "actual": "2026-12-16T07:05:00Z"
+   "actual": "2026-12-16T07:42:00Z"
+  },
+  "N4 244|2026-12-16T07:20:00Z": {
+   "number": "N4 244",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-16T07:20:00Z",
+   "actual": "2026-12-16T07:40:00Z"
+  },
+  "7R 695|2026-12-16T08:05:00Z": {
+   "number": "7R 695",
+   "airline": "RusLine",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Canadair CRJ 200",
+   "status": "Boarding",
+   "scheduled": "2026-12-16T08:05:00Z",
+   "actual": "2026-12-16T08:05:00Z"
+  },
+  "N4 1015|2026-12-16T08:15:00Z": {
+   "number": "N4 1015",
+   "airline": "Nordwind",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-900",
+   "status": "Boarding",
+   "scheduled": "2026-12-16T08:15:00Z",
+   "actual": "2026-12-16T08:15:00Z"
+  },
+  "FV 6594|2026-12-16T08:00:00Z": {
+   "number": "FV 6594",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T08:00:00Z",
+   "actual": "2026-12-16T08:30:00Z"
+  },
+  "DP 338|2026-12-16T06:15:00Z": {
+   "number": "DP 338",
+   "airline": "Pobeda",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T06:15:00Z",
+   "actual": "2026-12-16T08:35:00Z"
+  },
+  "SU 2867|2026-12-16T09:05:00Z": {
+   "number": "SU 2867",
+   "airline": "Aeroflot",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T09:05:00Z",
+   "actual": "2026-12-16T09:05:00Z"
   }
  },
  "fetched": [
@@ -108,6 +168,7 @@
   "2026-12-16T00:07:33Z",
   "2026-12-16T02:07:23Z",
   "2026-12-16T04:07:25Z",
-  "2026-12-16T06:07:30Z"
+  "2026-12-16T06:07:30Z",
+  "2026-12-16T08:07:27Z"
  ]
 }

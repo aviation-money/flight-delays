@@ -37,7 +37,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-16T02:20:00Z",
    "actual": "2026-12-16T05:17:00Z"
@@ -51,6 +51,16 @@
    "status": "Departed",
    "scheduled": "2026-12-16T00:20:00Z",
    "actual": "2026-12-16T05:29:00Z"
+  },
+  "UT 206|2026-12-16T09:00:00Z": {
+   "number": "UT 206",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T09:00:00Z",
+   "actual": "2026-12-16T09:00:00Z"
   }
  },
  "fetched": [
@@ -59,6 +69,7 @@
   "2026-12-16T00:07:33Z",
   "2026-12-16T02:07:23Z",
   "2026-12-16T04:07:25Z",
-  "2026-12-16T06:07:30Z"
+  "2026-12-16T06:07:30Z",
+  "2026-12-16T08:07:27Z"
  ]
 }

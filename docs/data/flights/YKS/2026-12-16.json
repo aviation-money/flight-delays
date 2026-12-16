@@ -158,9 +158,9 @@
    "to": "IKS",
    "to_name": "Tiksi",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-16T01:20:00Z",
-   "actual": "2026-12-16T05:48:00Z"
+   "actual": "2026-12-16T05:54:00Z"
   },
   "6R 9928|2026-12-16T06:00:00Z": {
    "number": "6R 9928",
@@ -178,9 +178,19 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T07:00:00Z",
-   "actual": "2026-12-16T07:00:00Z"
+   "actual": "2026-12-16T07:12:00Z"
+  },
+  "PI 9921|2026-12-16T08:20:00Z": {
+   "number": "PI 9921",
+   "airline": "Polar",
+   "to": "Khandyga",
+   "to_name": "Khandyga",
+   "model": "An-26",
+   "status": "Expected",
+   "scheduled": "2026-12-16T08:20:00Z",
+   "actual": "2026-12-16T08:20:00Z"
   }
  },
  "fetched": [
@@ -191,6 +201,7 @@
   "2026-12-16T00:07:33Z",
   "2026-12-16T02:07:23Z",
   "2026-12-16T04:07:25Z",
-  "2026-12-16T06:07:30Z"
+  "2026-12-16T06:07:30Z",
+  "2026-12-16T08:07:27Z"
  ]
 }

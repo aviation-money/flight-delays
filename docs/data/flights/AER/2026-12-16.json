@@ -68,7 +68,7 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T05:25:00Z",
    "actual": "2026-12-16T05:52:00Z"
   },
@@ -78,9 +78,39 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T06:40:00Z",
-   "actual": "2026-12-16T06:40:00Z"
+   "actual": "2026-12-16T07:16:00Z"
+  },
+  "DP 112|2026-12-16T05:40:00Z": {
+   "number": "DP 112",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-16T05:40:00Z",
+   "actual": "2026-12-16T08:00:00Z"
+  },
+  "SU 7325|2026-12-16T09:00:00Z": {
+   "number": "SU 7325",
+   "airline": "Aeroflot",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-16T09:00:00Z",
+   "actual": "2026-12-16T09:00:00Z"
+  },
+  "FV 6560|2026-12-16T09:05:00Z": {
+   "number": "FV 6560",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-16T09:05:00Z",
+   "actual": "2026-12-16T09:05:00Z"
   }
  },
  "fetched": [
@@ -88,6 +118,7 @@
   "2026-12-16T00:07:33Z",
   "2026-12-16T02:07:23Z",
   "2026-12-16T04:07:25Z",
-  "2026-12-16T06:07:30Z"
+  "2026-12-16T06:07:30Z",
+  "2026-12-16T08:07:27Z"
  ]
 }
