@@ -318,9 +318,9 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A320 NEO",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T16:55:00Z",
-   "actual": "2026-12-16T16:55:00Z"
+   "actual": "2026-12-16T17:26:00Z"
   },
   "MU 5066|2026-12-16T17:00:00Z": {
    "number": "MU 5066",
@@ -328,9 +328,69 @@
    "to": "PVG",
    "to_name": "Shanghai",
    "model": "Airbus A330",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-16T17:00:00Z",
-   "actual": "2026-12-16T17:00:00Z"
+   "actual": "2026-12-16T16:51:00Z"
+  },
+  "SU 1195|2026-12-16T17:35:00Z": {
+   "number": "SU 1195",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-16T17:35:00Z",
+   "actual": "2026-12-16T17:31:00Z"
+  },
+  "UT 210|2026-12-16T17:40:00Z": {
+   "number": "UT 210",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72-500",
+   "status": "Boarding",
+   "scheduled": "2026-12-16T17:40:00Z",
+   "actual": "2026-12-16T17:40:00Z"
+  },
+  "DP 6844|2026-12-16T14:20:00Z": {
+   "number": "DP 6844",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-12-16T14:20:00Z",
+   "actual": "2026-12-16T17:50:00Z"
+  },
+  "RT 559|2026-12-16T18:15:00Z": {
+   "number": "RT 559",
+   "airline": "UVT Aero",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Canadair CRJ 200",
+   "status": "Boarding",
+   "scheduled": "2026-12-16T18:15:00Z",
+   "actual": "2026-12-16T18:15:00Z"
+  },
+  "FV 6596|2026-12-16T18:20:00Z": {
+   "number": "FV 6596",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Embraer 190",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T18:20:00Z",
+   "actual": "2026-12-16T18:20:00Z"
+  },
+  "SU 1193|2026-12-16T18:35:00Z": {
+   "number": "SU 1193",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T18:35:00Z",
+   "actual": "2026-12-16T19:05:00Z"
   }
  },
  "fetched": [
@@ -343,6 +403,7 @@
   "2026-12-16T10:07:29Z",
   "2026-12-16T12:07:32Z",
   "2026-12-16T14:07:25Z",
-  "2026-12-16T16:07:32Z"
+  "2026-12-16T16:07:32Z",
+  "2026-12-16T18:07:25Z"
  ]
 }
