@@ -241,6 +241,26 @@
    "status": "Departed",
    "scheduled": "2026-12-16T08:45:00Z",
    "actual": "2026-12-16T09:34:00Z"
+  },
+  "UT 186|2026-12-16T11:30:00Z": {
+   "number": "UT 186",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-400",
+   "status": "GateClosed",
+   "scheduled": "2026-12-16T11:30:00Z",
+   "actual": "2026-12-16T11:50:00Z"
+  },
+  "YC 146|2026-12-16T11:45:00Z": {
+   "number": "YC 146",
+   "airline": "Yamal",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-16T11:45:00Z",
+   "actual": "2026-12-16T12:20:00Z"
   }
  },
  "fetched": [
@@ -251,6 +271,7 @@
   "2026-12-16T04:07:25Z",
   "2026-12-16T06:07:30Z",
   "2026-12-16T08:07:27Z",
-  "2026-12-16T10:07:29Z"
+  "2026-12-16T10:07:29Z",
+  "2026-12-16T12:07:32Z"
  ]
 }

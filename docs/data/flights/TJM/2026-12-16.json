@@ -248,9 +248,9 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-16T10:10:00Z",
-   "actual": "2026-12-16T10:10:00Z"
+   "actual": "2026-12-16T10:14:00Z"
   },
   "S7 5356|2026-12-16T10:15:00Z": {
    "number": "S7 5356",
@@ -258,9 +258,39 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T10:15:00Z",
-   "actual": "2026-12-16T10:15:00Z"
+   "actual": "2026-12-16T10:35:00Z"
+  },
+  "S7 5352|2026-12-16T12:35:00Z": {
+   "number": "S7 5352",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-16T12:35:00Z",
+   "actual": "2026-12-16T12:35:00Z"
+  },
+  "UT 464|2026-12-16T13:00:00Z": {
+   "number": "UT 464",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T13:00:00Z",
+   "actual": "2026-12-16T13:00:00Z"
+  },
+  "UT 749|2026-12-16T13:05:00Z": {
+   "number": "UT 749",
+   "airline": "UTAir",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T13:05:00Z",
+   "actual": "2026-12-16T13:05:00Z"
   }
  },
  "fetched": [
@@ -271,6 +301,7 @@
   "2026-12-16T04:07:25Z",
   "2026-12-16T06:07:30Z",
   "2026-12-16T08:07:27Z",
-  "2026-12-16T10:07:29Z"
+  "2026-12-16T10:07:29Z",
+  "2026-12-16T12:07:32Z"
  ]
 }

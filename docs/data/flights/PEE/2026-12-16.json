@@ -68,9 +68,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-16T07:50:00Z",
-   "actual": "2026-12-16T09:40:00Z"
+   "actual": "2026-12-16T10:29:00Z"
   },
   "FV 6582|2026-12-16T01:30:00Z": {
    "number": "FV 6582",
@@ -78,9 +78,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-16T01:30:00Z",
-   "actual": "2026-12-16T09:55:00Z"
+   "actual": "2026-12-16T10:51:00Z"
   },
   "RT 239|2026-12-16T10:40:00Z": {
    "number": "RT 239",
@@ -88,9 +88,9 @@
    "to": "USK",
    "to_name": "Usinsk",
    "model": "Bombardier",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T10:40:00Z",
-   "actual": "2026-12-16T10:40:00Z"
+   "actual": "2026-12-16T10:43:00Z"
   },
   "SU 1203|2026-12-16T11:00:00Z": {
    "number": "SU 1203",
@@ -98,9 +98,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T11:00:00Z",
-   "actual": "2026-12-16T11:00:00Z"
+   "actual": "2026-12-16T11:53:00Z"
+  },
+  "S7 5040|2026-12-16T12:10:00Z": {
+   "number": "S7 5040",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-16T12:10:00Z",
+   "actual": "2026-12-16T12:10:00Z"
+  },
+  "RT 231|2026-12-16T09:30:00Z": {
+   "number": "RT 231",
+   "airline": "UVT Aero",
+   "to": "KGP",
+   "to_name": "Kogalym",
+   "model": "Bombardier",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T09:30:00Z",
+   "actual": "2026-12-16T12:50:00Z"
   }
  },
  "fetched": [
@@ -111,6 +131,7 @@
   "2026-12-16T04:07:25Z",
   "2026-12-16T06:07:30Z",
   "2026-12-16T08:07:27Z",
-  "2026-12-16T10:07:29Z"
+  "2026-12-16T10:07:29Z",
+  "2026-12-16T12:07:32Z"
  ]
 }
