@@ -28,9 +28,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-16T01:15:00Z",
-   "actual": "2026-12-16T01:45:00Z"
+   "actual": "2026-12-16T02:21:00Z"
   },
   "FV 6453|2026-12-16T01:55:00Z": {
    "number": "FV 6453",
@@ -48,15 +48,26 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T02:30:00Z",
-   "actual": "2026-12-16T02:30:00Z"
+   "actual": "2026-12-16T02:46:00Z"
+  },
+  "FV 6453|2026-12-16T03:40:00Z": {
+   "number": "FV 6453",
+   "airline": "Rossiya",
+   "to": "Orenburg",
+   "to_name": "Orenburg",
+   "model": "Airbus",
+   "status": "Departed",
+   "scheduled": "2026-12-16T03:40:00Z",
+   "actual": "2026-12-16T03:46:00Z"
   }
  },
  "fetched": [
   "2026-12-15T20:07:26Z",
   "2026-12-15T22:07:24Z",
   "2026-12-16T00:07:33Z",
-  "2026-12-16T02:07:23Z"
+  "2026-12-16T02:07:23Z",
+  "2026-12-16T04:07:25Z"
  ]
 }

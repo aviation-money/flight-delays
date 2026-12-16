@@ -17,7 +17,7 @@
    "airline": "Pobeda",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-16T00:30:00Z",
    "actual": "2026-12-16T00:41:00Z"
@@ -38,9 +38,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-16T00:40:00Z",
-   "actual": "2026-12-16T01:30:00Z"
+   "actual": "2026-12-16T02:05:00Z"
   },
   "FV 6462|2026-12-16T01:25:00Z": {
    "number": "FV 6462",
@@ -48,19 +48,19 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-16T01:25:00Z",
-   "actual": "2026-12-16T01:35:00Z"
+   "actual": "2026-12-16T02:02:00Z"
   },
   "DP 6992|2026-12-16T02:15:00Z": {
    "number": "DP 6992",
    "airline": "Pobeda",
-   "to": "Moscow",
+   "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T02:15:00Z",
-   "actual": "2026-12-16T02:15:00Z"
+   "actual": "2026-12-16T03:17:00Z"
   },
   "FV 6224|2026-12-16T01:05:00Z": {
    "number": "FV 6224",
@@ -68,9 +68,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T01:05:00Z",
-   "actual": "2026-12-16T02:40:00Z"
+   "actual": "2026-12-16T03:22:00Z"
   },
   "SM 912|2026-12-16T02:45:00Z": {
    "number": "SM 912",
@@ -78,15 +78,16 @@
    "to": "Sharm el Sheikh",
    "to_name": "Sharm el Sheikh",
    "model": "Airbus",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T02:45:00Z",
-   "actual": "2026-12-16T02:45:00Z"
+   "actual": "2026-12-16T02:58:00Z"
   }
  },
  "fetched": [
   "2026-12-15T20:07:26Z",
   "2026-12-15T22:07:24Z",
   "2026-12-16T00:07:33Z",
-  "2026-12-16T02:07:23Z"
+  "2026-12-16T02:07:23Z",
+  "2026-12-16T04:07:25Z"
  ]
 }

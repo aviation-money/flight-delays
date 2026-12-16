@@ -37,7 +37,7 @@
    "airline": "Yakutia",
    "to": "VKO",
    "to_name": "Moscow",
-   "model": "Boeing 737-700",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-15T22:40:00Z",
    "actual": "2026-12-15T23:10:00Z"
@@ -128,9 +128,9 @@
    "to": "MJZ",
    "to_name": "Mirny",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T02:40:00Z",
-   "actual": "2026-12-16T02:40:00Z"
+   "actual": "2026-12-16T02:54:00Z"
   },
   "PI 9955|2026-12-16T03:00:00Z": {
    "number": "PI 9955",
@@ -138,9 +138,29 @@
    "to": "Lensk",
    "to_name": "Lensk",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T03:00:00Z",
-   "actual": "2026-12-16T03:00:00Z"
+   "actual": "2026-12-16T03:06:00Z"
+  },
+  "PI 271|2026-12-16T04:00:00Z": {
+   "number": "PI 271",
+   "airline": "Polar",
+   "to": "IKS",
+   "to_name": "Tiksi",
+   "model": "Dhc8-300",
+   "status": "Expected",
+   "scheduled": "2026-12-16T04:00:00Z",
+   "actual": "2026-12-16T04:00:00Z"
+  },
+  "IO 103|2026-12-16T01:20:00Z": {
+   "number": "IO 103",
+   "airline": "IrAero",
+   "to": "IKS",
+   "to_name": "Tiksi",
+   "model": "An-24",
+   "status": "Delayed",
+   "scheduled": "2026-12-16T01:20:00Z",
+   "actual": "2026-12-16T05:00:00Z"
   }
  },
  "fetched": [
@@ -149,6 +169,7 @@
   "2026-12-15T20:07:26Z",
   "2026-12-15T22:07:24Z",
   "2026-12-16T00:07:33Z",
-  "2026-12-16T02:07:23Z"
+  "2026-12-16T02:07:23Z",
+  "2026-12-16T04:07:25Z"
  ]
 }
