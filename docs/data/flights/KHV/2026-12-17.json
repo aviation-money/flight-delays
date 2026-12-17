@@ -288,19 +288,19 @@
    "to": "HTA",
    "to_name": "Chita",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-12-17T09:50:00Z",
-   "actual": "2026-12-17T09:50:00Z"
+   "actual": "2026-12-17T12:00:00Z"
   },
   "R3 2101|2026-12-17T10:10:00Z": {
    "number": "R3 2101",
    "airline": "Yakutia",
    "to": "YKS",
    "to_name": "Yakutsk",
-   "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-12-17T10:10:00Z",
-   "actual": "2026-12-17T10:10:00Z"
+   "actual": "2026-12-17T10:22:00Z"
   },
   "FV 5702|2026-12-17T10:30:00Z": {
    "number": "FV 5702",
@@ -308,9 +308,9 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T10:30:00Z",
-   "actual": "2026-12-17T10:30:00Z"
+   "actual": "2026-12-17T10:43:00Z"
   },
   "HZ 5640|2026-12-17T10:40:00Z": {
    "number": "HZ 5640",
@@ -318,9 +318,19 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T10:40:00Z",
-   "actual": "2026-12-17T10:40:00Z"
+   "actual": "2026-12-17T10:50:00Z"
+  },
+  "HZ 5652|2026-12-17T11:55:00Z": {
+   "number": "HZ 5652",
+   "airline": "Aurora",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-17T11:55:00Z",
+   "actual": "2026-12-17T11:55:00Z"
   }
  },
  "fetched": [
@@ -334,6 +344,7 @@
   "2026-12-17T04:07:27Z",
   "2026-12-17T06:07:24Z",
   "2026-12-17T08:07:26Z",
-  "2026-12-17T10:07:24Z"
+  "2026-12-17T10:07:24Z",
+  "2026-12-17T12:07:30Z"
  ]
 }
