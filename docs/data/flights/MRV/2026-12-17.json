@@ -175,9 +175,9 @@
   "A4 6069|2026-12-17T12:00:00Z": {
    "number": "A4 6069",
    "airline": "Azimuth",
-   "to": "IST",
+   "to": "Istanbul",
    "to_name": "Istanbul",
-   "model": "Sukhoi Superjet 100",
+   "model": "Sukhoi Superjet 100-95",
    "status": "Departed",
    "scheduled": "2026-12-17T12:00:00Z",
    "actual": "2026-12-17T12:42:00Z"
@@ -218,9 +218,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T14:05:00Z",
-   "actual": "2026-12-17T14:05:00Z"
+   "actual": "2026-12-17T14:17:00Z"
   },
   "NE 671|2026-12-17T14:05:00Z": {
    "number": "NE 671",
@@ -228,9 +228,9 @@
    "to": "HRG",
    "to_name": "Hurghada",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T14:05:00Z",
-   "actual": "2026-12-17T14:05:00Z"
+   "actual": "2026-12-17T14:38:00Z"
   },
   "A4 6099|2026-12-17T14:00:00Z": {
    "number": "A4 6099",
@@ -238,9 +238,9 @@
    "to": "BUS",
    "to_name": "Batumi",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T14:00:00Z",
-   "actual": "2026-12-17T15:00:00Z"
+   "actual": "2026-12-17T15:03:00Z"
   },
   "U6 206|2026-12-17T15:05:00Z": {
    "number": "U6 206",
@@ -248,9 +248,59 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T15:05:00Z",
-   "actual": "2026-12-17T15:05:00Z"
+   "actual": "2026-12-17T15:25:00Z"
+  },
+  "A4 1170|2026-12-17T15:10:00Z": {
+   "number": "A4 1170",
+   "airline": "Azimuth",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-17T15:10:00Z",
+   "actual": "2026-12-17T15:16:00Z"
+  },
+  "S7 2168|2026-12-17T15:10:00Z": {
+   "number": "S7 2168",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-17T15:10:00Z",
+   "actual": "2026-12-17T15:16:00Z"
+  },
+  "SU 1317|2026-12-17T15:40:00Z": {
+   "number": "SU 1317",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T15:40:00Z",
+   "actual": "2026-12-17T15:40:00Z"
+  },
+  "DP 6916|2026-12-17T14:45:00Z": {
+   "number": "DP 6916",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T14:45:00Z",
+   "actual": "2026-12-17T16:00:00Z"
+  },
+  "U6 1827|2026-12-17T15:50:00Z": {
+   "number": "U6 1827",
+   "airline": "Ural",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-17T15:50:00Z",
+   "actual": "2026-12-17T16:35:00Z"
   }
  },
  "fetched": [
@@ -262,6 +312,7 @@
   "2026-12-17T08:07:26Z",
   "2026-12-17T10:07:24Z",
   "2026-12-17T12:07:30Z",
-  "2026-12-17T14:07:26Z"
+  "2026-12-17T14:07:26Z",
+  "2026-12-17T16:07:26Z"
  ]
 }
