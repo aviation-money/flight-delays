@@ -278,9 +278,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T11:55:00Z",
-   "actual": "2026-12-17T12:45:00Z"
+   "actual": "2026-12-17T12:33:00Z"
   },
   "SU 1151|2026-12-17T13:05:00Z": {
    "number": "SU 1151",
@@ -291,6 +291,66 @@
    "status": "Expected",
    "scheduled": "2026-12-17T13:05:00Z",
    "actual": "2026-12-17T13:05:00Z"
+  },
+  "SU 1151|2026-12-17T13:01:00Z": {
+   "number": "SU 1151",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-17T13:01:00Z",
+   "actual": "2026-12-17T13:01:00Z"
+  },
+  "FV 6570|2026-12-17T12:35:00Z": {
+   "number": "FV 6570",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-17T12:35:00Z",
+   "actual": "2026-12-17T13:18:00Z"
+  },
+  "DP 6942|2026-12-17T12:50:00Z": {
+   "number": "DP 6942",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-17T12:50:00Z",
+   "actual": "2026-12-17T13:34:00Z"
+  },
+  "SU 1125|2026-12-17T14:05:00Z": {
+   "number": "SU 1125",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T14:05:00Z",
+   "actual": "2026-12-17T14:05:00Z"
+  },
+  "UJ 132|2026-12-17T14:10:00Z": {
+   "number": "UJ 132",
+   "airline": "AlMasria",
+   "to": "Sharm El Sheikh",
+   "to_name": "Sharm El Sheikh",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-17T14:10:00Z",
+   "actual": "2026-12-17T14:10:00Z"
+  },
+  "A4 5007|2026-12-17T15:00:00Z": {
+   "number": "A4 5007",
+   "airline": "Azimuth",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-17T15:00:00Z",
+   "actual": "2026-12-17T15:00:00Z"
   }
  },
  "fetched": [
@@ -301,6 +361,7 @@
   "2026-12-17T06:07:24Z",
   "2026-12-17T08:07:26Z",
   "2026-12-17T10:07:24Z",
-  "2026-12-17T12:07:30Z"
+  "2026-12-17T12:07:30Z",
+  "2026-12-17T14:07:26Z"
  ]
 }

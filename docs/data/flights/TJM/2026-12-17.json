@@ -198,9 +198,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T07:05:00Z",
-   "actual": "2026-12-17T11:50:00Z"
+   "actual": "2026-12-17T12:16:00Z"
   },
   "S7 5352|2026-12-17T12:35:00Z": {
    "number": "S7 5352",
@@ -208,7 +208,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T12:35:00Z",
    "actual": "2026-12-17T12:35:00Z"
   },
@@ -218,9 +218,19 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T13:00:00Z",
-   "actual": "2026-12-17T13:00:00Z"
+   "actual": "2026-12-17T13:15:00Z"
+  },
+  "FV 6764|2026-12-17T15:05:00Z": {
+   "number": "FV 6764",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T15:05:00Z",
+   "actual": "2026-12-17T15:05:00Z"
   }
  },
  "fetched": [
@@ -232,6 +242,7 @@
   "2026-12-17T06:07:24Z",
   "2026-12-17T08:07:26Z",
   "2026-12-17T10:07:24Z",
-  "2026-12-17T12:07:30Z"
+  "2026-12-17T12:07:30Z",
+  "2026-12-17T14:07:26Z"
  ]
 }

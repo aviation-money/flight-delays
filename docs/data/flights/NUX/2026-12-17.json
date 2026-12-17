@@ -208,9 +208,19 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-17T11:55:00Z",
-   "actual": "2026-12-17T12:25:00Z"
+   "actual": "2026-12-17T12:42:00Z"
+  },
+  "UT 6358|2026-12-17T11:15:00Z": {
+   "number": "UT 6358",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T11:15:00Z",
+   "actual": "2026-12-17T14:55:00Z"
   }
  },
  "fetched": [
@@ -222,6 +232,7 @@
   "2026-12-17T06:07:24Z",
   "2026-12-17T08:07:26Z",
   "2026-12-17T10:07:24Z",
-  "2026-12-17T12:07:30Z"
+  "2026-12-17T12:07:30Z",
+  "2026-12-17T14:07:26Z"
  ]
 }

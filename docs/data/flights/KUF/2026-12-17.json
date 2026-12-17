@@ -127,7 +127,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-12-17T09:55:00Z",
    "actual": "2026-12-17T11:06:00Z"
@@ -138,9 +138,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T11:25:00Z",
-   "actual": "2026-12-17T11:25:00Z"
+   "actual": "2026-12-17T11:52:00Z"
   },
   "S7 5032|2026-12-17T11:25:00Z": {
    "number": "S7 5032",
@@ -158,9 +158,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T12:45:00Z",
-   "actual": "2026-12-17T12:45:00Z"
+   "actual": "2026-12-17T13:28:00Z"
+  },
+  "SU 1211|2026-12-17T13:50:00Z": {
+   "number": "SU 1211",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-17T13:50:00Z",
+   "actual": "2026-12-17T13:50:00Z"
   }
  },
  "fetched": [
@@ -172,6 +182,7 @@
   "2026-12-17T06:07:24Z",
   "2026-12-17T08:07:26Z",
   "2026-12-17T10:07:24Z",
-  "2026-12-17T12:07:30Z"
+  "2026-12-17T12:07:30Z",
+  "2026-12-17T14:07:26Z"
  ]
 }

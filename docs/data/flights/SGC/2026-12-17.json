@@ -248,9 +248,9 @@
    "to": "LBD",
    "to_name": "Khudzhand",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T11:40:00Z",
-   "actual": "2026-12-17T11:40:00Z"
+   "actual": "2026-12-17T12:19:00Z"
   },
   "IO 466|2026-12-17T11:45:00Z": {
    "number": "IO 466",
@@ -268,9 +268,9 @@
    "to": "Tyumen Roshchino",
    "to_name": "Tyumen Roshchino",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T12:15:00Z",
-   "actual": "2026-12-17T12:45:00Z"
+   "actual": "2026-12-17T12:50:00Z"
   },
   "UT 296|2026-12-17T13:00:00Z": {
    "number": "UT 296",
@@ -278,9 +278,19 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T13:00:00Z",
-   "actual": "2026-12-17T13:00:00Z"
+   "actual": "2026-12-17T13:20:00Z"
+  },
+  "UT 119|2026-12-17T13:45:00Z": {
+   "number": "UT 119",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-17T13:45:00Z",
+   "actual": "2026-12-17T13:45:00Z"
   }
  },
  "fetched": [
@@ -292,6 +302,7 @@
   "2026-12-17T06:07:24Z",
   "2026-12-17T08:07:26Z",
   "2026-12-17T10:07:24Z",
-  "2026-12-17T12:07:30Z"
+  "2026-12-17T12:07:30Z",
+  "2026-12-17T14:07:26Z"
  ]
 }

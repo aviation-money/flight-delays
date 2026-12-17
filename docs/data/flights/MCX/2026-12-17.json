@@ -158,7 +158,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Unknown",
+   "status": "Expected",
    "scheduled": "2026-12-17T12:20:00Z",
    "actual": null
   },
@@ -171,6 +171,46 @@
    "status": "Expected",
    "scheduled": "2026-12-17T13:00:00Z",
    "actual": null
+  },
+  "DP 941|2026-12-17T10:30:00Z": {
+   "number": "DP 941",
+   "airline": "Pobeda",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-17T10:30:00Z",
+   "actual": null
+  },
+  "S7 7100|2026-12-17T10:40:00Z": {
+   "number": "S7 7100",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-17T10:40:00Z",
+   "actual": null
+  },
+  "DP 761|2026-12-17T12:30:00Z": {
+   "number": "DP 761",
+   "airline": "Pobeda",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-17T12:30:00Z",
+   "actual": null
+  },
+  "FV 6066|2026-12-17T13:40:00Z": {
+   "number": "FV 6066",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-17T13:40:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -181,6 +221,7 @@
   "2026-12-17T06:07:24Z",
   "2026-12-17T08:07:26Z",
   "2026-12-17T10:07:24Z",
-  "2026-12-17T12:07:30Z"
+  "2026-12-17T12:07:30Z",
+  "2026-12-17T14:07:26Z"
  ]
 }
