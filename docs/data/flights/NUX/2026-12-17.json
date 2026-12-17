@@ -38,9 +38,9 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T03:40:00Z",
-   "actual": "2026-12-17T03:40:00Z"
+   "actual": "2026-12-17T04:59:00Z"
   },
   "4G 9843|2026-12-17T03:30:00Z": {
    "number": "4G 9843",
@@ -58,9 +58,9 @@
    "to": "WNR",
    "to_name": "Novyy Port",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T04:00:00Z",
-   "actual": "2026-12-17T04:00:00Z"
+   "actual": "2026-12-17T05:14:00Z"
   },
   "4G 9826|2026-12-17T04:00:00Z": {
    "number": "4G 9826",
@@ -68,9 +68,9 @@
    "to": "NYM",
    "to_name": "Nadym",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T04:00:00Z",
-   "actual": "2026-12-17T04:00:00Z"
+   "actual": "2026-12-17T04:27:00Z"
   },
   "IO 218|2026-12-17T04:30:00Z": {
    "number": "IO 218",
@@ -78,9 +78,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Sukhoi Superjet 100",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-17T04:30:00Z",
-   "actual": "2026-12-17T04:30:00Z"
+   "actual": "2026-12-17T04:33:00Z"
   },
   "YC 845|2026-12-17T04:45:00Z": {
    "number": "YC 845",
@@ -88,9 +88,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T04:45:00Z",
-   "actual": "2026-12-17T04:45:00Z"
+   "actual": "2026-12-17T05:09:00Z"
   },
   "4G 9675|2026-12-17T05:00:00Z": {
    "number": "4G 9675",
@@ -98,9 +98,59 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T05:00:00Z",
-   "actual": "2026-12-17T05:00:00Z"
+   "actual": "2026-12-17T05:39:00Z"
+  },
+  "YC 317|2026-12-17T05:25:00Z": {
+   "number": "YC 317",
+   "airline": "Yamal",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-17T05:25:00Z",
+   "actual": "2026-12-17T05:33:00Z"
+  },
+  "YAL 73D|2026-12-17T06:30:00Z": {
+   "number": "YAL 73D",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "Tazovskiy",
+   "to_name": "Tazovskiy",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T06:30:00Z",
+   "actual": "2026-12-17T06:30:00Z"
+  },
+  "FV 6818|2026-12-17T06:10:00Z": {
+   "number": "FV 6818",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T06:10:00Z",
+   "actual": "2026-12-17T06:40:00Z"
+  },
+  "ЯЛ 41|2026-12-17T07:00:00Z": {
+   "number": "ЯЛ 41",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "KKQ",
+   "to_name": "Krasnoselkup",
+   "model": "Mil Mi-8",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T07:00:00Z",
+   "actual": "2026-12-17T07:00:00Z"
+  },
+  "YAL 72D|2026-12-17T07:00:00Z": {
+   "number": "YAL 72D",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "Tazovskiy",
+   "to_name": "Tazovskiy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-17T07:00:00Z",
+   "actual": "2026-12-17T07:00:00Z"
   }
  },
  "fetched": [
@@ -108,6 +158,7 @@
   "2026-12-16T22:07:26Z",
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
-  "2026-12-17T04:07:27Z"
+  "2026-12-17T04:07:27Z",
+  "2026-12-17T06:07:24Z"
  ]
 }

@@ -148,9 +148,9 @@
    "to": "Baimskaya",
    "to_name": "Baimskaya",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T03:30:00Z",
-   "actual": "2026-12-17T04:00:00Z"
+   "actual": "2026-12-17T04:57:00Z"
   },
   "S7 6516|2026-12-17T04:25:00Z": {
    "number": "S7 6516",
@@ -158,7 +158,7 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T04:25:00Z",
    "actual": "2026-12-17T04:25:00Z"
   },
@@ -168,9 +168,19 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T04:50:00Z",
-   "actual": "2026-12-17T04:50:00Z"
+   "actual": "2026-12-17T05:03:00Z"
+  },
+  "FV 6290|2026-12-17T03:35:00Z": {
+   "number": "FV 6290",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 747-400",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T03:35:00Z",
+   "actual": "2026-12-17T05:35:00Z"
   }
  },
  "fetched": [
@@ -181,6 +191,7 @@
   "2026-12-16T22:07:26Z",
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
-  "2026-12-17T04:07:27Z"
+  "2026-12-17T04:07:27Z",
+  "2026-12-17T06:07:24Z"
  ]
 }

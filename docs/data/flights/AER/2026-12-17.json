@@ -31,12 +31,63 @@
    "status": "Boarding",
    "scheduled": "2026-12-17T04:30:00Z",
    "actual": "2026-12-17T04:30:00Z"
+  },
+  "WZ 567|2026-12-17T04:22:00Z": {
+   "number": "WZ 567",
+   "airline": "Red Wings",
+   "to": "BUS",
+   "to_name": "Batumi",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-17T04:22:00Z",
+   "actual": "2026-12-17T04:22:00Z"
+  },
+  "FV 6203|2026-12-17T05:34:00Z": {
+   "number": "FV 6203",
+   "airline": "Rossiya",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-17T05:34:00Z",
+   "actual": "2026-12-17T05:34:00Z"
+  },
+  "A4 5025|2026-12-17T05:30:00Z": {
+   "number": "A4 5025",
+   "airline": "Azimuth",
+   "to": "TLV",
+   "to_name": "Tel Aviv Yafo",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T05:30:00Z",
+   "actual": "2026-12-17T06:00:00Z"
+  },
+  "FV 6129|2026-12-17T06:05:00Z": {
+   "number": "FV 6129",
+   "airline": "Rossiya",
+   "to": "PEE",
+   "to_name": "Perm",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T06:05:00Z",
+   "actual": "2026-12-17T06:05:00Z"
+  },
+  "DP 112|2026-12-17T05:40:00Z": {
+   "number": "DP 112",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-17T05:40:00Z",
+   "actual": "2026-12-17T06:45:00Z"
   }
  },
  "fetched": [
   "2026-12-16T22:07:26Z",
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
-  "2026-12-17T04:07:27Z"
+  "2026-12-17T04:07:27Z",
+  "2026-12-17T06:07:24Z"
  ]
 }

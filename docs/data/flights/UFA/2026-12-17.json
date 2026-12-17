@@ -198,9 +198,9 @@
    "to": "TLK",
    "to_name": "Talakan",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T03:20:00Z",
-   "actual": "2026-12-17T03:20:00Z"
+   "actual": "2026-12-17T04:01:00Z"
   },
   "YC 438|2026-12-17T03:55:00Z": {
    "number": "YC 438",
@@ -208,19 +208,19 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T03:55:00Z",
-   "actual": "2026-12-17T03:55:00Z"
+   "actual": "2026-12-17T04:10:00Z"
   },
   "UT 6191|2026-12-17T04:10:00Z": {
    "number": "UT 6191",
    "airline": "UTAir",
    "to": "KUF",
    "to_name": "Samara",
-   "model": "Boeing 737-400",
-   "status": "GateClosed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-17T04:10:00Z",
-   "actual": "2026-12-17T04:10:00Z"
+   "actual": "2026-12-17T04:24:00Z"
   },
   "UT 106|2026-12-17T04:05:00Z": {
    "number": "UT 106",
@@ -228,9 +228,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-17T04:05:00Z",
-   "actual": "2026-12-17T04:30:00Z"
+   "actual": "2026-12-17T04:53:00Z"
   },
   "4G 245|2026-12-17T04:30:00Z": {
    "number": "4G 245",
@@ -238,9 +238,29 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T04:30:00Z",
-   "actual": "2026-12-17T04:30:00Z"
+   "actual": "2026-12-17T04:37:00Z"
+  },
+  "A4 6122|2026-12-17T03:05:00Z": {
+   "number": "A4 6122",
+   "airline": "Azimuth",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-17T03:05:00Z",
+   "actual": "2026-12-17T06:20:00Z"
+  },
+  "Y7 4315|2026-12-17T06:25:00Z": {
+   "number": "Y7 4315",
+   "airline": "NordStar",
+   "to": "Sabetta",
+   "to_name": "Sabetta",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T06:25:00Z",
+   "actual": "2026-12-17T06:25:00Z"
   }
  },
  "fetched": [
@@ -248,6 +268,7 @@
   "2026-12-16T22:07:26Z",
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
-  "2026-12-17T04:07:27Z"
+  "2026-12-17T04:07:27Z",
+  "2026-12-17T06:07:24Z"
  ]
 }

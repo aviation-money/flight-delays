@@ -18,9 +18,29 @@
    "to": "Filanovskogo-1",
    "to_name": "Filanovskogo-1",
    "model": null,
-   "status": "Expected",
+   "status": "Boarding",
    "scheduled": "2026-12-17T04:30:00Z",
    "actual": "2026-12-17T04:30:00Z"
+  },
+  "ЛЩ 9677|2026-12-17T05:30:00Z": {
+   "number": "ЛЩ 9677",
+   "airline": "Mars Avia",
+   "to": "Filanovskogo-1",
+   "to_name": "Filanovskogo-1",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T05:30:00Z",
+   "actual": "2026-12-17T05:30:00Z"
+  },
+  "ЛЩ 9651|2026-12-17T06:30:00Z": {
+   "number": "ЛЩ 9651",
+   "airline": "Mars Avia",
+   "to": "Korchagina-MLSP",
+   "to_name": "Korchagina-MLSP",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-17T06:30:00Z",
+   "actual": "2026-12-17T06:30:00Z"
   }
  },
  "fetched": [
@@ -28,6 +48,7 @@
   "2026-12-16T22:07:26Z",
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
-  "2026-12-17T04:07:27Z"
+  "2026-12-17T04:07:27Z",
+  "2026-12-17T06:07:24Z"
  ]
 }

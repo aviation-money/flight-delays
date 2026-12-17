@@ -108,9 +108,59 @@
    "to": "Kurilsk",
    "to_name": "Kurilsk",
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T04:15:00Z",
    "actual": "2026-12-17T04:15:00Z"
+  },
+  "FV 2476|2026-12-17T05:25:00Z": {
+   "number": "FV 2476",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-17T05:25:00Z",
+   "actual": "2026-12-17T05:24:00Z"
+  },
+  "FV 2458|2026-12-17T05:30:00Z": {
+   "number": "FV 2458",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-17T05:30:00Z",
+   "actual": "2026-12-17T05:30:00Z"
+  },
+  "SU 5823|2026-12-17T06:00:00Z": {
+   "number": "SU 5823",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A330-300",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T06:00:00Z",
+   "actual": "2026-12-17T06:00:00Z"
+  },
+  "FV 5708|2026-12-17T06:30:00Z": {
+   "number": "FV 5708",
+   "airline": "Rossiya",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T06:30:00Z",
+   "actual": "2026-12-17T06:30:00Z"
+  },
+  "SU 1743|2026-12-17T03:50:00Z": {
+   "number": "SU 1743",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T03:50:00Z",
+   "actual": "2026-12-17T06:50:00Z"
   }
  },
  "fetched": [
@@ -121,6 +171,7 @@
   "2026-12-16T22:07:26Z",
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
-  "2026-12-17T04:07:27Z"
+  "2026-12-17T04:07:27Z",
+  "2026-12-17T06:07:24Z"
  ]
 }

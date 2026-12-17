@@ -40,7 +40,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "GateClosed",
    "scheduled": "2026-12-17T04:00:00Z",
-   "actual": "2026-12-17T04:00:00Z"
+   "actual": "2026-12-17T07:00:00Z"
   },
   "SU 612|2026-12-17T04:40:00Z": {
    "number": "SU 612",
@@ -48,15 +48,36 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T04:40:00Z",
-   "actual": "2026-12-17T04:40:00Z"
+   "actual": "2026-12-17T05:00:00Z"
+  },
+  "DP 502|2026-12-17T06:00:00Z": {
+   "number": "DP 502",
+   "airline": "Pobeda",
+   "to": "Makhachkala",
+   "to_name": "Makhachkala",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-17T06:00:00Z",
+   "actual": "2026-12-17T06:00:00Z"
+  },
+  "SU 1315|2026-12-17T06:45:00Z": {
+   "number": "SU 1315",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T06:45:00Z",
+   "actual": "2026-12-17T06:45:00Z"
   }
  },
  "fetched": [
   "2026-12-16T22:07:26Z",
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
-  "2026-12-17T04:07:27Z"
+  "2026-12-17T04:07:27Z",
+  "2026-12-17T06:07:24Z"
  ]
 }

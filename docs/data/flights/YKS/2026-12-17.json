@@ -158,9 +158,29 @@
    "to": "ULK",
    "to_name": "Lensk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T05:00:00Z",
-   "actual": "2026-12-17T05:00:00Z"
+   "actual": "2026-12-17T05:37:00Z"
+  },
+  "PI 243|2026-12-17T06:00:00Z": {
+   "number": "PI 243",
+   "airline": "Polar",
+   "to": "ZIX",
+   "to_name": "Zhigansk",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-17T06:00:00Z",
+   "actual": "2026-12-17T06:00:00Z"
+  },
+  "PI 9921|2026-12-17T07:00:00Z": {
+   "number": "PI 9921",
+   "airline": "Polar",
+   "to": "Khandyga",
+   "to_name": "Khandyga",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-17T07:00:00Z",
+   "actual": "2026-12-17T07:00:00Z"
   }
  },
  "fetched": [
@@ -170,6 +190,7 @@
   "2026-12-16T22:07:26Z",
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
-  "2026-12-17T04:07:27Z"
+  "2026-12-17T04:07:27Z",
+  "2026-12-17T06:07:24Z"
  ]
 }
