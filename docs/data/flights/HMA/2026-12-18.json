@@ -1,8 +1,20 @@
 {
  "airport": "HMA",
  "date": "2026-12-18",
- "flights": {},
+ "flights": {
+  "WZ 902|2026-12-17T21:45:00Z": {
+   "number": "WZ 902",
+   "airline": "Red Wings",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": null,
+   "status": "Canceled",
+   "scheduled": "2026-12-17T21:45:00Z",
+   "actual": "2026-12-17T21:45:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-17T20:07:28Z"
+  "2026-12-17T20:07:28Z",
+  "2026-12-17T22:07:29Z"
  ]
 }

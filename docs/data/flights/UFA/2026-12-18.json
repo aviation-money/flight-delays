@@ -1,8 +1,30 @@
 {
  "airport": "UFA",
  "date": "2026-12-18",
- "flights": {},
+ "flights": {
+  "UT 422|2026-12-17T19:25:00Z": {
+   "number": "UT 422",
+   "airline": "UTAir",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T19:25:00Z",
+   "actual": "2026-12-17T21:15:00Z"
+  },
+  "Y7 912|2026-12-17T22:15:00Z": {
+   "number": "Y7 912",
+   "airline": "NordStar",
+   "to": "NSK",
+   "to_name": "Norilsk",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T22:15:00Z",
+   "actual": "2026-12-17T22:15:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-17T20:07:28Z"
+  "2026-12-17T20:07:28Z",
+  "2026-12-17T22:07:29Z"
  ]
 }

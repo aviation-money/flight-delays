@@ -1,8 +1,30 @@
 {
  "airport": "TJM",
  "date": "2026-12-18",
- "flights": {},
+ "flights": {
+  "UT 429|2026-12-17T22:05:00Z": {
+   "number": "UT 429",
+   "airline": "UTAir",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T22:05:00Z",
+   "actual": "2026-12-17T22:05:00Z"
+  },
+  "N4 1449|2026-12-17T23:00:00Z": {
+   "number": "N4 1449",
+   "airline": "Nordwind",
+   "to": "LBD",
+   "to_name": "Khudzhand",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T23:00:00Z",
+   "actual": "2026-12-17T23:00:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-17T20:07:28Z"
+  "2026-12-17T20:07:28Z",
+  "2026-12-17T22:07:29Z"
  ]
 }

@@ -8,9 +8,9 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T20:10:00Z",
-   "actual": "2026-12-17T20:10:00Z"
+   "actual": "2026-12-17T21:23:00Z"
   },
   "WZ 5041|2026-12-17T20:40:00Z": {
    "number": "WZ 5041",
@@ -18,9 +18,9 @@
    "to": "KEJ",
    "to_name": "Kemerovo",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T20:40:00Z",
-   "actual": "2026-12-17T20:40:00Z"
+   "actual": "2026-12-17T21:25:00Z"
   },
   "Y7 918|2026-12-17T20:45:00Z": {
    "number": "Y7 918",
@@ -28,12 +28,33 @@
    "to": "NSK",
    "to_name": "Norilsk",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T20:45:00Z",
-   "actual": "2026-12-17T20:45:00Z"
+   "actual": "2026-12-17T20:47:00Z"
+  },
+  "FZ 980|2026-12-17T21:20:00Z": {
+   "number": "FZ 980",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T21:20:00Z",
+   "actual": "2026-12-17T21:45:00Z"
+  },
+  "J2 646|2026-12-17T21:50:00Z": {
+   "number": "J2 646",
+   "airline": "AZAL Azerbaijan",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T21:50:00Z",
+   "actual": "2026-12-17T21:50:00Z"
   }
  },
  "fetched": [
-  "2026-12-17T20:07:28Z"
+  "2026-12-17T20:07:28Z",
+  "2026-12-17T22:07:29Z"
  ]
 }

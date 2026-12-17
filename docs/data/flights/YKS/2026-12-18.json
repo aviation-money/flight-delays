@@ -21,11 +21,52 @@
    "status": "Departed",
    "scheduled": "2026-12-17T19:00:00Z",
    "actual": "2026-12-17T19:05:00Z"
+  },
+  "IO 9718|2026-12-17T22:00:00Z": {
+   "number": "IO 9718",
+   "airline": "IrAero",
+   "to": "Chokurdakh",
+   "to_name": "Chokurdakh",
+   "model": "An-26",
+   "status": "Expected",
+   "scheduled": "2026-12-17T22:00:00Z",
+   "actual": "2026-12-17T22:00:00Z"
+  },
+  "S7 5262|2026-12-17T22:10:00Z": {
+   "number": "S7 5262",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-17T22:10:00Z",
+   "actual": "2026-12-17T22:10:00Z"
+  },
+  "PI 213|2026-12-17T22:20:00Z": {
+   "number": "PI 213",
+   "airline": "Polar",
+   "to": "BQJ",
+   "to_name": "Batagay",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-17T22:20:00Z",
+   "actual": "2026-12-17T22:20:00Z"
+  },
+  "S7 6402|2026-12-17T21:25:00Z": {
+   "number": "S7 6402",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-17T21:25:00Z",
+   "actual": "2026-12-17T22:20:00Z"
   }
  },
  "fetched": [
   "2026-12-17T16:07:26Z",
   "2026-12-17T18:07:27Z",
-  "2026-12-17T20:07:28Z"
+  "2026-12-17T20:07:28Z",
+  "2026-12-17T22:07:29Z"
  ]
 }
