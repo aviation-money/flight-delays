@@ -38,9 +38,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-16T22:10:00Z",
-   "actual": "2026-12-16T22:30:00Z"
+   "actual": "2026-12-16T22:53:00Z"
   },
   "PI 285|2026-12-16T23:00:00Z": {
    "number": "PI 285",
@@ -48,15 +48,86 @@
    "to": "ZKP",
    "to_name": "Zyryanka",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T23:00:00Z",
-   "actual": "2026-12-16T23:00:00Z"
+   "actual": "2026-12-16T23:24:00Z"
+  },
+  "SU 1751|2026-12-16T23:55:00Z": {
+   "number": "SU 1751",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-16T23:55:00Z",
+   "actual": "2026-12-16T23:55:00Z"
+  },
+  "PI 9955|2026-12-17T00:00:00Z": {
+   "number": "PI 9955",
+   "airline": "Polar",
+   "to": "Tiksi",
+   "to_name": "Tiksi",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-17T00:00:00Z",
+   "actual": "2026-12-17T00:00:00Z"
+  },
+  "S7 3008|2026-12-16T23:15:00Z": {
+   "number": "S7 3008",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-16T23:15:00Z",
+   "actual": "2026-12-17T00:03:00Z"
+  },
+  "R3 501|2026-12-17T00:20:00Z": {
+   "number": "R3 501",
+   "airline": "Yakutia",
+   "to": "Kharbin",
+   "to_name": "Kharbin",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-17T00:20:00Z",
+   "actual": "2026-12-17T00:20:00Z"
+  },
+  "PI 9947|2026-12-17T00:30:00Z": {
+   "number": "PI 9947",
+   "airline": "Polar",
+   "to": "Tiksi",
+   "to_name": "Tiksi",
+   "model": "Dhc8-300",
+   "status": "Expected",
+   "scheduled": "2026-12-17T00:30:00Z",
+   "actual": "2026-12-17T00:30:00Z"
+  },
+  "IO 8245|2026-12-17T00:50:00Z": {
+   "number": "IO 8245",
+   "airline": "IrAero",
+   "to": "Ust-Nera",
+   "to_name": "Ust-Nera",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-17T00:50:00Z",
+   "actual": "2026-12-17T00:50:00Z"
+  },
+  "6R 9657|2026-12-17T01:00:00Z": {
+   "number": "6R 9657",
+   "airline": "6R",
+   "to": "Saskylakh",
+   "to_name": "Saskylakh",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-17T01:00:00Z",
+   "actual": "2026-12-17T01:00:00Z"
   }
  },
  "fetched": [
   "2026-12-16T16:07:32Z",
   "2026-12-16T18:07:25Z",
   "2026-12-16T20:08:14Z",
-  "2026-12-16T22:07:26Z"
+  "2026-12-16T22:07:26Z",
+  "2026-12-17T00:07:27Z"
  ]
 }

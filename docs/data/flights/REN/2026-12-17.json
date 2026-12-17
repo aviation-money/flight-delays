@@ -1,9 +1,31 @@
 {
  "airport": "REN",
  "date": "2026-12-17",
- "flights": {},
+ "flights": {
+  "A4 6150|2026-12-16T23:00:00Z": {
+   "number": "A4 6150",
+   "airline": "Azimuth",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T23:00:00Z",
+   "actual": "2026-12-17T00:55:00Z"
+  },
+  "FV 6172|2026-12-17T01:05:00Z": {
+   "number": "FV 6172",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-900",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T01:05:00Z",
+   "actual": "2026-12-17T01:05:00Z"
+  }
+ },
  "fetched": [
   "2026-12-16T20:08:14Z",
-  "2026-12-16T22:07:26Z"
+  "2026-12-16T22:07:26Z",
+  "2026-12-17T00:07:27Z"
  ]
 }

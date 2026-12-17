@@ -8,14 +8,35 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-16T22:45:00Z",
-   "actual": "2026-12-16T22:45:00Z"
+   "actual": "2026-12-16T23:18:00Z"
+  },
+  "KV 104|2026-12-16T23:30:00Z": {
+   "number": "KV 104",
+   "airline": "KrasAvia",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "ATR 42-500",
+   "status": "Departed",
+   "scheduled": "2026-12-16T23:30:00Z",
+   "actual": "2026-12-16T23:30:00Z"
+  },
+  "S7 2602|2026-12-17T00:50:00Z": {
+   "number": "S7 2602",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T00:50:00Z",
+   "actual": "2026-12-17T00:50:00Z"
   }
  },
  "fetched": [
   "2026-12-16T18:07:25Z",
   "2026-12-16T20:08:14Z",
-  "2026-12-16T22:07:26Z"
+  "2026-12-16T22:07:26Z",
+  "2026-12-17T00:07:27Z"
  ]
 }

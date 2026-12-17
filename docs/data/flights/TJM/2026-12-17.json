@@ -18,13 +18,44 @@
    "to": "Surgut",
    "to_name": "Surgut",
    "model": "Boeing 737-500",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T22:20:00Z",
-   "actual": "2026-12-16T22:20:00Z"
+   "actual": "2026-12-16T23:10:00Z"
+  },
+  "UT 6357|2026-12-17T00:25:00Z": {
+   "number": "UT 6357",
+   "airline": "UTAir",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Boeing 737-500",
+   "status": "Boarding",
+   "scheduled": "2026-12-17T00:25:00Z",
+   "actual": "2026-12-17T00:25:00Z"
+  },
+  "FV 6452|2026-12-17T00:45:00Z": {
+   "number": "FV 6452",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T00:45:00Z",
+   "actual": "2026-12-17T00:45:00Z"
+  },
+  "UT 125|2026-12-17T01:05:00Z": {
+   "number": "UT 125",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T01:05:00Z",
+   "actual": "2026-12-17T01:05:00Z"
   }
  },
  "fetched": [
   "2026-12-16T20:08:14Z",
-  "2026-12-16T22:07:26Z"
+  "2026-12-16T22:07:26Z",
+  "2026-12-17T00:07:27Z"
  ]
 }

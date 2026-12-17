@@ -1,8 +1,20 @@
 {
  "airport": "AER",
  "date": "2026-12-17",
- "flights": {},
+ "flights": {
+  "FZ 972|2026-12-16T23:35:00Z": {
+   "number": "FZ 972",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-12-16T23:35:00Z",
+   "actual": "2026-12-17T00:00:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-16T22:07:26Z"
+  "2026-12-16T22:07:26Z",
+  "2026-12-17T00:07:27Z"
  ]
 }
