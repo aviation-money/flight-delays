@@ -28,15 +28,36 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T00:50:00Z",
-   "actual": "2026-12-17T00:50:00Z"
+   "actual": "2026-12-17T01:31:00Z"
+  },
+  "SU 1537|2026-12-17T01:20:00Z": {
+   "number": "SU 1537",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T01:20:00Z",
+   "actual": "2026-12-17T01:20:00Z"
+  },
+  "N4 758|2026-12-17T02:05:00Z": {
+   "number": "N4 758",
+   "airline": "Nordwind",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-17T02:05:00Z",
+   "actual": "2026-12-17T02:05:00Z"
   }
  },
  "fetched": [
   "2026-12-16T18:07:25Z",
   "2026-12-16T20:08:14Z",
   "2026-12-16T22:07:26Z",
-  "2026-12-17T00:07:27Z"
+  "2026-12-17T00:07:27Z",
+  "2026-12-17T02:07:27Z"
  ]
 }

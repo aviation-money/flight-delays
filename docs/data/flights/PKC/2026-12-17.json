@@ -48,9 +48,9 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": null,
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-17T00:00:00Z",
-   "actual": "2026-12-17T00:40:00Z"
+   "actual": "2026-12-17T01:23:00Z"
   },
   "PTK 9473|2026-12-17T00:10:00Z": {
    "number": "PTK 9473",
@@ -58,9 +58,29 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": null,
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-17T00:10:00Z",
-   "actual": "2026-12-17T00:50:00Z"
+   "actual": "2026-12-17T01:34:00Z"
+  },
+  "SU 1731|2026-12-17T01:25:00Z": {
+   "number": "SU 1731",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A350-900",
+   "status": "Departed",
+   "scheduled": "2026-12-17T01:25:00Z",
+   "actual": "2026-12-17T01:58:00Z"
+  },
+  "TGA 2653|2026-12-16T22:20:00Z": {
+   "number": "TGA 2653",
+   "airline": "Taiga",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-16T22:20:00Z",
+   "actual": "2026-12-17T02:30:00Z"
   }
  },
  "fetched": [
@@ -70,6 +90,7 @@
   "2026-12-16T18:07:25Z",
   "2026-12-16T20:08:14Z",
   "2026-12-16T22:07:26Z",
-  "2026-12-17T00:07:27Z"
+  "2026-12-17T00:07:27Z",
+  "2026-12-17T02:07:27Z"
  ]
 }

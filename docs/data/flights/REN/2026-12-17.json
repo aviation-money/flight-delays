@@ -8,9 +8,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-16T23:00:00Z",
-   "actual": "2026-12-17T00:55:00Z"
+   "actual": "2026-12-17T01:05:00Z"
   },
   "FV 6172|2026-12-17T01:05:00Z": {
    "number": "FV 6172",
@@ -18,14 +18,25 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-900",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T01:05:00Z",
-   "actual": "2026-12-17T01:05:00Z"
+   "actual": "2026-12-17T01:24:00Z"
+  },
+  "FV 6454|2026-12-17T01:25:00Z": {
+   "number": "FV 6454",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T01:25:00Z",
+   "actual": "2026-12-17T01:25:00Z"
   }
  },
  "fetched": [
   "2026-12-16T20:08:14Z",
   "2026-12-16T22:07:26Z",
-  "2026-12-17T00:07:27Z"
+  "2026-12-17T00:07:27Z",
+  "2026-12-17T02:07:27Z"
  ]
 }

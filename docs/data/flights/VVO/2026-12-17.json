@@ -138,7 +138,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T23:05:00Z",
    "actual": "2026-12-16T23:13:00Z"
   },
@@ -148,7 +148,7 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T23:15:00Z",
    "actual": "2026-12-16T23:24:00Z"
   },
@@ -160,7 +160,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-16T22:50:00Z",
-   "actual": "2026-12-17T00:05:00Z"
+   "actual": "2026-12-17T00:28:00Z"
   },
   "HZ 5680|2026-12-17T00:40:00Z": {
    "number": "HZ 5680",
@@ -170,7 +170,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-17T00:40:00Z",
-   "actual": "2026-12-17T00:40:00Z"
+   "actual": "2026-12-17T00:52:00Z"
   },
   "FV 5701|2026-12-17T01:00:00Z": {
    "number": "FV 5701",
@@ -181,6 +181,16 @@
    "status": "Expected",
    "scheduled": "2026-12-17T01:00:00Z",
    "actual": "2026-12-17T01:00:00Z"
+  },
+  "HZ 525|2026-12-17T03:00:00Z": {
+   "number": "HZ 525",
+   "airline": "Aurora",
+   "to": "TLY",
+   "to_name": "Plastun",
+   "model": "De Havilland Canada DHC-6 Twin Otter",
+   "status": "Expected",
+   "scheduled": "2026-12-17T03:00:00Z",
+   "actual": "2026-12-17T03:00:00Z"
   }
  },
  "fetched": [
@@ -189,6 +199,7 @@
   "2026-12-16T18:07:25Z",
   "2026-12-16T20:08:14Z",
   "2026-12-16T22:07:26Z",
-  "2026-12-17T00:07:27Z"
+  "2026-12-17T00:07:27Z",
+  "2026-12-17T02:07:27Z"
  ]
 }

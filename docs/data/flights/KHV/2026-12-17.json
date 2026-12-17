@@ -78,9 +78,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320 NEO",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-16T21:50:00Z",
-   "actual": "2026-12-16T23:50:00Z"
+   "actual": "2026-12-17T00:11:00Z"
   },
   "S7 5238|2026-12-16T22:55:00Z": {
    "number": "S7 5238",
@@ -118,9 +118,9 @@
    "to": "BKK",
    "to_name": "Bangkok",
    "model": "Airbus Industrie А330-300",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-16T23:10:00Z",
-   "actual": "2026-12-17T00:10:00Z"
+   "actual": "2026-12-17T00:41:00Z"
   },
   "ZF 4089|2026-12-17T00:15:00Z": {
    "number": "ZF 4089",
@@ -138,9 +138,9 @@
    "to": "GDX",
    "to_name": "Magadan",
    "model": "Airbus Industrie А320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T00:15:00Z",
-   "actual": "2026-12-17T00:15:00Z"
+   "actual": "2026-12-17T00:28:00Z"
   },
   "HZ 5684|2026-12-17T00:30:00Z": {
    "number": "HZ 5684",
@@ -148,9 +148,9 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T00:30:00Z",
-   "actual": "2026-12-17T00:30:00Z"
+   "actual": "2026-12-17T00:50:00Z"
   },
   "HZ 5612|2026-12-17T00:55:00Z": {
    "number": "HZ 5612",
@@ -158,9 +158,29 @@
    "to": "GDX",
    "to_name": "Magadan",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T00:55:00Z",
-   "actual": "2026-12-17T00:55:00Z"
+   "actual": "2026-12-17T01:09:00Z"
+  },
+  "VJ 6843|2026-12-17T01:20:00Z": {
+   "number": "VJ 6843",
+   "airline": "VietJetAir",
+   "to": "Fukuok",
+   "to_name": "Fukuok",
+   "model": "Airbus A321 NEO",
+   "status": "Expected",
+   "scheduled": "2026-12-17T01:20:00Z",
+   "actual": "2026-12-17T01:20:00Z"
+  },
+  "R3 2134|2026-12-17T02:40:00Z": {
+   "number": "R3 2134",
+   "airline": "Yakutia",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-17T02:40:00Z",
+   "actual": "2026-12-17T02:40:00Z"
   }
  },
  "fetched": [
@@ -169,6 +189,7 @@
   "2026-12-16T18:07:25Z",
   "2026-12-16T20:08:14Z",
   "2026-12-16T22:07:26Z",
-  "2026-12-17T00:07:27Z"
+  "2026-12-17T00:07:27Z",
+  "2026-12-17T02:07:27Z"
  ]
 }

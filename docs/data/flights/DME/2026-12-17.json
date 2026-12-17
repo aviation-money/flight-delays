@@ -7,7 +7,7 @@
    "airline": "Ural",
    "to": "DYU",
    "to_name": "Dushanbe",
-   "model": "Airbus A321",
+   "model": "Airbus A321-100/200",
    "status": "Departed",
    "scheduled": "2026-12-16T21:55:00Z",
    "actual": "2026-12-16T22:35:00Z"
@@ -17,7 +17,7 @@
    "airline": "Yamal",
    "to": "NUX",
    "to_name": "Novyy Urengoy",
-   "model": "Airbus A320-200",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-16T22:30:00Z",
    "actual": "2026-12-16T22:55:00Z"
@@ -38,9 +38,9 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T00:05:00Z",
-   "actual": "2026-12-17T00:05:00Z"
+   "actual": "2026-12-17T00:43:00Z"
   },
   "HH 704|2026-12-17T00:30:00Z": {
    "number": "HH 704",
@@ -61,10 +61,21 @@
    "status": "CheckIn",
    "scheduled": "2026-12-17T00:45:00Z",
    "actual": "2026-12-17T00:45:00Z"
+  },
+  "Y7 4500|2026-12-17T02:10:00Z": {
+   "number": "Y7 4500",
+   "airline": "NordStar",
+   "to": "Ufa",
+   "to_name": "Ufa",
+   "model": "Boeing 737-800",
+   "status": "Canceled",
+   "scheduled": "2026-12-17T02:10:00Z",
+   "actual": "2026-12-17T02:10:00Z"
   }
  },
  "fetched": [
   "2026-12-16T22:07:26Z",
-  "2026-12-17T00:07:27Z"
+  "2026-12-17T00:07:27Z",
+  "2026-12-17T02:07:27Z"
  ]
 }

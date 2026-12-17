@@ -58,9 +58,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-16T23:55:00Z",
-   "actual": "2026-12-16T23:55:00Z"
+   "actual": "2026-12-17T00:16:00Z"
   },
   "PI 9955|2026-12-17T00:00:00Z": {
    "number": "PI 9955",
@@ -68,9 +68,9 @@
    "to": "Tiksi",
    "to_name": "Tiksi",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T00:00:00Z",
-   "actual": "2026-12-17T00:00:00Z"
+   "actual": "2026-12-17T00:05:00Z"
   },
   "S7 3008|2026-12-16T23:15:00Z": {
    "number": "S7 3008",
@@ -88,9 +88,9 @@
    "to": "Kharbin",
    "to_name": "Kharbin",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T00:20:00Z",
-   "actual": "2026-12-17T00:20:00Z"
+   "actual": "2026-12-17T00:40:00Z"
   },
   "PI 9947|2026-12-17T00:30:00Z": {
    "number": "PI 9947",
@@ -98,9 +98,9 @@
    "to": "Tiksi",
    "to_name": "Tiksi",
    "model": "Dhc8-300",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T00:30:00Z",
-   "actual": "2026-12-17T00:30:00Z"
+   "actual": "2026-12-17T00:46:00Z"
   },
   "IO 8245|2026-12-17T00:50:00Z": {
    "number": "IO 8245",
@@ -108,9 +108,9 @@
    "to": "Ust-Nera",
    "to_name": "Ust-Nera",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T00:50:00Z",
-   "actual": "2026-12-17T00:50:00Z"
+   "actual": "2026-12-17T01:05:00Z"
   },
   "6R 9657|2026-12-17T01:00:00Z": {
    "number": "6R 9657",
@@ -118,9 +118,39 @@
    "to": "Saskylakh",
    "to_name": "Saskylakh",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T01:00:00Z",
-   "actual": "2026-12-17T01:00:00Z"
+   "actual": "2026-12-17T01:07:00Z"
+  },
+  "R3 735|2026-12-17T01:15:00Z": {
+   "number": "R3 735",
+   "airline": "Yakutia",
+   "to": "PWE",
+   "to_name": "Pevek",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-17T01:15:00Z",
+   "actual": "2026-12-17T01:15:00Z"
+  },
+  "PI 215|2026-12-17T01:40:00Z": {
+   "number": "PI 215",
+   "airline": "Polar",
+   "to": "SUK",
+   "to_name": "Batagay-Alyta",
+   "model": "An-24",
+   "status": "Departed",
+   "scheduled": "2026-12-17T01:40:00Z",
+   "actual": "2026-12-17T01:50:00Z"
+  },
+  "PI 9921|2026-12-17T02:30:00Z": {
+   "number": "PI 9921",
+   "airline": "Polar",
+   "to": "Khandyga",
+   "to_name": "Khandyga",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-17T02:30:00Z",
+   "actual": "2026-12-17T02:30:00Z"
   }
  },
  "fetched": [
@@ -128,6 +158,7 @@
   "2026-12-16T18:07:25Z",
   "2026-12-16T20:08:14Z",
   "2026-12-16T22:07:26Z",
-  "2026-12-17T00:07:27Z"
+  "2026-12-17T00:07:27Z",
+  "2026-12-17T02:07:27Z"
  ]
 }
