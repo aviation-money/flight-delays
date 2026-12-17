@@ -40,7 +40,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "GateClosed",
    "scheduled": "2026-12-17T04:00:00Z",
-   "actual": "2026-12-17T07:00:00Z"
+   "actual": "2026-12-17T07:40:00Z"
   },
   "SU 612|2026-12-17T04:40:00Z": {
    "number": "SU 612",
@@ -58,9 +58,9 @@
    "to": "Makhachkala",
    "to_name": "Makhachkala",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T06:00:00Z",
-   "actual": "2026-12-17T06:00:00Z"
+   "actual": "2026-12-17T06:52:00Z"
   },
   "SU 1315|2026-12-17T06:45:00Z": {
    "number": "SU 1315",
@@ -68,9 +68,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T06:45:00Z",
-   "actual": "2026-12-17T06:45:00Z"
+   "actual": "2026-12-17T06:47:00Z"
+  },
+  "7Q 2103|2026-12-17T06:00:00Z": {
+   "number": "7Q 2103",
+   "airline": "Elite",
+   "to": "Grozny",
+   "to_name": "Grozny",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-17T06:00:00Z",
+   "actual": "2026-12-17T07:14:00Z"
+  },
+  "A4 6075|2026-12-17T07:30:00Z": {
+   "number": "A4 6075",
+   "airline": "Azimuth",
+   "to": "Istanbul",
+   "to_name": "Istanbul",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T07:30:00Z",
+   "actual": "2026-12-17T09:05:00Z"
   }
  },
  "fetched": [
@@ -78,6 +98,7 @@
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
   "2026-12-17T04:07:27Z",
-  "2026-12-17T06:07:24Z"
+  "2026-12-17T06:07:24Z",
+  "2026-12-17T08:07:26Z"
  ]
 }

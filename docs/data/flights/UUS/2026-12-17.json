@@ -128,9 +128,9 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T05:30:00Z",
-   "actual": "2026-12-17T05:30:00Z"
+   "actual": "2026-12-17T05:42:00Z"
   },
   "SU 5823|2026-12-17T06:00:00Z": {
    "number": "SU 5823",
@@ -138,9 +138,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A330-300",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T06:00:00Z",
-   "actual": "2026-12-17T06:00:00Z"
+   "actual": "2026-12-17T06:14:00Z"
   },
   "FV 5708|2026-12-17T06:30:00Z": {
    "number": "FV 5708",
@@ -148,9 +148,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T06:30:00Z",
-   "actual": "2026-12-17T06:30:00Z"
+   "actual": "2026-12-17T06:38:00Z"
   },
   "SU 1743|2026-12-17T03:50:00Z": {
    "number": "SU 1743",
@@ -158,9 +158,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300ER",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T03:50:00Z",
-   "actual": "2026-12-17T06:50:00Z"
+   "actual": "2026-12-17T07:37:00Z"
+  },
+  "IO 312|2026-12-17T07:20:00Z": {
+   "number": "IO 312",
+   "airline": "IrAero",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-17T07:20:00Z",
+   "actual": "2026-12-17T07:20:00Z"
+  },
+  "HZ 5607|2026-12-17T07:25:00Z": {
+   "number": "HZ 5607",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-17T07:25:00Z",
+   "actual": "2026-12-17T07:20:00Z"
+  },
+  "S7 6202|2026-12-17T08:00:00Z": {
+   "number": "S7 6202",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-17T08:00:00Z",
+   "actual": "2026-12-17T08:00:00Z"
   }
  },
  "fetched": [
@@ -172,6 +202,7 @@
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
   "2026-12-17T04:07:27Z",
-  "2026-12-17T06:07:24Z"
+  "2026-12-17T06:07:24Z",
+  "2026-12-17T08:07:26Z"
  ]
 }

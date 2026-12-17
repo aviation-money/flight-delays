@@ -168,9 +168,9 @@
    "to": "ZIX",
    "to_name": "Zhigansk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T06:00:00Z",
-   "actual": "2026-12-17T06:00:00Z"
+   "actual": "2026-12-17T06:09:00Z"
   },
   "PI 9921|2026-12-17T07:00:00Z": {
    "number": "PI 9921",
@@ -178,9 +178,49 @@
    "to": "Khandyga",
    "to_name": "Khandyga",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T07:00:00Z",
-   "actual": "2026-12-17T07:00:00Z"
+   "actual": "2026-12-17T07:44:00Z"
+  },
+  "R3 433|2026-12-17T07:20:00Z": {
+   "number": "R3 433",
+   "airline": "Yakutia",
+   "to": "Olenek",
+   "to_name": "Olenek",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-17T07:20:00Z",
+   "actual": "2026-12-17T07:34:00Z"
+  },
+  "S7 6208|2026-12-17T07:45:00Z": {
+   "number": "S7 6208",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-17T07:45:00Z",
+   "actual": "2026-12-17T07:48:00Z"
+  },
+  "PI 287|2026-12-17T06:10:00Z": {
+   "number": "PI 287",
+   "airline": "Polar",
+   "to": "Olekminsk",
+   "to_name": "Olekminsk",
+   "model": "Dhc8-300",
+   "status": "Delayed",
+   "scheduled": "2026-12-17T06:10:00Z",
+   "actual": "2026-12-17T07:51:00Z"
+  },
+  "6R 9936|2026-12-17T08:00:00Z": {
+   "number": "6R 9936",
+   "airline": "Alrosa",
+   "to": "Zhigansk",
+   "to_name": "Zhigansk",
+   "model": "Mil Mi-8",
+   "status": "Canceled",
+   "scheduled": "2026-12-17T08:00:00Z",
+   "actual": "2026-12-17T08:00:00Z"
   }
  },
  "fetched": [
@@ -191,6 +231,7 @@
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
   "2026-12-17T04:07:27Z",
-  "2026-12-17T06:07:24Z"
+  "2026-12-17T06:07:24Z",
+  "2026-12-17T08:07:26Z"
  ]
 }

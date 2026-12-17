@@ -248,9 +248,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-17T03:05:00Z",
-   "actual": "2026-12-17T06:20:00Z"
+   "actual": "2026-12-17T06:42:00Z"
   },
   "Y7 4315|2026-12-17T06:25:00Z": {
    "number": "Y7 4315",
@@ -258,9 +258,69 @@
    "to": "Sabetta",
    "to_name": "Sabetta",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T06:25:00Z",
-   "actual": "2026-12-17T06:25:00Z"
+   "actual": "2026-12-17T06:27:00Z"
+  },
+  "SU 2865|2026-12-17T07:45:00Z": {
+   "number": "SU 2865",
+   "airline": "Aeroflot",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T07:45:00Z",
+   "actual": "2026-12-17T07:45:00Z"
+  },
+  "UT 9045|2026-12-17T07:50:00Z": {
+   "number": "UT 9045",
+   "airline": "UTAir",
+   "to": "BTK",
+   "to_name": "Bratsk",
+   "model": "Boeing 737-500",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T07:50:00Z",
+   "actual": "2026-12-17T07:50:00Z"
+  },
+  "UT 402|2026-12-17T07:40:00Z": {
+   "number": "UT 402",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-17T07:40:00Z",
+   "actual": "2026-12-17T08:00:00Z"
+  },
+  "UT 185|2026-12-17T07:55:00Z": {
+   "number": "UT 185",
+   "airline": "UTAir",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Boeing 737-400",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T07:55:00Z",
+   "actual": "2026-12-17T08:10:00Z"
+  },
+  "IO 1221|2026-12-17T08:25:00Z": {
+   "number": "IO 1221",
+   "airline": "IrAero",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-17T08:25:00Z",
+   "actual": "2026-12-17T08:25:00Z"
+  },
+  "U6 9857|2026-12-17T08:40:00Z": {
+   "number": "U6 9857",
+   "airline": "Ural",
+   "to": "NOJ",
+   "to_name": "Noyabrsk",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T08:40:00Z",
+   "actual": "2026-12-17T08:40:00Z"
   }
  },
  "fetched": [
@@ -269,6 +329,7 @@
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
   "2026-12-17T04:07:27Z",
-  "2026-12-17T06:07:24Z"
+  "2026-12-17T06:07:24Z",
+  "2026-12-17T08:07:26Z"
  ]
 }

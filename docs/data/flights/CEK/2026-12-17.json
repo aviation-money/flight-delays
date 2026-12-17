@@ -78,9 +78,39 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Airbus",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T06:05:00Z",
-   "actual": "2026-12-17T06:05:00Z"
+   "actual": "2026-12-17T06:10:00Z"
+  },
+  "SU 1535|2026-12-17T07:30:00Z": {
+   "number": "SU 1535",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-17T07:30:00Z",
+   "actual": "2026-12-17T07:48:00Z"
+  },
+  "S7 5026|2026-12-17T08:05:00Z": {
+   "number": "S7 5026",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T08:05:00Z",
+   "actual": "2026-12-17T08:10:00Z"
+  },
+  "UT 260|2026-12-17T08:40:00Z": {
+   "number": "UT 260",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T08:40:00Z",
+   "actual": "2026-12-17T08:40:00Z"
   }
  },
  "fetched": [
@@ -89,6 +119,7 @@
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
   "2026-12-17T04:07:27Z",
-  "2026-12-17T06:07:24Z"
+  "2026-12-17T06:07:24Z",
+  "2026-12-17T08:07:26Z"
  ]
 }

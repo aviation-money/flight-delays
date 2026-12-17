@@ -367,7 +367,7 @@
    "airline": "Aeroflot",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-8LJ",
    "status": "Expected",
    "scheduled": "2026-12-17T04:30:00Z",
    "actual": null
@@ -451,6 +451,16 @@
    "status": "Expected",
    "scheduled": "2026-12-17T06:25:00Z",
    "actual": null
+  },
+  "CA 870|2026-12-17T09:05:00Z": {
+   "number": "CA 870",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-17T09:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -461,6 +471,7 @@
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
   "2026-12-17T04:07:27Z",
-  "2026-12-17T06:07:24Z"
+  "2026-12-17T06:07:24Z",
+  "2026-12-17T08:07:26Z"
  ]
 }

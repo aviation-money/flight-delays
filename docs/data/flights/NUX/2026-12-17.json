@@ -118,9 +118,9 @@
    "to": "Tazovskiy",
    "to_name": "Tazovskiy",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T06:30:00Z",
-   "actual": "2026-12-17T06:30:00Z"
+   "actual": "2026-12-17T06:38:00Z"
   },
   "FV 6818|2026-12-17T06:10:00Z": {
    "number": "FV 6818",
@@ -128,9 +128,9 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T06:10:00Z",
-   "actual": "2026-12-17T06:40:00Z"
+   "actual": "2026-12-17T07:01:00Z"
   },
   "ЯЛ 41|2026-12-17T07:00:00Z": {
    "number": "ЯЛ 41",
@@ -138,9 +138,9 @@
    "to": "KKQ",
    "to_name": "Krasnoselkup",
    "model": "Mil Mi-8",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T07:00:00Z",
-   "actual": "2026-12-17T07:00:00Z"
+   "actual": "2026-12-17T07:05:00Z"
   },
   "YAL 72D|2026-12-17T07:00:00Z": {
    "number": "YAL 72D",
@@ -151,6 +151,36 @@
    "status": "Expected",
    "scheduled": "2026-12-17T07:00:00Z",
    "actual": "2026-12-17T07:00:00Z"
+  },
+  "4G 9843|2026-12-17T07:55:00Z": {
+   "number": "4G 9843",
+   "airline": "Gazpromavia",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-17T07:55:00Z",
+   "actual": "2026-12-17T07:55:00Z"
+  },
+  "UT 542|2026-12-17T03:50:00Z": {
+   "number": "UT 542",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T03:50:00Z",
+   "actual": "2026-12-17T08:55:00Z"
+  },
+  "4G 246|2026-12-17T08:55:00Z": {
+   "number": "4G 246",
+   "airline": "Gazpromavia",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T08:55:00Z",
+   "actual": "2026-12-17T08:55:00Z"
   }
  },
  "fetched": [
@@ -159,6 +189,7 @@
   "2026-12-17T00:07:27Z",
   "2026-12-17T02:07:27Z",
   "2026-12-17T04:07:27Z",
-  "2026-12-17T06:07:24Z"
+  "2026-12-17T06:07:24Z",
+  "2026-12-17T08:07:26Z"
  ]
 }
