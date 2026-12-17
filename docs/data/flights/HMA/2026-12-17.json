@@ -97,7 +97,7 @@
    "airline": "UTAir",
    "to": "VKO",
    "to_name": "Moscow",
-   "model": "Boeing 737-500",
+   "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-12-17T13:00:00Z",
    "actual": "2026-12-17T13:18:00Z"
@@ -118,9 +118,9 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T16:00:00Z",
-   "actual": "2026-12-17T16:00:00Z"
+   "actual": "2026-12-17T16:06:00Z"
   },
   "UT 320|2026-12-17T15:15:00Z": {
    "number": "UT 320",
@@ -128,9 +128,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-17T15:15:00Z",
-   "actual": "2026-12-17T16:15:00Z"
+   "actual": "2026-12-17T18:00:00Z"
   },
   "UT 6114|2026-12-17T16:40:00Z": {
    "number": "UT 6114",
@@ -138,9 +138,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-400",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T16:40:00Z",
-   "actual": "2026-12-17T16:40:00Z"
+   "actual": "2026-12-17T17:15:00Z"
   }
  },
  "fetched": [
@@ -154,6 +154,7 @@
   "2026-12-17T10:07:24Z",
   "2026-12-17T12:07:30Z",
   "2026-12-17T14:07:26Z",
-  "2026-12-17T16:07:26Z"
+  "2026-12-17T16:07:26Z",
+  "2026-12-17T18:07:27Z"
  ]
 }

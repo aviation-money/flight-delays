@@ -98,9 +98,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T14:25:00Z",
-   "actual": null
+   "actual": "2026-12-17T15:46:00Z"
   },
   "S7 1166|2026-12-17T14:55:00Z": {
    "number": "S7 1166",
@@ -125,11 +125,21 @@
   "I8 307|2026-12-17T16:30:00Z": {
    "number": "I8 307",
    "airline": "Izhavia",
-   "to": "DME",
+   "to": "Moscow",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
    "status": "Unknown",
    "scheduled": "2026-12-17T16:30:00Z",
+   "actual": null
+  },
+  "S7 7076|2026-12-17T18:50:00Z": {
+   "number": "S7 7076",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-17T18:50:00Z",
    "actual": null
   }
  },
@@ -144,6 +154,7 @@
   "2026-12-17T10:07:24Z",
   "2026-12-17T12:07:30Z",
   "2026-12-17T14:07:26Z",
-  "2026-12-17T16:07:26Z"
+  "2026-12-17T16:07:26Z",
+  "2026-12-17T18:07:27Z"
  ]
 }
