@@ -48,9 +48,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T07:10:00Z",
-   "actual": "2026-12-17T07:30:00Z"
+   "actual": "2026-12-17T08:11:00Z"
   },
   "ЛЩ 9679|2026-12-17T08:00:00Z": {
    "number": "ЛЩ 9679",
@@ -61,6 +61,36 @@
    "status": "Canceled",
    "scheduled": "2026-12-17T08:00:00Z",
    "actual": "2026-12-17T08:00:00Z"
+  },
+  "ЛЩ 9653|2026-12-17T09:30:00Z": {
+   "number": "ЛЩ 9653",
+   "airline": "Mars Avia",
+   "to": "Korchagina-MLSP",
+   "to_name": "Korchagina-MLSP",
+   "model": null,
+   "status": "Canceled",
+   "scheduled": "2026-12-17T09:30:00Z",
+   "actual": "2026-12-17T09:30:00Z"
+  },
+  "SU 1679|2026-12-17T09:40:00Z": {
+   "number": "SU 1679",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T09:40:00Z",
+   "actual": "2026-12-17T09:40:00Z"
+  },
+  "ЛЩ 9669|2026-12-17T10:00:00Z": {
+   "number": "ЛЩ 9669",
+   "airline": "Mars Avia",
+   "to": "Astrakhan",
+   "to_name": "Astrakhan",
+   "model": null,
+   "status": "Canceled",
+   "scheduled": "2026-12-17T10:00:00Z",
+   "actual": "2026-12-17T10:00:00Z"
   }
  },
  "fetched": [
@@ -70,6 +100,7 @@
   "2026-12-17T02:07:27Z",
   "2026-12-17T04:07:27Z",
   "2026-12-17T06:07:24Z",
-  "2026-12-17T08:07:26Z"
+  "2026-12-17T08:07:26Z",
+  "2026-12-17T10:07:24Z"
  ]
 }

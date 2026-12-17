@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:07:26Z",
+ "generated_at": "2026-12-17T10:07:24Z",
  "source": "aerodatabox",
  "methodology": {
   "version": "2026-11-11",
@@ -156,16 +156,16 @@
    "city": "Москва",
    "tz": "Europe/Moscow",
    "date": "2026-12-17",
-   "flights": 138,
-   "departed": 124,
+   "flights": 164,
+   "departed": 151,
    "cancelled": 1,
-   "delayed": 37,
-   "delay_min": 2118,
-   "pax_hours": 5236,
-   "loss_pax": 3137798,
-   "loss_airline": 19611240,
-   "loss_total": 22749038,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 43,
+   "delay_min": 2565,
+   "pax_hours": 6429,
+   "loss_pax": 3852622,
+   "loss_airline": 24078890,
+   "loss_total": 27931512,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -180,6 +180,19 @@
      "delay_min": 243,
      "final": true,
      "loss": 2604571
+    },
+    {
+     "number": "FV 5953",
+     "airline": "Rossiya",
+     "to": "HRG",
+     "to_name": "Hurghada",
+     "model": "Boeing 737-800",
+     "status": "Departed",
+     "scheduled": "2026-12-17T05:35:00Z",
+     "actual": "2026-12-17T09:37:00Z",
+     "delay_min": 242,
+     "final": true,
+     "loss": 2871766
     },
     {
      "number": "FV 6433",
@@ -234,6 +247,19 @@
      "loss": 932501
     },
     {
+     "number": "SU 2140",
+     "airline": "Aeroflot",
+     "to": "IST",
+     "to_name": "Istanbul",
+     "model": "Airbus A320",
+     "status": "Departed",
+     "scheduled": "2026-12-17T06:40:00Z",
+     "actual": "2026-12-17T08:07:00Z",
+     "delay_min": 87,
+     "final": true,
+     "loss": 932501
+    },
+    {
      "number": "DP 6921",
      "airline": "Pobeda",
      "to": "MCX",
@@ -271,32 +297,6 @@
      "delay_min": 61,
      "final": true,
      "loss": 653822
-    },
-    {
-     "number": "SU 1638",
-     "airline": "Aeroflot",
-     "to": "OMS",
-     "to_name": "Omsk",
-     "model": "Airbus A320",
-     "status": "Departed",
-     "scheduled": "2026-12-16T21:35:00Z",
-     "actual": "2026-12-16T22:30:00Z",
-     "delay_min": 55,
-     "final": true,
-     "loss": 589512
-    },
-    {
-     "number": "SU 1460",
-     "airline": "Aeroflot",
-     "to": "OVB",
-     "to_name": "Novosibirsk",
-     "model": "Airbus A320",
-     "status": "Departed",
-     "scheduled": "2026-12-17T06:20:00Z",
-     "actual": "2026-12-17T07:11:00Z",
-     "delay_min": 51,
-     "final": true,
-     "loss": 546638
     }
    ]
   },
@@ -306,16 +306,16 @@
    "city": "Москва",
    "tz": "Europe/Moscow",
    "date": "2026-12-17",
-   "flights": 25,
-   "departed": 20,
+   "flights": 31,
+   "departed": 28,
    "cancelled": 1,
-   "delayed": 12,
-   "delay_min": 392,
-   "pax_hours": 1170,
-   "loss_pax": 701518,
-   "loss_airline": 4384490,
-   "loss_total": 5086008,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 17,
+   "delay_min": 549,
+   "pax_hours": 1600,
+   "loss_pax": 959147,
+   "loss_airline": 5994670,
+   "loss_total": 6953817,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -330,6 +330,19 @@
      "delay_min": 61,
      "final": true,
      "loss": 817278
+    },
+    {
+     "number": "U6 427",
+     "airline": "Ural",
+     "to": "GRV",
+     "to_name": "Grozny",
+     "model": "Airbus A321",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:00:00Z",
+     "actual": "2026-12-17T08:59:00Z",
+     "delay_min": 59,
+     "final": true,
+     "loss": 790482
     },
     {
      "number": "EK 130",
@@ -371,6 +384,19 @@
      "loss": 237591
     },
     {
+     "number": "S7 1135",
+     "airline": "S7",
+     "to": "UFA",
+     "to_name": "Ufa",
+     "model": "Airbus A320-200",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:00:00Z",
+     "actual": "2026-12-17T08:30:00Z",
+     "delay_min": 30,
+     "final": true,
+     "loss": 321552
+    },
+    {
      "number": "S7 2571",
      "airline": "S7",
      "to": "NUX",
@@ -399,7 +425,7 @@
     {
      "number": "S7 2041",
      "airline": "S7",
-     "to": "AER",
+     "to": "Sochi",
      "to_name": "Sochi",
      "model": "Airbus A320-200",
      "status": "Departed",
@@ -421,32 +447,6 @@
      "delay_min": 24,
      "final": true,
      "loss": 321552
-    },
-    {
-     "number": "HY 604",
-     "airline": "Uzbekistan",
-     "to": "TAS",
-     "to_name": "Tashkent",
-     "model": "Airbus A321-200 (Sharklets)",
-     "status": "Departed",
-     "scheduled": "2026-12-17T07:20:00Z",
-     "actual": "2026-12-17T07:44:00Z",
-     "delay_min": 24,
-     "final": true,
-     "loss": 321552
-    },
-    {
-     "number": "U6 1387",
-     "airline": "Ural",
-     "to": "OGZ",
-     "to_name": "Vladikavkaz",
-     "model": "Airbus A320-200",
-     "status": "Departed",
-     "scheduled": "2026-12-17T07:15:00Z",
-     "actual": "2026-12-17T07:37:00Z",
-     "delay_min": 22,
-     "final": true,
-     "loss": 235805
     }
    ]
   },
@@ -456,16 +456,16 @@
    "city": "Москва",
    "tz": "Europe/Moscow",
    "date": "2026-12-17",
-   "flights": 60,
-   "departed": 52,
+   "flights": 64,
+   "departed": 62,
    "cancelled": 1,
-   "delayed": 49,
-   "delay_min": 2129,
-   "pax_hours": 5700,
-   "loss_pax": 3415984,
-   "loss_airline": 21349900,
-   "loss_total": 24765884,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 56,
+   "delay_min": 2780,
+   "pax_hours": 7500,
+   "loss_pax": 4495322,
+   "loss_airline": 28095760,
+   "loss_total": 32591082,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -476,10 +476,10 @@
      "model": "Boeing 737-800",
      "status": "CheckIn",
      "scheduled": "2026-12-17T03:50:00Z",
-     "actual": "2026-12-17T07:00:00Z",
-     "delay_min": 190,
+     "actual": "2026-12-17T10:00:00Z",
+     "delay_min": 370,
      "final": false,
-     "loss": 2254692
+     "loss": 4390716
     },
     {
      "number": "DP 187",
@@ -493,6 +493,32 @@
      "delay_min": 172,
      "final": true,
      "loss": 2041090
+    },
+    {
+     "number": "TC 423",
+     "airline": "Air Tanzania",
+     "to": "ZNZ",
+     "to_name": "Zanzibar",
+     "model": "Boeing 787-8",
+     "status": "Departed",
+     "scheduled": "2026-12-17T07:40:00Z",
+     "actual": "2026-12-17T09:59:00Z",
+     "delay_min": 139,
+     "final": true,
+     "loss": 2571778
+    },
+    {
+     "number": "HY 9620",
+     "airline": "Uzbekistan",
+     "to": "NMA",
+     "to_name": "Namangan",
+     "model": "Airbus A320 NEO",
+     "status": "Departed",
+     "scheduled": "2026-12-17T07:40:00Z",
+     "actual": "2026-12-17T09:37:00Z",
+     "delay_min": 117,
+     "final": true,
+     "loss": 1254053
     },
     {
      "number": "TK 420",
@@ -519,6 +545,19 @@
      "delay_min": 81,
      "final": true,
      "loss": 961211
+    },
+    {
+     "number": "FV 6006",
+     "airline": "Rossiya",
+     "to": "LED",
+     "to_name": "Saint-Petersburg",
+     "model": "Sukhoi Superjet 100-95",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:30:00Z",
+     "actual": "2026-12-17T09:34:00Z",
+     "delay_min": 64,
+     "final": true,
+     "loss": 400154
     },
     {
      "number": "TK 422",
@@ -558,45 +597,6 @@
      "delay_min": 60,
      "final": true,
      "loss": 803880
-    },
-    {
-     "number": "NE 491",
-     "airline": "Nesma",
-     "to": "HRG",
-     "to_name": "Hurghada",
-     "model": "Airbus A320 (Sharklets)",
-     "status": "Departed",
-     "scheduled": "2026-12-17T06:00:00Z",
-     "actual": "2026-12-17T06:58:00Z",
-     "delay_min": 58,
-     "final": true,
-     "loss": 621667
-    },
-    {
-     "number": "DP 855",
-     "airline": "Pobeda",
-     "to": "LWN",
-     "to_name": "Gyumri",
-     "model": "Boeing 737-800",
-     "status": "Departed",
-     "scheduled": "2026-12-17T04:10:00Z",
-     "actual": "2026-12-17T05:06:00Z",
-     "delay_min": 56,
-     "final": true,
-     "loss": 664541
-    },
-    {
-     "number": "J2 810",
-     "airline": "AZAL Azerbaijan",
-     "to": "GYD",
-     "to_name": "Baku",
-     "model": "Airbus A319",
-     "status": "Departed",
-     "scheduled": "2026-12-16T21:40:00Z",
-     "actual": "2026-12-16T22:35:00Z",
-     "delay_min": 55,
-     "final": true,
-     "loss": 491260
     }
    ]
   },
@@ -607,15 +607,15 @@
    "tz": "Europe/Moscow",
    "date": "2026-12-17",
    "flights": 7,
-   "departed": 6,
+   "departed": 7,
    "cancelled": 0,
-   "delayed": 4,
-   "delay_min": 167,
-   "pax_hours": 440,
-   "loss_pax": 263701,
-   "loss_airline": 1648130,
-   "loss_total": 1911831,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 6,
+   "delay_min": 206,
+   "pax_hours": 547,
+   "loss_pax": 327853,
+   "loss_airline": 2049080,
+   "loss_total": 2376933,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -669,6 +669,32 @@
      "delay_min": 28,
      "final": true,
      "loss": 375144
+    },
+    {
+     "number": "U6 2427",
+     "airline": "Ural",
+     "to": "DYU",
+     "to_name": "Dushanbe",
+     "model": "Airbus A321",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:00:00Z",
+     "actual": "2026-12-17T08:21:00Z",
+     "delay_min": 21,
+     "final": true,
+     "loss": 281358
+    },
+    {
+     "number": "SZ 338",
+     "airline": "Somon Air",
+     "to": "DYU",
+     "to_name": "Dushanbe",
+     "model": "Boeing 737-900",
+     "status": "Departed",
+     "scheduled": "2026-12-17T09:00:00Z",
+     "actual": "2026-12-17T09:18:00Z",
+     "delay_min": 18,
+     "final": true,
+     "loss": 183744
     }
    ]
   },
@@ -678,16 +704,16 @@
    "city": "Санкт-Петербург",
    "tz": "Europe/Moscow",
    "date": "2026-12-17",
-   "flights": 69,
-   "departed": 62,
+   "flights": 86,
+   "departed": 80,
    "cancelled": 0,
-   "delayed": 11,
-   "delay_min": 898,
-   "pax_hours": 2140,
-   "loss_pax": 1282741,
-   "loss_airline": 8017130,
-   "loss_total": 9299871,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 17,
+   "delay_min": 1127,
+   "pax_hours": 2728,
+   "loss_pax": 1634723,
+   "loss_airline": 10217020,
+   "loss_total": 11851743,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -756,6 +782,19 @@
      "loss": 913744
     },
     {
+     "number": "FV 6569",
+     "airline": "Rossiya",
+     "to": "AER",
+     "to_name": "Sochi",
+     "model": "Boeing 737-800",
+     "status": "Departed",
+     "scheduled": "2026-12-17T06:55:00Z",
+     "actual": "2026-12-17T08:12:00Z",
+     "delay_min": 77,
+     "final": true,
+     "loss": 913744
+    },
+    {
      "number": "DP 539",
      "airline": "Pobeda",
      "to": "MRV",
@@ -769,6 +808,32 @@
      "loss": 878143
     },
     {
+     "number": "DP 517",
+     "airline": "Pobeda",
+     "to": "VOG",
+     "to_name": "Volgograd",
+     "model": "Boeing 737-800",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:10:00Z",
+     "actual": "2026-12-17T09:20:00Z",
+     "delay_min": 70,
+     "final": true,
+     "loss": 830676
+    },
+    {
+     "number": "DP 519",
+     "airline": "Pobeda",
+     "to": "ASF",
+     "to_name": "Astrakhan",
+     "model": "Boeing 737-800",
+     "status": "Departed",
+     "scheduled": "2026-12-17T07:35:00Z",
+     "actual": "2026-12-17T08:37:00Z",
+     "delay_min": 62,
+     "final": true,
+     "loss": 735742
+    },
+    {
      "number": "7R 241",
      "airline": "RusLine",
      "to": "NNM",
@@ -780,45 +845,6 @@
      "delay_min": 55,
      "final": true,
      "loss": 175450
-    },
-    {
-     "number": "FV 6569",
-     "airline": "Rossiya",
-     "to": "AER",
-     "to_name": "Sochi",
-     "model": "Boeing 737-800",
-     "status": "Boarding",
-     "scheduled": "2026-12-17T06:55:00Z",
-     "actual": "2026-12-17T07:45:00Z",
-     "delay_min": 50,
-     "final": false,
-     "loss": 593340
-    },
-    {
-     "number": "DP 519",
-     "airline": "Pobeda",
-     "to": "ASF",
-     "to_name": "Astrakhan",
-     "model": "Boeing 737-800",
-     "status": "CheckIn",
-     "scheduled": "2026-12-17T07:35:00Z",
-     "actual": "2026-12-17T08:25:00Z",
-     "delay_min": 32,
-     "final": false,
-     "loss": 379738
-    },
-    {
-     "number": "FV 6401",
-     "airline": "Rossiya",
-     "to": "SVX",
-     "to_name": "Ekaterinburg",
-     "model": "Sukhoi Superjet 100",
-     "status": "Departed",
-     "scheduled": "2026-12-16T21:20:00Z",
-     "actual": "2026-12-16T21:51:00Z",
-     "delay_min": 31,
-     "final": true,
-     "loss": 193824
     }
    ]
   },
@@ -828,16 +854,16 @@
    "city": "Сочи",
    "tz": "Europe/Moscow",
    "date": "2026-12-17",
-   "flights": 13,
-   "departed": 10,
+   "flights": 22,
+   "departed": 18,
    "cancelled": 0,
-   "delayed": 4,
-   "delay_min": 206,
-   "pax_hours": 414,
-   "loss_pax": 248424,
-   "loss_airline": 1552650,
-   "loss_total": 1801074,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 6,
+   "delay_min": 246,
+   "pax_hours": 494,
+   "loss_pax": 296085,
+   "loss_airline": 1850530,
+   "loss_total": 2146615,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -880,6 +906,19 @@
      "loss": 231339
     },
     {
+     "number": "A4 5071",
+     "airline": "Azimuth",
+     "to": "IST",
+     "to_name": "Istanbul",
+     "model": "Sukhoi Superjet 100",
+     "status": "Expected",
+     "scheduled": "2026-12-17T09:00:00Z",
+     "actual": "2026-12-17T09:23:00Z",
+     "delay_min": 23,
+     "final": false,
+     "loss": 143805
+    },
+    {
      "number": "FZ 972",
      "airline": "flydubai",
      "to": "DXB",
@@ -891,6 +930,19 @@
      "delay_min": 19,
      "final": true,
      "loss": 193952
+    },
+    {
+     "number": "UT 512",
+     "airline": "UTAir",
+     "to": "SGC",
+     "to_name": "Surgut",
+     "model": "Boeing 737-800",
+     "status": "Expected",
+     "scheduled": "2026-12-17T09:50:00Z",
+     "actual": "2026-12-17T10:20:00Z",
+     "delay_min": 17,
+     "final": false,
+     "loss": 201736
     }
    ]
   },
@@ -900,16 +952,16 @@
    "city": "Минеральные Воды",
    "tz": "Europe/Moscow",
    "date": "2026-12-17",
-   "flights": 9,
-   "departed": 9,
+   "flights": 14,
+   "departed": 11,
    "cancelled": 0,
    "delayed": 6,
-   "delay_min": 494,
-   "pax_hours": 909,
-   "loss_pax": 545794,
-   "loss_airline": 3411210,
-   "loss_total": 3957004,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delay_min": 619,
+   "pax_hours": 1097,
+   "loss_pax": 659138,
+   "loss_airline": 4119610,
+   "loss_total": 4778748,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -918,12 +970,25 @@
      "to": "EVN",
      "to_name": "Yerevan",
      "model": "Sukhoi Superjet 100",
-     "status": "GateClosed",
+     "status": "Departed",
      "scheduled": "2026-12-17T04:00:00Z",
-     "actual": "2026-12-17T07:40:00Z",
-     "delay_min": 220,
-     "final": false,
-     "loss": 1375528
+     "actual": "2026-12-17T08:04:00Z",
+     "delay_min": 244,
+     "final": true,
+     "loss": 1525586
+    },
+    {
+     "number": "A4 6075",
+     "airline": "Azimuth",
+     "to": "IST",
+     "to_name": "Istanbul",
+     "model": "Sukhoi Superjet 100",
+     "status": "Departed",
+     "scheduled": "2026-12-17T07:30:00Z",
+     "actual": "2026-12-17T09:39:00Z",
+     "delay_min": 129,
+     "final": true,
+     "loss": 806560
     },
     {
      "number": "FZ 978",
@@ -965,19 +1030,6 @@
      "loss": 497640
     },
     {
-     "number": "A4 6075",
-     "airline": "Azimuth",
-     "to": "Istanbul",
-     "to_name": "Istanbul",
-     "model": "Sukhoi Superjet 100",
-     "status": "CheckIn",
-     "scheduled": "2026-12-17T07:30:00Z",
-     "actual": "2026-12-17T09:05:00Z",
-     "delay_min": 37,
-     "final": false,
-     "loss": 231339
-    },
-    {
      "number": "SU 612",
      "airline": "Aeroflot",
      "to": "EVN",
@@ -991,11 +1043,24 @@
      "loss": 214368
     },
     {
-     "number": "SU 1315",
+     "number": "SU 1311",
      "airline": "Aeroflot",
      "to": "SVO",
      "to_name": "Moscow",
      "model": "Airbus A320",
+     "status": "Departed",
+     "scheduled": "2026-12-17T09:10:00Z",
+     "actual": "2026-12-17T09:19:00Z",
+     "delay_min": 9,
+     "final": true,
+     "loss": 96466
+    },
+    {
+     "number": "SU 1315",
+     "airline": "Aeroflot",
+     "to": "SVO",
+     "to_name": "Moscow",
+     "model": "Airbus A320 (Sharklets)",
      "status": "Departed",
      "scheduled": "2026-12-17T06:45:00Z",
      "actual": "2026-12-17T06:47:00Z",
@@ -1011,8 +1076,8 @@
    "city": "Махачкала",
    "tz": "Europe/Moscow",
    "date": "2026-12-17",
-   "flights": 7,
-   "departed": 5,
+   "flights": 12,
+   "departed": 9,
    "cancelled": 0,
    "delayed": 0,
    "delay_min": 0,
@@ -1020,7 +1085,7 @@
    "loss_pax": 0,
    "loss_airline": 0,
    "loss_total": 0,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": []
   },
@@ -1030,16 +1095,16 @@
    "city": "Казань",
    "tz": "Europe/Moscow",
    "date": "2026-12-17",
-   "flights": 18,
-   "departed": 14,
+   "flights": 21,
+   "departed": 19,
    "cancelled": 0,
-   "delayed": 12,
-   "delay_min": 897,
-   "pax_hours": 2279,
-   "loss_pax": 1365390,
-   "loss_airline": 8533690,
-   "loss_total": 9899080,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 18,
+   "delay_min": 1142,
+   "pax_hours": 2935,
+   "loss_pax": 1758662,
+   "loss_airline": 10991640,
+   "loss_total": 12750302,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -1087,12 +1152,12 @@
      "to": "DWC",
      "to_name": "Jebel Ali",
      "model": "Boeing 737-800",
-     "status": "Boarding",
+     "status": "Departed",
      "scheduled": "2026-12-17T06:25:00Z",
-     "actual": "2026-12-17T08:00:00Z",
-     "delay_min": 95,
-     "final": false,
-     "loss": 1127346
+     "actual": "2026-12-17T08:08:00Z",
+     "delay_min": 103,
+     "final": true,
+     "loss": 1222280
     },
     {
      "number": "N4 1409",
@@ -1106,6 +1171,19 @@
      "delay_min": 89,
      "final": true,
      "loss": 1192422
+    },
+    {
+     "number": "N4 412",
+     "airline": "Nordwind",
+     "to": "AER",
+     "to_name": "Sochi",
+     "model": "Airbus A321",
+     "status": "Departed",
+     "scheduled": "2026-12-17T07:15:00Z",
+     "actual": "2026-12-17T08:41:00Z",
+     "delay_min": 86,
+     "final": true,
+     "loss": 1152228
     },
     {
      "number": "FZ 984",
@@ -1134,6 +1212,19 @@
      "loss": 363660
     },
     {
+     "number": "N4 709",
+     "airline": "Nordwind",
+     "to": "KRR",
+     "to_name": "Krasnodar",
+     "model": "Airbus A321",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:55:00Z",
+     "actual": "2026-12-17T09:42:00Z",
+     "delay_min": 47,
+     "final": true,
+     "loss": 629706
+    },
+    {
      "number": "WZ 1068",
      "airline": "Red Wings",
      "to": "SVX",
@@ -1145,32 +1236,6 @@
      "delay_min": 45,
      "final": true,
      "loss": 281358
-    },
-    {
-     "number": "N4 412",
-     "airline": "Nordwind",
-     "to": "AER",
-     "to_name": "Sochi",
-     "model": "Airbus A321",
-     "status": "Boarding",
-     "scheduled": "2026-12-17T07:15:00Z",
-     "actual": "2026-12-17T08:00:00Z",
-     "delay_min": 45,
-     "final": false,
-     "loss": 602910
-    },
-    {
-     "number": "N4 757",
-     "airline": "Nordwind",
-     "to": "BAX",
-     "to_name": "Barnaul",
-     "model": "Boeing 737",
-     "status": "Departed",
-     "scheduled": "2026-12-16T21:40:00Z",
-     "actual": "2026-12-16T22:16:00Z",
-     "delay_min": 36,
-     "final": true,
-     "loss": 367488
     }
    ]
   },
@@ -1180,16 +1245,16 @@
    "city": "Калининград",
    "tz": "Europe/Kaliningrad",
    "date": "2026-12-17",
-   "flights": 10,
-   "departed": 7,
+   "flights": 16,
+   "departed": 13,
    "cancelled": 0,
-   "delayed": 4,
-   "delay_min": 163,
-   "pax_hours": 444,
-   "loss_pax": 266218,
-   "loss_airline": 1663860,
-   "loss_total": 1930078,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 8,
+   "delay_min": 416,
+   "pax_hours": 1094,
+   "loss_pax": 655600,
+   "loss_airline": 4097500,
+   "loss_total": 4753100,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -1198,12 +1263,12 @@
      "to": "LED",
      "to_name": "Saint-Petersburg",
      "model": "Boeing 737-800",
-     "status": "CheckIn",
+     "status": "Departed",
      "scheduled": "2026-12-17T06:40:00Z",
-     "actual": "2026-12-17T08:40:00Z",
-     "delay_min": 87,
-     "final": false,
-     "loss": 1032412
+     "actual": "2026-12-17T09:11:00Z",
+     "delay_min": 151,
+     "final": true,
+     "loss": 1791887
     },
     {
      "number": "DP 6836",
@@ -1211,12 +1276,51 @@
      "to": "SVO",
      "to_name": "Moscow",
      "model": "Boeing 737-800",
-     "status": "Boarding",
+     "status": "Departed",
      "scheduled": "2026-12-17T07:30:00Z",
-     "actual": "2026-12-17T08:20:00Z",
-     "delay_min": 37,
+     "actual": "2026-12-17T08:46:00Z",
+     "delay_min": 76,
+     "final": true,
+     "loss": 901877
+    },
+    {
+     "number": "FV 6310",
+     "airline": "Rossiya",
+     "to": "SVO",
+     "to_name": "Moscow",
+     "model": "Boeing 737-900",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:55:00Z",
+     "actual": "2026-12-17T09:48:00Z",
+     "delay_min": 53,
+     "final": true,
+     "loss": 541024
+    },
+    {
+     "number": "5N 506",
+     "airline": "Smartavia",
+     "to": "LED",
+     "to_name": "Saint-Petersburg",
+     "model": "Boeing 737",
+     "status": "Departed",
+     "scheduled": "2026-12-17T09:00:00Z",
+     "actual": "2026-12-17T09:38:00Z",
+     "delay_min": 38,
+     "final": true,
+     "loss": 387904
+    },
+    {
+     "number": "N4 884",
+     "airline": "Nordwind",
+     "to": "Perm",
+     "to_name": "Perm",
+     "model": "Boeing 737-800",
+     "status": "GateClosed",
+     "scheduled": "2026-12-17T08:45:00Z",
+     "actual": "2026-12-17T09:20:00Z",
+     "delay_min": 35,
      "final": false,
-     "loss": 439072
+     "loss": 415338
     },
     {
      "number": "SM 926",
@@ -1232,6 +1336,19 @@
      "loss": 225086
     },
     {
+     "number": "LUK 9623",
+     "airline": "LUK",
+     "to": "Kaliningrad",
+     "to_name": "Kaliningrad",
+     "model": null,
+     "status": "Departed",
+     "scheduled": "2026-12-17T09:00:00Z",
+     "actual": "2026-12-17T09:17:00Z",
+     "delay_min": 17,
+     "final": true,
+     "loss": 162690
+    },
+    {
      "number": "SU 1001",
      "airline": "Aeroflot",
      "to": "SVO",
@@ -1243,6 +1360,19 @@
      "delay_min": 16,
      "final": true,
      "loss": 214368
+    },
+    {
+     "number": "U6 372",
+     "airline": "Ural",
+     "to": "DME",
+     "to_name": "Moscow",
+     "model": "Airbus A321",
+     "status": "GateClosed",
+     "scheduled": "2026-12-17T10:00:00Z",
+     "actual": "2026-12-17T10:15:00Z",
+     "delay_min": 7,
+     "final": false,
+     "loss": 93786
     },
     {
      "number": "LUK 9621",
@@ -1266,15 +1396,15 @@
    "tz": "Europe/Moscow",
    "date": "2026-12-17",
    "flights": 4,
-   "departed": 2,
+   "departed": 4,
    "cancelled": 0,
    "delayed": 2,
-   "delay_min": 276,
-   "pax_hours": 734,
-   "loss_pax": 439366,
-   "loss_airline": 2746040,
-   "loss_total": 3185406,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delay_min": 287,
+   "pax_hours": 749,
+   "loss_pax": 448853,
+   "loss_airline": 2805330,
+   "loss_total": 3254183,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -1302,6 +1432,32 @@
      "delay_min": 16,
      "final": true,
      "loss": 100038
+    },
+    {
+     "number": "FV 6230",
+     "airline": "Rossiya",
+     "to": "SVO",
+     "to_name": "Moscow",
+     "model": "Sukhoi Superjet 100",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:40:00Z",
+     "actual": "2026-12-17T08:46:00Z",
+     "delay_min": 6,
+     "final": true,
+     "loss": 37514
+    },
+    {
+     "number": "FV 6106",
+     "airline": "Rossiya",
+     "to": "LED",
+     "to_name": "Saint-Petersburg",
+     "model": "Sukhoi Superjet 100",
+     "status": "Departed",
+     "scheduled": "2026-12-17T09:00:00Z",
+     "actual": "2026-12-17T09:05:00Z",
+     "delay_min": 5,
+     "final": true,
+     "loss": 31262
     }
    ]
   },
@@ -1311,18 +1467,44 @@
    "city": "Мурманск",
    "tz": "Europe/Moscow",
    "date": "2026-12-17",
-   "flights": 3,
-   "departed": 3,
+   "flights": 8,
+   "departed": 6,
    "cancelled": 0,
-   "delayed": 0,
-   "delay_min": 4,
-   "pax_hours": 12,
-   "loss_pax": 7392,
-   "loss_airline": 46200,
-   "loss_total": 53592,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 2,
+   "delay_min": 93,
+   "pax_hours": 239,
+   "loss_pax": 143352,
+   "loss_airline": 895950,
+   "loss_total": 1039302,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
+    {
+     "number": "FV 6478",
+     "airline": "Rossiya",
+     "to": "SVO",
+     "to_name": "Moscow",
+     "model": "Boeing 737-800",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:55:00Z",
+     "actual": "2026-12-17T10:00:00Z",
+     "delay_min": 65,
+     "final": true,
+     "loss": 771342
+    },
+    {
+     "number": "FV 6344",
+     "airline": "Rossiya",
+     "to": "LED",
+     "to_name": "Saint-Petersburg",
+     "model": "Airbus A319",
+     "status": "Departed",
+     "scheduled": "2026-12-17T09:10:00Z",
+     "actual": "2026-12-17T09:34:00Z",
+     "delay_min": 24,
+     "final": true,
+     "loss": 214368
+    },
     {
      "number": "SU 1327",
      "airline": "Aeroflot",
@@ -1344,16 +1526,16 @@
    "city": "Самара",
    "tz": "Europe/Samara",
    "date": "2026-12-17",
-   "flights": 10,
-   "departed": 9,
+   "flights": 13,
+   "departed": 13,
    "cancelled": 0,
-   "delayed": 6,
-   "delay_min": 587,
-   "pax_hours": 1073,
-   "loss_pax": 644670,
-   "loss_airline": 4029190,
-   "loss_total": 4673860,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 7,
+   "delay_min": 733,
+   "pax_hours": 1318,
+   "loss_pax": 791314,
+   "loss_airline": 4945710,
+   "loss_total": 5737024,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -1362,12 +1544,12 @@
      "to": "MRV",
      "to_name": "Mineralnyye Vody",
      "model": "Sukhoi Superjet 100",
-     "status": "CheckIn",
+     "status": "Departed",
      "scheduled": "2026-12-17T05:20:00Z",
-     "actual": "2026-12-17T08:50:00Z",
-     "delay_min": 167,
-     "final": false,
-     "loss": 1044151
+     "actual": "2026-12-17T09:53:00Z",
+     "delay_min": 273,
+     "final": true,
+     "loss": 1706905
     },
     {
      "number": "A4 4047",
@@ -1435,6 +1617,19 @@
      "loss": 287610
     },
     {
+     "number": "FV 6390",
+     "airline": "Rossiya",
+     "to": "SVO",
+     "to_name": "Moscow",
+     "model": "Boeing 737-900",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:25:00Z",
+     "actual": "2026-12-17T09:03:00Z",
+     "delay_min": 38,
+     "final": true,
+     "loss": 387904
+    },
+    {
      "number": "SU 1603",
      "airline": "Aeroflot",
      "to": "SVO",
@@ -1459,6 +1654,19 @@
      "delay_min": 2,
      "final": true,
      "loss": 20416
+    },
+    {
+     "number": "FV 6232",
+     "airline": "Rossiya",
+     "to": "LED",
+     "to_name": "Saint-Petersburg",
+     "model": "Sukhoi Superjet 100",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:00:00Z",
+     "actual": "2026-12-17T08:02:00Z",
+     "delay_min": 2,
+     "final": true,
+     "loss": 12505
     }
    ]
   },
@@ -1468,16 +1676,16 @@
    "city": "Уфа",
    "tz": "Asia/Yekaterinburg",
    "date": "2026-12-17",
-   "flights": 32,
-   "departed": 29,
+   "flights": 37,
+   "departed": 33,
    "cancelled": 1,
-   "delayed": 17,
-   "delay_min": 1016,
-   "pax_hours": 2075,
-   "loss_pax": 1244778,
-   "loss_airline": 7779860,
-   "loss_total": 9024638,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 23,
+   "delay_min": 1201,
+   "pax_hours": 2592,
+   "loss_pax": 1554326,
+   "loss_airline": 9714540,
+   "loss_total": 11268866,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -1518,6 +1726,19 @@
      "delay_min": 141,
      "final": true,
      "loss": 1511294
+    },
+    {
+     "number": "U6 9857",
+     "airline": "Ural",
+     "to": "NOJ",
+     "to_name": "Noyabrsk",
+     "model": "Airbus A321",
+     "status": "GateClosed",
+     "scheduled": "2026-12-17T08:40:00Z",
+     "actual": "2026-12-17T09:55:00Z",
+     "delay_min": 75,
+     "final": false,
+     "loss": 1004850
     },
     {
      "number": "U6 9071",
@@ -1572,6 +1793,19 @@
      "loss": 418528
     },
     {
+     "number": "SU 1231",
+     "airline": "Aeroflot",
+     "to": "SVO",
+     "to_name": "Moscow",
+     "model": "Airbus A321",
+     "status": "GateClosed",
+     "scheduled": "2026-12-17T09:10:00Z",
+     "actual": "2026-12-17T09:50:00Z",
+     "delay_min": 40,
+     "final": false,
+     "loss": 535920
+    },
+    {
      "number": "UT 422",
      "airline": "UTAir",
      "to": "TLK",
@@ -1583,32 +1817,6 @@
      "delay_min": 34,
      "final": true,
      "loss": 403471
-    },
-    {
-     "number": "Y7 4011",
-     "airline": "NordStar",
-     "to": "NSK",
-     "to_name": "Norilsk",
-     "model": "Boeing 737-800",
-     "status": "Departed",
-     "scheduled": "2026-12-16T22:15:00Z",
-     "actual": "2026-12-16T22:45:00Z",
-     "delay_min": 30,
-     "final": true,
-     "loss": 356004
-    },
-    {
-     "number": "Y7 4701",
-     "airline": "NordStar",
-     "to": "Bovanenkovo",
-     "to_name": "Bovanenkovo",
-     "model": "Boeing 737-800",
-     "status": "Departed",
-     "scheduled": "2026-12-17T00:50:00Z",
-     "actual": "2026-12-17T01:12:00Z",
-     "delay_min": 22,
-     "final": true,
-     "loss": 261070
     }
    ]
   },
@@ -1618,16 +1826,16 @@
    "city": "Екатеринбург",
    "tz": "Asia/Yekaterinburg",
    "date": "2026-12-17",
-   "flights": 44,
-   "departed": 40,
+   "flights": 50,
+   "departed": 44,
    "cancelled": 0,
-   "delayed": 23,
-   "delay_min": 1143,
-   "pax_hours": 2634,
-   "loss_pax": 1578878,
-   "loss_airline": 9867990,
-   "loss_total": 11446868,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 26,
+   "delay_min": 1305,
+   "pax_hours": 2982,
+   "loss_pax": 1787632,
+   "loss_airline": 11172700,
+   "loss_total": 12960332,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -1642,6 +1850,19 @@
      "delay_min": 164,
      "final": true,
      "loss": 1946155
+    },
+    {
+     "number": "U6 174",
+     "airline": "Ural",
+     "to": "LED",
+     "to_name": "Saint-Petersburg",
+     "model": "Airbus A320",
+     "status": "Departed",
+     "scheduled": "2026-12-17T07:30:00Z",
+     "actual": "2026-12-17T09:10:00Z",
+     "delay_min": 100,
+     "final": true,
+     "loss": 1071840
     },
     {
      "number": "FZ 998",
@@ -1746,19 +1967,6 @@
      "delay_min": 44,
      "final": true,
      "loss": 275106
-    },
-    {
-     "number": "U6 2955",
-     "airline": "Ural",
-     "to": "LBD",
-     "to_name": "Khudzhand",
-     "model": "Airbus A320",
-     "status": "Departed",
-     "scheduled": "2026-12-17T02:20:00Z",
-     "actual": "2026-12-17T03:01:00Z",
-     "delay_min": 41,
-     "final": true,
-     "loss": 439454
     }
    ]
   },
@@ -1768,16 +1976,16 @@
    "city": "Пермь",
    "tz": "Asia/Yekaterinburg",
    "date": "2026-12-17",
-   "flights": 9,
-   "departed": 9,
+   "flights": 12,
+   "departed": 10,
    "cancelled": 0,
-   "delayed": 8,
-   "delay_min": 586,
-   "pax_hours": 1254,
-   "loss_pax": 751626,
-   "loss_airline": 4697660,
-   "loss_total": 5449286,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 9,
+   "delay_min": 713,
+   "pax_hours": 1553,
+   "loss_pax": 930442,
+   "loss_airline": 5815260,
+   "loss_total": 6745702,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -1792,6 +2000,19 @@
      "delay_min": 134,
      "final": true,
      "loss": 649739
+    },
+    {
+     "number": "FV 6434",
+     "airline": "Rossiya",
+     "to": "SVO",
+     "to_name": "Moscow",
+     "model": "Boeing 737",
+     "status": "Expected",
+     "scheduled": "2026-12-17T08:00:00Z",
+     "actual": "2026-12-17T10:50:00Z",
+     "delay_min": 127,
+     "final": false,
+     "loss": 1296416
     },
     {
      "number": "DP 570",
@@ -1906,15 +2127,15 @@
    "tz": "Asia/Yekaterinburg",
    "date": "2026-12-17",
    "flights": 11,
-   "departed": 10,
+   "departed": 11,
    "cancelled": 0,
    "delayed": 4,
-   "delay_min": 215,
-   "pax_hours": 507,
-   "loss_pax": 303618,
-   "loss_airline": 1897610,
-   "loss_total": 2201228,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delay_min": 228,
+   "pax_hours": 521,
+   "loss_pax": 311995,
+   "loss_airline": 1949970,
+   "loss_total": 2261965,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -1983,6 +2204,32 @@
      "loss": 112288
     },
     {
+     "number": "S7 5026",
+     "airline": "S7",
+     "to": "OVB",
+     "to_name": "Novosibirsk",
+     "model": "Embraer 170",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:05:00Z",
+     "actual": "2026-12-17T08:14:00Z",
+     "delay_min": 9,
+     "final": true,
+     "loss": 43639
+    },
+    {
+     "number": "UT 260",
+     "airline": "UTAir",
+     "to": "SGC",
+     "to_name": "Surgut",
+     "model": "ATR 72",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:40:00Z",
+     "actual": "2026-12-17T08:46:00Z",
+     "delay_min": 6,
+     "final": true,
+     "loss": 26796
+    },
+    {
      "number": "U6 2811",
      "airline": "Ural",
      "to": "DYU",
@@ -2020,32 +2267,6 @@
      "delay_min": 3,
      "final": true,
      "loss": 30624
-    },
-    {
-     "number": "DP 6570",
-     "airline": "Pobeda",
-     "to": "SVO",
-     "to_name": "Moscow",
-     "model": "Boeing 737",
-     "status": "Departed",
-     "scheduled": "2026-12-17T01:00:00Z",
-     "actual": "2026-12-17T01:02:00Z",
-     "delay_min": 2,
-     "final": true,
-     "loss": 20416
-    },
-    {
-     "number": "S7 5026",
-     "airline": "S7",
-     "to": "OVB",
-     "to_name": "Novosibirsk",
-     "model": "Embraer 170",
-     "status": "GateClosed",
-     "scheduled": "2026-12-17T08:05:00Z",
-     "actual": "2026-12-17T08:10:00Z",
-     "delay_min": 2,
-     "final": false,
-     "loss": 9698
     }
    ]
   },
@@ -2055,16 +2276,16 @@
    "city": "Тюмень",
    "tz": "Asia/Yekaterinburg",
    "date": "2026-12-17",
-   "flights": 18,
-   "departed": 17,
+   "flights": 19,
+   "departed": 18,
    "cancelled": 0,
    "delayed": 13,
-   "delay_min": 957,
-   "pax_hours": 1945,
-   "loss_pax": 1164574,
-   "loss_airline": 7278590,
-   "loss_total": 8443164,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delay_min": 1020,
+   "pax_hours": 2103,
+   "loss_pax": 1259438,
+   "loss_airline": 7871490,
+   "loss_total": 9130928,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -2081,6 +2302,19 @@
      "loss": 3511552
     },
     {
+     "number": "4G 294",
+     "airline": "Gazpromavia",
+     "to": "Moscow",
+     "to_name": "Moscow",
+     "model": "Boeing 737-700",
+     "status": "Departed",
+     "scheduled": "2026-12-17T07:00:00Z",
+     "actual": "2026-12-17T08:56:00Z",
+     "delay_min": 116,
+     "final": true,
+     "loss": 1184128
+    },
+    {
      "number": "UT 287",
      "airline": "UTAir",
      "to": "NJC",
@@ -2092,19 +2326,6 @@
      "delay_min": 101,
      "final": true,
      "loss": 451066
-    },
-    {
-     "number": "4G 294",
-     "airline": "Gazpromavia",
-     "to": "UFA",
-     "to_name": "Ufa",
-     "model": "Boeing 737-700",
-     "status": "Delayed",
-     "scheduled": "2026-12-17T07:00:00Z",
-     "actual": "2026-12-17T08:39:00Z",
-     "delay_min": 67,
-     "final": false,
-     "loss": 683936
     },
     {
      "number": "UT 779",
@@ -2205,16 +2426,16 @@
    "city": "Омск",
    "tz": "Asia/Omsk",
    "date": "2026-12-17",
-   "flights": 12,
-   "departed": 10,
+   "flights": 14,
+   "departed": 13,
    "cancelled": 0,
    "delayed": 4,
-   "delay_min": 332,
-   "pax_hours": 874,
-   "loss_pax": 523706,
-   "loss_airline": 3273160,
-   "loss_total": 3796866,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delay_min": 340,
+   "pax_hours": 887,
+   "loss_pax": 531520,
+   "loss_airline": 3322000,
+   "loss_total": 3853520,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -2309,6 +2530,19 @@
      "loss": 64310
     },
     {
+     "number": "YC 418",
+     "airline": "Yamal",
+     "to": "SLY",
+     "to_name": "Salekhard",
+     "model": "Sukhoi Superjet 100",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:30:00Z",
+     "actual": "2026-12-17T08:35:00Z",
+     "delay_min": 5,
+     "final": true,
+     "loss": 31262
+    },
+    {
      "number": "IQ 522",
      "airline": "Qazaq Air",
      "to": "NQZ",
@@ -2342,16 +2576,16 @@
    "city": "Новосибирск",
    "tz": "Asia/Novosibirsk",
    "date": "2026-12-17",
-   "flights": 84,
-   "departed": 81,
+   "flights": 87,
+   "departed": 85,
    "cancelled": 0,
    "delayed": 37,
-   "delay_min": 1745,
-   "pax_hours": 4648,
-   "loss_pax": 2786749,
-   "loss_airline": 17417180,
-   "loss_total": 20203929,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delay_min": 1778,
+   "pax_hours": 4730,
+   "loss_pax": 2835941,
+   "loss_airline": 17724630,
+   "loss_total": 20560571,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -2379,6 +2613,19 @@
      "delay_min": 109,
      "final": true,
      "loss": 2016718
+    },
+    {
+     "number": "S7 5545",
+     "airline": "S7",
+     "to": "OSS",
+     "to_name": "Osh",
+     "model": "Airbus A321",
+     "status": "Departed",
+     "scheduled": "2026-12-17T06:55:00Z",
+     "actual": "2026-12-17T08:13:00Z",
+     "delay_min": 78,
+     "final": true,
+     "loss": 1045044
     },
     {
      "number": "S7 5501",
@@ -2433,19 +2680,6 @@
      "loss": 589512
     },
     {
-     "number": "S7 5545",
-     "airline": "S7",
-     "to": "OSS",
-     "to_name": "Osh",
-     "model": "Airbus A321",
-     "status": "GateClosed",
-     "scheduled": "2026-12-17T06:55:00Z",
-     "actual": "2026-12-17T07:50:00Z",
-     "delay_min": 55,
-     "final": false,
-     "loss": 736890
-    },
-    {
      "number": "SU 1549",
      "airline": "Aeroflot",
      "to": "SVO",
@@ -2492,7 +2726,7 @@
    "city": "Красноярск",
    "tz": "Asia/Krasnoyarsk",
    "date": "2026-12-17",
-   "flights": 27,
+   "flights": 28,
    "departed": 27,
    "cancelled": 0,
    "delayed": 0,
@@ -2501,7 +2735,7 @@
    "loss_pax": 0,
    "loss_airline": 0,
    "loss_total": 0,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": []
   },
@@ -2512,7 +2746,7 @@
    "tz": "Asia/Irkutsk",
    "date": "2026-12-17",
    "flights": 46,
-   "departed": 45,
+   "departed": 46,
    "cancelled": 0,
    "delayed": 0,
    "delay_min": 0,
@@ -2520,7 +2754,7 @@
    "loss_pax": 0,
    "loss_airline": 0,
    "loss_total": 0,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": []
   },
@@ -2530,16 +2764,16 @@
    "city": "Хабаровск",
    "tz": "Asia/Vladivostok",
    "date": "2026-12-17",
-   "flights": 26,
-   "departed": 21,
+   "flights": 32,
+   "departed": 26,
    "cancelled": 3,
-   "delayed": 14,
-   "delay_min": 562,
-   "pax_hours": 1474,
-   "loss_pax": 884576,
-   "loss_airline": 5528600,
-   "loss_total": 6413176,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 16,
+   "delay_min": 665,
+   "pax_hours": 1697,
+   "loss_pax": 1018160,
+   "loss_airline": 6363500,
+   "loss_total": 7381660,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -2567,6 +2801,19 @@
      "delay_min": 91,
      "final": true,
      "loss": 1683682
+    },
+    {
+     "number": "SU 5807",
+     "airline": "Aeroflot",
+     "to": "SVO",
+     "to_name": "Moscow",
+     "model": "Airbus Industrie А330-200",
+     "status": "Departed",
+     "scheduled": "2026-12-17T07:05:00Z",
+     "actual": "2026-12-17T08:09:00Z",
+     "delay_min": 64,
+     "final": true,
+     "loss": 612480
     },
     {
      "number": "VJ 6843",
@@ -2658,19 +2905,6 @@
      "delay_min": 17,
      "final": true,
      "loss": 433840
-    },
-    {
-     "number": "S7 6406",
-     "airline": "S7",
-     "to": "IKT",
-     "to_name": "Irkutsk",
-     "model": "Boeing 737-800",
-     "status": "Departed",
-     "scheduled": "2026-12-16T20:55:00Z",
-     "actual": "2026-12-16T21:10:00Z",
-     "delay_min": 15,
-     "final": true,
-     "loss": 178002
     }
    ]
   },
@@ -2680,16 +2914,16 @@
    "city": "Владивосток",
    "tz": "Asia/Vladivostok",
    "date": "2026-12-17",
-   "flights": 27,
-   "departed": 26,
+   "flights": 29,
+   "departed": 27,
    "cancelled": 0,
-   "delayed": 5,
-   "delay_min": 317,
-   "pax_hours": 977,
-   "loss_pax": 586062,
-   "loss_airline": 3662890,
-   "loss_total": 4248952,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 6,
+   "delay_min": 347,
+   "pax_hours": 1059,
+   "loss_pax": 635166,
+   "loss_airline": 3969790,
+   "loss_total": 4604956,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -2717,6 +2951,19 @@
      "delay_min": 57,
      "final": false,
      "loss": 1454640
+    },
+    {
+     "number": "KN 878",
+     "airline": "China United",
+     "to": "PKX",
+     "to_name": "Beijing",
+     "model": "Boeing 737-800",
+     "status": "Expected",
+     "scheduled": "2026-12-17T09:05:00Z",
+     "actual": "2026-12-17T09:35:00Z",
+     "delay_min": 30,
+     "final": false,
+     "loss": 356004
     },
     {
      "number": "U6 572",
@@ -2808,19 +3055,6 @@
      "delay_min": 8,
      "final": true,
      "loss": 94934
-    },
-    {
-     "number": "SU 1701",
-     "airline": "Aeroflot",
-     "to": "SVO",
-     "to_name": "Moscow",
-     "model": "Airbus A330-300",
-     "status": "Expected",
-     "scheduled": "2026-12-17T06:05:00Z",
-     "actual": "2026-12-17T06:13:00Z",
-     "delay_min": 8,
-     "final": false,
-     "loss": 148016
     }
    ]
   },
@@ -2830,18 +3064,31 @@
    "city": "Астрахань",
    "tz": "Europe/Astrakhan",
    "date": "2026-12-17",
-   "flights": 6,
-   "departed": 5,
-   "cancelled": 1,
+   "flights": 9,
+   "departed": 6,
+   "cancelled": 3,
    "delayed": 2,
-   "delay_min": 52,
-   "pax_hours": 134,
-   "loss_pax": 80045,
-   "loss_airline": 500280,
-   "loss_total": 580325,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delay_min": 93,
+   "pax_hours": 246,
+   "loss_pax": 147154,
+   "loss_airline": 919710,
+   "loss_total": 1066864,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
+    {
+     "number": "DP 6962",
+     "airline": "Pobeda",
+     "to": "SVO",
+     "to_name": "Moscow",
+     "model": "Boeing 737-800",
+     "status": "Departed",
+     "scheduled": "2026-12-17T07:10:00Z",
+     "actual": "2026-12-17T08:11:00Z",
+     "delay_min": 61,
+     "final": true,
+     "loss": 723875
+    },
     {
      "number": "SU 1173",
      "airline": "Aeroflot",
@@ -2854,19 +3101,6 @@
      "delay_min": 32,
      "final": true,
      "loss": 342989
-    },
-    {
-     "number": "DP 6962",
-     "airline": "Pobeda",
-     "to": "SVO",
-     "to_name": "Moscow",
-     "model": "Boeing 737-800",
-     "status": "GateClosed",
-     "scheduled": "2026-12-17T07:10:00Z",
-     "actual": "2026-12-17T07:30:00Z",
-     "delay_min": 20,
-     "final": false,
-     "loss": 237336
     }
    ]
   },
@@ -2880,14 +3114,28 @@
    "departed": 1,
    "cancelled": 0,
    "delayed": 0,
-   "delay_min": 0,
-   "pax_hours": 0,
-   "loss_pax": 0,
-   "loss_airline": 0,
-   "loss_total": 0,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delay_min": 9,
+   "pax_hours": 22,
+   "loss_pax": 13306,
+   "loss_airline": 83160,
+   "loss_total": 96466,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
-   "worst": []
+   "worst": [
+    {
+     "number": "SU 1357",
+     "airline": "Aeroflot",
+     "to": "SVO",
+     "to_name": "Moscow",
+     "model": "Airbus A320",
+     "status": "Departed",
+     "scheduled": "2026-12-17T07:55:00Z",
+     "actual": "2026-12-17T08:04:00Z",
+     "delay_min": 9,
+     "final": true,
+     "loss": 96466
+    }
+   ]
   },
   {
    "iata": "VOG",
@@ -2895,18 +3143,31 @@
    "city": "Волгоград",
    "tz": "Europe/Volgograd",
    "date": "2026-12-17",
-   "flights": 2,
-   "departed": 2,
+   "flights": 5,
+   "departed": 3,
    "cancelled": 0,
    "delayed": 2,
-   "delay_min": 101,
-   "pax_hours": 266,
-   "loss_pax": 159456,
-   "loss_airline": 996600,
-   "loss_total": 1156056,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delay_min": 158,
+   "pax_hours": 407,
+   "loss_pax": 243725,
+   "loss_airline": 1523280,
+   "loss_total": 1767005,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
+    {
+     "number": "SU 1759",
+     "airline": "Aeroflot",
+     "to": "SVO",
+     "to_name": "Moscow",
+     "model": "Airbus A320",
+     "status": "Departed",
+     "scheduled": "2026-12-17T07:30:00Z",
+     "actual": "2026-12-17T09:04:00Z",
+     "delay_min": 94,
+     "final": true,
+     "loss": 1007530
+    },
     {
      "number": "DP 6966",
      "airline": "Pobeda",
@@ -2919,19 +3180,6 @@
      "delay_min": 64,
      "final": true,
      "loss": 759475
-    },
-    {
-     "number": "SU 1759",
-     "airline": "Aeroflot",
-     "to": "SVO",
-     "to_name": "Moscow",
-     "model": "Airbus A320",
-     "status": "CheckIn",
-     "scheduled": "2026-12-17T07:30:00Z",
-     "actual": "2026-12-17T08:30:00Z",
-     "delay_min": 37,
-     "final": false,
-     "loss": 396581
     }
    ]
   },
@@ -2941,16 +3189,16 @@
    "city": "Ставрополь",
    "tz": "Europe/Moscow",
    "date": "2026-12-17",
-   "flights": 1,
+   "flights": 2,
    "departed": 1,
    "cancelled": 0,
-   "delayed": 0,
-   "delay_min": 2,
-   "pax_hours": 5,
-   "loss_pax": 2816,
-   "loss_airline": 17600,
-   "loss_total": 20416,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 1,
+   "delay_min": 50,
+   "pax_hours": 118,
+   "loss_pax": 70400,
+   "loss_airline": 440000,
+   "loss_total": 510400,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -2959,12 +3207,12 @@
      "to": "SVO",
      "to_name": "Moscow",
      "model": "Boeing 737",
-     "status": "Boarding",
+     "status": "Departed",
      "scheduled": "2026-12-17T08:05:00Z",
-     "actual": "2026-12-17T08:20:00Z",
-     "delay_min": 2,
-     "final": false,
-     "loss": 20416
+     "actual": "2026-12-17T08:55:00Z",
+     "delay_min": 50,
+     "final": true,
+     "loss": 510400
     }
    ]
   },
@@ -2974,8 +3222,8 @@
    "city": "Грозный",
    "tz": "Europe/Moscow",
    "date": "2026-12-17",
-   "flights": 2,
-   "departed": 2,
+   "flights": 3,
+   "departed": 3,
    "cancelled": 0,
    "delayed": 0,
    "delay_min": 0,
@@ -2983,7 +3231,7 @@
    "loss_pax": 0,
    "loss_airline": 0,
    "loss_total": 0,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": []
   },
@@ -2993,16 +3241,16 @@
    "city": "Архангельск",
    "tz": "Europe/Moscow",
    "date": "2026-12-17",
-   "flights": 5,
-   "departed": 3,
+   "flights": 6,
+   "departed": 6,
    "cancelled": 0,
-   "delayed": 2,
-   "delay_min": 65,
-   "pax_hours": 98,
-   "loss_pax": 59136,
-   "loss_airline": 369600,
-   "loss_total": 428736,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 3,
+   "delay_min": 92,
+   "pax_hours": 137,
+   "loss_pax": 82421,
+   "loss_airline": 515130,
+   "loss_total": 597551,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -3030,6 +3278,19 @@
      "delay_min": 30,
      "final": true,
      "loss": 321552
+    },
+    {
+     "number": "FV 6304",
+     "airline": "Rossiya",
+     "to": "LED",
+     "to_name": "Saint-Petersburg",
+     "model": "Sukhoi Superjet 100-95",
+     "status": "Departed",
+     "scheduled": "2026-12-17T07:20:00Z",
+     "actual": "2026-12-17T07:47:00Z",
+     "delay_min": 27,
+     "final": true,
+     "loss": 168815
     }
    ]
   },
@@ -3042,15 +3303,42 @@
    "flights": 2,
    "departed": 2,
    "cancelled": 0,
-   "delayed": 0,
-   "delay_min": 0,
-   "pax_hours": 0,
-   "loss_pax": 0,
-   "loss_airline": 0,
-   "loss_total": 0,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 2,
+   "delay_min": 259,
+   "pax_hours": 371,
+   "loss_pax": 223362,
+   "loss_airline": 1396010,
+   "loss_total": 1619372,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
-   "worst": []
+   "worst": [
+    {
+     "number": "FV 6406",
+     "airline": "Rossiya",
+     "to": "SVO",
+     "to_name": "Moscow",
+     "model": "SSJ 100-95",
+     "status": "Departed",
+     "scheduled": "2026-12-17T06:15:00Z",
+     "actual": "2026-12-17T08:25:00Z",
+     "delay_min": 130,
+     "final": true,
+     "loss": 812812
+    },
+    {
+     "number": "FV 6588",
+     "airline": "Rossiya",
+     "to": "LED",
+     "to_name": "Saint-Petersburg",
+     "model": "SSJ 100-95",
+     "status": "Departed",
+     "scheduled": "2026-12-17T07:35:00Z",
+     "actual": "2026-12-17T09:44:00Z",
+     "delay_min": 129,
+     "final": true,
+     "loss": 806560
+    }
+   ]
   },
   {
    "iata": "CSY",
@@ -3067,7 +3355,7 @@
    "loss_pax": 0,
    "loss_airline": 0,
    "loss_total": 0,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": []
   },
@@ -3077,8 +3365,8 @@
    "city": "Ижевск",
    "tz": "Europe/Samara",
    "date": "2026-12-17",
-   "flights": 2,
-   "departed": 2,
+   "flights": 5,
+   "departed": 4,
    "cancelled": 0,
    "delayed": 0,
    "delay_min": 0,
@@ -3086,7 +3374,7 @@
    "loss_pax": 0,
    "loss_airline": 0,
    "loss_total": 0,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": []
   },
@@ -3097,17 +3385,30 @@
    "tz": "Asia/Yekaterinburg",
    "date": "2026-12-17",
    "flights": 4,
-   "departed": 3,
+   "departed": 4,
    "cancelled": 0,
-   "delayed": 2,
-   "delay_min": 200,
-   "pax_hours": 304,
-   "loss_pax": 182846,
-   "loss_airline": 1142790,
-   "loss_total": 1325636,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 3,
+   "delay_min": 724,
+   "pax_hours": 1382,
+   "loss_pax": 830632,
+   "loss_airline": 5191450,
+   "loss_total": 6022082,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
+    {
+     "number": "FV 6454",
+     "airline": "Rossiya",
+     "to": "LED",
+     "to_name": "Saint-Petersburg",
+     "model": "Airbus A319",
+     "status": "GateClosed",
+     "scheduled": "2026-12-17T01:25:00Z",
+     "actual": "2026-12-17T10:00:00Z",
+     "delay_min": 515,
+     "final": false,
+     "loss": 4599980
+    },
     {
      "number": "A4 6150",
      "airline": "Azimuth",
@@ -3133,6 +3434,19 @@
      "delay_min": 19,
      "final": true,
      "loss": 193952
+    },
+    {
+     "number": "SU 1247",
+     "airline": "Aeroflot",
+     "to": "SVO",
+     "to_name": "Moscow",
+     "model": "Airbus A320",
+     "status": "Departed",
+     "scheduled": "2026-12-17T08:40:00Z",
+     "actual": "2026-12-17T08:49:00Z",
+     "delay_min": 9,
+     "final": true,
+     "loss": 96466
     }
    ]
   },
@@ -3151,7 +3465,7 @@
    "loss_pax": 3960,
    "loss_airline": 24750,
    "loss_total": 28710,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -3175,18 +3489,31 @@
    "city": "Сургут",
    "tz": "Asia/Yekaterinburg",
    "date": "2026-12-17",
-   "flights": 23,
-   "departed": 22,
+   "flights": 24,
+   "departed": 24,
    "cancelled": 0,
-   "delayed": 16,
-   "delay_min": 1052,
-   "pax_hours": 2599,
-   "loss_pax": 1557336,
-   "loss_airline": 9733350,
-   "loss_total": 11290686,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 17,
+   "delay_min": 1737,
+   "pax_hours": 4086,
+   "loss_pax": 2449392,
+   "loss_airline": 15308700,
+   "loss_total": 17758092,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
+    {
+     "number": "UT 431F",
+     "airline": "UTAir",
+     "to": "Talakan",
+     "to_name": "Talakan",
+     "model": null,
+     "status": "Departed",
+     "scheduled": "2026-12-16T21:00:00Z",
+     "actual": "2026-12-17T08:10:00Z",
+     "delay_min": 670,
+     "final": true,
+     "loss": 6411900
+    },
     {
      "number": "UT 431",
      "airline": "UTAir",
@@ -3303,19 +3630,6 @@
      "delay_min": 30,
      "final": true,
      "loss": 306240
-    },
-    {
-     "number": "UT 481",
-     "airline": "UTAir",
-     "to": "MRV",
-     "to_name": "Mineralnyye Vody",
-     "model": "Boeing 737-800",
-     "status": "Departed",
-     "scheduled": "2026-12-17T04:05:00Z",
-     "actual": "2026-12-17T04:30:00Z",
-     "delay_min": 25,
-     "final": true,
-     "loss": 296670
     }
    ]
   },
@@ -3334,7 +3648,7 @@
    "loss_pax": 0,
    "loss_airline": 0,
    "loss_total": 0,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": []
   },
@@ -3345,15 +3659,15 @@
    "tz": "Asia/Yekaterinburg",
    "date": "2026-12-17",
    "flights": 18,
-   "departed": 17,
+   "departed": 18,
    "cancelled": 0,
    "delayed": 9,
-   "delay_min": 644,
-   "pax_hours": 1349,
-   "loss_pax": 809054,
-   "loss_airline": 5056590,
-   "loss_total": 5865644,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delay_min": 710,
+   "pax_hours": 1498,
+   "loss_pax": 898163,
+   "loss_airline": 5613520,
+   "loss_total": 6511683,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -3362,12 +3676,12 @@
      "to": "TJM",
      "to_name": "Tyumen",
      "model": "Boeing 737-500",
-     "status": "CheckIn",
+     "status": "Departed",
      "scheduled": "2026-12-17T03:50:00Z",
-     "actual": "2026-12-17T08:55:00Z",
-     "delay_min": 257,
-     "final": false,
-     "loss": 2623456
+     "actual": "2026-12-17T09:06:00Z",
+     "delay_min": 316,
+     "final": true,
+     "loss": 3225728
     },
     {
      "number": "4G 9814",
@@ -3494,16 +3808,16 @@
    "city": "Ханты-Мансийск",
    "tz": "Asia/Yekaterinburg",
    "date": "2026-12-17",
-   "flights": 7,
-   "departed": 7,
+   "flights": 9,
+   "departed": 9,
    "cancelled": 0,
-   "delayed": 4,
-   "delay_min": 403,
-   "pax_hours": 864,
-   "loss_pax": 518408,
-   "loss_airline": 3240050,
-   "loss_total": 3758458,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 6,
+   "delay_min": 581,
+   "pax_hours": 1116,
+   "loss_pax": 668888,
+   "loss_airline": 4180550,
+   "loss_total": 4849438,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -3518,6 +3832,19 @@
      "delay_min": 203,
      "final": true,
      "loss": 1942710
+    },
+    {
+     "number": "UT 303",
+     "airline": "UTAir",
+     "to": "UFA",
+     "to_name": "Ufa",
+     "model": "ATR 72",
+     "status": "GateClosed",
+     "scheduled": "2026-12-17T08:00:00Z",
+     "actual": "2026-12-17T10:00:00Z",
+     "delay_min": 120,
+     "final": false,
+     "loss": 535920
     },
     {
      "number": "NF 977",
@@ -3538,12 +3865,25 @@
      "to": "HMA",
      "to_name": "Khanty-Mansiysk",
      "model": "Mil Mi",
-     "status": "GateClosed",
+     "status": "Departed",
      "scheduled": "2026-12-17T06:40:00Z",
-     "actual": "2026-12-17T07:30:00Z",
-     "delay_min": 50,
-     "final": false,
-     "loss": 478500
+     "actual": "2026-12-17T08:09:00Z",
+     "delay_min": 89,
+     "final": true,
+     "loss": 851730
+    },
+    {
+     "number": "NF 973",
+     "airline": "Air Vanuatu",
+     "to": "HMA",
+     "to_name": "Khanty-Mansiysk",
+     "model": "Mil Mi",
+     "status": "Departed",
+     "scheduled": "2026-12-17T09:00:00Z",
+     "actual": "2026-12-17T09:19:00Z",
+     "delay_min": 19,
+     "final": true,
+     "loss": 181830
     },
     {
      "number": "UT 300",
@@ -3614,13 +3954,13 @@
    "loss_pax": 560771,
    "loss_airline": 3504820,
    "loss_total": 4065591,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
      "number": "SU 1431",
      "airline": "Aeroflot",
-     "to": "SVO",
+     "to": "Moscow",
      "to_name": "Moscow",
      "model": "Airbus A320",
      "status": "Departed",
@@ -3712,7 +4052,7 @@
    "loss_pax": 133443,
    "loss_airline": 834020,
    "loss_total": 967463,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -3784,7 +4124,7 @@
    "loss_pax": 8448,
    "loss_airline": 52800,
    "loss_total": 61248,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -3821,7 +4161,7 @@
    "city": "Новокузнецк",
    "tz": "Asia/Novokuznetsk",
    "date": "2026-12-17",
-   "flights": 7,
+   "flights": 8,
    "departed": 7,
    "cancelled": 0,
    "delayed": 2,
@@ -3830,7 +4170,7 @@
    "loss_pax": 184800,
    "loss_airline": 1155000,
    "loss_total": 1339800,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -3876,7 +4216,7 @@
    "loss_pax": 177074,
    "loss_airline": 1106710,
    "loss_total": 1283784,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -3974,7 +4314,7 @@
    "loss_pax": 324658,
    "loss_airline": 2029115,
    "loss_total": 2353773,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -4102,16 +4442,16 @@
    "city": "Якутск",
    "tz": "Asia/Yakutsk",
    "date": "2026-12-17",
-   "flights": 22,
-   "departed": 21,
+   "flights": 23,
+   "departed": 22,
    "cancelled": 1,
-   "delayed": 10,
-   "delay_min": 437,
-   "pax_hours": 858,
-   "loss_pax": 514589,
-   "loss_airline": 3216180,
-   "loss_total": 3730769,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "delayed": 11,
+   "delay_min": 484,
+   "pax_hours": 967,
+   "loss_pax": 579885,
+   "loss_airline": 3624280,
+   "loss_total": 4204165,
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -4120,12 +4460,12 @@
      "to": "Olekminsk",
      "to_name": "Olekminsk",
      "model": "Dhc8-300",
-     "status": "Delayed",
+     "status": "Departed",
      "scheduled": "2026-12-17T06:10:00Z",
-     "actual": "2026-12-17T07:51:00Z",
-     "delay_min": 101,
-     "final": false,
-     "loss": 966570
+     "actual": "2026-12-17T08:01:00Z",
+     "delay_min": 111,
+     "final": true,
+     "loss": 1062270
     },
     {
      "number": "S7 3008",
@@ -4180,6 +4520,19 @@
      "loss": 113309
     },
     {
+     "number": "R3 736",
+     "airline": "Yakutia",
+     "to": "VKO",
+     "to_name": "Moscow",
+     "model": "Boeing 737-700",
+     "status": "Delayed",
+     "scheduled": "2026-12-17T09:30:00Z",
+     "actual": "2026-12-17T11:00:00Z",
+     "delay_min": 37,
+     "final": false,
+     "loss": 377696
+    },
+    {
      "number": "PI 285",
      "airline": "Polar",
      "to": "ZKP",
@@ -4230,19 +4583,6 @@
      "delay_min": 16,
      "final": true,
      "loss": 153120
-    },
-    {
-     "number": "IO 8245",
-     "airline": "IrAero",
-     "to": "Ust-Nera",
-     "to_name": "Ust-Nera",
-     "model": "An-24",
-     "status": "Departed",
-     "scheduled": "2026-12-17T00:50:00Z",
-     "actual": "2026-12-17T01:05:00Z",
-     "delay_min": 15,
-     "final": true,
-     "loss": 45936
     }
    ]
   },
@@ -4261,7 +4601,7 @@
    "loss_pax": 0,
    "loss_airline": 0,
    "loss_total": 0,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": []
   },
@@ -4271,8 +4611,8 @@
    "city": "Южно-Сахалинск",
    "tz": "Asia/Sakhalin",
    "date": "2026-12-17",
-   "flights": 19,
-   "departed": 19,
+   "flights": 21,
+   "departed": 20,
    "cancelled": 0,
    "delayed": 1,
    "delay_min": 261,
@@ -4280,7 +4620,7 @@
    "loss_pax": 856451,
    "loss_airline": 5352820,
    "loss_total": 6209271,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -4352,7 +4692,7 @@
    "loss_pax": 763312,
    "loss_airline": 4770700,
    "loss_total": 5534012,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {
@@ -4489,7 +4829,7 @@
    "loss_pax": 1153046,
    "loss_airline": 7206540,
    "loss_total": 8359586,
-   "last_fetch": "2026-12-17T08:07:26Z",
+   "last_fetch": "2026-12-17T10:07:24Z",
    "stale": false,
    "worst": [
     {

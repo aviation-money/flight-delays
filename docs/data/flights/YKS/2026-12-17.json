@@ -208,9 +208,9 @@
    "to": "Olekminsk",
    "to_name": "Olekminsk",
    "model": "Dhc8-300",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-17T06:10:00Z",
-   "actual": "2026-12-17T07:51:00Z"
+   "actual": "2026-12-17T08:01:00Z"
   },
   "6R 9936|2026-12-17T08:00:00Z": {
    "number": "6R 9936",
@@ -221,6 +221,16 @@
    "status": "Canceled",
    "scheduled": "2026-12-17T08:00:00Z",
    "actual": "2026-12-17T08:00:00Z"
+  },
+  "R3 736|2026-12-17T09:30:00Z": {
+   "number": "R3 736",
+   "airline": "Yakutia",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-700",
+   "status": "Delayed",
+   "scheduled": "2026-12-17T09:30:00Z",
+   "actual": "2026-12-17T11:00:00Z"
   }
  },
  "fetched": [
@@ -232,6 +242,7 @@
   "2026-12-17T02:07:27Z",
   "2026-12-17T04:07:27Z",
   "2026-12-17T06:07:24Z",
-  "2026-12-17T08:07:26Z"
+  "2026-12-17T08:07:26Z",
+  "2026-12-17T10:07:24Z"
  ]
 }

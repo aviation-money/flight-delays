@@ -98,9 +98,9 @@
    "to": "DWC",
    "to_name": "Jebel Ali",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-17T06:25:00Z",
-   "actual": "2026-12-17T08:00:00Z"
+   "actual": "2026-12-17T08:08:00Z"
   },
   "RT 535|2026-12-17T07:20:00Z": {
    "number": "RT 535",
@@ -118,9 +118,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-17T07:50:00Z",
-   "actual": "2026-12-17T07:50:00Z"
+   "actual": "2026-12-17T08:23:00Z"
   },
   "FV 6594|2026-12-17T08:00:00Z": {
    "number": "FV 6594",
@@ -128,9 +128,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A319",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-17T08:00:00Z",
-   "actual": "2026-12-17T08:00:00Z"
+   "actual": "2026-12-17T08:12:00Z"
   },
   "N4 412|2026-12-17T07:15:00Z": {
    "number": "N4 412",
@@ -138,9 +138,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Airbus A321",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-17T07:15:00Z",
-   "actual": "2026-12-17T08:00:00Z"
+   "actual": "2026-12-17T08:41:00Z"
   },
   "N4 60|2026-12-17T08:20:00Z": {
    "number": "N4 60",
@@ -148,9 +148,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-17T08:20:00Z",
-   "actual": "2026-12-17T08:20:00Z"
+   "actual": "2026-12-17T08:37:00Z"
   },
   "N4 244|2026-12-17T08:50:00Z": {
    "number": "N4 244",
@@ -158,9 +158,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-8KN",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T08:50:00Z",
-   "actual": "2026-12-17T08:50:00Z"
+   "actual": "2026-12-17T09:24:00Z"
   },
   "N4 709|2026-12-17T08:55:00Z": {
    "number": "N4 709",
@@ -168,19 +168,49 @@
    "to": "KRR",
    "to_name": "Krasnodar",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T08:55:00Z",
-   "actual": "2026-12-17T08:55:00Z"
+   "actual": "2026-12-17T09:42:00Z"
   },
   "N4 731|2026-12-17T09:00:00Z": {
    "number": "N4 731",
    "airline": "Nordwind",
-   "to": "Kaliningrad",
+   "to": "KGD",
    "to_name": "Kaliningrad",
    "model": "Boeing 737-900",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T09:00:00Z",
-   "actual": "2026-12-17T09:00:00Z"
+   "actual": "2026-12-17T09:37:00Z"
+  },
+  "SZ 206|2026-12-17T09:40:00Z": {
+   "number": "SZ 206",
+   "airline": "Somon Air",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-17T09:40:00Z",
+   "actual": "2026-12-17T09:56:00Z"
+  },
+  "SU 1191|2026-12-17T10:20:00Z": {
+   "number": "SU 1191",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-17T10:20:00Z",
+   "actual": "2026-12-17T10:20:00Z"
+  },
+  "S7 5036|2026-12-17T11:05:00Z": {
+   "number": "S7 5036",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T11:05:00Z",
+   "actual": "2026-12-17T11:05:00Z"
   }
  },
  "fetched": [
@@ -189,6 +219,7 @@
   "2026-12-17T02:07:27Z",
   "2026-12-17T04:07:27Z",
   "2026-12-17T06:07:24Z",
-  "2026-12-17T08:07:26Z"
+  "2026-12-17T08:07:26Z",
+  "2026-12-17T10:07:24Z"
  ]
 }

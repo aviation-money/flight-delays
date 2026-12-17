@@ -218,9 +218,9 @@
    "to": "NBC",
    "to_name": "Nizhnekamsk",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T08:05:00Z",
-   "actual": "2026-12-17T08:05:00Z"
+   "actual": "2026-12-17T08:14:00Z"
   },
   "UT 139|2026-12-17T08:25:00Z": {
    "number": "UT 139",
@@ -228,9 +228,19 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "ATR 72",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-17T08:25:00Z",
-   "actual": "2026-12-17T08:25:00Z"
+   "actual": "2026-12-17T08:31:00Z"
+  },
+  "UT 431F|2026-12-16T21:00:00Z": {
+   "number": "UT 431F",
+   "airline": "UTAir",
+   "to": "Talakan",
+   "to_name": "Talakan",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-16T21:00:00Z",
+   "actual": "2026-12-17T08:10:00Z"
   }
  },
  "fetched": [
@@ -240,6 +250,7 @@
   "2026-12-17T02:07:27Z",
   "2026-12-17T04:07:27Z",
   "2026-12-17T06:07:24Z",
-  "2026-12-17T08:07:26Z"
+  "2026-12-17T08:07:26Z",
+  "2026-12-17T10:07:24Z"
  ]
 }

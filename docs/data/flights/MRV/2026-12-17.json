@@ -38,9 +38,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T04:00:00Z",
-   "actual": "2026-12-17T07:40:00Z"
+   "actual": "2026-12-17T08:04:00Z"
   },
   "SU 612|2026-12-17T04:40:00Z": {
    "number": "SU 612",
@@ -67,7 +67,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-17T06:45:00Z",
    "actual": "2026-12-17T06:47:00Z"
@@ -85,12 +85,62 @@
   "A4 6075|2026-12-17T07:30:00Z": {
    "number": "A4 6075",
    "airline": "Azimuth",
-   "to": "Istanbul",
+   "to": "IST",
    "to_name": "Istanbul",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T07:30:00Z",
-   "actual": "2026-12-17T09:05:00Z"
+   "actual": "2026-12-17T09:39:00Z"
+  },
+  "SU 1311|2026-12-17T09:10:00Z": {
+   "number": "SU 1311",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-17T09:10:00Z",
+   "actual": "2026-12-17T09:19:00Z"
+  },
+  "UT 482|2026-12-17T09:40:00Z": {
+   "number": "UT 482",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T09:40:00Z",
+   "actual": "2026-12-17T09:40:00Z"
+  },
+  "FV 6356|2026-12-17T10:20:00Z": {
+   "number": "FV 6356",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-17T10:20:00Z",
+   "actual": "2026-12-17T10:20:00Z"
+  },
+  "A4 1128|2026-12-17T10:35:00Z": {
+   "number": "A4 1128",
+   "airline": "Azimuth",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-17T10:35:00Z",
+   "actual": "2026-12-17T10:35:00Z"
+  },
+  "SU 1345|2026-12-17T11:00:00Z": {
+   "number": "SU 1345",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T11:00:00Z",
+   "actual": "2026-12-17T11:00:00Z"
   }
  },
  "fetched": [
@@ -99,6 +149,7 @@
   "2026-12-17T02:07:27Z",
   "2026-12-17T04:07:27Z",
   "2026-12-17T06:07:24Z",
-  "2026-12-17T08:07:26Z"
+  "2026-12-17T08:07:26Z",
+  "2026-12-17T10:07:24Z"
  ]
 }
