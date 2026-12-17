@@ -58,9 +58,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-500",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T00:45:00Z",
-   "actual": "2026-12-17T01:30:00Z"
+   "actual": "2026-12-17T02:07:00Z"
   },
   "UT 137|2026-12-17T01:20:00Z": {
    "number": "UT 137",
@@ -88,9 +88,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T01:45:00Z",
-   "actual": "2026-12-17T01:45:00Z"
+   "actual": "2026-12-17T02:08:00Z"
   },
   "UT 248|2026-12-17T02:00:00Z": {
    "number": "UT 248",
@@ -98,9 +98,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T02:00:00Z",
-   "actual": "2026-12-17T02:00:00Z"
+   "actual": "2026-12-17T02:15:00Z"
   },
   "UT 111|2026-12-17T02:15:00Z": {
    "number": "UT 111",
@@ -108,9 +108,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-17T02:15:00Z",
-   "actual": "2026-12-17T02:15:00Z"
+   "actual": "2026-12-17T02:24:00Z"
   },
   "UT 469|2026-12-17T02:40:00Z": {
    "number": "UT 469",
@@ -118,9 +118,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T02:40:00Z",
-   "actual": "2026-12-17T02:40:00Z"
+   "actual": "2026-12-17T03:25:00Z"
   },
   "SU 1513|2026-12-17T03:00:00Z": {
    "number": "SU 1513",
@@ -128,9 +128,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T03:00:00Z",
-   "actual": "2026-12-17T03:00:00Z"
+   "actual": "2026-12-17T03:38:00Z"
   },
   "UT 6410|2026-12-17T03:05:00Z": {
    "number": "UT 6410",
@@ -138,15 +138,86 @@
    "to": "Talakan",
    "to_name": "Talakan",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-17T03:05:00Z",
-   "actual": "2026-12-17T03:05:00Z"
+   "actual": "2026-12-17T03:20:00Z"
+  },
+  "UT 511|2026-12-17T03:50:00Z": {
+   "number": "UT 511",
+   "airline": "UTAir",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T03:50:00Z",
+   "actual": "2026-12-17T03:50:00Z"
+  },
+  "UT 481|2026-12-17T04:05:00Z": {
+   "number": "UT 481",
+   "airline": "UTAir",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-17T04:05:00Z",
+   "actual": "2026-12-17T04:05:00Z"
+  },
+  "UT 431|2026-12-16T21:00:00Z": {
+   "number": "UT 431",
+   "airline": "UTAir",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-16T21:00:00Z",
+   "actual": "2026-12-17T04:05:00Z"
+  },
+  "S7 5348|2026-12-17T04:10:00Z": {
+   "number": "S7 5348",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-17T04:10:00Z",
+   "actual": "2026-12-17T04:10:00Z"
+  },
+  "UT 103|2026-12-17T04:20:00Z": {
+   "number": "UT 103",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-400",
+   "status": "Boarding",
+   "scheduled": "2026-12-17T04:20:00Z",
+   "actual": "2026-12-17T04:20:00Z"
+  },
+  "UT 259|2026-12-17T04:45:00Z": {
+   "number": "UT 259",
+   "airline": "UTAir",
+   "to": "CEK",
+   "to_name": "Chelyabinsk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T04:45:00Z",
+   "actual": "2026-12-17T04:45:00Z"
+  },
+  "U6 9072|2026-12-17T04:30:00Z": {
+   "number": "U6 9072",
+   "airline": "Ural",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T04:30:00Z",
+   "actual": "2026-12-17T05:00:00Z"
   }
  },
  "fetched": [
   "2026-12-16T20:08:14Z",
   "2026-12-16T22:07:26Z",
   "2026-12-17T00:07:27Z",
-  "2026-12-17T02:07:27Z"
+  "2026-12-17T02:07:27Z",
+  "2026-12-17T04:07:27Z"
  ]
 }

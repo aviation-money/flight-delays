@@ -117,7 +117,7 @@
    "airline": "Aeroflot",
    "to": "BKK",
    "to_name": "Bangkok",
-   "model": "Airbus Industrie А330-300",
+   "model": "Airbus A330-300",
    "status": "Departed",
    "scheduled": "2026-12-16T23:10:00Z",
    "actual": "2026-12-17T00:41:00Z"
@@ -168,9 +168,9 @@
    "to": "Fukuok",
    "to_name": "Fukuok",
    "model": "Airbus A321 NEO",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T01:20:00Z",
-   "actual": "2026-12-17T01:20:00Z"
+   "actual": "2026-12-17T02:15:00Z"
   },
   "R3 2134|2026-12-17T02:40:00Z": {
    "number": "R3 2134",
@@ -178,9 +178,59 @@
    "to": "HTA",
    "to_name": "Chita",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T02:40:00Z",
-   "actual": "2026-12-17T02:40:00Z"
+   "actual": "2026-12-17T02:48:00Z"
+  },
+  "EU 2926|2026-12-17T03:55:00Z": {
+   "number": "EU 2926",
+   "airline": "Chengdu",
+   "to": "Harbin",
+   "to_name": "Harbin",
+   "model": "Comac C909/ARJ21-700",
+   "status": "Expected",
+   "scheduled": "2026-12-17T03:55:00Z",
+   "actual": "2026-12-17T03:55:00Z"
+  },
+  "FV 5707|2026-12-17T04:00:00Z": {
+   "number": "FV 5707",
+   "airline": "Rossiya",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-17T04:00:00Z",
+   "actual": "2026-12-17T04:00:00Z"
+  },
+  "HZ 5628|2026-12-17T04:00:00Z": {
+   "number": "HZ 5628",
+   "airline": "Aurora",
+   "to": "Yuzhno-Sakhalinsk",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Canceled",
+   "scheduled": "2026-12-17T04:00:00Z",
+   "actual": "2026-12-17T04:00:00Z"
+  },
+  "HZ 3102|2026-12-17T04:15:00Z": {
+   "number": "HZ 3102",
+   "airline": "Aurora",
+   "to": "Nikolayevsk-na-Amure Airport",
+   "to_name": "Nikolayevsk-na-Amure Airport",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Expected",
+   "scheduled": "2026-12-17T04:15:00Z",
+   "actual": "2026-12-17T04:15:00Z"
+  },
+  "IO 311|2026-12-17T04:45:00Z": {
+   "number": "IO 311",
+   "airline": "IrAero",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-17T04:45:00Z",
+   "actual": "2026-12-17T04:45:00Z"
   }
  },
  "fetched": [
@@ -190,6 +240,7 @@
   "2026-12-16T20:08:14Z",
   "2026-12-16T22:07:26Z",
   "2026-12-17T00:07:27Z",
-  "2026-12-17T02:07:27Z"
+  "2026-12-17T02:07:27Z",
+  "2026-12-17T04:07:27Z"
  ]
 }

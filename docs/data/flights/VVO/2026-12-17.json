@@ -168,7 +168,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T00:40:00Z",
    "actual": "2026-12-17T00:52:00Z"
   },
@@ -178,7 +178,7 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T01:00:00Z",
    "actual": "2026-12-17T01:00:00Z"
   },
@@ -191,6 +191,36 @@
    "status": "Expected",
    "scheduled": "2026-12-17T03:00:00Z",
    "actual": "2026-12-17T03:00:00Z"
+  },
+  "S7 6207|2026-12-17T03:10:00Z": {
+   "number": "S7 6207",
+   "airline": "S7",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-17T03:10:00Z",
+   "actual": "2026-12-17T03:10:00Z"
+  },
+  "HZ 5606|2026-12-17T04:30:00Z": {
+   "number": "HZ 5606",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-17T04:30:00Z",
+   "actual": "2026-12-17T04:30:00Z"
+  },
+  "FV 6260|2026-12-17T03:50:00Z": {
+   "number": "FV 6260",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300",
+   "status": "Expected",
+   "scheduled": "2026-12-17T03:50:00Z",
+   "actual": "2026-12-17T04:40:00Z"
   }
  },
  "fetched": [
@@ -200,6 +230,7 @@
   "2026-12-16T20:08:14Z",
   "2026-12-16T22:07:26Z",
   "2026-12-17T00:07:27Z",
-  "2026-12-17T02:07:27Z"
+  "2026-12-17T02:07:27Z",
+  "2026-12-17T04:07:27Z"
  ]
 }
