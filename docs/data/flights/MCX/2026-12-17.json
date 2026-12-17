@@ -228,7 +228,7 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T17:40:00Z",
    "actual": null
   },
@@ -251,6 +251,26 @@
    "status": "Expected",
    "scheduled": "2026-12-17T19:00:00Z",
    "actual": null
+  },
+  "WZ 5332|2026-12-17T19:20:00Z": {
+   "number": "WZ 5332",
+   "airline": "Red Wings",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-17T19:20:00Z",
+   "actual": null
+  },
+  "N4 706|2026-12-17T19:40:00Z": {
+   "number": "N4 706",
+   "airline": "Nordwind",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-17T19:40:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -264,6 +284,7 @@
   "2026-12-17T12:07:30Z",
   "2026-12-17T14:07:26Z",
   "2026-12-17T16:07:26Z",
-  "2026-12-17T18:07:27Z"
+  "2026-12-17T18:07:27Z",
+  "2026-12-17T20:07:28Z"
  ]
 }
