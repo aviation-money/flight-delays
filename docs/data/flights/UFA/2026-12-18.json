@@ -298,9 +298,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Embraer 190",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-18T12:00:00Z",
-   "actual": "2026-12-18T12:00:00Z"
+   "actual": "2026-12-18T12:07:00Z"
   },
   "UT 592|2026-12-18T12:30:00Z": {
    "number": "UT 592",
@@ -308,9 +308,39 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-18T12:30:00Z",
-   "actual": "2026-12-18T12:30:00Z"
+   "actual": "2026-12-18T12:51:00Z"
+  },
+  "N4 66|2026-12-18T13:25:00Z": {
+   "number": "N4 66",
+   "airline": "Nordwind",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-900",
+   "status": "Departed",
+   "scheduled": "2026-12-18T13:25:00Z",
+   "actual": "2026-12-18T13:35:00Z"
+  },
+  "DP 6502|2026-12-18T13:20:00Z": {
+   "number": "DP 6502",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-18T13:20:00Z",
+   "actual": "2026-12-18T14:05:00Z"
+  },
+  "FV 6538|2026-12-18T14:40:00Z": {
+   "number": "FV 6538",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-18T14:40:00Z",
+   "actual": "2026-12-18T15:00:00Z"
   }
  },
  "fetched": [
@@ -322,6 +352,7 @@
   "2026-12-18T06:07:46Z",
   "2026-12-18T08:07:32Z",
   "2026-12-18T10:07:30Z",
-  "2026-12-18T12:07:57Z"
+  "2026-12-18T12:07:57Z",
+  "2026-12-18T14:07:30Z"
  ]
 }
