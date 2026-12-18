@@ -5,7 +5,7 @@
   "A4 4027|2026-12-17T21:20:00Z": {
    "number": "A4 4027",
    "airline": "Azimuth",
-   "to": "PEE",
+   "to": "Perm",
    "to_name": "Perm",
    "model": "Sukhoi Superjet 100",
    "status": "Unknown",
@@ -21,9 +21,20 @@
    "status": "Expected",
    "scheduled": "2026-12-17T23:00:00Z",
    "actual": null
+  },
+  "FZ 994|2026-12-18T00:20:00Z": {
+   "number": "FZ 994",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-18T00:20:00Z",
+   "actual": null
   }
  },
  "fetched": [
-  "2026-12-17T22:07:29Z"
+  "2026-12-17T22:07:29Z",
+  "2026-12-18T00:07:29Z"
  ]
 }

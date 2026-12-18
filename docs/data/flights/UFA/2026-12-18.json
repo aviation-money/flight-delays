@@ -8,9 +8,9 @@
    "to": "TLK",
    "to_name": "Talakan",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T19:25:00Z",
-   "actual": "2026-12-17T21:15:00Z"
+   "actual": "2026-12-17T22:06:00Z"
   },
   "Y7 912|2026-12-17T22:15:00Z": {
    "number": "Y7 912",
@@ -18,13 +18,64 @@
    "to": "NSK",
    "to_name": "Norilsk",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-17T22:15:00Z",
-   "actual": "2026-12-17T22:15:00Z"
+   "actual": "2026-12-17T22:35:00Z"
+  },
+  "A4 6022|2026-12-17T23:45:00Z": {
+   "number": "A4 6022",
+   "airline": "Azimuth",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-17T23:45:00Z",
+   "actual": "2026-12-17T23:45:00Z"
+  },
+  "UT 6109|2026-12-17T23:40:00Z": {
+   "number": "UT 6109",
+   "airline": "UTAir",
+   "to": "IAA",
+   "to_name": "Igarka",
+   "model": "Boeing 737-400",
+   "status": "Departed",
+   "scheduled": "2026-12-17T23:40:00Z",
+   "actual": "2026-12-17T23:53:00Z"
+  },
+  "FV 6412|2026-12-18T00:30:00Z": {
+   "number": "FV 6412",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-18T00:30:00Z",
+   "actual": "2026-12-18T00:30:00Z"
+  },
+  "DP 775|2026-12-18T00:35:00Z": {
+   "number": "DP 775",
+   "airline": "Pobeda",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-18T00:35:00Z",
+   "actual": "2026-12-18T00:35:00Z"
+  },
+  "FV 5973|2026-12-17T22:45:00Z": {
+   "number": "FV 5973",
+   "airline": "Rossiya",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-17T22:45:00Z",
+   "actual": "2026-12-18T01:00:00Z"
   }
  },
  "fetched": [
   "2026-12-17T20:07:28Z",
-  "2026-12-17T22:07:29Z"
+  "2026-12-17T22:07:29Z",
+  "2026-12-18T00:07:29Z"
  ]
 }

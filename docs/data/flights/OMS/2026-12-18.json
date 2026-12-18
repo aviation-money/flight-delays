@@ -1,10 +1,72 @@
 {
  "airport": "OMS",
  "date": "2026-12-18",
- "flights": {},
+ "flights": {
+  "DP 6524|2026-12-17T23:20:00Z": {
+   "number": "DP 6524",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-17T23:20:00Z",
+   "actual": "2026-12-17T23:44:00Z"
+  },
+  "FV 6872|2026-12-17T23:50:00Z": {
+   "number": "FV 6872",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-17T23:50:00Z",
+   "actual": "2026-12-17T23:50:00Z"
+  },
+  "FV 6472|2026-12-17T23:10:00Z": {
+   "number": "FV 6472",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-17T23:10:00Z",
+   "actual": "2026-12-17T23:54:00Z"
+  },
+  "A4 6186|2026-12-18T00:00:00Z": {
+   "number": "A4 6186",
+   "airline": "Azimuth",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-18T00:00:00Z",
+   "actual": "2026-12-18T00:00:00Z"
+  },
+  "S7 2566|2026-12-18T00:25:00Z": {
+   "number": "S7 2566",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-18T00:25:00Z",
+   "actual": "2026-12-18T00:25:00Z"
+  },
+  "DP 6522|2026-12-18T01:05:00Z": {
+   "number": "DP 6522",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-18T01:05:00Z",
+   "actual": "2026-12-18T01:05:00Z"
+  }
+ },
  "fetched": [
   "2026-12-17T18:07:27Z",
   "2026-12-17T20:07:28Z",
-  "2026-12-17T22:07:29Z"
+  "2026-12-17T22:07:29Z",
+  "2026-12-18T00:07:29Z"
  ]
 }
