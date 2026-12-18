@@ -121,6 +121,36 @@
    "status": "Expected",
    "scheduled": "2026-12-18T01:00:00Z",
    "actual": "2026-12-18T01:00:00Z"
+  },
+  "R3 487|2026-12-18T02:40:00Z": {
+   "number": "R3 487",
+   "airline": "Yakutia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-18T02:40:00Z",
+   "actual": "2026-12-18T03:40:00Z"
+  },
+  "IO 9718|2026-12-18T04:10:00Z": {
+   "number": "IO 9718",
+   "airline": "IrAero",
+   "to": "Chokurdakh",
+   "to_name": "Chokurdakh",
+   "model": "An-26",
+   "status": "Expected",
+   "scheduled": "2026-12-18T04:10:00Z",
+   "actual": "2026-12-18T04:10:00Z"
+  },
+  "PI 271|2026-12-18T04:20:00Z": {
+   "number": "PI 271",
+   "airline": "Polar",
+   "to": "IKS",
+   "to_name": "Tiksi",
+   "model": "Dhc8-300",
+   "status": "Expected",
+   "scheduled": "2026-12-18T04:20:00Z",
+   "actual": "2026-12-18T04:20:00Z"
   }
  },
  "fetched": [
@@ -129,6 +159,7 @@
   "2026-12-17T20:07:28Z",
   "2026-12-17T22:07:29Z",
   "2026-12-18T00:07:29Z",
-  "2026-12-18T02:07:27Z"
+  "2026-12-18T02:07:27Z",
+  "2026-12-18T04:07:30Z"
  ]
 }

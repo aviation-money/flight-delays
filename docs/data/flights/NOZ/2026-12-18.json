@@ -18,9 +18,19 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-18T02:00:00Z",
-   "actual": "2026-12-18T02:50:00Z"
+   "actual": "2026-12-18T03:01:00Z"
+  },
+  "S7 7010|2026-12-18T04:45:00Z": {
+   "number": "S7 7010",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-18T04:45:00Z",
+   "actual": "2026-12-18T04:45:00Z"
   }
  },
  "fetched": [
@@ -28,6 +38,7 @@
   "2026-12-17T20:07:28Z",
   "2026-12-17T22:07:29Z",
   "2026-12-18T00:07:29Z",
-  "2026-12-18T02:07:27Z"
+  "2026-12-18T02:07:27Z",
+  "2026-12-18T04:07:30Z"
  ]
 }

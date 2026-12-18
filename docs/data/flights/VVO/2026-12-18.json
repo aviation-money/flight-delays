@@ -148,7 +148,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-18T00:40:00Z",
    "actual": "2026-12-18T00:51:00Z"
   },
@@ -160,7 +160,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-18T01:50:00Z",
-   "actual": "2026-12-18T01:50:00Z"
+   "actual": "2026-12-18T02:13:00Z"
   },
   "SU 1705|2026-12-18T02:05:00Z": {
    "number": "SU 1705",
@@ -170,7 +170,57 @@
    "model": "Boeing 777-300ER",
    "status": "Expected",
    "scheduled": "2026-12-18T02:05:00Z",
-   "actual": "2026-12-18T02:05:00Z"
+   "actual": "2026-12-18T02:26:00Z"
+  },
+  "IO 106|2026-12-18T03:55:00Z": {
+   "number": "IO 106",
+   "airline": "IrAero",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-18T03:55:00Z",
+   "actual": "2026-12-18T03:55:00Z"
+  },
+  "JS 272|2026-12-18T04:05:00Z": {
+   "number": "JS 272",
+   "airline": "Air Koryo",
+   "to": "FNJ",
+   "to_name": "Pyongyang-si",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-18T04:05:00Z",
+   "actual": "2026-12-18T04:05:00Z"
+  },
+  "FV 6260|2026-12-18T04:10:00Z": {
+   "number": "FV 6260",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 747-400",
+   "status": "Expected",
+   "scheduled": "2026-12-18T04:10:00Z",
+   "actual": "2026-12-18T04:10:00Z"
+  },
+  "JS 372|2026-12-18T04:40:00Z": {
+   "number": "JS 372",
+   "airline": "Air Koryo",
+   "to": "FNJ",
+   "to_name": "Pyongyang-si",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-18T04:40:00Z",
+   "actual": "2026-12-18T04:40:00Z"
+  },
+  "S7 6261|2026-12-18T04:30:00Z": {
+   "number": "S7 6261",
+   "airline": "S7",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-18T04:30:00Z",
+   "actual": "2026-12-18T05:00:00Z"
   }
  },
  "fetched": [
@@ -180,6 +230,7 @@
   "2026-12-17T20:07:28Z",
   "2026-12-17T22:07:29Z",
   "2026-12-18T00:07:29Z",
-  "2026-12-18T02:07:27Z"
+  "2026-12-18T02:07:27Z",
+  "2026-12-18T04:07:30Z"
  ]
 }
