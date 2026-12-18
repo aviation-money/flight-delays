@@ -91,6 +91,36 @@
    "status": "Expected",
    "scheduled": "2026-12-18T06:00:00Z",
    "actual": "2026-12-18T06:00:00Z"
+  },
+  "A2 321|2026-12-18T07:40:00Z": {
+   "number": "A2 321",
+   "airline": "A2",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "An-24",
+   "status": "GateClosed",
+   "scheduled": "2026-12-18T07:40:00Z",
+   "actual": "2026-12-18T07:40:00Z"
+  },
+  "7R 297|2026-12-18T08:00:00Z": {
+   "number": "7R 297",
+   "airline": "RusLine",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Bombardier CRJ200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-18T08:00:00Z",
+   "actual": "2026-12-18T08:00:00Z"
+  },
+  "UT 305|2026-12-18T09:00:00Z": {
+   "number": "UT 305",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-18T09:00:00Z",
+   "actual": "2026-12-18T09:00:00Z"
   }
  },
  "fetched": [
@@ -99,6 +129,7 @@
   "2026-12-18T00:07:29Z",
   "2026-12-18T02:07:27Z",
   "2026-12-18T04:07:30Z",
-  "2026-12-18T06:07:46Z"
+  "2026-12-18T06:07:46Z",
+  "2026-12-18T08:07:32Z"
  ]
 }

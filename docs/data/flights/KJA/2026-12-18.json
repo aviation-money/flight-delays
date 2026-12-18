@@ -188,7 +188,7 @@
    "to": "HTA",
    "to_name": "Chita",
    "model": "Sukhoi Superjet 100-95",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-18T03:50:00Z",
    "actual": null
   },
@@ -211,6 +211,46 @@
    "status": "Unknown",
    "scheduled": "2026-12-18T04:40:00Z",
    "actual": null
+  },
+  "S7 5308|2026-12-18T07:50:00Z": {
+   "number": "S7 5308",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-18T07:50:00Z",
+   "actual": null
+  },
+  "FV 6841|2026-12-18T08:05:00Z": {
+   "number": "FV 6841",
+   "airline": "Rossiya",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Expected",
+   "scheduled": "2026-12-18T08:05:00Z",
+   "actual": null
+  },
+  "Y7 207|2026-12-18T08:20:00Z": {
+   "number": "Y7 207",
+   "airline": "NordStar",
+   "to": "Norilsk",
+   "to_name": "Norilsk",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-18T08:20:00Z",
+   "actual": null
+  },
+  "KV 155|2026-12-18T09:00:00Z": {
+   "number": "KV 155",
+   "airline": "KrasAvia",
+   "to": "Tura",
+   "to_name": "Tura",
+   "model": "ATR 42-500",
+   "status": "Unknown",
+   "scheduled": "2026-12-18T09:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -220,6 +260,7 @@
   "2026-12-18T00:07:29Z",
   "2026-12-18T02:07:27Z",
   "2026-12-18T04:07:30Z",
-  "2026-12-18T06:07:46Z"
+  "2026-12-18T06:07:46Z",
+  "2026-12-18T08:07:32Z"
  ]
 }

@@ -260,17 +260,47 @@
    "model": "An-24",
    "status": "Delayed",
    "scheduled": "2026-12-18T04:00:00Z",
-   "actual": "2026-12-18T06:00:00Z"
+   "actual": "2026-12-18T04:00:00Z"
   },
   "SU 5807|2026-12-18T07:05:00Z": {
    "number": "SU 5807",
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus Industrie А330-200",
-   "status": "Expected",
+   "model": "Airbus Industrie А330-300",
+   "status": "Departed",
    "scheduled": "2026-12-18T07:05:00Z",
-   "actual": "2026-12-18T07:05:00Z"
+   "actual": "2026-12-18T07:42:00Z"
+  },
+  "FV 6280|2026-12-18T08:50:00Z": {
+   "number": "FV 6280",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300",
+   "status": "Canceled",
+   "scheduled": "2026-12-18T08:50:00Z",
+   "actual": "2026-12-18T08:50:00Z"
+  },
+  "FV 5756|2026-12-18T08:40:00Z": {
+   "number": "FV 5756",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Delayed",
+   "scheduled": "2026-12-18T08:40:00Z",
+   "actual": "2026-12-18T09:00:00Z"
+  },
+  "HZ 5601|2026-12-18T09:00:00Z": {
+   "number": "HZ 5601",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-18T09:00:00Z",
+   "actual": "2026-12-18T09:00:00Z"
   }
  },
  "fetched": [
@@ -282,6 +312,7 @@
   "2026-12-18T00:07:29Z",
   "2026-12-18T02:07:27Z",
   "2026-12-18T04:07:30Z",
-  "2026-12-18T06:07:46Z"
+  "2026-12-18T06:07:46Z",
+  "2026-12-18T08:07:32Z"
  ]
 }
