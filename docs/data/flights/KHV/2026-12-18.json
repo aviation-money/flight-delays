@@ -37,7 +37,7 @@
    "airline": "Nordwind",
    "to": "HKT",
    "to_name": "Phuket",
-   "model": "Airbus Industrie А330-300",
+   "model": "Airbus A330",
    "status": "Departed",
    "scheduled": "2026-12-17T21:35:00Z",
    "actual": "2026-12-17T22:14:00Z"
@@ -118,19 +118,19 @@
    "to": "Nelkan",
    "to_name": "Nelkan",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-17T23:50:00Z",
-   "actual": "2026-12-17T23:50:00Z"
+   "actual": "2026-12-18T00:32:00Z"
   },
   "S7 6220|2026-12-18T00:05:00Z": {
    "number": "S7 6220",
    "airline": "S7",
    "to": "VVO",
    "to_name": "Vladivostok",
-   "model": "del2",
-   "status": "Expected",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-12-18T00:05:00Z",
-   "actual": "2026-12-18T00:05:00Z"
+   "actual": "2026-12-18T00:41:00Z"
   },
   "HZ 5684|2026-12-18T00:30:00Z": {
    "number": "HZ 5684",
@@ -138,9 +138,9 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-18T00:30:00Z",
-   "actual": "2026-12-18T00:30:00Z"
+   "actual": "2026-12-18T00:56:00Z"
   },
   "HZ 5612|2026-12-18T00:55:00Z": {
    "number": "HZ 5612",
@@ -148,9 +148,49 @@
    "to": "GDX",
    "to_name": "Magadan",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-18T00:55:00Z",
-   "actual": "2026-12-18T00:55:00Z"
+   "actual": "2026-12-18T01:08:00Z"
+  },
+  "R3 2114|2026-12-18T01:10:00Z": {
+   "number": "R3 2114",
+   "airline": "Yakutia",
+   "to": "UUD",
+   "to_name": "Ulan-Ude",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-18T01:10:00Z",
+   "actual": "2026-12-18T01:38:00Z"
+  },
+  "SU 1711|2026-12-18T02:20:00Z": {
+   "number": "SU 1711",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus Industrie А330-300",
+   "status": "Expected",
+   "scheduled": "2026-12-18T02:20:00Z",
+   "actual": "2026-12-18T02:20:00Z"
+  },
+  "НИ 411|2026-12-18T02:50:00Z": {
+   "number": "НИ 411",
+   "airline": "Khabavia",
+   "to": "Chegdomyn",
+   "to_name": "Chegdomyn",
+   "model": "Mil Mi-8",
+   "status": "Expected",
+   "scheduled": "2026-12-18T02:50:00Z",
+   "actual": "2026-12-18T02:50:00Z"
+  },
+  "FV 2467|2026-12-18T02:55:00Z": {
+   "number": "FV 2467",
+   "airline": "Rossiya",
+   "to": "NER",
+   "to_name": "Neryungri",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-18T02:55:00Z",
+   "actual": "2026-12-18T02:55:00Z"
   }
  },
  "fetched": [
@@ -159,6 +199,7 @@
   "2026-12-17T18:07:27Z",
   "2026-12-17T20:07:28Z",
   "2026-12-17T22:07:29Z",
-  "2026-12-18T00:07:29Z"
+  "2026-12-18T00:07:29Z",
+  "2026-12-18T02:07:27Z"
  ]
 }
