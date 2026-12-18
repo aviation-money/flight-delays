@@ -180,7 +180,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-18T03:55:00Z",
-   "actual": "2026-12-18T03:55:00Z"
+   "actual": "2026-12-18T04:03:00Z"
   },
   "JS 272|2026-12-18T04:05:00Z": {
    "number": "JS 272",
@@ -190,17 +190,17 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-18T04:05:00Z",
-   "actual": "2026-12-18T04:05:00Z"
+   "actual": "2026-12-18T04:12:00Z"
   },
   "FV 6260|2026-12-18T04:10:00Z": {
    "number": "FV 6260",
    "airline": "Rossiya",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 747-400",
+   "model": "Boeing 777-300",
    "status": "Expected",
    "scheduled": "2026-12-18T04:10:00Z",
-   "actual": "2026-12-18T04:10:00Z"
+   "actual": "2026-12-18T04:32:00Z"
   },
   "JS 372|2026-12-18T04:40:00Z": {
    "number": "JS 372",
@@ -210,7 +210,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-18T04:40:00Z",
-   "actual": "2026-12-18T04:40:00Z"
+   "actual": "2026-12-18T04:51:00Z"
   },
   "S7 6261|2026-12-18T04:30:00Z": {
    "number": "S7 6261",
@@ -220,7 +220,57 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-18T04:30:00Z",
-   "actual": "2026-12-18T05:00:00Z"
+   "actual": "2026-12-18T05:18:00Z"
+  },
+  "S7 6201|2026-12-18T05:20:00Z": {
+   "number": "S7 6201",
+   "airline": "S7",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-18T05:20:00Z",
+   "actual": "2026-12-18T05:25:00Z"
+  },
+  "HZ 5606|2026-12-18T06:15:00Z": {
+   "number": "HZ 5606",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-18T06:15:00Z",
+   "actual": "2026-12-18T06:15:00Z"
+  },
+  "HZ 4216|2026-12-18T06:20:00Z": {
+   "number": "HZ 4216",
+   "airline": "Aurora",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-18T06:20:00Z",
+   "actual": "2026-12-18T06:20:00Z"
+  },
+  "HZ 5602|2026-12-18T06:35:00Z": {
+   "number": "HZ 5602",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-18T06:35:00Z",
+   "actual": "2026-12-18T06:35:00Z"
+  },
+  "CA 810|2026-12-18T06:45:00Z": {
+   "number": "CA 810",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-18T06:45:00Z",
+   "actual": "2026-12-18T06:45:00Z"
   }
  },
  "fetched": [
@@ -231,6 +281,7 @@
   "2026-12-17T22:07:29Z",
   "2026-12-18T00:07:29Z",
   "2026-12-18T02:07:27Z",
-  "2026-12-18T04:07:30Z"
+  "2026-12-18T04:07:30Z",
+  "2026-12-18T06:07:46Z"
  ]
 }
