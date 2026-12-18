@@ -148,9 +148,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-18T07:10:00Z",
-   "actual": "2026-12-18T07:10:00Z"
+   "actual": "2026-12-18T08:46:00Z"
   },
   "UTH 9927|2026-12-18T07:00:00Z": {
    "number": "UTH 9927",
@@ -160,7 +160,7 @@
    "model": null,
    "status": "Delayed",
    "scheduled": "2026-12-18T07:00:00Z",
-   "actual": "2026-12-18T07:30:00Z"
+   "actual": "2026-12-18T09:00:00Z"
   },
   "RT 276|2026-12-18T08:00:00Z": {
    "number": "RT 276",
@@ -168,9 +168,29 @@
    "to": "RMZ",
    "to_name": "Tobolsk",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-18T08:00:00Z",
    "actual": "2026-12-18T08:00:00Z"
+  },
+  "YAL 24128|2026-12-18T10:00:00Z": {
+   "number": "YAL 24128",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "WNR",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-18T10:00:00Z",
+   "actual": "2026-12-18T10:00:00Z"
+  },
+  "YC 377|2026-12-18T10:45:00Z": {
+   "number": "YC 377",
+   "airline": "Yamal",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-18T10:45:00Z",
+   "actual": "2026-12-18T10:45:00Z"
   }
  },
  "fetched": [
@@ -180,6 +200,7 @@
   "2026-12-18T02:07:27Z",
   "2026-12-18T04:07:30Z",
   "2026-12-18T06:07:46Z",
-  "2026-12-18T08:07:32Z"
+  "2026-12-18T08:07:32Z",
+  "2026-12-18T10:07:30Z"
  ]
 }
