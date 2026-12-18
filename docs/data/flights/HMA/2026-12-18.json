@@ -121,6 +121,26 @@
    "status": "Departed",
    "scheduled": "2026-12-18T09:00:00Z",
    "actual": "2026-12-18T09:13:00Z"
+  },
+  "7R 696|2026-12-18T12:00:00Z": {
+   "number": "7R 696",
+   "airline": "RusLine",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Bombardier CRJ200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-18T12:00:00Z",
+   "actual": "2026-12-18T12:00:00Z"
+  },
+  "UT 352|2026-12-18T13:00:00Z": {
+   "number": "UT 352",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-18T13:00:00Z",
+   "actual": "2026-12-18T13:00:00Z"
   }
  },
  "fetched": [
@@ -131,6 +151,7 @@
   "2026-12-18T04:07:30Z",
   "2026-12-18T06:07:46Z",
   "2026-12-18T08:07:32Z",
-  "2026-12-18T10:07:30Z"
+  "2026-12-18T10:07:30Z",
+  "2026-12-18T12:07:57Z"
  ]
 }
