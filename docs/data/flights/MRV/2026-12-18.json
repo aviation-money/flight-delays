@@ -238,7 +238,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-18T14:05:00Z",
    "actual": "2026-12-18T14:05:00Z"
   },
@@ -248,9 +248,9 @@
    "to": "NJC",
    "to_name": "Nizhnevartovsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-18T14:50:00Z",
-   "actual": "2026-12-18T14:50:00Z"
+   "actual": "2026-12-18T15:24:00Z"
   },
   "SU 1351|2026-12-18T14:50:00Z": {
    "number": "SU 1351",
@@ -258,9 +258,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-18T14:50:00Z",
-   "actual": "2026-12-18T14:50:00Z"
+   "actual": "2026-12-18T14:58:00Z"
   },
   "A4 6119|2026-12-18T15:00:00Z": {
    "number": "A4 6119",
@@ -268,9 +268,49 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-18T15:00:00Z",
-   "actual": "2026-12-18T15:00:00Z"
+   "actual": "2026-12-18T15:29:00Z"
+  },
+  "S7 2168|2026-12-18T15:10:00Z": {
+   "number": "S7 2168",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-18T15:10:00Z",
+   "actual": "2026-12-18T15:18:00Z"
+  },
+  "A4 1170|2026-12-18T15:10:00Z": {
+   "number": "A4 1170",
+   "airline": "Azimuth",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-18T15:10:00Z",
+   "actual": "2026-12-18T15:18:00Z"
+  },
+  "SU 1317|2026-12-18T15:40:00Z": {
+   "number": "SU 1317",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-18T15:40:00Z",
+   "actual": "2026-12-18T15:44:00Z"
+  },
+  "U6 1877|2026-12-18T16:50:00Z": {
+   "number": "U6 1877",
+   "airline": "Ural",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-18T16:50:00Z",
+   "actual": "2026-12-18T16:50:00Z"
   }
  },
  "fetched": [
@@ -282,6 +322,7 @@
   "2026-12-18T08:07:32Z",
   "2026-12-18T10:07:30Z",
   "2026-12-18T12:07:57Z",
-  "2026-12-18T14:07:30Z"
+  "2026-12-18T14:07:30Z",
+  "2026-12-18T16:07:45Z"
  ]
 }
