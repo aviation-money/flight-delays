@@ -1,9 +1,51 @@
 {
  "airport": "YKS",
  "date": "2026-12-19",
- "flights": {},
+ "flights": {
+  "6R 522|2026-12-18T21:20:00Z": {
+   "number": "6R 522",
+   "airline": "Alrosa",
+   "to": "MJZ",
+   "to_name": "Mirny",
+   "model": "An-24",
+   "status": "Departed",
+   "scheduled": "2026-12-18T21:20:00Z",
+   "actual": "2026-12-18T21:41:00Z"
+  },
+  "S7 5262|2026-12-18T22:10:00Z": {
+   "number": "S7 5262",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-18T22:10:00Z",
+   "actual": "2026-12-18T22:10:00Z"
+  },
+  "S7 6402|2026-12-18T21:25:00Z": {
+   "number": "S7 6402",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-18T21:25:00Z",
+   "actual": "2026-12-18T22:25:00Z"
+  },
+  "R3 2102|2026-12-18T22:30:00Z": {
+   "number": "R3 2102",
+   "airline": "Yakutia",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-18T22:30:00Z",
+   "actual": "2026-12-18T22:30:00Z"
+  }
+ },
  "fetched": [
   "2026-12-18T16:07:45Z",
-  "2026-12-18T18:07:32Z"
+  "2026-12-18T18:07:32Z",
+  "2026-12-18T22:07:32Z"
  ]
 }

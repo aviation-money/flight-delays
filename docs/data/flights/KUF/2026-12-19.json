@@ -1,0 +1,49 @@
+{
+ "airport": "KUF",
+ "date": "2026-12-19",
+ "flights": {
+  "RT 246|2026-12-18T20:20:00Z": {
+   "number": "RT 246",
+   "airline": "UVT Aero",
+   "to": "PEE",
+   "to_name": "Perm",
+   "model": "Bombardier CRJ200",
+   "status": "Departed",
+   "scheduled": "2026-12-18T20:20:00Z",
+   "actual": "2026-12-18T20:26:00Z"
+  },
+  "RT 9444|2026-12-18T22:00:00Z": {
+   "number": "RT 9444",
+   "airline": "UVT Aero",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-18T22:00:00Z",
+   "actual": "2026-12-18T22:00:00Z"
+  },
+  "FZ 996|2026-12-18T20:40:00Z": {
+   "number": "FZ 996",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-18T20:40:00Z",
+   "actual": "2026-12-18T22:30:00Z"
+  },
+  "WZ 1353|2026-12-18T20:50:00Z": {
+   "number": "WZ 1353",
+   "airline": "Red Wings",
+   "to": "UGC",
+   "to_name": "Urgench",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-18T20:50:00Z",
+   "actual": "2026-12-18T23:00:00Z"
+  }
+ },
+ "fetched": [
+  "2026-12-18T22:07:32Z"
+ ]
+}

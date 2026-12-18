@@ -8,9 +8,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-18T18:20:00Z",
-   "actual": "2026-12-18T18:20:00Z"
+   "actual": "2026-12-18T18:25:00Z"
   },
   "IO 113|2026-12-18T18:40:00Z": {
    "number": "IO 113",
@@ -18,13 +18,44 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-18T18:40:00Z",
-   "actual": "2026-12-18T18:40:00Z"
+   "actual": "2026-12-18T19:12:00Z"
+  },
+  "S7 5256|2026-12-18T20:55:00Z": {
+   "number": "S7 5256",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-18T20:55:00Z",
+   "actual": "2026-12-18T21:23:00Z"
+  },
+  "S7 6430|2026-12-18T21:40:00Z": {
+   "number": "S7 6430",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-12-18T21:40:00Z",
+   "actual": "2026-12-18T22:20:00Z"
+  },
+  "S7 3032|2026-12-18T23:00:00Z": {
+   "number": "S7 3032",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-18T23:00:00Z",
+   "actual": "2026-12-18T23:00:00Z"
   }
  },
  "fetched": [
   "2026-12-18T16:07:45Z",
-  "2026-12-18T18:07:32Z"
+  "2026-12-18T18:07:32Z",
+  "2026-12-18T22:07:32Z"
  ]
 }

@@ -1,8 +1,20 @@
 {
  "airport": "NOZ",
  "date": "2026-12-19",
- "flights": {},
+ "flights": {
+  "WZ 5089|2026-12-18T22:20:00Z": {
+   "number": "WZ 5089",
+   "airline": "Red Wings",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-18T22:20:00Z",
+   "actual": "2026-12-18T22:20:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-18T18:07:32Z"
+  "2026-12-18T18:07:32Z",
+  "2026-12-18T22:07:32Z"
  ]
 }
