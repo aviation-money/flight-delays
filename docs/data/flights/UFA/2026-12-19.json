@@ -18,12 +18,53 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-18T20:05:00Z",
-   "actual": "2026-12-18T22:45:00Z"
+   "actual": "2026-12-18T23:55:00Z"
+  },
+  "WZ 1081|2026-12-19T00:20:00Z": {
+   "number": "WZ 1081",
+   "airline": "Red Wings",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T00:20:00Z",
+   "actual": "2026-12-19T00:20:00Z"
+  },
+  "Y7 4703|2026-12-19T00:25:00Z": {
+   "number": "Y7 4703",
+   "airline": "NordStar",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T00:25:00Z",
+   "actual": "2026-12-19T00:25:00Z"
+  },
+  "FV 6412|2026-12-19T00:30:00Z": {
+   "number": "FV 6412",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-19T00:30:00Z",
+   "actual": "2026-12-19T00:30:00Z"
+  },
+  "UT 6107|2026-12-18T23:40:00Z": {
+   "number": "UT 6107",
+   "airline": "UTAir",
+   "to": "IAA",
+   "to_name": "Igarka",
+   "model": "Boeing 737-400",
+   "status": "CheckIn",
+   "scheduled": "2026-12-18T23:40:00Z",
+   "actual": "2026-12-19T01:00:00Z"
   }
  },
  "fetched": [
-  "2026-12-18T22:07:32Z"
+  "2026-12-18T22:07:32Z",
+  "2026-12-19T00:07:30Z"
  ]
 }

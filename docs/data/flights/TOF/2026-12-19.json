@@ -1,9 +1,21 @@
 {
  "airport": "TOF",
  "date": "2026-12-19",
- "flights": {},
+ "flights": {
+  "WZ 5093|2026-12-18T23:20:00Z": {
+   "number": "WZ 5093",
+   "airline": "Red Wings",
+   "to": "UUD",
+   "to_name": "Ulan-Ude",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-18T23:20:00Z",
+   "actual": "2026-12-18T23:40:00Z"
+  }
+ },
  "fetched": [
   "2026-12-18T18:07:32Z",
-  "2026-12-18T22:07:32Z"
+  "2026-12-18T22:07:32Z",
+  "2026-12-19T00:07:30Z"
  ]
 }

@@ -1,8 +1,40 @@
 {
  "airport": "TJM",
  "date": "2026-12-19",
- "flights": {},
+ "flights": {
+  "UT 152|2026-12-18T23:00:00Z": {
+   "number": "UT 152",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-500",
+   "status": "Delayed",
+   "scheduled": "2026-12-18T23:00:00Z",
+   "actual": "2026-12-18T23:00:00Z"
+  },
+  "FV 6452|2026-12-19T00:45:00Z": {
+   "number": "FV 6452",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T00:45:00Z",
+   "actual": "2026-12-19T00:45:00Z"
+  },
+  "N4 332|2026-12-19T01:05:00Z": {
+   "number": "N4 332",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-900",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T01:05:00Z",
+   "actual": "2026-12-19T01:05:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-18T22:07:32Z"
+  "2026-12-18T22:07:32Z",
+  "2026-12-19T00:07:30Z"
  ]
 }

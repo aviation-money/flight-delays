@@ -8,9 +8,9 @@
    "to": "DWC",
    "to_name": "Jebel Ali",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-18T21:45:00Z",
-   "actual": "2026-12-18T21:45:00Z"
+   "actual": "2026-12-18T22:03:00Z"
   },
   "A4 6121|2026-12-18T21:10:00Z": {
    "number": "A4 6121",
@@ -18,9 +18,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-18T21:10:00Z",
-   "actual": "2026-12-18T22:10:00Z"
+   "actual": "2026-12-18T23:43:00Z"
   },
   "N4 806|2026-12-18T22:45:00Z": {
    "number": "N4 806",
@@ -31,9 +31,20 @@
    "status": "CheckIn",
    "scheduled": "2026-12-18T22:45:00Z",
    "actual": "2026-12-18T22:45:00Z"
+  },
+  "FZ 978|2026-12-19T00:30:00Z": {
+   "number": "FZ 978",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-12-19T00:30:00Z",
+   "actual": "2026-12-19T00:30:00Z"
   }
  },
  "fetched": [
-  "2026-12-18T22:07:32Z"
+  "2026-12-18T22:07:32Z",
+  "2026-12-19T00:07:30Z"
  ]
 }

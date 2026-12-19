@@ -1,9 +1,21 @@
 {
  "airport": "KEJ",
  "date": "2026-12-19",
- "flights": {},
+ "flights": {
+  "SU 1451|2026-12-18T23:50:00Z": {
+   "number": "SU 1451",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-18T23:50:00Z",
+   "actual": "2026-12-18T23:50:00Z"
+  }
+ },
  "fetched": [
   "2026-12-18T18:07:32Z",
-  "2026-12-18T22:07:32Z"
+  "2026-12-18T22:07:32Z",
+  "2026-12-19T00:07:30Z"
  ]
 }

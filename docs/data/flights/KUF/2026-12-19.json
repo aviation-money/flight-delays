@@ -5,8 +5,8 @@
   "RT 246|2026-12-18T20:20:00Z": {
    "number": "RT 246",
    "airline": "UVT Aero",
-   "to": "PEE",
-   "to_name": "Perm",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
    "model": "Bombardier CRJ200",
    "status": "Departed",
    "scheduled": "2026-12-18T20:20:00Z",
@@ -28,9 +28,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "GateClosed",
    "scheduled": "2026-12-18T20:40:00Z",
-   "actual": "2026-12-18T22:30:00Z"
+   "actual": "2026-12-18T23:30:00Z"
   },
   "WZ 1353|2026-12-18T20:50:00Z": {
    "number": "WZ 1353",
@@ -38,12 +38,13 @@
    "to": "UGC",
    "to_name": "Urgench",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-18T20:50:00Z",
-   "actual": "2026-12-18T23:00:00Z"
+   "actual": "2026-12-18T23:40:00Z"
   }
  },
  "fetched": [
-  "2026-12-18T22:07:32Z"
+  "2026-12-18T22:07:32Z",
+  "2026-12-19T00:07:30Z"
  ]
 }
