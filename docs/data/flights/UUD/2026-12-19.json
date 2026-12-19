@@ -77,10 +77,30 @@
    "airline": "Red Wings",
    "to": "TOF",
    "to_name": "Tomsk",
-   "model": "Sukhoi Superjet 100",
+   "model": "Sukhoi Superjet 100-95",
    "status": "Departed",
    "scheduled": "2026-12-19T02:40:00Z",
    "actual": "2026-12-19T03:27:00Z"
+  },
+  "IO 306|2026-12-19T05:30:00Z": {
+   "number": "IO 306",
+   "airline": "IrAero",
+   "to": "Nizhneangarsk",
+   "to_name": "Nizhneangarsk",
+   "model": "An-24",
+   "status": "Delayed",
+   "scheduled": "2026-12-19T05:30:00Z",
+   "actual": "2026-12-19T05:30:00Z"
+  },
+  "FV 2442|2026-12-19T05:45:00Z": {
+   "number": "FV 2442",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-19T05:45:00Z",
+   "actual": "2026-12-19T05:45:00Z"
   }
  },
  "fetched": [
@@ -89,6 +109,7 @@
   "2026-12-18T22:07:32Z",
   "2026-12-19T00:07:30Z",
   "2026-12-19T02:07:28Z",
-  "2026-12-19T04:07:28Z"
+  "2026-12-19T04:07:28Z",
+  "2026-12-19T06:07:28Z"
  ]
 }

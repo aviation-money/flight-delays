@@ -128,9 +128,9 @@
    "to": "JMU",
    "to_name": "Jiamusi",
    "model": "Comac C909/ARJ21-700",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-19T03:55:00Z",
-   "actual": "2026-12-19T03:55:00Z"
+   "actual": "2026-12-19T04:17:00Z"
   },
   "FV 5707|2026-12-19T04:00:00Z": {
    "number": "FV 5707",
@@ -138,9 +138,9 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-19T04:00:00Z",
-   "actual": "2026-12-19T04:00:00Z"
+   "actual": "2026-12-19T04:21:00Z"
   },
   "HZ 5628|2026-12-19T04:00:00Z": {
    "number": "HZ 5628",
@@ -158,9 +158,49 @@
    "to": "HTA",
    "to_name": "Chita",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-19T02:10:00Z",
-   "actual": "2026-12-19T04:00:00Z"
+   "actual": "2026-12-19T04:24:00Z"
+  },
+  "SU 654|2026-12-18T23:10:00Z": {
+   "number": "SU 654",
+   "airline": "Aeroflot",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Airbus Industrie А330-300",
+   "status": "Departed",
+   "scheduled": "2026-12-18T23:10:00Z",
+   "actual": "2026-12-19T05:25:00Z"
+  },
+  "SU 5807|2026-12-19T05:15:00Z": {
+   "number": "SU 5807",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus Industrie А330-200",
+   "status": "Departed",
+   "scheduled": "2026-12-19T05:15:00Z",
+   "actual": "2026-12-19T05:38:00Z"
+  },
+  "HZ 3102|2026-12-19T04:30:00Z": {
+   "number": "HZ 3102",
+   "airline": "Aurora",
+   "to": "Nikolayevsk-na-Amure Airport",
+   "to_name": "Nikolayevsk-na-Amure Airport",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Delayed",
+   "scheduled": "2026-12-19T04:30:00Z",
+   "actual": "2026-12-19T07:00:00Z"
+  },
+  "FV 6280|2026-12-19T07:05:00Z": {
+   "number": "FV 6280",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 747-400",
+   "status": "Canceled",
+   "scheduled": "2026-12-19T07:05:00Z",
+   "actual": "2026-12-19T07:05:00Z"
   }
  },
  "fetched": [
@@ -170,6 +210,7 @@
   "2026-12-18T22:07:32Z",
   "2026-12-19T00:07:30Z",
   "2026-12-19T02:07:28Z",
-  "2026-12-19T04:07:28Z"
+  "2026-12-19T04:07:28Z",
+  "2026-12-19T06:07:28Z"
  ]
 }

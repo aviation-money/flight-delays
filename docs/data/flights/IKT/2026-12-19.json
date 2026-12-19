@@ -278,7 +278,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Unknown",
+   "status": "Expected",
    "scheduled": "2026-12-19T01:25:00Z",
    "actual": null
   },
@@ -337,7 +337,7 @@
    "airline": "S7",
    "to": "DME",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A319",
    "status": "Unknown",
    "scheduled": "2026-12-19T03:40:00Z",
    "actual": null
@@ -421,6 +421,36 @@
    "status": "Expected",
    "scheduled": "2026-12-19T05:05:00Z",
    "actual": null
+  },
+  "S7 5230|2026-12-19T05:10:00Z": {
+   "number": "S7 5230",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-19T05:10:00Z",
+   "actual": null
+  },
+  "IO 121|2026-12-19T05:30:00Z": {
+   "number": "IO 121",
+   "airline": "IrAero",
+   "to": "UIK",
+   "to_name": "Ust-Ilimsk",
+   "model": "An-24",
+   "status": "Unknown",
+   "scheduled": "2026-12-19T05:30:00Z",
+   "actual": null
+  },
+  "S7 6321|2026-12-19T06:25:00Z": {
+   "number": "S7 6321",
+   "airline": "S7",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-19T06:25:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -429,6 +459,7 @@
   "2026-12-18T22:07:32Z",
   "2026-12-19T00:07:30Z",
   "2026-12-19T02:07:28Z",
-  "2026-12-19T04:07:28Z"
+  "2026-12-19T04:07:28Z",
+  "2026-12-19T06:07:28Z"
  ]
 }

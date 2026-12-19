@@ -17,7 +17,7 @@
    "airline": "Yamal",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Sukhoi Superjet 100",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-19T03:05:00Z",
    "actual": "2026-12-19T03:15:00Z"
@@ -48,9 +48,9 @@
    "to": "WNR",
    "to_name": "Novyy Urengoy",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-19T04:00:00Z",
-   "actual": "2026-12-19T04:00:00Z"
+   "actual": "2026-12-19T04:31:00Z"
   },
   "WZ 1082|2026-12-19T03:55:00Z": {
    "number": "WZ 1082",
@@ -58,15 +58,46 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-19T03:55:00Z",
-   "actual": "2026-12-19T04:45:00Z"
+   "actual": "2026-12-19T04:58:00Z"
+  },
+  "YC 917|2026-12-19T05:25:00Z": {
+   "number": "YC 917",
+   "airline": "Yamal",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-19T05:25:00Z",
+   "actual": "2026-12-19T05:32:00Z"
+  },
+  "4G 9814|2026-12-19T06:00:00Z": {
+   "number": "4G 9814",
+   "airline": "Gazpromavia",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-19T06:00:00Z",
+   "actual": "2026-12-19T06:00:00Z"
+  },
+  "ЯЛ 41|2026-12-19T07:00:00Z": {
+   "number": "ЯЛ 41",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "KKQ",
+   "to_name": "Krasnoselkup",
+   "model": "Mil Mi-8",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T07:00:00Z",
+   "actual": "2026-12-19T07:00:00Z"
   }
  },
  "fetched": [
   "2026-12-18T22:07:32Z",
   "2026-12-19T00:07:30Z",
   "2026-12-19T02:07:28Z",
-  "2026-12-19T04:07:28Z"
+  "2026-12-19T04:07:28Z",
+  "2026-12-19T06:07:28Z"
  ]
 }

@@ -51,12 +51,53 @@
    "status": "Departed",
    "scheduled": "2026-12-18T21:35:00Z",
    "actual": "2026-12-19T02:31:00Z"
+  },
+  "WZ 1034|2026-12-19T04:30:00Z": {
+   "number": "WZ 1034",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-19T04:30:00Z",
+   "actual": "2026-12-19T05:47:00Z"
+  },
+  "0E 9161|2026-12-19T06:15:00Z": {
+   "number": "0E 9161",
+   "airline": "Aircompany North-West",
+   "to": "Sabetta",
+   "to_name": "Sabetta",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-19T06:15:00Z",
+   "actual": "2026-12-19T06:15:00Z"
+  },
+  "SU 1603|2026-12-19T06:25:00Z": {
+   "number": "SU 1603",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-19T06:25:00Z",
+   "actual": "2026-12-19T06:25:00Z"
+  },
+  "DP 332|2026-12-19T06:25:00Z": {
+   "number": "DP 332",
+   "airline": "Pobeda",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-19T06:25:00Z",
+   "actual": "2026-12-19T07:00:00Z"
   }
  },
  "fetched": [
   "2026-12-18T22:07:32Z",
   "2026-12-19T00:07:30Z",
   "2026-12-19T02:07:28Z",
-  "2026-12-19T04:07:28Z"
+  "2026-12-19T04:07:28Z",
+  "2026-12-19T06:07:28Z"
  ]
 }

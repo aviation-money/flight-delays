@@ -98,7 +98,7 @@
    "to": "Chara",
    "to_name": "Chara",
    "model": "An-24",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-19T04:15:00Z",
    "actual": "2026-12-19T04:15:00Z"
   },
@@ -108,9 +108,19 @@
    "to": "Krasnyy Chikoy",
    "to_name": "Krasnyy Chikoy",
    "model": "LET L-410",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-19T05:00:00Z",
-   "actual": "2026-12-19T05:00:00Z"
+   "actual": "2026-12-19T05:12:00Z"
+  },
+  "CA 918|2026-12-19T05:30:00Z": {
+   "number": "CA 918",
+   "airline": "Air China",
+   "to": "HLD",
+   "to_name": "Hailar",
+   "model": "Boeing 737-700",
+   "status": "Expected",
+   "scheduled": "2026-12-19T05:30:00Z",
+   "actual": "2026-12-19T05:30:00Z"
   }
  },
  "fetched": [
@@ -119,6 +129,7 @@
   "2026-12-18T22:07:32Z",
   "2026-12-19T00:07:30Z",
   "2026-12-19T02:07:28Z",
-  "2026-12-19T04:07:28Z"
+  "2026-12-19T04:07:28Z",
+  "2026-12-19T06:07:28Z"
  ]
 }

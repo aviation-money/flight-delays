@@ -138,9 +138,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-19T04:10:00Z",
-   "actual": "2026-12-19T04:10:00Z"
+   "actual": "2026-12-19T04:34:00Z"
   },
   "4G 453|2026-12-19T04:30:00Z": {
    "number": "4G 453",
@@ -148,15 +148,26 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": "Boeing 737-700",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-19T04:30:00Z",
-   "actual": "2026-12-19T04:30:00Z"
+   "actual": "2026-12-19T05:02:00Z"
+  },
+  "UT 225|2026-12-19T05:50:00Z": {
+   "number": "UT 225",
+   "airline": "UTAir",
+   "to": "URJ",
+   "to_name": "Uray",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T05:50:00Z",
+   "actual": "2026-12-19T05:50:00Z"
   }
  },
  "fetched": [
   "2026-12-18T22:07:32Z",
   "2026-12-19T00:07:30Z",
   "2026-12-19T02:07:28Z",
-  "2026-12-19T04:07:28Z"
+  "2026-12-19T04:07:28Z",
+  "2026-12-19T06:07:28Z"
  ]
 }
