@@ -98,7 +98,7 @@
    "to": "GDX",
    "to_name": "Magadan",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Canceled",
    "scheduled": "2026-12-19T05:00:00Z",
    "actual": "2026-12-19T05:00:00Z"
   },
@@ -107,10 +107,20 @@
    "airline": "IrAero",
    "to": "ULK",
    "to_name": "Lensk",
-   "model": "An-24",
-   "status": "Expected",
+   "model": "An-26",
+   "status": "Canceled",
    "scheduled": "2026-12-19T05:20:00Z",
    "actual": "2026-12-19T05:20:00Z"
+  },
+  "FV 2456|2026-12-19T07:10:00Z": {
+   "number": "FV 2456",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-19T07:10:00Z",
+   "actual": "2026-12-19T08:10:00Z"
   }
  },
  "fetched": [
@@ -120,6 +130,7 @@
   "2026-12-19T00:07:30Z",
   "2026-12-19T02:07:28Z",
   "2026-12-19T04:07:28Z",
-  "2026-12-19T06:07:28Z"
+  "2026-12-19T06:07:28Z",
+  "2026-12-19T08:07:29Z"
  ]
 }

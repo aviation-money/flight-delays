@@ -68,19 +68,19 @@
    "to": "Sabetta",
    "to_name": "Sabetta",
    "model": null,
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-19T06:15:00Z",
-   "actual": "2026-12-19T06:15:00Z"
+   "actual": "2026-12-19T07:00:00Z"
   },
   "SU 1603|2026-12-19T06:25:00Z": {
    "number": "SU 1603",
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
-   "status": "Boarding",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-12-19T06:25:00Z",
-   "actual": "2026-12-19T06:25:00Z"
+   "actual": "2026-12-19T06:28:00Z"
   },
   "DP 332|2026-12-19T06:25:00Z": {
    "number": "DP 332",
@@ -88,9 +88,39 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-19T06:25:00Z",
-   "actual": "2026-12-19T07:00:00Z"
+   "actual": "2026-12-19T07:27:00Z"
+  },
+  "FV 5963|2026-12-19T04:25:00Z": {
+   "number": "FV 5963",
+   "airline": "Rossiya",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T04:25:00Z",
+   "actual": "2026-12-19T07:20:00Z"
+  },
+  "FV 6232|2026-12-19T08:00:00Z": {
+   "number": "FV 6232",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T08:00:00Z",
+   "actual": "2026-12-19T08:00:00Z"
+  },
+  "FV 6390|2026-12-19T08:25:00Z": {
+   "number": "FV 6390",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-900",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T08:25:00Z",
+   "actual": "2026-12-19T08:25:00Z"
   }
  },
  "fetched": [
@@ -98,6 +128,7 @@
   "2026-12-19T00:07:30Z",
   "2026-12-19T02:07:28Z",
   "2026-12-19T04:07:28Z",
-  "2026-12-19T06:07:28Z"
+  "2026-12-19T06:07:28Z",
+  "2026-12-19T08:07:29Z"
  ]
 }

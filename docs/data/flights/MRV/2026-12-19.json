@@ -55,8 +55,8 @@
   "A4 6201|2026-12-19T02:00:00Z": {
    "number": "A4 6201",
    "airline": "Azimuth",
-   "to": "Surgut",
-   "to_name": "Surgut",
+   "to": "CSY",
+   "to_name": "Cheboksary",
    "model": "Sukhoi Superjet 100",
    "status": "Departed",
    "scheduled": "2026-12-19T02:00:00Z",
@@ -88,9 +88,9 @@
    "to": "ASF",
    "to_name": "Astrakhan",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-19T04:10:00Z",
-   "actual": "2026-12-19T07:00:00Z"
+   "actual": "2026-12-19T08:00:00Z"
   },
   "SU 612|2026-12-19T04:40:00Z": {
    "number": "SU 612",
@@ -108,9 +108,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-19T06:45:00Z",
-   "actual": "2026-12-19T06:45:00Z"
+   "actual": "2026-12-19T06:51:00Z"
+  },
+  "A4 6073|2026-12-19T06:35:00Z": {
+   "number": "A4 6073",
+   "airline": "Azimuth",
+   "to": "Istanbul",
+   "to_name": "Istanbul",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T06:35:00Z",
+   "actual": "2026-12-19T08:00:00Z"
+  },
+  "D2 94|2026-12-19T08:50:00Z": {
+   "number": "D2 94",
+   "airline": "Severstal Aircompany",
+   "to": "CEE",
+   "to_name": "Cherepovets",
+   "model": "Bombardier CRJ200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T08:50:00Z",
+   "actual": "2026-12-19T08:50:00Z"
   }
  },
  "fetched": [
@@ -118,6 +138,7 @@
   "2026-12-19T00:07:30Z",
   "2026-12-19T02:07:28Z",
   "2026-12-19T04:07:28Z",
-  "2026-12-19T06:07:28Z"
+  "2026-12-19T06:07:28Z",
+  "2026-12-19T08:07:29Z"
  ]
 }

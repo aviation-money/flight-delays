@@ -98,9 +98,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-19T02:15:00Z",
-   "actual": "2026-12-19T07:00:00Z"
+   "actual": "2026-12-19T07:19:00Z"
   },
   "UT 469|2026-12-19T02:40:00Z": {
    "number": "UT 469",
@@ -117,7 +117,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A321-211",
    "status": "Departed",
    "scheduled": "2026-12-19T03:00:00Z",
    "actual": "2026-12-19T03:27:00Z"
@@ -148,9 +148,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-19T01:45:00Z",
-   "actual": "2026-12-19T07:00:00Z"
+   "actual": "2026-12-19T07:27:00Z"
   },
   "UT 103|2026-12-19T04:20:00Z": {
    "number": "UT 103",
@@ -158,9 +158,49 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-400",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-19T04:20:00Z",
-   "actual": "2026-12-19T07:00:00Z"
+   "actual": "2026-12-19T07:30:00Z"
+  },
+  "U6 9072|2026-12-19T07:35:00Z": {
+   "number": "U6 9072",
+   "airline": "Ural",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T07:35:00Z",
+   "actual": "2026-12-19T07:35:00Z"
+  },
+  "UT 153|2026-12-19T07:10:00Z": {
+   "number": "UT 153",
+   "airline": "UTAir",
+   "to": "Beloyarskiy",
+   "to_name": "Beloyarskiy",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T07:10:00Z",
+   "actual": "2026-12-19T08:10:00Z"
+  },
+  "UT 6439|2026-12-19T02:55:00Z": {
+   "number": "UT 6439",
+   "airline": "UTAir",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T02:55:00Z",
+   "actual": "2026-12-19T08:20:00Z"
+  },
+  "UT 139|2026-12-19T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T08:25:00Z",
+   "actual": "2026-12-19T08:25:00Z"
   }
  },
  "fetched": [
@@ -168,6 +208,7 @@
   "2026-12-19T00:07:30Z",
   "2026-12-19T02:07:28Z",
   "2026-12-19T04:07:28Z",
-  "2026-12-19T06:07:28Z"
+  "2026-12-19T06:07:28Z",
+  "2026-12-19T08:07:29Z"
  ]
 }
