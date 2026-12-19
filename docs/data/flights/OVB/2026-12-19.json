@@ -858,9 +858,69 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Embraer 170",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-19T10:30:00Z",
-   "actual": "2026-12-19T10:30:00Z"
+   "actual": "2026-12-19T10:31:00Z"
+  },
+  "S7 5345|2026-12-19T11:10:00Z": {
+   "number": "S7 5345",
+   "airline": "S7",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-19T11:10:00Z",
+   "actual": "2026-12-19T11:10:00Z"
+  },
+  "S7 5047|2026-12-19T12:30:00Z": {
+   "number": "S7 5047",
+   "airline": "S7",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-19T12:30:00Z",
+   "actual": "2026-12-19T12:30:00Z"
+  },
+  "UT 6492|2026-12-19T06:05:00Z": {
+   "number": "UT 6492",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-500",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T06:05:00Z",
+   "actual": "2026-12-19T12:30:00Z"
+  },
+  "SU 852|2026-12-19T12:35:00Z": {
+   "number": "SU 852",
+   "airline": "Aeroflot",
+   "to": "SYX",
+   "to_name": "Sanya",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-19T12:35:00Z",
+   "actual": "2026-12-19T12:35:00Z"
+  },
+  "S7 5201|2026-12-19T13:00:00Z": {
+   "number": "S7 5201",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T13:00:00Z",
+   "actual": "2026-12-19T13:00:00Z"
+  },
+  "S7 5319|2026-12-19T13:05:00Z": {
+   "number": "S7 5319",
+   "airline": "S7",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T13:05:00Z",
+   "actual": "2026-12-19T13:05:00Z"
   }
  },
  "fetched": [
@@ -871,6 +931,7 @@
   "2026-12-19T04:07:28Z",
   "2026-12-19T06:07:28Z",
   "2026-12-19T08:07:29Z",
-  "2026-12-19T10:07:30Z"
+  "2026-12-19T10:07:30Z",
+  "2026-12-19T12:07:27Z"
  ]
 }

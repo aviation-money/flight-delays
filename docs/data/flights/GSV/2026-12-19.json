@@ -28,9 +28,19 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Boeing 737-500",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-19T10:45:00Z",
-   "actual": "2026-12-19T10:45:00Z"
+   "actual": "2026-12-19T10:39:00Z"
+  },
+  "DP 6862|2026-12-19T12:50:00Z": {
+   "number": "DP 6862",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T12:50:00Z",
+   "actual": "2026-12-19T12:50:00Z"
   }
  },
  "fetched": [
@@ -40,6 +50,7 @@
   "2026-12-19T04:07:28Z",
   "2026-12-19T06:07:28Z",
   "2026-12-19T08:07:29Z",
-  "2026-12-19T10:07:30Z"
+  "2026-12-19T10:07:30Z",
+  "2026-12-19T12:07:27Z"
  ]
 }

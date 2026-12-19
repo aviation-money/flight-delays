@@ -107,10 +107,30 @@
    "airline": "NordStar",
    "to": "KRR",
    "to_name": "Krasnodar",
-   "model": "Boeing 737",
+   "model": "Boeing 737-8AS",
    "status": "Departed",
    "scheduled": "2026-12-19T09:10:00Z",
    "actual": "2026-12-19T09:10:00Z"
+  },
+  "S7 5028|2026-12-19T12:00:00Z": {
+   "number": "S7 5028",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T12:00:00Z",
+   "actual": "2026-12-19T12:00:00Z"
+  },
+  "SU 1421|2026-12-19T12:30:00Z": {
+   "number": "SU 1421",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Expected",
+   "scheduled": "2026-12-19T12:30:00Z",
+   "actual": "2026-12-19T12:30:00Z"
   }
  },
  "fetched": [
@@ -120,6 +140,7 @@
   "2026-12-19T04:07:28Z",
   "2026-12-19T06:07:28Z",
   "2026-12-19T08:07:29Z",
-  "2026-12-19T10:07:30Z"
+  "2026-12-19T10:07:30Z",
+  "2026-12-19T12:07:27Z"
  ]
 }
