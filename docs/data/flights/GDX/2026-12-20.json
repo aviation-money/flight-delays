@@ -1,10 +1,22 @@
 {
  "airport": "GDX",
  "date": "2026-12-20",
- "flights": {},
+ "flights": {
+  "IO 9701|2026-12-19T19:45:00Z": {
+   "number": "IO 9701",
+   "airline": "IrAero",
+   "to": "Baimskaya",
+   "to_name": "Baimskaya",
+   "model": "An-26",
+   "status": "Expected",
+   "scheduled": "2026-12-19T19:45:00Z",
+   "actual": "2026-12-19T19:45:00Z"
+  }
+ },
  "fetched": [
   "2026-12-19T14:07:29Z",
   "2026-12-19T16:07:32Z",
-  "2026-12-19T18:07:30Z"
+  "2026-12-19T18:07:30Z",
+  "2026-12-19T20:07:29Z"
  ]
 }

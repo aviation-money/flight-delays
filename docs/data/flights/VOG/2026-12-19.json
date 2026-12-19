@@ -108,9 +108,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-19T18:30:00Z",
    "actual": "2026-12-19T18:30:00Z"
+  },
+  "FZ 962|2026-12-19T20:10:00Z": {
+   "number": "FZ 962",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T20:10:00Z",
+   "actual": "2026-12-19T20:10:00Z"
+  },
+  "DP 518|2026-12-19T17:40:00Z": {
+   "number": "DP 518",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T17:40:00Z",
+   "actual": "2026-12-19T20:15:00Z"
   }
  },
  "fetched": [
@@ -124,6 +144,7 @@
   "2026-12-19T12:07:27Z",
   "2026-12-19T14:07:29Z",
   "2026-12-19T16:07:32Z",
-  "2026-12-19T18:07:30Z"
+  "2026-12-19T18:07:30Z",
+  "2026-12-19T20:07:29Z"
  ]
 }
