@@ -1,8 +1,20 @@
 {
  "airport": "TJM",
  "date": "2026-12-20",
- "flights": {},
+ "flights": {
+  "FZ 940|2026-12-19T22:30:00Z": {
+   "number": "FZ 940",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-19T22:30:00Z",
+   "actual": "2026-12-19T22:30:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-19T20:07:29Z"
+  "2026-12-19T20:07:29Z",
+  "2026-12-19T22:07:27Z"
  ]
 }

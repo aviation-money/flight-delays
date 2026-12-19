@@ -7,10 +7,10 @@
    "airline": "Aeroflot",
    "to": "GOI",
    "to_name": "Vasco da Gama",
-   "model": "Boeing 737-800",
-   "status": "Boarding",
+   "model": "Boeing 737-8LJ",
+   "status": "Departed",
    "scheduled": "2026-12-19T19:50:00Z",
-   "actual": "2026-12-19T20:05:00Z"
+   "actual": "2026-12-19T20:49:00Z"
   },
   "2S 126|2026-12-19T20:25:00Z": {
    "number": "2S 126",
@@ -18,9 +18,9 @@
    "to": "AYT",
    "to_name": "Antalya",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-19T20:25:00Z",
-   "actual": "2026-12-19T20:25:00Z"
+   "actual": "2026-12-19T22:00:00Z"
   },
   "N4 3433|2026-12-19T20:30:00Z": {
    "number": "N4 3433",
@@ -28,12 +28,43 @@
    "to": "HKT",
    "to_name": "Phuket",
    "model": "Airbus A330-300",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-19T20:30:00Z",
-   "actual": "2026-12-19T20:30:00Z"
+   "actual": "2026-12-19T21:41:00Z"
+  },
+  "SU 652|2026-12-19T21:30:00Z": {
+   "number": "SU 652",
+   "airline": "Aeroflot",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Airbus A330-300",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T21:30:00Z",
+   "actual": "2026-12-19T21:30:00Z"
+  },
+  "FZ 980|2026-12-19T21:20:00Z": {
+   "number": "FZ 980",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T21:20:00Z",
+   "actual": "2026-12-19T21:35:00Z"
+  },
+  "7R 815|2026-12-19T22:25:00Z": {
+   "number": "7R 815",
+   "airline": "RusLine",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Bombardier CRJ",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T22:25:00Z",
+   "actual": "2026-12-19T22:25:00Z"
   }
  },
  "fetched": [
-  "2026-12-19T20:07:29Z"
+  "2026-12-19T20:07:29Z",
+  "2026-12-19T22:07:27Z"
  ]
 }
