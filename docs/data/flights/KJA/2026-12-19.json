@@ -318,7 +318,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-19T12:25:00Z",
    "actual": null
   },
@@ -401,6 +401,26 @@
    "status": "Expected",
    "scheduled": "2026-12-19T15:00:00Z",
    "actual": null
+  },
+  "VJ 6875|2026-12-19T15:30:00Z": {
+   "number": "VJ 6875",
+   "airline": "VietJetAir",
+   "to": "Kamran",
+   "to_name": "Kamran",
+   "model": "Airbus A330-300",
+   "status": "Unknown",
+   "scheduled": "2026-12-19T15:30:00Z",
+   "actual": null
+  },
+  "SU 1489|2026-12-19T16:25:00Z": {
+   "number": "SU 1489",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-19T16:25:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -413,6 +433,7 @@
   "2026-12-19T08:07:29Z",
   "2026-12-19T10:07:30Z",
   "2026-12-19T12:07:27Z",
-  "2026-12-19T14:07:29Z"
+  "2026-12-19T14:07:29Z",
+  "2026-12-19T16:07:32Z"
  ]
 }
