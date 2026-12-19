@@ -285,7 +285,7 @@
   "S7 2042|2026-12-19T10:58:00Z": {
    "number": "S7 2042",
    "airline": "S7",
-   "to": "Moscow",
+   "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
    "status": "Departed",
@@ -341,6 +341,66 @@
    "status": "Expected",
    "scheduled": "2026-12-19T13:05:00Z",
    "actual": "2026-12-19T13:05:00Z"
+  },
+  "UT 268|2026-12-19T12:03:00Z": {
+   "number": "UT 268",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-19T12:03:00Z",
+   "actual": "2026-12-19T12:03:00Z"
+  },
+  "FV 6570|2026-12-19T12:30:00Z": {
+   "number": "FV 6570",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-19T12:30:00Z",
+   "actual": "2026-12-19T12:30:00Z"
+  },
+  "SU 1151|2026-12-19T13:00:00Z": {
+   "number": "SU 1151",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-19T13:00:00Z",
+   "actual": "2026-12-19T13:00:00Z"
+  },
+  "U6 280|2026-12-19T13:31:00Z": {
+   "number": "U6 280",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-19T13:31:00Z",
+   "actual": "2026-12-19T13:31:00Z"
+  },
+  "SU 1125|2026-12-19T13:52:00Z": {
+   "number": "SU 1125",
+   "airline": "Aeroflot",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-19T13:52:00Z",
+   "actual": "2026-12-19T13:52:00Z"
+  },
+  "YC 886|2026-12-19T14:20:00Z": {
+   "number": "YC 886",
+   "airline": "Yamal",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T14:20:00Z",
+   "actual": "2026-12-19T14:20:00Z"
   }
  },
  "fetched": [
@@ -351,6 +411,7 @@
   "2026-12-19T06:07:28Z",
   "2026-12-19T08:07:29Z",
   "2026-12-19T10:07:30Z",
-  "2026-12-19T12:07:27Z"
+  "2026-12-19T12:07:27Z",
+  "2026-12-19T14:07:29Z"
  ]
 }

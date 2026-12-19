@@ -278,9 +278,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-19T12:05:00Z",
-   "actual": "2026-12-19T12:20:00Z"
+   "actual": "2026-12-19T12:47:00Z"
   },
   "UT 134|2026-12-19T11:20:00Z": {
    "number": "UT 134",
@@ -288,9 +288,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "ATR 72-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-19T11:20:00Z",
-   "actual": "2026-12-19T12:40:00Z"
+   "actual": "2026-12-19T12:52:00Z"
   },
   "HY 650|2026-12-19T12:50:00Z": {
    "number": "HY 650",
@@ -298,9 +298,19 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A320 NEO",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-19T12:50:00Z",
-   "actual": "2026-12-19T12:50:00Z"
+   "actual": "2026-12-19T13:19:00Z"
+  },
+  "T5 736|2026-12-19T15:00:00Z": {
+   "number": "T5 736",
+   "airline": "Turkmenistan",
+   "to": "Ashgabat",
+   "to_name": "Ashgabat",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-19T15:00:00Z",
+   "actual": "2026-12-19T15:00:00Z"
   }
  },
  "fetched": [
@@ -311,6 +321,7 @@
   "2026-12-19T06:07:28Z",
   "2026-12-19T08:07:29Z",
   "2026-12-19T10:07:30Z",
-  "2026-12-19T12:07:27Z"
+  "2026-12-19T12:07:27Z",
+  "2026-12-19T14:07:29Z"
  ]
 }

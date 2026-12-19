@@ -128,9 +128,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-19T11:00:00Z",
-   "actual": "2026-12-19T11:40:00Z"
+   "actual": "2026-12-19T12:09:00Z"
   },
   "YC 146|2026-12-19T11:45:00Z": {
    "number": "YC 146",
@@ -147,10 +147,20 @@
    "airline": "Yamal",
    "to": "DME",
    "to_name": "Moscow",
-   "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-12-19T11:55:00Z",
-   "actual": "2026-12-19T11:55:00Z"
+   "actual": "2026-12-19T12:37:00Z"
+  },
+  "UT 186|2026-12-19T11:30:00Z": {
+   "number": "UT 186",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-400",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T11:30:00Z",
+   "actual": "2026-12-19T14:40:00Z"
   }
  },
  "fetched": [
@@ -161,6 +171,7 @@
   "2026-12-19T06:07:28Z",
   "2026-12-19T08:07:29Z",
   "2026-12-19T10:07:30Z",
-  "2026-12-19T12:07:27Z"
+  "2026-12-19T12:07:27Z",
+  "2026-12-19T14:07:29Z"
  ]
 }

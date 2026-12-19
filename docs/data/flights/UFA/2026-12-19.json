@@ -358,9 +358,9 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-19T12:15:00Z",
-   "actual": "2026-12-19T12:15:00Z"
+   "actual": "2026-12-19T12:45:00Z"
   },
   "U6 9501|2026-12-19T11:20:00Z": {
    "number": "U6 9501",
@@ -368,9 +368,9 @@
    "to": "HMA",
    "to_name": "Khanty-Mansiysk",
    "model": "Airbus A321",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-19T11:20:00Z",
-   "actual": "2026-12-19T12:15:00Z"
+   "actual": "2026-12-19T13:21:00Z"
   },
   "SU 1235|2026-12-19T11:35:00Z": {
    "number": "SU 1235",
@@ -378,9 +378,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-19T11:35:00Z",
-   "actual": "2026-12-19T12:20:00Z"
+   "actual": "2026-12-19T12:51:00Z"
+  },
+  "DP 6502|2026-12-19T12:50:00Z": {
+   "number": "DP 6502",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T12:50:00Z",
+   "actual": "2026-12-19T13:50:00Z"
   }
  },
  "fetched": [
@@ -391,6 +401,7 @@
   "2026-12-19T06:07:28Z",
   "2026-12-19T08:07:29Z",
   "2026-12-19T10:07:30Z",
-  "2026-12-19T12:07:27Z"
+  "2026-12-19T12:07:27Z",
+  "2026-12-19T14:07:29Z"
  ]
 }

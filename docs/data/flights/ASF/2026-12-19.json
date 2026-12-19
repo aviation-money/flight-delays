@@ -128,9 +128,19 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-19T11:30:00Z",
-   "actual": "2026-12-19T11:30:00Z"
+   "actual": "2026-12-19T12:02:00Z"
+  },
+  "A4 6158|2026-12-19T12:00:00Z": {
+   "number": "A4 6158",
+   "airline": "Azimuth",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T12:00:00Z",
+   "actual": "2026-12-19T15:00:00Z"
   }
  },
  "fetched": [
@@ -141,6 +151,7 @@
   "2026-12-19T06:07:28Z",
   "2026-12-19T08:07:29Z",
   "2026-12-19T10:07:30Z",
-  "2026-12-19T12:07:27Z"
+  "2026-12-19T12:07:27Z",
+  "2026-12-19T14:07:29Z"
  ]
 }

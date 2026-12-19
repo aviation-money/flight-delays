@@ -171,6 +171,36 @@
    "status": "Departed",
    "scheduled": "2026-12-19T11:25:00Z",
    "actual": "2026-12-19T11:49:00Z"
+  },
+  "N4 856|2026-12-19T13:25:00Z": {
+   "number": "N4 856",
+   "airline": "Nordwind",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-19T13:25:00Z",
+   "actual": "2026-12-19T13:26:00Z"
+  },
+  "UT 282|2026-12-19T10:05:00Z": {
+   "number": "UT 282",
+   "airline": "UTAir",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T10:05:00Z",
+   "actual": "2026-12-19T13:35:00Z"
+  },
+  "DP 5582|2026-12-19T13:50:00Z": {
+   "number": "DP 5582",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-19T13:50:00Z",
+   "actual": "2026-12-19T14:30:00Z"
   }
  },
  "fetched": [
@@ -181,6 +211,7 @@
   "2026-12-19T06:07:28Z",
   "2026-12-19T08:07:29Z",
   "2026-12-19T10:07:30Z",
-  "2026-12-19T12:07:27Z"
+  "2026-12-19T12:07:27Z",
+  "2026-12-19T14:07:29Z"
  ]
 }
