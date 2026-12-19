@@ -358,7 +358,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-19T16:35:00Z",
    "actual": "2026-12-19T16:35:00Z"
   },
@@ -368,9 +368,39 @@
    "to": "TBS",
    "to_name": "Tbilisi",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "CheckIn",
    "scheduled": "2026-12-19T14:10:00Z",
-   "actual": "2026-12-19T17:00:00Z"
+   "actual": "2026-12-19T18:30:00Z"
+  },
+  "A4 6011|2026-12-19T17:15:00Z": {
+   "number": "A4 6011",
+   "airline": "Azimuth",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T17:15:00Z",
+   "actual": "2026-12-19T17:15:00Z"
+  },
+  "A4 6013|2026-12-19T15:20:00Z": {
+   "number": "A4 6013",
+   "airline": "Azimuth",
+   "to": "KVX",
+   "to_name": "Kirov",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-19T15:20:00Z",
+   "actual": "2026-12-19T18:20:00Z"
+  },
+  "C6 450|2026-12-19T19:00:00Z": {
+   "number": "C6 450",
+   "airline": "Centrum Air",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T19:00:00Z",
+   "actual": "2026-12-19T19:00:00Z"
   }
  },
  "fetched": [
@@ -383,6 +413,7 @@
   "2026-12-19T10:07:30Z",
   "2026-12-19T12:07:27Z",
   "2026-12-19T14:07:29Z",
-  "2026-12-19T16:07:32Z"
+  "2026-12-19T16:07:32Z",
+  "2026-12-19T18:07:30Z"
  ]
 }

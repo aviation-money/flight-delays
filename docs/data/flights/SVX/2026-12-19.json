@@ -598,9 +598,9 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-19T14:10:00Z",
-   "actual": "2026-12-19T15:15:00Z"
+   "actual": "2026-12-19T15:59:00Z"
   },
   "U6 173|2026-12-19T13:55:00Z": {
    "number": "U6 173",
@@ -608,9 +608,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-19T13:55:00Z",
-   "actual": "2026-12-19T15:25:00Z"
+   "actual": "2026-12-19T16:19:00Z"
   },
   "U6 299|2026-12-19T15:40:00Z": {
    "number": "U6 299",
@@ -618,9 +618,9 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-19T15:40:00Z",
-   "actual": "2026-12-19T15:40:00Z"
+   "actual": "2026-12-19T16:13:00Z"
   },
   "S7 5020|2026-12-19T16:15:00Z": {
    "number": "S7 5020",
@@ -628,9 +628,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-19T16:15:00Z",
-   "actual": "2026-12-19T16:15:00Z"
+   "actual": "2026-12-19T16:40:00Z"
   },
   "UT 112|2026-12-19T14:00:00Z": {
    "number": "UT 112",
@@ -638,19 +638,89 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-19T14:00:00Z",
-   "actual": "2026-12-19T16:55:00Z"
+   "actual": "2026-12-19T17:28:00Z"
   },
   "U6 2961|2026-12-19T17:00:00Z": {
    "number": "U6 2961",
    "airline": "Ural",
    "to": "TAS",
    "to_name": "Tashkent",
-   "model": "Airbus A319",
-   "status": "CheckIn",
+   "model": "Airbus",
+   "status": "Departed",
    "scheduled": "2026-12-19T17:00:00Z",
-   "actual": "2026-12-19T17:00:00Z"
+   "actual": "2026-12-19T17:20:00Z"
+  },
+  "FV 6208|2026-12-19T16:15:00Z": {
+   "number": "FV 6208",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T16:15:00Z",
+   "actual": "2026-12-19T17:20:00Z"
+  },
+  "U6 624|2026-12-19T17:15:00Z": {
+   "number": "U6 624",
+   "airline": "Ural",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T17:15:00Z",
+   "actual": "2026-12-19T17:25:00Z"
+  },
+  "FV 6404|2026-12-19T17:15:00Z": {
+   "number": "FV 6404",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-19T17:15:00Z",
+   "actual": "2026-12-19T17:40:00Z"
+  },
+  "WZ 1033|2026-12-19T17:45:00Z": {
+   "number": "WZ 1033",
+   "airline": "Red Wings",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T17:45:00Z",
+   "actual": "2026-12-19T17:45:00Z"
+  },
+  "DV 452|2026-12-19T17:45:00Z": {
+   "number": "DV 452",
+   "airline": "SCAT",
+   "to": "PQC",
+   "to_name": "Duong Dong",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T17:45:00Z",
+   "actual": "2026-12-19T17:45:00Z"
+  },
+  "SU 1415|2026-12-19T18:10:00Z": {
+   "number": "SU 1415",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T18:10:00Z",
+   "actual": "2026-12-19T18:10:00Z"
+  },
+  "FV 5971|2026-12-19T13:05:00Z": {
+   "number": "FV 5971",
+   "airline": "Rossiya",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T13:05:00Z",
+   "actual": "2026-12-19T18:50:00Z"
   }
  },
  "fetched": [
@@ -663,6 +733,7 @@
   "2026-12-19T10:07:30Z",
   "2026-12-19T12:07:27Z",
   "2026-12-19T14:07:29Z",
-  "2026-12-19T16:07:32Z"
+  "2026-12-19T16:07:32Z",
+  "2026-12-19T18:07:30Z"
  ]
 }
