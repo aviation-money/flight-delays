@@ -78,7 +78,7 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-18T21:05:00Z",
    "actual": "2026-12-18T21:55:00Z"
   },
@@ -140,7 +140,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-19T00:40:00Z",
-   "actual": "2026-12-19T00:40:00Z"
+   "actual": "2026-12-19T01:18:00Z"
   },
   "FV 5701|2026-12-19T01:00:00Z": {
    "number": "FV 5701",
@@ -150,7 +150,17 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-19T01:00:00Z",
-   "actual": "2026-12-19T01:00:00Z"
+   "actual": "2026-12-19T01:15:00Z"
+  },
+  "SU 1705|2026-12-19T02:05:00Z": {
+   "number": "SU 1705",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-19T02:05:00Z",
+   "actual": "2026-12-19T02:05:00Z"
   }
  },
  "fetched": [
@@ -158,6 +168,7 @@
   "2026-12-18T16:07:45Z",
   "2026-12-18T18:07:32Z",
   "2026-12-18T22:07:32Z",
-  "2026-12-19T00:07:30Z"
+  "2026-12-19T00:07:30Z",
+  "2026-12-19T02:07:28Z"
  ]
 }

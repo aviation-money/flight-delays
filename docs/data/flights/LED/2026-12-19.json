@@ -20,7 +20,7 @@
    "model": "Airbus A319",
    "status": "Departed",
    "scheduled": "2026-12-18T21:30:00Z",
-   "actual": "2026-12-19T00:05:00Z"
+   "actual": "2026-12-19T00:11:00Z"
   },
   "TK 400|2026-12-18T21:40:00Z": {
    "number": "TK 400",
@@ -188,9 +188,9 @@
    "to": "REN",
    "to_name": "Orenburg",
    "model": "Boeing 737",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-18T22:35:00Z",
-   "actual": "2026-12-19T00:05:00Z"
+   "actual": "2026-12-19T00:08:00Z"
   },
   "5N 591|2026-12-18T22:40:00Z": {
    "number": "5N 591",
@@ -198,9 +198,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-18T22:40:00Z",
-   "actual": "2026-12-19T00:05:00Z"
+   "actual": "2026-12-19T00:13:00Z"
   },
   "VF 292|2026-12-19T00:35:00Z": {
    "number": "VF 292",
@@ -208,13 +208,44 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Boeing 737 MAX 8",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-19T00:35:00Z",
-   "actual": "2026-12-19T00:35:00Z"
+   "actual": "2026-12-19T00:21:00Z"
+  },
+  "WZ 701|2026-12-19T01:20:00Z": {
+   "number": "WZ 701",
+   "airline": "Red Wings",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Departed",
+   "scheduled": "2026-12-19T01:20:00Z",
+   "actual": "2026-12-19T01:26:00Z"
+  },
+  "JU 125|2026-12-19T01:10:00Z": {
+   "number": "JU 125",
+   "airline": "Air Serbia",
+   "to": "BEG",
+   "to_name": "Belgrade",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T01:10:00Z",
+   "actual": "2026-12-19T02:40:00Z"
+  },
+  "FV 6810|2026-12-19T03:00:00Z": {
+   "number": "FV 6810",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-19T03:00:00Z",
+   "actual": "2026-12-19T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-18T22:07:32Z",
-  "2026-12-19T00:07:30Z"
+  "2026-12-19T00:07:30Z",
+  "2026-12-19T02:07:28Z"
  ]
 }

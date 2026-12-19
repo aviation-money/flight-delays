@@ -38,9 +38,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-18T22:30:00Z",
-   "actual": "2026-12-18T23:30:00Z"
+   "actual": "2026-12-19T00:03:00Z"
   },
   "S7 3008|2026-12-18T23:15:00Z": {
    "number": "S7 3008",
@@ -58,9 +58,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-18T23:55:00Z",
-   "actual": "2026-12-18T23:55:00Z"
+   "actual": "2026-12-19T00:40:00Z"
   },
   "R3 401|2026-12-18T20:30:00Z": {
    "number": "R3 401",
@@ -68,9 +68,9 @@
    "to": "CYX",
    "to_name": "Cherskiy",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-18T20:30:00Z",
-   "actual": "2026-12-19T00:10:00Z"
+   "actual": "2026-12-19T00:59:00Z"
   },
   "S7 5264|2026-12-19T00:35:00Z": {
    "number": "S7 5264",
@@ -78,15 +78,26 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-19T00:35:00Z",
-   "actual": "2026-12-19T00:35:00Z"
+   "actual": "2026-12-19T01:47:00Z"
+  },
+  "R3 475|2026-12-19T01:10:00Z": {
+   "number": "R3 475",
+   "airline": "Yakutia",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-19T01:10:00Z",
+   "actual": "2026-12-19T01:33:00Z"
   }
  },
  "fetched": [
   "2026-12-18T16:07:45Z",
   "2026-12-18T18:07:32Z",
   "2026-12-18T22:07:32Z",
-  "2026-12-19T00:07:30Z"
+  "2026-12-19T00:07:30Z",
+  "2026-12-19T02:07:28Z"
  ]
 }
