@@ -138,9 +138,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-19T06:00:00Z",
-   "actual": "2026-12-19T08:00:00Z"
+   "actual": "2026-12-19T08:24:00Z"
   },
   "IO 168|2026-12-19T06:15:00Z": {
    "number": "IO 168",
@@ -148,9 +148,19 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-19T06:15:00Z",
    "actual": "2026-12-19T08:20:00Z"
+  },
+  "IO 172|2026-12-19T09:50:00Z": {
+   "number": "IO 172",
+   "airline": "IrAero",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Bombardier CRJ",
+   "status": "Departed",
+   "scheduled": "2026-12-19T09:50:00Z",
+   "actual": "2026-12-19T09:30:00Z"
   }
  },
  "fetched": [
@@ -161,6 +171,7 @@
   "2026-12-19T02:07:28Z",
   "2026-12-19T04:07:28Z",
   "2026-12-19T06:07:28Z",
-  "2026-12-19T08:07:29Z"
+  "2026-12-19T08:07:29Z",
+  "2026-12-19T10:07:30Z"
  ]
 }

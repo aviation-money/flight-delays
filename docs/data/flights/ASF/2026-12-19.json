@@ -68,7 +68,7 @@
    "to": "Filanovskogo-2",
    "to_name": "Filanovskogo-2",
    "model": null,
-   "status": "GateClosed",
+   "status": "Canceled",
    "scheduled": "2026-12-19T07:30:00Z",
    "actual": "2026-12-19T07:30:00Z"
   },
@@ -88,9 +88,39 @@
    "to": "Filanovskogo-2",
    "to_name": "Filanovskogo-2",
    "model": null,
-   "status": "Boarding",
+   "status": "Canceled",
    "scheduled": "2026-12-19T08:30:00Z",
    "actual": "2026-12-19T08:30:00Z"
+  },
+  "ЛЩ 9685|2026-12-19T09:00:00Z": {
+   "number": "ЛЩ 9685",
+   "airline": "Mars Avia",
+   "to": "Korchagina-MLSP",
+   "to_name": "Korchagina-MLSP",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T09:00:00Z",
+   "actual": "2026-12-19T09:00:00Z"
+  },
+  "SU 1679|2026-12-19T09:40:00Z": {
+   "number": "SU 1679",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-19T09:40:00Z",
+   "actual": "2026-12-19T09:56:00Z"
+  },
+  "A4 4063|2026-12-19T06:25:00Z": {
+   "number": "A4 4063",
+   "airline": "Azimuth",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-19T06:25:00Z",
+   "actual": "2026-12-19T10:40:00Z"
   }
  },
  "fetched": [
@@ -99,6 +129,7 @@
   "2026-12-19T02:07:28Z",
   "2026-12-19T04:07:28Z",
   "2026-12-19T06:07:28Z",
-  "2026-12-19T08:07:29Z"
+  "2026-12-19T08:07:29Z",
+  "2026-12-19T10:07:30Z"
  ]
 }

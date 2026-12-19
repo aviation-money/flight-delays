@@ -38,7 +38,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-19T06:00:00Z",
    "actual": null
   },
@@ -51,6 +51,26 @@
    "status": "Expected",
    "scheduled": "2026-12-19T08:55:00Z",
    "actual": null
+  },
+  "I8 925|2026-12-19T09:30:00Z": {
+   "number": "I8 925",
+   "airline": "Izhavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-19T09:30:00Z",
+   "actual": null
+  },
+  "SU 1295|2026-12-19T09:50:00Z": {
+   "number": "SU 1295",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-19T09:50:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -59,6 +79,7 @@
   "2026-12-19T02:07:28Z",
   "2026-12-19T04:07:28Z",
   "2026-12-19T06:07:28Z",
-  "2026-12-19T08:07:29Z"
+  "2026-12-19T08:07:29Z",
+  "2026-12-19T10:07:30Z"
  ]
 }
