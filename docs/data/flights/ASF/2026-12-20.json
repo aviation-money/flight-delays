@@ -138,9 +138,19 @@
    "to": "Rasht",
    "to_name": "Rasht",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T14:00:00Z",
-   "actual": "2026-12-20T14:00:00Z"
+   "actual": "2026-12-20T14:03:00Z"
+  },
+  "SU 1175|2026-12-20T16:20:00Z": {
+   "number": "SU 1175",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-20T16:20:00Z",
+   "actual": "2026-12-20T16:20:00Z"
   }
  },
  "fetched": [
@@ -153,6 +163,7 @@
   "2026-12-20T08:07:26Z",
   "2026-12-20T10:07:26Z",
   "2026-12-20T12:07:42Z",
-  "2026-12-20T14:07:26Z"
+  "2026-12-20T14:07:26Z",
+  "2026-12-20T16:07:27Z"
  ]
 }

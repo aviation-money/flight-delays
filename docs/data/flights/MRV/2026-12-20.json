@@ -187,7 +187,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-20T12:00:00Z",
    "actual": "2026-12-20T12:00:00Z"
@@ -268,9 +268,9 @@
    "to": "CEK",
    "to_name": "Chelyabinsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T11:15:00Z",
-   "actual": "2026-12-20T13:30:00Z"
+   "actual": "2026-12-20T14:05:00Z"
   },
   "A4 6099|2026-12-20T13:35:00Z": {
    "number": "A4 6099",
@@ -278,9 +278,9 @@
    "to": "BUS",
    "to_name": "Batumi",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T13:35:00Z",
-   "actual": "2026-12-20T14:00:00Z"
+   "actual": "2026-12-20T14:39:00Z"
   },
   "FV 6358|2026-12-20T14:40:00Z": {
    "number": "FV 6358",
@@ -288,9 +288,109 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T14:40:00Z",
-   "actual": "2026-12-20T14:40:00Z"
+   "actual": "2026-12-20T14:44:00Z"
+  },
+  "S7 2168|2026-12-20T15:10:00Z": {
+   "number": "S7 2168",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-20T15:10:00Z",
+   "actual": "2026-12-20T15:12:00Z"
+  },
+  "A4 1170|2026-12-20T15:10:00Z": {
+   "number": "A4 1170",
+   "airline": "Azimuth",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-20T15:10:00Z",
+   "actual": "2026-12-20T15:12:00Z"
+  },
+  "U6 154|2026-12-20T13:05:00Z": {
+   "number": "U6 154",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-20T13:05:00Z",
+   "actual": "2026-12-20T15:42:00Z"
+  },
+  "SU 1317|2026-12-20T15:40:00Z": {
+   "number": "SU 1317",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-20T15:40:00Z",
+   "actual": "2026-12-20T15:50:00Z"
+  },
+  "YC 178|2026-12-20T15:50:00Z": {
+   "number": "YC 178",
+   "airline": "Yamal",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T15:50:00Z",
+   "actual": "2026-12-20T15:50:00Z"
+  },
+  "DP 540|2026-12-20T15:35:00Z": {
+   "number": "DP 540",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T15:35:00Z",
+   "actual": "2026-12-20T16:00:00Z"
+  },
+  "DP 6912|2026-12-20T16:35:00Z": {
+   "number": "DP 6912",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-20T16:35:00Z",
+   "actual": "2026-12-20T16:35:00Z"
+  },
+  "SU 1301|2026-12-20T14:05:00Z": {
+   "number": "SU 1301",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-20T14:05:00Z",
+   "actual": "2026-12-20T16:35:00Z"
+  },
+  "U6 206|2026-12-20T15:05:00Z": {
+   "number": "U6 206",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-20T15:05:00Z",
+   "actual": "2026-12-20T16:35:00Z"
+  },
+  "UT 482|2026-12-20T16:50:00Z": {
+   "number": "UT 482",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-20T16:50:00Z",
+   "actual": "2026-12-20T16:50:00Z"
   }
  },
  "fetched": [
@@ -302,6 +402,7 @@
   "2026-12-20T08:07:26Z",
   "2026-12-20T10:07:26Z",
   "2026-12-20T12:07:42Z",
-  "2026-12-20T14:07:26Z"
+  "2026-12-20T14:07:26Z",
+  "2026-12-20T16:07:27Z"
  ]
 }

@@ -58,9 +58,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T14:00:00Z",
-   "actual": "2026-12-20T14:00:00Z"
+   "actual": "2026-12-20T14:04:00Z"
   },
   "RT 581|2026-12-20T14:50:00Z": {
    "number": "RT 581",
@@ -68,9 +68,29 @@
    "to": "CEK",
    "to_name": "Chelyabinsk",
    "model": "Bombardier CRJ200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T14:50:00Z",
-   "actual": "2026-12-20T14:50:00Z"
+   "actual": "2026-12-20T14:51:00Z"
+  },
+  "SU 1225|2026-12-20T16:25:00Z": {
+   "number": "SU 1225",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T16:25:00Z",
+   "actual": "2026-12-20T16:25:00Z"
+  },
+  "WZ 5030|2026-12-20T14:15:00Z": {
+   "number": "WZ 5030",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T14:15:00Z",
+   "actual": "2026-12-20T16:45:00Z"
   }
  },
  "fetched": [
@@ -82,6 +102,7 @@
   "2026-12-20T08:07:26Z",
   "2026-12-20T10:07:26Z",
   "2026-12-20T12:07:42Z",
-  "2026-12-20T14:07:26Z"
+  "2026-12-20T14:07:26Z",
+  "2026-12-20T16:07:27Z"
  ]
 }
