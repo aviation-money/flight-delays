@@ -45,8 +45,8 @@
   "Y7 4701|2026-12-20T00:20:00Z": {
    "number": "Y7 4701",
    "airline": "NordStar",
-   "to": "Bovanenkovo",
-   "to_name": "Bovanenkovo",
+   "to": "SLY",
+   "to_name": "Salekhard",
    "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-20T00:20:00Z",
@@ -98,9 +98,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T01:45:00Z",
-   "actual": "2026-12-20T01:45:00Z"
+   "actual": "2026-12-20T02:05:00Z"
   },
   "DP 344|2026-12-20T01:35:00Z": {
    "number": "DP 344",
@@ -118,9 +118,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T02:00:00Z",
-   "actual": "2026-12-20T02:00:00Z"
+   "actual": "2026-12-20T02:17:00Z"
   },
   "SU 1261|2026-12-20T02:55:00Z": {
    "number": "SU 1261",
@@ -128,9 +128,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T02:55:00Z",
-   "actual": "2026-12-20T02:55:00Z"
+   "actual": "2026-12-20T03:59:00Z"
   },
   "UT 364|2026-12-20T03:00:00Z": {
    "number": "UT 364",
@@ -138,15 +138,46 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T03:00:00Z",
-   "actual": "2026-12-20T03:00:00Z"
+   "actual": "2026-12-20T03:21:00Z"
+  },
+  "UT 106|2026-12-20T04:05:00Z": {
+   "number": "UT 106",
+   "airline": "UTAir",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T04:05:00Z",
+   "actual": "2026-12-20T04:05:00Z"
+  },
+  "UT 6181|2026-12-20T04:10:00Z": {
+   "number": "UT 6181",
+   "airline": "UTAir",
+   "to": "NOJ",
+   "to_name": "Noyabrsk",
+   "model": "Boeing 737-400",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T04:10:00Z",
+   "actual": "2026-12-20T04:10:00Z"
+  },
+  "UT 6415|2026-12-20T04:50:00Z": {
+   "number": "UT 6415",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T04:50:00Z",
+   "actual": "2026-12-20T04:50:00Z"
   }
  },
  "fetched": [
   "2026-12-19T20:07:29Z",
   "2026-12-19T22:07:27Z",
   "2026-12-20T00:07:29Z",
-  "2026-12-20T02:07:28Z"
+  "2026-12-20T02:07:28Z",
+  "2026-12-20T04:07:27Z"
  ]
 }

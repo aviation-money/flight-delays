@@ -178,9 +178,49 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300ER",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-20T02:20:00Z",
-   "actual": "2026-12-20T02:20:00Z"
+   "actual": "2026-12-20T02:57:00Z"
+  },
+  "HZ 4004|2026-12-20T03:40:00Z": {
+   "number": "HZ 4004",
+   "airline": "Aurora",
+   "to": "NGK",
+   "to_name": "Nogliki-Sakhalin Island",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Canceled",
+   "scheduled": "2026-12-20T03:40:00Z",
+   "actual": "2026-12-20T03:40:00Z"
+  },
+  "HZ 5684|2026-12-20T00:30:00Z": {
+   "number": "HZ 5684",
+   "airline": "Aurora",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-20T00:30:00Z",
+   "actual": "2026-12-20T03:53:00Z"
+  },
+  "SU 5919|2026-12-20T04:35:00Z": {
+   "number": "SU 5919",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus Industrie А330-300",
+   "status": "Expected",
+   "scheduled": "2026-12-20T04:35:00Z",
+   "actual": "2026-12-20T04:35:00Z"
+  },
+  "HZ 3100|2026-12-19T23:00:00Z": {
+   "number": "HZ 3100",
+   "airline": "Aurora",
+   "to": "Nikolayevsk-na-Amure Airport",
+   "to_name": "Nikolayevsk-na-Amure Airport",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Delayed",
+   "scheduled": "2026-12-19T23:00:00Z",
+   "actual": "2026-12-20T05:00:00Z"
   }
  },
  "fetched": [
@@ -190,6 +230,7 @@
   "2026-12-19T20:07:29Z",
   "2026-12-19T22:07:27Z",
   "2026-12-20T00:07:29Z",
-  "2026-12-20T02:07:28Z"
+  "2026-12-20T02:07:28Z",
+  "2026-12-20T04:07:27Z"
  ]
 }

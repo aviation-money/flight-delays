@@ -31,6 +31,36 @@
    "status": "Departed",
    "scheduled": "2026-12-19T23:10:00Z",
    "actual": "2026-12-19T23:38:00Z"
+  },
+  "FV 6290|2026-12-20T03:35:00Z": {
+   "number": "FV 6290",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Departed",
+   "scheduled": "2026-12-20T03:35:00Z",
+   "actual": "2026-12-20T03:46:00Z"
+  },
+  "S7 6516|2026-12-20T04:25:00Z": {
+   "number": "S7 6516",
+   "airline": "S7",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-20T04:25:00Z",
+   "actual": "2026-12-20T04:25:00Z"
+  },
+  "HZ 5613|2026-12-20T04:50:00Z": {
+   "number": "HZ 5613",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T04:50:00Z",
+   "actual": "2026-12-20T04:50:00Z"
   }
  },
  "fetched": [
@@ -40,6 +70,7 @@
   "2026-12-19T20:07:29Z",
   "2026-12-19T22:07:27Z",
   "2026-12-20T00:07:29Z",
-  "2026-12-20T02:07:28Z"
+  "2026-12-20T02:07:28Z",
+  "2026-12-20T04:07:27Z"
  ]
 }

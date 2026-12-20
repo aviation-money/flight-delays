@@ -58,9 +58,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T02:35:00Z",
-   "actual": "2026-12-20T02:35:00Z"
+   "actual": "2026-12-20T02:21:00Z"
+  },
+  "KV 106|2026-12-20T04:25:00Z": {
+   "number": "KV 106",
+   "airline": "KrasAvia",
+   "to": "KCY",
+   "to_name": "Krasnoyarsk",
+   "model": "ATR 42-500",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T04:25:00Z",
+   "actual": "2026-12-20T04:25:00Z"
+  },
+  "S7 7010|2026-12-20T04:45:00Z": {
+   "number": "S7 7010",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T04:45:00Z",
+   "actual": "2026-12-20T04:45:00Z"
   }
  },
  "fetched": [
@@ -68,6 +88,7 @@
   "2026-12-19T20:07:29Z",
   "2026-12-19T22:07:27Z",
   "2026-12-20T00:07:29Z",
-  "2026-12-20T02:07:28Z"
+  "2026-12-20T02:07:28Z",
+  "2026-12-20T04:07:27Z"
  ]
 }
