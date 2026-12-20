@@ -208,9 +208,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus Industrie А330-300",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-20T04:35:00Z",
-   "actual": "2026-12-20T04:35:00Z"
+   "actual": "2026-12-20T04:56:00Z"
   },
   "HZ 3100|2026-12-19T23:00:00Z": {
    "number": "HZ 3100",
@@ -220,7 +220,17 @@
    "model": "De Havilland DHC-8-400 Dash 8",
    "status": "Delayed",
    "scheduled": "2026-12-19T23:00:00Z",
-   "actual": "2026-12-20T05:00:00Z"
+   "actual": "2026-12-20T07:00:00Z"
+  },
+  "HZ 5628|2026-12-20T04:00:00Z": {
+   "number": "HZ 5628",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-20T04:00:00Z",
+   "actual": "2026-12-20T05:45:00Z"
   }
  },
  "fetched": [
@@ -231,6 +241,7 @@
   "2026-12-19T22:07:27Z",
   "2026-12-20T00:07:29Z",
   "2026-12-20T02:07:28Z",
-  "2026-12-20T04:07:27Z"
+  "2026-12-20T04:07:27Z",
+  "2026-12-20T06:07:30Z"
  ]
 }

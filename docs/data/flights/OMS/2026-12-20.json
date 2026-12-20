@@ -27,7 +27,7 @@
    "airline": "Rossiya",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "B737-9",
+   "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-12-19T23:50:00Z",
    "actual": "2026-12-20T01:31:00Z"
@@ -98,9 +98,19 @@
    "to": "NQZ",
    "to_name": "Astana",
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-20T04:00:00Z",
-   "actual": "2026-12-20T04:00:00Z"
+   "actual": "2026-12-20T04:07:00Z"
+  },
+  "S7 5344|2026-12-20T05:45:00Z": {
+   "number": "S7 5344",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "EMB170",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T05:45:00Z",
+   "actual": "2026-12-20T05:45:00Z"
   }
  },
  "fetched": [
@@ -109,6 +119,7 @@
   "2026-12-19T22:07:27Z",
   "2026-12-20T00:07:29Z",
   "2026-12-20T02:07:28Z",
-  "2026-12-20T04:07:27Z"
+  "2026-12-20T04:07:27Z",
+  "2026-12-20T06:07:30Z"
  ]
 }

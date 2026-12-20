@@ -7,7 +7,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-20T01:50:00Z",
    "actual": "2026-12-20T02:20:00Z"
@@ -28,9 +28,19 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T05:00:00Z",
-   "actual": "2026-12-20T05:00:00Z"
+   "actual": "2026-12-20T05:02:00Z"
+  },
+  "UT 303|2026-12-20T07:00:00Z": {
+   "number": "UT 303",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T07:00:00Z",
+   "actual": "2026-12-20T07:00:00Z"
   }
  },
  "fetched": [
@@ -38,6 +48,7 @@
   "2026-12-19T22:07:27Z",
   "2026-12-20T00:07:29Z",
   "2026-12-20T02:07:28Z",
-  "2026-12-20T04:07:27Z"
+  "2026-12-20T04:07:27Z",
+  "2026-12-20T06:07:30Z"
  ]
 }

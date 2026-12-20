@@ -1,11 +1,33 @@
 {
  "airport": "SCW",
  "date": "2026-12-20",
- "flights": {},
+ "flights": {
+  "FV 6406|2026-12-20T06:15:00Z": {
+   "number": "FV 6406",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "SSJ 100-95",
+   "status": "Expected",
+   "scheduled": "2026-12-20T06:15:00Z",
+   "actual": "2026-12-20T06:15:00Z"
+  },
+  "A4 6046|2026-12-20T02:45:00Z": {
+   "number": "A4 6046",
+   "airline": "Azimuth",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "SSJ 100-95",
+   "status": "Delayed",
+   "scheduled": "2026-12-20T02:45:00Z",
+   "actual": "2026-12-20T06:25:00Z"
+  }
+ },
  "fetched": [
   "2026-12-19T22:07:27Z",
   "2026-12-20T00:07:29Z",
   "2026-12-20T02:07:28Z",
-  "2026-12-20T04:07:27Z"
+  "2026-12-20T04:07:27Z",
+  "2026-12-20T06:07:30Z"
  ]
 }
