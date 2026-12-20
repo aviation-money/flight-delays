@@ -158,7 +158,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-19T22:15:00Z",
    "actual": null
   },
@@ -205,7 +205,7 @@
   "IO 153|2026-12-20T00:10:00Z": {
    "number": "IO 153",
    "airline": "IrAero",
-   "to": "ODO",
+   "to": "Bodaybo",
    "to_name": "Bodaybo",
    "model": "An-24",
    "status": "Unknown",
@@ -231,6 +231,56 @@
    "status": "Expected",
    "scheduled": "2026-12-20T00:30:00Z",
    "actual": null
+  },
+  "S7 3018|2026-12-20T01:25:00Z": {
+   "number": "S7 3018",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Unknown",
+   "scheduled": "2026-12-20T01:25:00Z",
+   "actual": null
+  },
+  "IO 417|2026-12-20T01:35:00Z": {
+   "number": "IO 417",
+   "airline": "IrAero",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Bombardier CRJ",
+   "status": "Unknown",
+   "scheduled": "2026-12-20T01:35:00Z",
+   "actual": null
+  },
+  "S7 6409|2026-12-20T01:45:00Z": {
+   "number": "S7 6409",
+   "airline": "S7",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-20T01:45:00Z",
+   "actual": null
+  },
+  "S7 6309|2026-12-20T02:05:00Z": {
+   "number": "S7 6309",
+   "airline": "S7",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-20T02:05:00Z",
+   "actual": null
+  },
+  "FV 6732|2026-12-20T03:05:00Z": {
+   "number": "FV 6732",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-20T03:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -238,6 +288,7 @@
   "2026-12-19T18:07:30Z",
   "2026-12-19T20:07:29Z",
   "2026-12-19T22:07:27Z",
-  "2026-12-20T00:07:29Z"
+  "2026-12-20T00:07:29Z",
+  "2026-12-20T02:07:28Z"
  ]
 }

@@ -30,7 +30,7 @@
    "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-12-19T21:15:00Z",
-   "actual": "2026-12-19T21:15:00Z"
+   "actual": "2026-12-20T01:41:00Z"
   },
   "SU 1726|2026-12-19T21:20:00Z": {
    "number": "SU 1726",
@@ -358,13 +358,24 @@
    "to": "BEG",
    "to_name": "Belgrade",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T01:00:00Z",
-   "actual": "2026-12-20T01:00:00Z"
+   "actual": "2026-12-20T00:55:00Z"
+  },
+  "EO 3481|2026-12-20T01:10:00Z": {
+   "number": "EO 3481",
+   "airline": "Pegas Fly",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 777",
+   "status": "Departed",
+   "scheduled": "2026-12-20T01:10:00Z",
+   "actual": "2026-12-20T01:08:00Z"
   }
  },
  "fetched": [
   "2026-12-19T22:07:27Z",
-  "2026-12-20T00:07:29Z"
+  "2026-12-20T00:07:29Z",
+  "2026-12-20T02:07:28Z"
  ]
 }

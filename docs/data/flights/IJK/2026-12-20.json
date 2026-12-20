@@ -1,10 +1,22 @@
 {
  "airport": "IJK",
  "date": "2026-12-20",
- "flights": {},
+ "flights": {
+  "FV 6886|2026-12-20T03:00:00Z": {
+   "number": "FV 6886",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-20T03:00:00Z",
+   "actual": null
+  }
+ },
  "fetched": [
   "2026-12-19T20:07:29Z",
   "2026-12-19T22:07:27Z",
-  "2026-12-20T00:07:29Z"
+  "2026-12-20T00:07:29Z",
+  "2026-12-20T02:07:28Z"
  ]
 }

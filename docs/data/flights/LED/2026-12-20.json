@@ -128,9 +128,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T00:20:00Z",
-   "actual": "2026-12-20T00:20:00Z"
+   "actual": "2026-12-20T00:15:00Z"
   },
   "VF 292|2026-12-20T00:35:00Z": {
    "number": "VF 292",
@@ -138,13 +138,24 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Boeing 737 MAX 8",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T00:35:00Z",
-   "actual": "2026-12-20T00:35:00Z"
+   "actual": "2026-12-20T00:36:00Z"
+  },
+  "JU 125|2026-12-20T01:10:00Z": {
+   "number": "JU 125",
+   "airline": "Air Serbia",
+   "to": "BEG",
+   "to_name": "Belgrade",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Departed",
+   "scheduled": "2026-12-20T01:10:00Z",
+   "actual": "2026-12-20T01:08:00Z"
   }
  },
  "fetched": [
   "2026-12-19T22:07:27Z",
-  "2026-12-20T00:07:29Z"
+  "2026-12-20T00:07:29Z",
+  "2026-12-20T02:07:28Z"
  ]
 }
