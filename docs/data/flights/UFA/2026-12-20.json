@@ -50,7 +50,7 @@
    "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-20T00:20:00Z",
-   "actual": "2026-12-20T00:57:00Z"
+   "actual": "2026-12-20T15:00:00Z"
   },
   "FV 6412|2026-12-20T00:30:00Z": {
    "number": "FV 6412",
@@ -280,7 +280,7 @@
    "model": "Boeing 737-800",
    "status": "Delayed",
    "scheduled": "2026-12-20T09:10:00Z",
-   "actual": "2026-12-20T13:00:00Z"
+   "actual": "2026-12-20T14:00:00Z"
   },
   "Y7 4703|2026-12-20T10:05:00Z": {
    "number": "Y7 4703",
@@ -298,9 +298,9 @@
    "to": "SYX",
    "to_name": "Sanya",
    "model": "Airbus A330-300",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T11:00:00Z",
-   "actual": "2026-12-20T11:50:00Z"
+   "actual": "2026-12-20T12:39:00Z"
   },
   "WZ 4541|2026-12-20T10:30:00Z": {
    "number": "WZ 4541",
@@ -348,9 +348,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T10:55:00Z",
-   "actual": "2026-12-20T11:50:00Z"
+   "actual": "2026-12-20T12:03:00Z"
   },
   "N4 66|2026-12-20T12:45:00Z": {
    "number": "N4 66",
@@ -358,9 +358,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-900",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T12:45:00Z",
-   "actual": "2026-12-20T12:45:00Z"
+   "actual": "2026-12-20T13:02:00Z"
   },
   "U6 9071|2026-12-20T06:20:00Z": {
    "number": "U6 9071",
@@ -371,6 +371,26 @@
    "status": "Delayed",
    "scheduled": "2026-12-20T06:20:00Z",
    "actual": "2026-12-20T13:00:00Z"
+  },
+  "DP 6502|2026-12-20T13:20:00Z": {
+   "number": "DP 6502",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-20T13:20:00Z",
+   "actual": "2026-12-20T14:02:00Z"
+  },
+  "N4 1417|2026-12-20T14:25:00Z": {
+   "number": "N4 1417",
+   "airline": "Nordwind",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-20T14:25:00Z",
+   "actual": "2026-12-20T14:25:00Z"
   }
  },
  "fetched": [
@@ -382,6 +402,7 @@
   "2026-12-20T06:07:30Z",
   "2026-12-20T08:07:26Z",
   "2026-12-20T10:07:26Z",
-  "2026-12-20T12:07:42Z"
+  "2026-12-20T12:07:42Z",
+  "2026-12-20T14:07:26Z"
  ]
 }

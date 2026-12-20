@@ -268,9 +268,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Boeing 737",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-20T12:05:00Z",
-   "actual": "2026-12-20T12:05:00Z"
+   "actual": "2026-12-20T12:57:00Z"
   },
   "EO 733|2026-12-20T12:20:00Z": {
    "number": "EO 733",
@@ -278,7 +278,7 @@
    "to": "MMK",
    "to_name": "Murmansk",
    "model": "Embraer 190",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-20T12:20:00Z",
    "actual": "2026-12-20T12:20:00Z"
   },
@@ -288,9 +288,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T12:35:00Z",
-   "actual": "2026-12-20T12:35:00Z"
+   "actual": "2026-12-20T12:55:00Z"
   },
   "UT 210|2026-12-20T12:45:00Z": {
    "number": "UT 210",
@@ -298,9 +298,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "ATR 72-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T12:45:00Z",
-   "actual": "2026-12-20T12:45:00Z"
+   "actual": "2026-12-20T12:59:00Z"
   },
   "RT 581|2026-12-20T13:00:00Z": {
    "number": "RT 581",
@@ -308,9 +308,49 @@
    "to": "GOJ",
    "to_name": "Nizhniy Novgorod",
    "model": "Canadair CRJ 200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T13:00:00Z",
-   "actual": "2026-12-20T13:00:00Z"
+   "actual": "2026-12-20T13:01:00Z"
+  },
+  "B2 938|2026-12-20T13:30:00Z": {
+   "number": "B2 938",
+   "airline": "Belavia",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Boeing 737-300",
+   "status": "Departed",
+   "scheduled": "2026-12-20T13:30:00Z",
+   "actual": "2026-12-20T13:32:00Z"
+  },
+  "SU 1283|2026-12-20T14:00:00Z": {
+   "number": "SU 1283",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-20T14:00:00Z",
+   "actual": "2026-12-20T14:00:00Z"
+  },
+  "DP 6844|2026-12-20T14:20:00Z": {
+   "number": "DP 6844",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T14:20:00Z",
+   "actual": "2026-12-20T14:20:00Z"
+  },
+  "7R 691|2026-12-20T14:25:00Z": {
+   "number": "7R 691",
+   "airline": "RusLine",
+   "to": "NNM",
+   "to_name": "Naryan Mar",
+   "model": "Canadair CRJ 200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T14:25:00Z",
+   "actual": "2026-12-20T14:25:00Z"
   }
  },
  "fetched": [
@@ -321,6 +361,7 @@
   "2026-12-20T06:07:30Z",
   "2026-12-20T08:07:26Z",
   "2026-12-20T10:07:26Z",
-  "2026-12-20T12:07:42Z"
+  "2026-12-20T12:07:42Z",
+  "2026-12-20T14:07:26Z"
  ]
 }
