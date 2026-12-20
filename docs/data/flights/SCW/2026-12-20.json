@@ -8,9 +8,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "SSJ 100-95",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-20T06:15:00Z",
-   "actual": "2026-12-20T06:15:00Z"
+   "actual": "2026-12-20T07:47:00Z"
   },
   "A4 6046|2026-12-20T02:45:00Z": {
    "number": "A4 6046",
@@ -21,6 +21,26 @@
    "status": "Delayed",
    "scheduled": "2026-12-20T02:45:00Z",
    "actual": "2026-12-20T06:25:00Z"
+  },
+  "D2 323|2026-12-20T05:00:00Z": {
+   "number": "D2 323",
+   "airline": "Severstal Aircompany",
+   "to": "Ukhta",
+   "to_name": "Ukhta",
+   "model": "SSJ 100-95",
+   "status": "Expected",
+   "scheduled": "2026-12-20T05:00:00Z",
+   "actual": "2026-12-20T05:00:00Z"
+  },
+  "FV 6588|2026-12-20T07:35:00Z": {
+   "number": "FV 6588",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "SSJ 100-95",
+   "status": "Delayed",
+   "scheduled": "2026-12-20T07:35:00Z",
+   "actual": "2026-12-20T08:35:00Z"
   }
  },
  "fetched": [
@@ -28,6 +48,7 @@
   "2026-12-20T00:07:29Z",
   "2026-12-20T02:07:28Z",
   "2026-12-20T04:07:27Z",
-  "2026-12-20T06:07:30Z"
+  "2026-12-20T06:07:30Z",
+  "2026-12-20T08:07:26Z"
  ]
 }

@@ -91,6 +91,36 @@
    "status": "Expected",
    "scheduled": "2026-12-19T23:20:00Z",
    "actual": "2026-12-20T04:15:00Z"
+  },
+  "HZ 5681|2026-12-20T03:30:00Z": {
+   "number": "HZ 5681",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T03:30:00Z",
+   "actual": "2026-12-20T07:40:00Z"
+  },
+  "S7 6202|2026-12-20T08:00:00Z": {
+   "number": "S7 6202",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-20T08:00:00Z",
+   "actual": "2026-12-20T08:00:00Z"
+  },
+  "FV 5716|2026-12-20T09:05:00Z": {
+   "number": "FV 5716",
+   "airline": "Rossiya",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T09:05:00Z",
+   "actual": "2026-12-20T09:05:00Z"
   }
  },
  "fetched": [
@@ -102,6 +132,7 @@
   "2026-12-20T00:07:29Z",
   "2026-12-20T02:07:28Z",
   "2026-12-20T04:07:27Z",
-  "2026-12-20T06:07:30Z"
+  "2026-12-20T06:07:30Z",
+  "2026-12-20T08:07:26Z"
  ]
 }

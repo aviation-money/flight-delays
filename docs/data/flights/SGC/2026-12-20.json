@@ -138,9 +138,9 @@
    "to": "GRV",
    "to_name": "Grozny",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-20T04:10:00Z",
-   "actual": "2026-12-20T05:50:00Z"
+   "actual": "2026-12-20T06:06:00Z"
   },
   "UT 6427|2026-12-20T02:55:00Z": {
    "number": "UT 6427",
@@ -148,9 +148,9 @@
    "to": "GSV",
    "to_name": "Saratov",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Expected",
    "scheduled": "2026-12-20T02:55:00Z",
-   "actual": "2026-12-20T06:30:00Z"
+   "actual": "2026-12-20T07:30:00Z"
   },
   "UT 115|2026-12-20T01:35:00Z": {
    "number": "UT 115",
@@ -161,6 +161,36 @@
    "status": "Departed",
    "scheduled": "2026-12-20T01:35:00Z",
    "actual": "2026-12-20T05:01:00Z"
+  },
+  "UT 6441|2026-12-20T07:50:00Z": {
+   "number": "UT 6441",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "Boeing 737-500",
+   "status": "Expected",
+   "scheduled": "2026-12-20T07:50:00Z",
+   "actual": "2026-12-20T07:50:00Z"
+  },
+  "UT 139|2026-12-20T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "Boarding",
+   "scheduled": "2026-12-20T08:25:00Z",
+   "actual": "2026-12-20T08:25:00Z"
+  },
+  "UT 205|2026-12-20T04:45:00Z": {
+   "number": "UT 205",
+   "airline": "UTAir",
+   "to": "PEE",
+   "to_name": "Perm",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T04:45:00Z",
+   "actual": "2026-12-20T08:30:00Z"
   }
  },
  "fetched": [
@@ -169,6 +199,7 @@
   "2026-12-20T00:07:29Z",
   "2026-12-20T02:07:28Z",
   "2026-12-20T04:07:27Z",
-  "2026-12-20T06:07:30Z"
+  "2026-12-20T06:07:30Z",
+  "2026-12-20T08:07:26Z"
  ]
 }
