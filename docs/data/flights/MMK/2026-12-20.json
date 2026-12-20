@@ -158,9 +158,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T16:15:00Z",
-   "actual": "2026-12-20T16:15:00Z"
+   "actual": "2026-12-20T16:25:00Z"
   },
   "EO 734|2026-12-20T16:20:00Z": {
    "number": "EO 734",
@@ -168,19 +168,59 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Embraer 190",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-20T16:20:00Z",
-   "actual": "2026-12-20T16:20:00Z"
+   "actual": "2026-12-20T16:23:00Z"
   },
   "SU 1329|2026-12-20T15:55:00Z": {
    "number": "SU 1329",
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A321",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-20T15:55:00Z",
-   "actual": "2026-12-20T16:55:00Z"
+   "actual": "2026-12-20T17:15:00Z"
+  },
+  "FV 6346|2026-12-20T17:55:00Z": {
+   "number": "FV 6346",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T17:55:00Z",
+   "actual": "2026-12-20T17:55:00Z"
+  },
+  "SU 1325|2026-12-20T17:40:00Z": {
+   "number": "SU 1325",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-20T17:40:00Z",
+   "actual": "2026-12-20T17:59:00Z"
+  },
+  "5N 508|2026-12-20T18:00:00Z": {
+   "number": "5N 508",
+   "airline": "Smartavia",
+   "to": "Saint-Petersburg",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T18:00:00Z",
+   "actual": "2026-12-20T18:00:00Z"
+  },
+  "DP 5856|2026-12-20T18:45:00Z": {
+   "number": "DP 5856",
+   "airline": "Pobeda",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-20T18:45:00Z",
+   "actual": "2026-12-20T18:45:00Z"
   }
  },
  "fetched": [
@@ -193,6 +233,7 @@
   "2026-12-20T10:07:26Z",
   "2026-12-20T12:07:42Z",
   "2026-12-20T14:07:26Z",
-  "2026-12-20T16:07:27Z"
+  "2026-12-20T16:07:27Z",
+  "2026-12-20T18:07:29Z"
  ]
 }
