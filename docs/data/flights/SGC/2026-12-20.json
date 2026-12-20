@@ -11,10 +11,41 @@
    "status": "Departed",
    "scheduled": "2026-12-19T21:00:00Z",
    "actual": "2026-12-19T21:20:00Z"
+  },
+  "DP 502|2026-12-20T00:05:00Z": {
+   "number": "DP 502",
+   "airline": "Pobeda",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T00:05:00Z",
+   "actual": "2026-12-20T00:05:00Z"
+  },
+  "FV 6514|2026-12-19T23:30:00Z": {
+   "number": "FV 6514",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-19T23:30:00Z",
+   "actual": "2026-12-20T00:15:00Z"
+  },
+  "FV 6442|2026-12-20T00:10:00Z": {
+   "number": "FV 6442",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T00:10:00Z",
+   "actual": "2026-12-20T00:35:00Z"
   }
  },
  "fetched": [
   "2026-12-19T20:07:29Z",
-  "2026-12-19T22:07:27Z"
+  "2026-12-19T22:07:27Z",
+  "2026-12-20T00:07:29Z"
  ]
 }

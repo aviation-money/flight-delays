@@ -18,9 +18,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-19T20:40:00Z",
-   "actual": "2026-12-19T21:10:00Z"
+   "actual": "2026-12-19T22:04:00Z"
   },
   "ZF 4323|2026-12-19T22:05:00Z": {
    "number": "ZF 4323",
@@ -28,13 +28,24 @@
    "to": "HRI",
    "to_name": "Mattala",
    "model": "Boeing 767-300",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-19T22:05:00Z",
-   "actual": "2026-12-19T22:05:00Z"
+   "actual": "2026-12-19T22:48:00Z"
+  },
+  "RT 9992|2026-12-19T23:50:00Z": {
+   "number": "RT 9992",
+   "airline": "UVT Aero",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Bombardier CRJ200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T23:50:00Z",
+   "actual": "2026-12-19T23:50:00Z"
   }
  },
  "fetched": [
   "2026-12-19T20:07:29Z",
-  "2026-12-19T22:07:27Z"
+  "2026-12-19T22:07:27Z",
+  "2026-12-20T00:07:29Z"
  ]
 }

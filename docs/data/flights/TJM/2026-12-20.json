@@ -8,13 +8,44 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-19T22:30:00Z",
-   "actual": "2026-12-19T22:30:00Z"
+   "actual": "2026-12-19T23:09:00Z"
+  },
+  "4G 485|2026-12-19T23:20:00Z": {
+   "number": "4G 485",
+   "airline": "Gazpromavia",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-19T23:20:00Z",
+   "actual": "2026-12-20T00:10:00Z"
+  },
+  "FV 6452|2026-12-20T00:45:00Z": {
+   "number": "FV 6452",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T00:45:00Z",
+   "actual": "2026-12-20T00:45:00Z"
+  },
+  "UT 541|2026-12-20T00:50:00Z": {
+   "number": "UT 541",
+   "airline": "UTAir",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T00:50:00Z",
+   "actual": "2026-12-20T00:50:00Z"
   }
  },
  "fetched": [
   "2026-12-19T20:07:29Z",
-  "2026-12-19T22:07:27Z"
+  "2026-12-19T22:07:27Z",
+  "2026-12-20T00:07:29Z"
  ]
 }

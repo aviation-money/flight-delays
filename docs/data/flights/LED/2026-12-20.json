@@ -88,9 +88,9 @@
    "to": "PEE",
    "to_name": "Perm",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-19T22:10:00Z",
-   "actual": "2026-12-19T22:10:00Z"
+   "actual": "2026-12-19T22:31:00Z"
   },
   "5N 501|2026-12-19T22:30:00Z": {
    "number": "5N 501",
@@ -98,12 +98,53 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-19T22:30:00Z",
-   "actual": "2026-12-19T22:30:00Z"
+   "actual": "2026-12-19T22:21:00Z"
+  },
+  "TK 404|2026-12-19T23:10:00Z": {
+   "number": "TK 404",
+   "airline": "Turkish",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-19T23:10:00Z",
+   "actual": "2026-12-19T22:54:00Z"
+  },
+  "PC 397|2026-12-19T23:30:00Z": {
+   "number": "PC 397",
+   "airline": "Pegasus",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Airbus A321 NEO",
+   "status": "Departed",
+   "scheduled": "2026-12-19T23:30:00Z",
+   "actual": "2026-12-19T23:41:00Z"
+  },
+  "YC 946|2026-12-20T00:20:00Z": {
+   "number": "YC 946",
+   "airline": "Yamal",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T00:20:00Z",
+   "actual": "2026-12-20T00:20:00Z"
+  },
+  "VF 292|2026-12-20T00:35:00Z": {
+   "number": "VF 292",
+   "airline": "AJet",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Boeing 737 MAX 8",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T00:35:00Z",
+   "actual": "2026-12-20T00:35:00Z"
   }
  },
  "fetched": [
-  "2026-12-19T22:07:27Z"
+  "2026-12-19T22:07:27Z",
+  "2026-12-20T00:07:29Z"
  ]
 }

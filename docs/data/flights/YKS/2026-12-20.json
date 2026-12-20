@@ -8,9 +8,9 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-19T21:25:00Z",
-   "actual": "2026-12-19T21:45:00Z"
+   "actual": "2026-12-19T22:28:00Z"
   },
   "S7 5262|2026-12-19T22:10:00Z": {
    "number": "S7 5262",
@@ -18,15 +18,56 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-19T22:10:00Z",
-   "actual": "2026-12-19T22:10:00Z"
+   "actual": "2026-12-19T23:08:00Z"
+  },
+  "S7 3008|2026-12-19T23:15:00Z": {
+   "number": "S7 3008",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Delayed",
+   "scheduled": "2026-12-19T23:15:00Z",
+   "actual": "2026-12-19T23:40:00Z"
+  },
+  "SU 1751|2026-12-19T23:55:00Z": {
+   "number": "SU 1751",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-19T23:55:00Z",
+   "actual": "2026-12-19T23:55:00Z"
+  },
+  "R3 467|2026-12-20T00:30:00Z": {
+   "number": "R3 467",
+   "airline": "Yakutia",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-20T00:30:00Z",
+   "actual": "2026-12-20T00:30:00Z"
+  },
+  "S7 6208|2026-12-20T00:40:00Z": {
+   "number": "S7 6208",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-20T00:40:00Z",
+   "actual": "2026-12-20T00:40:00Z"
   }
  },
  "fetched": [
   "2026-12-19T16:07:32Z",
   "2026-12-19T18:07:30Z",
   "2026-12-19T20:07:29Z",
-  "2026-12-19T22:07:27Z"
+  "2026-12-19T22:07:27Z",
+  "2026-12-20T00:07:29Z"
  ]
 }
