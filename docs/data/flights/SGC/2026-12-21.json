@@ -8,9 +8,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Expected",
    "scheduled": "2026-12-20T20:10:00Z",
-   "actual": "2026-12-20T20:10:00Z"
+   "actual": "2026-12-20T22:10:00Z"
   },
   "UT 407|2026-12-20T20:20:00Z": {
    "number": "UT 407",
@@ -18,12 +18,23 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T20:20:00Z",
-   "actual": "2026-12-20T20:20:00Z"
+   "actual": "2026-12-20T21:47:00Z"
+  },
+  "UT 431|2026-12-20T21:00:00Z": {
+   "number": "UT 431",
+   "airline": "UTAir",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-20T21:00:00Z",
+   "actual": "2026-12-20T21:45:00Z"
   }
  },
  "fetched": [
-  "2026-12-20T20:07:25Z"
+  "2026-12-20T20:07:25Z",
+  "2026-12-20T22:07:29Z"
  ]
 }
