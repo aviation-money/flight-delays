@@ -48,9 +48,29 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Bombardier CRJ200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T08:35:00Z",
-   "actual": "2026-12-20T08:35:00Z"
+   "actual": "2026-12-20T09:02:00Z"
+  },
+  "A2 113|2026-12-20T09:10:00Z": {
+   "number": "A2 113",
+   "airline": "A2",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "An-24",
+   "status": "Delayed",
+   "scheduled": "2026-12-20T09:10:00Z",
+   "actual": "2026-12-20T09:10:00Z"
+  },
+  "U6 9502|2026-12-20T02:20:00Z": {
+   "number": "U6 9502",
+   "airline": "Ural",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T02:20:00Z",
+   "actual": "2026-12-20T11:00:00Z"
   }
  },
  "fetched": [
@@ -60,6 +80,7 @@
   "2026-12-20T02:07:28Z",
   "2026-12-20T04:07:27Z",
   "2026-12-20T06:07:30Z",
-  "2026-12-20T08:07:26Z"
+  "2026-12-20T08:07:26Z",
+  "2026-12-20T10:07:26Z"
  ]
 }

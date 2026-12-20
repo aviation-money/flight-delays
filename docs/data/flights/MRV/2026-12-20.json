@@ -108,9 +108,69 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T07:15:00Z",
-   "actual": "2026-12-20T08:00:00Z"
+   "actual": "2026-12-20T09:18:00Z"
+  },
+  "SU 1311|2026-12-20T09:10:00Z": {
+   "number": "SU 1311",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-20T09:10:00Z",
+   "actual": "2026-12-20T09:11:00Z"
+  },
+  "DP 6914|2026-12-20T09:20:00Z": {
+   "number": "DP 6914",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-20T09:20:00Z",
+   "actual": "2026-12-20T09:44:00Z"
+  },
+  "FV 6356|2026-12-20T10:20:00Z": {
+   "number": "FV 6356",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T10:20:00Z",
+   "actual": "2026-12-20T10:20:00Z"
+  },
+  "A4 6153|2026-12-20T09:00:00Z": {
+   "number": "A4 6153",
+   "airline": "Azimuth",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-20T09:00:00Z",
+   "actual": "2026-12-20T10:30:00Z"
+  },
+  "A4 1128|2026-12-20T10:35:00Z": {
+   "number": "A4 1128",
+   "airline": "Azimuth",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-20T10:35:00Z",
+   "actual": "2026-12-20T10:35:00Z"
+  },
+  "SU 1345|2026-12-20T11:00:00Z": {
+   "number": "SU 1345",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T11:00:00Z",
+   "actual": "2026-12-20T11:00:00Z"
   }
  },
  "fetched": [
@@ -119,6 +179,7 @@
   "2026-12-20T02:07:28Z",
   "2026-12-20T04:07:27Z",
   "2026-12-20T06:07:30Z",
-  "2026-12-20T08:07:26Z"
+  "2026-12-20T08:07:26Z",
+  "2026-12-20T10:07:26Z"
  ]
 }

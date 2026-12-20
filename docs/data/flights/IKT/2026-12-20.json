@@ -398,7 +398,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-20T05:10:00Z",
    "actual": null
   },
@@ -458,8 +458,18 @@
    "to": "UBN",
    "to_name": "Ulaan Baatar",
    "model": "Bombardier CRJ",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-20T07:45:00Z",
+   "actual": null
+  },
+  "CA 870|2026-12-20T10:00:00Z": {
+   "number": "CA 870",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-20T10:00:00Z",
    "actual": null
   }
  },
@@ -472,6 +482,7 @@
   "2026-12-20T02:07:28Z",
   "2026-12-20T04:07:27Z",
   "2026-12-20T06:07:30Z",
-  "2026-12-20T08:07:26Z"
+  "2026-12-20T08:07:26Z",
+  "2026-12-20T10:07:26Z"
  ]
 }

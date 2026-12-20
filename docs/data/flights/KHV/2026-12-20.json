@@ -238,9 +238,39 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus Industrie А320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-20T08:30:00Z",
-   "actual": "2026-12-20T08:30:00Z"
+   "actual": "2026-12-20T08:52:00Z"
+  },
+  "IO 109|2026-12-20T09:10:00Z": {
+   "number": "IO 109",
+   "airline": "IrAero",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-20T09:10:00Z",
+   "actual": "2026-12-20T09:25:00Z"
+  },
+  "HZ 5642|2026-12-20T09:25:00Z": {
+   "number": "HZ 5642",
+   "airline": "Aurora",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-20T09:25:00Z",
+   "actual": "2026-12-20T09:37:00Z"
+  },
+  "FV 6280|2026-12-20T10:20:00Z": {
+   "number": "FV 6280",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 747-400",
+   "status": "Canceled",
+   "scheduled": "2026-12-20T10:20:00Z",
+   "actual": "2026-12-20T10:20:00Z"
   }
  },
  "fetched": [
@@ -253,6 +283,7 @@
   "2026-12-20T02:07:28Z",
   "2026-12-20T04:07:27Z",
   "2026-12-20T06:07:30Z",
-  "2026-12-20T08:07:26Z"
+  "2026-12-20T08:07:26Z",
+  "2026-12-20T10:07:26Z"
  ]
 }

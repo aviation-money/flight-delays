@@ -61,6 +61,36 @@
    "status": "Departed",
    "scheduled": "2026-12-20T03:10:00Z",
    "actual": "2026-12-20T03:10:00Z"
+  },
+  "FV 6434|2026-12-20T07:50:00Z": {
+   "number": "FV 6434",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T07:50:00Z",
+   "actual": "2026-12-20T09:50:00Z"
+  },
+  "RT 542|2026-12-20T10:30:00Z": {
+   "number": "RT 542",
+   "airline": "UVT Aero",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Bombardier",
+   "status": "Expected",
+   "scheduled": "2026-12-20T10:30:00Z",
+   "actual": "2026-12-20T10:30:00Z"
+  },
+  "SU 1203|2026-12-20T11:00:00Z": {
+   "number": "SU 1203",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T11:00:00Z",
+   "actual": "2026-12-20T11:00:00Z"
   }
  },
  "fetched": [
@@ -70,6 +100,7 @@
   "2026-12-20T02:07:28Z",
   "2026-12-20T04:07:27Z",
   "2026-12-20T06:07:30Z",
-  "2026-12-20T08:07:26Z"
+  "2026-12-20T08:07:26Z",
+  "2026-12-20T10:07:26Z"
  ]
 }

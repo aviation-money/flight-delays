@@ -118,9 +118,39 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Bombardier CRJ",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T09:00:00Z",
-   "actual": "2026-12-20T09:00:00Z"
+   "actual": "2026-12-20T09:02:00Z"
+  },
+  "UT 542|2026-12-20T09:45:00Z": {
+   "number": "UT 542",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-20T09:45:00Z",
+   "actual": "2026-12-20T09:50:00Z"
+  },
+  "YC 377|2026-12-20T09:30:00Z": {
+   "number": "YC 377",
+   "airline": "Yamal",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T09:30:00Z",
+   "actual": "2026-12-20T09:50:00Z"
+  },
+  "4G 706|2026-12-20T10:30:00Z": {
+   "number": "4G 706",
+   "airline": "Gazpromavia",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T10:30:00Z",
+   "actual": "2026-12-20T10:30:00Z"
   }
  },
  "fetched": [
@@ -130,6 +160,7 @@
   "2026-12-20T02:07:28Z",
   "2026-12-20T04:07:27Z",
   "2026-12-20T06:07:30Z",
-  "2026-12-20T08:07:26Z"
+  "2026-12-20T08:07:26Z",
+  "2026-12-20T10:07:26Z"
  ]
 }
