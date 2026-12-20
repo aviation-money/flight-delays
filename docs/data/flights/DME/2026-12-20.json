@@ -157,7 +157,7 @@
    "airline": "S7",
    "to": "AYT",
    "to_name": "Antalya",
-   "model": "Airbus A320-200",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-20T07:15:00Z",
    "actual": "2026-12-20T07:24:00Z"
@@ -328,9 +328,9 @@
    "to": "BSZ",
    "to_name": "Bishkek",
    "model": "Boeing 737-300",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T09:30:00Z",
-   "actual": "2026-12-20T09:30:00Z"
+   "actual": "2026-12-20T10:07:00Z"
   },
   "S7 2501|2026-12-20T09:35:00Z": {
    "number": "S7 2501",
@@ -338,9 +338,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T09:35:00Z",
-   "actual": "2026-12-20T09:35:00Z"
+   "actual": "2026-12-20T10:09:00Z"
   },
   "U6 143|2026-12-20T10:00:00Z": {
    "number": "U6 143",
@@ -348,9 +348,9 @@
    "to": "Sukhum",
    "to_name": "Sukhum",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T10:00:00Z",
-   "actual": "2026-12-20T10:00:00Z"
+   "actual": "2026-12-20T10:23:00Z"
   },
   "HH 716|2026-12-20T10:40:00Z": {
    "number": "HH 716",
@@ -368,9 +368,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320-200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T10:40:00Z",
-   "actual": "2026-12-20T10:40:00Z"
+   "actual": "2026-12-20T11:55:00Z"
   },
   "S7 2167|2026-12-20T10:50:00Z": {
    "number": "S7 2167",
@@ -378,9 +378,79 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Airbus A320-200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T10:50:00Z",
-   "actual": "2026-12-20T10:50:00Z"
+   "actual": "2026-12-20T10:57:00Z"
+  },
+  "S7 1211|2026-12-20T11:10:00Z": {
+   "number": "S7 1211",
+   "airline": "S7",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Airbus A320-200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T11:10:00Z",
+   "actual": "2026-12-20T11:10:00Z"
+  },
+  "S7 2507|2026-12-20T11:25:00Z": {
+   "number": "S7 2507",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T11:25:00Z",
+   "actual": "2026-12-20T11:25:00Z"
+  },
+  "S7 1165|2026-12-20T12:10:00Z": {
+   "number": "S7 1165",
+   "airline": "S7",
+   "to": "IJK",
+   "to_name": "Izhevsk",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T12:10:00Z",
+   "actual": "2026-12-20T12:10:00Z"
+  },
+  "G9 951|2026-12-20T12:20:00Z": {
+   "number": "G9 951",
+   "airline": "Air Arabia",
+   "to": "SHJ",
+   "to_name": "Sharjah",
+   "model": "Airbus A321-200 (Sharklets)",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T12:20:00Z",
+   "actual": "2026-12-20T12:20:00Z"
+  },
+  "MS 730|2026-12-20T12:45:00Z": {
+   "number": "MS 730",
+   "airline": "EgyptAir",
+   "to": "CAI",
+   "to_name": "Cairo",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T12:45:00Z",
+   "actual": "2026-12-20T12:45:00Z"
+  },
+  "S7 1015|2026-12-20T13:00:00Z": {
+   "number": "S7 1015",
+   "airline": "S7",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T13:00:00Z",
+   "actual": "2026-12-20T13:00:00Z"
+  },
+  "RJ 321|2026-12-20T13:05:00Z": {
+   "number": "RJ 321",
+   "airline": "Royal Jordanian",
+   "to": "AQJ",
+   "to_name": "Aqaba",
+   "model": "Airbus A320 NEO",
+   "status": "Unknown",
+   "scheduled": "2026-12-20T13:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -390,6 +460,7 @@
   "2026-12-20T04:07:27Z",
   "2026-12-20T06:07:30Z",
   "2026-12-20T08:07:26Z",
-  "2026-12-20T10:07:26Z"
+  "2026-12-20T10:07:26Z",
+  "2026-12-20T12:07:42Z"
  ]
 }

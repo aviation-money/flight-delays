@@ -265,12 +265,32 @@
   "FV 6280|2026-12-20T10:20:00Z": {
    "number": "FV 6280",
    "airline": "Rossiya",
-   "to": "SVO",
+   "to": "Moscow",
    "to_name": "Moscow",
    "model": "Boeing 747-400",
    "status": "Canceled",
    "scheduled": "2026-12-20T10:20:00Z",
    "actual": "2026-12-20T10:20:00Z"
+  },
+  "HZ 5601|2026-12-20T09:00:00Z": {
+   "number": "HZ 5601",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-20T09:00:00Z",
+   "actual": "2026-12-20T11:31:00Z"
+  },
+  "HZ 5640|2026-12-20T09:05:00Z": {
+   "number": "HZ 5640",
+   "airline": "Aurora",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-20T09:05:00Z",
+   "actual": "2026-12-20T11:37:00Z"
   }
  },
  "fetched": [
@@ -284,6 +304,7 @@
   "2026-12-20T04:07:27Z",
   "2026-12-20T06:07:30Z",
   "2026-12-20T08:07:26Z",
-  "2026-12-20T10:07:26Z"
+  "2026-12-20T10:07:26Z",
+  "2026-12-20T12:07:42Z"
  ]
 }

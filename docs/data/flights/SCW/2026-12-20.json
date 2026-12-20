@@ -28,9 +28,9 @@
    "to": "Ukhta",
    "to_name": "Ukhta",
    "model": "SSJ 100-95",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-20T05:00:00Z",
-   "actual": "2026-12-20T05:00:00Z"
+   "actual": "2026-12-20T11:00:00Z"
   },
   "FV 6588|2026-12-20T07:35:00Z": {
    "number": "FV 6588",
@@ -40,7 +40,17 @@
    "model": "SSJ 100-95",
    "status": "Departed",
    "scheduled": "2026-12-20T07:35:00Z",
-   "actual": "2026-12-20T09:05:00Z"
+   "actual": "2026-12-20T10:54:00Z"
+  },
+  "FV 6388|2026-12-20T11:10:00Z": {
+   "number": "FV 6388",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "SSJ 100-95",
+   "status": "Departed",
+   "scheduled": "2026-12-20T11:10:00Z",
+   "actual": "2026-12-20T11:10:00Z"
   }
  },
  "fetched": [
@@ -50,6 +60,7 @@
   "2026-12-20T04:07:27Z",
   "2026-12-20T06:07:30Z",
   "2026-12-20T08:07:26Z",
-  "2026-12-20T10:07:26Z"
+  "2026-12-20T10:07:26Z",
+  "2026-12-20T12:07:42Z"
  ]
 }
