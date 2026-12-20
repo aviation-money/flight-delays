@@ -367,7 +367,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-8LJ",
    "status": "Departed",
    "scheduled": "2026-12-20T14:05:00Z",
    "actual": "2026-12-20T16:37:00Z"
@@ -378,9 +378,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T15:05:00Z",
-   "actual": "2026-12-20T17:25:00Z"
+   "actual": "2026-12-20T17:40:00Z"
   },
   "UT 482|2026-12-20T16:50:00Z": {
    "number": "UT 482",
@@ -398,9 +398,9 @@
    "to": "MCX",
    "to_name": "Makhachkala",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T17:45:00Z",
-   "actual": "2026-12-20T17:45:00Z"
+   "actual": "2026-12-20T18:00:00Z"
   },
   "A4 6031|2026-12-20T17:30:00Z": {
    "number": "A4 6031",
@@ -408,9 +408,39 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-20T17:30:00Z",
-   "actual": "2026-12-20T19:00:00Z"
+   "actual": "2026-12-20T19:10:00Z"
+  },
+  "HY 646|2026-12-20T19:20:00Z": {
+   "number": "HY 646",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-20T19:20:00Z",
+   "actual": "2026-12-20T19:35:00Z"
+  },
+  "A4 6149|2026-12-20T19:15:00Z": {
+   "number": "A4 6149",
+   "airline": "Azimuth",
+   "to": "REN",
+   "to_name": "Orenburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-20T19:15:00Z",
+   "actual": "2026-12-20T19:49:00Z"
+  },
+  "SU 2816|2026-12-20T20:55:00Z": {
+   "number": "SU 2816",
+   "airline": "Aeroflot",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T20:55:00Z",
+   "actual": "2026-12-20T20:55:00Z"
   }
  },
  "fetched": [
@@ -424,6 +454,7 @@
   "2026-12-20T12:07:42Z",
   "2026-12-20T14:07:26Z",
   "2026-12-20T16:07:27Z",
-  "2026-12-20T18:07:29Z"
+  "2026-12-20T18:07:29Z",
+  "2026-12-20T20:07:25Z"
  ]
 }

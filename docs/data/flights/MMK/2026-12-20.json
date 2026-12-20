@@ -188,9 +188,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T17:55:00Z",
-   "actual": "2026-12-20T17:55:00Z"
+   "actual": "2026-12-20T18:09:00Z"
   },
   "SU 1325|2026-12-20T17:40:00Z": {
    "number": "SU 1325",
@@ -221,6 +221,16 @@
    "status": "Expected",
    "scheduled": "2026-12-20T18:45:00Z",
    "actual": "2026-12-20T18:45:00Z"
+  },
+  "DP 6856|2026-12-20T18:45:00Z": {
+   "number": "DP 6856",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T18:45:00Z",
+   "actual": "2026-12-20T20:10:00Z"
   }
  },
  "fetched": [
@@ -234,6 +244,7 @@
   "2026-12-20T12:07:42Z",
   "2026-12-20T14:07:26Z",
   "2026-12-20T16:07:27Z",
-  "2026-12-20T18:07:29Z"
+  "2026-12-20T18:07:29Z",
+  "2026-12-20T20:07:25Z"
  ]
 }
