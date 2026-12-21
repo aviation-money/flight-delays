@@ -118,9 +118,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T01:35:00Z",
-   "actual": "2026-12-21T01:50:00Z"
+   "actual": "2026-12-21T02:30:00Z"
   },
   "DP 436|2026-12-21T02:00:00Z": {
    "number": "DP 436",
@@ -128,9 +128,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T02:00:00Z",
-   "actual": "2026-12-21T02:00:00Z"
+   "actual": "2026-12-21T02:01:00Z"
   },
   "5N 592|2026-12-21T02:15:00Z": {
    "number": "5N 592",
@@ -138,9 +138,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-700",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T02:15:00Z",
-   "actual": "2026-12-21T02:15:00Z"
+   "actual": "2026-12-21T02:19:00Z"
   },
   "4G 9657|2026-12-21T01:55:00Z": {
    "number": "4G 9657",
@@ -150,7 +150,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "CheckIn",
    "scheduled": "2026-12-21T01:55:00Z",
-   "actual": "2026-12-21T02:30:00Z"
+   "actual": "2026-12-21T05:00:00Z"
   },
   "SU 1261|2026-12-21T02:55:00Z": {
    "number": "SU 1261",
@@ -158,9 +158,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-21T02:55:00Z",
-   "actual": "2026-12-21T02:55:00Z"
+   "actual": "2026-12-21T03:27:00Z"
   },
   "UT 364|2026-12-21T03:00:00Z": {
    "number": "UT 364",
@@ -168,9 +168,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-21T03:00:00Z",
-   "actual": "2026-12-21T03:00:00Z"
+   "actual": "2026-12-21T03:33:00Z"
   },
   "Y7 4705|2026-12-21T00:20:00Z": {
    "number": "Y7 4705",
@@ -178,15 +178,26 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-21T00:20:00Z",
-   "actual": "2026-12-21T03:00:00Z"
+   "actual": "2026-12-21T04:10:00Z"
+  },
+  "UT 106|2026-12-21T04:05:00Z": {
+   "number": "UT 106",
+   "airline": "UTAir",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-21T04:05:00Z",
+   "actual": "2026-12-21T04:05:00Z"
   }
  },
  "fetched": [
   "2026-12-20T20:07:25Z",
   "2026-12-20T22:07:29Z",
   "2026-12-21T00:07:27Z",
-  "2026-12-21T02:07:28Z"
+  "2026-12-21T02:07:28Z",
+  "2026-12-21T04:07:43Z"
  ]
 }
