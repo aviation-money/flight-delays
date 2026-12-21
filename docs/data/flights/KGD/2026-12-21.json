@@ -258,7 +258,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T15:15:00Z",
    "actual": "2026-12-21T15:40:00Z"
   },
@@ -268,7 +268,7 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T15:50:00Z",
    "actual": "2026-12-21T15:50:00Z"
   },
@@ -278,7 +278,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T15:15:00Z",
    "actual": "2026-12-21T15:50:00Z"
   },
@@ -337,10 +337,10 @@
    "airline": "Ural",
    "to": "DME",
    "to_name": "Moscow",
-   "model": "Airbus A321",
-   "status": "GateClosed",
+   "model": "Airbus A321-100/200",
+   "status": "Departed",
    "scheduled": "2026-12-21T17:55:00Z",
-   "actual": "2026-12-21T17:55:00Z"
+   "actual": "2026-12-21T18:05:00Z"
   },
   "DP 264|2026-12-21T17:45:00Z": {
    "number": "DP 264",
@@ -358,9 +358,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-21T18:25:00Z",
-   "actual": "2026-12-21T18:35:00Z"
+   "actual": "2026-12-21T18:57:00Z"
   }
  },
  "fetched": [
@@ -374,6 +374,7 @@
   "2026-12-21T12:07:31Z",
   "2026-12-21T14:07:31Z",
   "2026-12-21T16:07:32Z",
-  "2026-12-21T18:07:30Z"
+  "2026-12-21T18:07:30Z",
+  "2026-12-21T20:07:50Z"
  ]
 }

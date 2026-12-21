@@ -328,9 +328,9 @@
    "to": "SKX",
    "to_name": "Saransk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T17:40:00Z",
-   "actual": "2026-12-21T17:40:00Z"
+   "actual": "2026-12-21T18:10:00Z"
   },
   "A4 6111|2026-12-21T17:45:00Z": {
    "number": "A4 6111",
@@ -338,9 +338,9 @@
    "to": "MCX",
    "to_name": "Makhachkala",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T17:45:00Z",
-   "actual": "2026-12-21T17:45:00Z"
+   "actual": "2026-12-21T18:06:00Z"
   },
   "A4 6131|2026-12-21T18:05:00Z": {
    "number": "A4 6131",
@@ -348,9 +348,29 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T18:05:00Z",
-   "actual": "2026-12-21T18:05:00Z"
+   "actual": "2026-12-21T18:34:00Z"
+  },
+  "A4 6119|2026-12-21T17:35:00Z": {
+   "number": "A4 6119",
+   "airline": "Azimuth",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-21T17:35:00Z",
+   "actual": "2026-12-21T19:35:00Z"
+  },
+  "A4 6133|2026-12-21T19:10:00Z": {
+   "number": "A4 6133",
+   "airline": "Azimuth",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-21T19:10:00Z",
+   "actual": "2026-12-21T20:40:00Z"
   }
  },
  "fetched": [
@@ -364,6 +384,7 @@
   "2026-12-21T12:07:31Z",
   "2026-12-21T14:07:31Z",
   "2026-12-21T16:07:32Z",
-  "2026-12-21T18:07:30Z"
+  "2026-12-21T18:07:30Z",
+  "2026-12-21T20:07:50Z"
  ]
 }
