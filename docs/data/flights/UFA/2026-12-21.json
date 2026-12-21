@@ -348,9 +348,49 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-700",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-21T12:25:00Z",
-   "actual": "2026-12-21T12:25:00Z"
+   "actual": "2026-12-21T12:34:00Z"
+  },
+  "VJ 5229|2026-12-21T13:15:00Z": {
+   "number": "VJ 5229",
+   "airline": "VietJetAir",
+   "to": "CXR",
+   "to_name": "Nha Trang",
+   "model": "Airbus A330-300",
+   "status": "Departed",
+   "scheduled": "2026-12-21T13:15:00Z",
+   "actual": "2026-12-21T13:23:00Z"
+  },
+  "N4 254|2026-12-21T13:25:00Z": {
+   "number": "N4 254",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-21T13:25:00Z",
+   "actual": "2026-12-21T13:27:00Z"
+  },
+  "Y7 4703|2026-12-21T09:15:00Z": {
+   "number": "Y7 4703",
+   "airline": "NordStar",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-21T09:15:00Z",
+   "actual": "2026-12-21T14:25:00Z"
+  },
+  "S7 5048|2026-12-21T14:55:00Z": {
+   "number": "S7 5048",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-21T14:55:00Z",
+   "actual": "2026-12-21T14:55:00Z"
   }
  },
  "fetched": [
@@ -362,6 +402,7 @@
   "2026-12-21T06:07:29Z",
   "2026-12-21T08:07:31Z",
   "2026-12-21T10:07:31Z",
-  "2026-12-21T12:07:31Z"
+  "2026-12-21T12:07:31Z",
+  "2026-12-21T14:07:31Z"
  ]
 }

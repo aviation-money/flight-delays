@@ -68,13 +68,23 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-21T13:00:00Z",
-   "actual": "2026-12-21T13:00:00Z"
+   "actual": "2026-12-21T13:18:00Z"
   },
   "А2 49278|2026-12-21T13:00:00Z": {
    "number": "А2 49278",
    "airline": "A247",
+   "to": "Tyumen Roshchino",
+   "to_name": "Tyumen Roshchino",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-21T13:00:00Z",
+   "actual": "2026-12-21T13:00:00Z"
+  },
+  "RA 49278|2026-12-21T13:00:00Z": {
+   "number": "RA 49278",
+   "airline": "Nepal",
    "to": "Tyumen Roshchino",
    "to_name": "Tyumen Roshchino",
    "model": "An-24",
@@ -91,6 +101,7 @@
   "2026-12-21T06:07:29Z",
   "2026-12-21T08:07:31Z",
   "2026-12-21T10:07:31Z",
-  "2026-12-21T12:07:31Z"
+  "2026-12-21T12:07:31Z",
+  "2026-12-21T14:07:31Z"
  ]
 }

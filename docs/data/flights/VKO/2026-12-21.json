@@ -648,9 +648,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-21T07:20:00Z",
-   "actual": "2026-12-21T12:00:00Z"
+   "actual": "2026-12-21T11:56:00Z"
   },
   "DV 1002|2026-12-21T08:30:00Z": {
    "number": "DV 1002",
@@ -757,8 +757,8 @@
    "airline": "Pegasus",
    "to": "AYT",
    "to_name": "Antalya",
-   "model": "Airbus A320 NEO",
-   "status": "Boarding",
+   "model": "Airbus A321 (Sharklets)",
+   "status": "Departed",
    "scheduled": "2026-12-21T12:20:00Z",
    "actual": "2026-12-21T12:20:00Z"
   },
@@ -768,9 +768,9 @@
    "to": "ULV",
    "to_name": "Ulyanovsk",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T12:20:00Z",
-   "actual": "2026-12-21T12:20:00Z"
+   "actual": "2026-12-21T12:32:00Z"
   },
   "FV 6028|2026-12-21T12:30:00Z": {
    "number": "FV 6028",
@@ -778,9 +778,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100-95",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-21T12:30:00Z",
-   "actual": "2026-12-21T12:30:00Z"
+   "actual": "2026-12-21T12:48:00Z"
   },
   "FV 6140|2026-12-21T12:30:00Z": {
    "number": "FV 6140",
@@ -788,9 +788,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-21T12:30:00Z",
-   "actual": "2026-12-21T12:30:00Z"
+   "actual": "2026-12-21T13:07:00Z"
   },
   "FZ 990|2026-12-21T12:00:00Z": {
    "number": "FZ 990",
@@ -798,9 +798,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737 MAX 8",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-21T12:00:00Z",
-   "actual": "2026-12-21T12:30:00Z"
+   "actual": "2026-12-21T13:18:00Z"
   },
   "UT 179|2026-12-21T12:45:00Z": {
    "number": "UT 179",
@@ -808,9 +808,9 @@
    "to": "UCT",
    "to_name": "Ukhta",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-21T12:45:00Z",
-   "actual": "2026-12-21T12:45:00Z"
+   "actual": "2026-12-21T13:06:00Z"
   },
   "6R 544|2026-12-21T12:45:00Z": {
    "number": "6R 544",
@@ -818,9 +818,59 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-21T12:45:00Z",
-   "actual": "2026-12-21T12:45:00Z"
+   "actual": "2026-12-21T13:13:00Z"
+  },
+  "DP 191|2026-12-21T13:25:00Z": {
+   "number": "DP 191",
+   "airline": "Pobeda",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-21T13:25:00Z",
+   "actual": "2026-12-21T13:41:00Z"
+  },
+  "FV 6032|2026-12-21T14:00:00Z": {
+   "number": "FV 6032",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "GateClosed",
+   "scheduled": "2026-12-21T14:00:00Z",
+   "actual": "2026-12-21T14:00:00Z"
+  },
+  "B2 980|2026-12-21T14:15:00Z": {
+   "number": "B2 980",
+   "airline": "Belavia",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Boeing 737-300",
+   "status": "Boarding",
+   "scheduled": "2026-12-21T14:15:00Z",
+   "actual": "2026-12-21T14:15:00Z"
+  },
+  "PC 389|2026-12-21T14:25:00Z": {
+   "number": "PC 389",
+   "airline": "Pegasus",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Airbus A321 NEO",
+   "status": "Boarding",
+   "scheduled": "2026-12-21T14:25:00Z",
+   "actual": "2026-12-21T14:25:00Z"
+  },
+  "A4 7007|2026-12-21T14:30:00Z": {
+   "number": "A4 7007",
+   "airline": "Azimuth",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Boarding",
+   "scheduled": "2026-12-21T14:30:00Z",
+   "actual": "2026-12-21T14:30:00Z"
   }
  },
  "fetched": [
@@ -831,6 +881,7 @@
   "2026-12-21T06:07:29Z",
   "2026-12-21T08:07:31Z",
   "2026-12-21T10:07:31Z",
-  "2026-12-21T12:07:31Z"
+  "2026-12-21T12:07:31Z",
+  "2026-12-21T14:07:31Z"
  ]
 }
