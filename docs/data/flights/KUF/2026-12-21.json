@@ -208,9 +208,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Bombardier CRJ200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-21T16:00:00Z",
-   "actual": "2026-12-21T16:30:00Z"
+   "actual": "2026-12-21T16:37:00Z"
   },
   "S7 1074|2026-12-21T16:50:00Z": {
    "number": "S7 1074",
@@ -218,7 +218,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-21T16:50:00Z",
    "actual": "2026-12-21T16:50:00Z"
   },
@@ -228,9 +228,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-21T16:55:00Z",
    "actual": "2026-12-21T16:55:00Z"
+  },
+  "SU 1217|2026-12-21T18:55:00Z": {
+   "number": "SU 1217",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-21T18:55:00Z",
+   "actual": "2026-12-21T18:55:00Z"
+  },
+  "DP 6584|2026-12-21T19:00:00Z": {
+   "number": "DP 6584",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-21T19:00:00Z",
+   "actual": "2026-12-21T19:00:00Z"
   }
  },
  "fetched": [
@@ -244,6 +264,7 @@
   "2026-12-21T10:07:31Z",
   "2026-12-21T12:07:31Z",
   "2026-12-21T14:07:31Z",
-  "2026-12-21T16:07:32Z"
+  "2026-12-21T16:07:32Z",
+  "2026-12-21T18:07:30Z"
  ]
 }
