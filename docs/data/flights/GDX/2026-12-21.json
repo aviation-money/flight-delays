@@ -8,9 +8,9 @@
    "to": "Susuman",
    "to_name": "Susuman",
    "model": "An-28",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-20T22:00:00Z",
-   "actual": "2026-12-20T22:00:00Z"
+   "actual": "2026-12-20T22:11:00Z"
   },
   "СЛ 81|2026-12-20T22:05:00Z": {
    "number": "СЛ 81",
@@ -18,9 +18,9 @@
    "to": "Omsukchan",
    "to_name": "Omsukchan",
    "model": "An-28",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-20T22:05:00Z",
-   "actual": "2026-12-20T22:30:00Z"
+   "actual": "2026-12-20T23:24:00Z"
   },
   "IO 131|2026-12-20T22:30:00Z": {
    "number": "IO 131",
@@ -28,7 +28,7 @@
    "to": "Severo-Evensk",
    "to_name": "Severo-Evensk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-20T22:30:00Z",
    "actual": "2026-12-20T22:30:00Z"
   },
@@ -38,9 +38,59 @@
    "to": "KPW",
    "to_name": "Keperveem",
    "model": "An-24",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-20T23:00:00Z",
-   "actual": "2026-12-20T23:00:00Z"
+   "actual": "2026-12-20T23:29:00Z"
+  },
+  "S7 5220|2026-12-20T23:10:00Z": {
+   "number": "S7 5220",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-20T23:10:00Z",
+   "actual": "2026-12-20T23:40:00Z"
+  },
+  "IO 9605|2026-12-21T00:00:00Z": {
+   "number": "IO 9605",
+   "airline": "IrAero",
+   "to": "Kupol",
+   "to_name": "Kupol",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-21T00:00:00Z",
+   "actual": "2026-12-21T00:00:00Z"
+  },
+  "IO 9603|2026-12-20T23:15:00Z": {
+   "number": "IO 9603",
+   "airline": "IrAero",
+   "to": "Pevek",
+   "to_name": "Pevek",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-20T23:15:00Z",
+   "actual": "2026-12-21T00:15:00Z"
+  },
+  "IO 9801|2026-12-20T23:30:00Z": {
+   "number": "IO 9801",
+   "airline": "IrAero",
+   "to": "Kupol",
+   "to_name": "Kupol",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-20T23:30:00Z",
+   "actual": "2026-12-21T00:30:00Z"
+  },
+  "IO 9705|2026-12-21T00:30:00Z": {
+   "number": "IO 9705",
+   "airline": "IrAero",
+   "to": "Baimskaya",
+   "to_name": "Baimskaya",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-21T00:30:00Z",
+   "actual": "2026-12-21T00:30:00Z"
   }
  },
  "fetched": [
@@ -48,6 +98,7 @@
   "2026-12-20T16:07:27Z",
   "2026-12-20T18:07:29Z",
   "2026-12-20T20:07:25Z",
-  "2026-12-20T22:07:29Z"
+  "2026-12-20T22:07:29Z",
+  "2026-12-21T00:07:27Z"
  ]
 }

@@ -1,8 +1,20 @@
 {
  "airport": "GOJ",
  "date": "2026-12-21",
- "flights": {},
+ "flights": {
+  "FV 5979|2026-12-20T23:30:00Z": {
+   "number": "FV 5979",
+   "airline": "Rossiya",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-20T23:30:00Z",
+   "actual": "2026-12-21T00:50:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-20T22:07:29Z"
+  "2026-12-20T22:07:29Z",
+  "2026-12-21T00:07:27Z"
  ]
 }

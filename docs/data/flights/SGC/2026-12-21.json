@@ -8,9 +8,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Bombardier CRJ200",
-   "status": "Expected",
+   "status": "CheckIn",
    "scheduled": "2026-12-20T20:10:00Z",
-   "actual": "2026-12-20T22:10:00Z"
+   "actual": "2026-12-21T00:30:00Z"
   },
   "UT 407|2026-12-20T20:20:00Z": {
    "number": "UT 407",
@@ -31,10 +31,31 @@
    "status": "Departed",
    "scheduled": "2026-12-20T21:00:00Z",
    "actual": "2026-12-20T21:45:00Z"
+  },
+  "FV 6514|2026-12-20T23:30:00Z": {
+   "number": "FV 6514",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-20T23:30:00Z",
+   "actual": "2026-12-21T00:04:00Z"
+  },
+  "FV 6442|2026-12-21T00:10:00Z": {
+   "number": "FV 6442",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-21T00:10:00Z",
+   "actual": "2026-12-21T00:10:00Z"
   }
  },
  "fetched": [
   "2026-12-20T20:07:25Z",
-  "2026-12-20T22:07:29Z"
+  "2026-12-20T22:07:29Z",
+  "2026-12-21T00:07:27Z"
  ]
 }
