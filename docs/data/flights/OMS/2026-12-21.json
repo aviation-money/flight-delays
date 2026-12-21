@@ -138,9 +138,9 @@
    "to": "KRR",
    "to_name": "Krasnodar",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T08:45:00Z",
-   "actual": "2026-12-21T08:45:00Z"
+   "actual": "2026-12-21T10:15:00Z"
   },
   "S7 5342|2026-12-21T09:10:00Z": {
    "number": "S7 5342",
@@ -158,9 +158,29 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-21T10:55:00Z",
    "actual": "2026-12-21T10:55:00Z"
+  },
+  "UT 306|2026-12-21T12:00:00Z": {
+   "number": "UT 306",
+   "airline": "UTAir",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-21T12:00:00Z",
+   "actual": "2026-12-21T12:00:00Z"
+  },
+  "S7 5346|2026-12-21T13:05:00Z": {
+   "number": "S7 5346",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "EMB170",
+   "status": "Expected",
+   "scheduled": "2026-12-21T13:05:00Z",
+   "actual": "2026-12-21T13:05:00Z"
   }
  },
  "fetched": [
@@ -172,6 +192,7 @@
   "2026-12-21T04:07:43Z",
   "2026-12-21T06:07:29Z",
   "2026-12-21T08:07:31Z",
-  "2026-12-21T10:07:31Z"
+  "2026-12-21T10:07:31Z",
+  "2026-12-21T12:07:31Z"
  ]
 }

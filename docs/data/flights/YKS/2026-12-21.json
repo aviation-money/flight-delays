@@ -150,7 +150,7 @@
    "model": "Dhc8-300",
    "status": "Delayed",
    "scheduled": "2026-12-21T03:40:00Z",
-   "actual": "2026-12-21T07:15:00Z"
+   "actual": "2026-12-21T12:30:00Z"
   },
   "PI 243|2026-12-21T06:50:00Z": {
    "number": "PI 243",
@@ -190,7 +190,7 @@
    "model": "An-24",
    "status": "Delayed",
    "scheduled": "2026-12-21T07:20:00Z",
-   "actual": "2026-12-21T08:15:00Z"
+   "actual": "2026-12-21T13:00:00Z"
   },
   "IO 285|2026-12-21T08:20:00Z": {
    "number": "IO 285",
@@ -221,6 +221,36 @@
    "status": "Departed",
    "scheduled": "2026-12-21T07:10:00Z",
    "actual": "2026-12-21T09:44:00Z"
+  },
+  "R3 493|2026-12-21T11:20:00Z": {
+   "number": "R3 493",
+   "airline": "Yakutia",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-21T11:20:00Z",
+   "actual": "2026-12-21T11:44:00Z"
+  },
+  "R3 501|2026-12-21T12:25:00Z": {
+   "number": "R3 501",
+   "airline": "Yakutia",
+   "to": "Kharbin",
+   "to_name": "Kharbin",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-21T12:25:00Z",
+   "actual": "2026-12-21T12:25:00Z"
+  },
+  "PI 9979|2026-12-21T13:00:00Z": {
+   "number": "PI 9979",
+   "airline": "Polar",
+   "to": "Olenek",
+   "to_name": "Olenek",
+   "model": "An-24",
+   "status": "Canceled",
+   "scheduled": "2026-12-21T13:00:00Z",
+   "actual": "2026-12-21T13:00:00Z"
   }
  },
  "fetched": [
@@ -233,6 +263,7 @@
   "2026-12-21T04:07:43Z",
   "2026-12-21T06:07:29Z",
   "2026-12-21T08:07:31Z",
-  "2026-12-21T10:07:31Z"
+  "2026-12-21T10:07:31Z",
+  "2026-12-21T12:07:31Z"
  ]
 }

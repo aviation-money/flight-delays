@@ -58,9 +58,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-21T10:00:00Z",
-   "actual": "2026-12-21T10:00:00Z"
+   "actual": "2026-12-21T10:19:00Z"
+  },
+  "5N 147|2026-12-21T13:00:00Z": {
+   "number": "5N 147",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-21T13:00:00Z",
+   "actual": "2026-12-21T13:00:00Z"
+  },
+  "А2 49278|2026-12-21T13:00:00Z": {
+   "number": "А2 49278",
+   "airline": "A247",
+   "to": "Tyumen Roshchino",
+   "to_name": "Tyumen Roshchino",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-21T13:00:00Z",
+   "actual": "2026-12-21T13:00:00Z"
   }
  },
  "fetched": [
@@ -70,6 +90,7 @@
   "2026-12-21T04:07:43Z",
   "2026-12-21T06:07:29Z",
   "2026-12-21T08:07:31Z",
-  "2026-12-21T10:07:31Z"
+  "2026-12-21T10:07:31Z",
+  "2026-12-21T12:07:31Z"
  ]
 }
