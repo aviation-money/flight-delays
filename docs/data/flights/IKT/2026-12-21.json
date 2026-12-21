@@ -471,6 +471,36 @@
    "status": "Unknown",
    "scheduled": "2026-12-21T09:00:00Z",
    "actual": null
+  },
+  "S7 3020|2026-12-21T09:30:00Z": {
+   "number": "S7 3020",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Unknown",
+   "scheduled": "2026-12-21T09:30:00Z",
+   "actual": null
+  },
+  "CA 870|2026-12-21T10:00:00Z": {
+   "number": "CA 870",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-21T10:00:00Z",
+   "actual": null
+  },
+  "HY 9674|2026-12-21T11:05:00Z": {
+   "number": "HY 9674",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-21T11:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -482,6 +512,7 @@
   "2026-12-21T02:07:28Z",
   "2026-12-21T04:07:43Z",
   "2026-12-21T06:07:29Z",
-  "2026-12-21T08:07:31Z"
+  "2026-12-21T08:07:31Z",
+  "2026-12-21T10:07:31Z"
  ]
 }

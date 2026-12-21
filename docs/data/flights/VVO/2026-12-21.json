@@ -288,7 +288,7 @@
    "to": "PEK",
    "to_name": "Beijing",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-21T06:45:00Z",
    "actual": "2026-12-21T07:14:00Z"
   },
@@ -301,6 +301,26 @@
    "status": "Expected",
    "scheduled": "2026-12-21T07:00:00Z",
    "actual": "2026-12-21T07:06:00Z"
+  },
+  "SU 1701|2026-12-21T09:10:00Z": {
+   "number": "SU 1701",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A330-300",
+   "status": "Expected",
+   "scheduled": "2026-12-21T09:10:00Z",
+   "actual": "2026-12-21T09:22:00Z"
+  },
+  "HZ 4216|2026-12-21T11:05:00Z": {
+   "number": "HZ 4216",
+   "airline": "Aurora",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-21T11:05:00Z",
+   "actual": "2026-12-21T11:05:00Z"
   }
  },
  "fetched": [
@@ -313,6 +333,7 @@
   "2026-12-21T02:07:28Z",
   "2026-12-21T04:07:43Z",
   "2026-12-21T06:07:29Z",
-  "2026-12-21T08:07:31Z"
+  "2026-12-21T08:07:31Z",
+  "2026-12-21T10:07:31Z"
  ]
 }

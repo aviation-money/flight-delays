@@ -58,9 +58,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-21T08:40:00Z",
-   "actual": "2026-12-21T08:40:00Z"
+   "actual": "2026-12-21T08:42:00Z"
+  },
+  "N4 266|2026-12-21T10:45:00Z": {
+   "number": "N4 266",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-900",
+   "status": "CheckIn",
+   "scheduled": "2026-12-21T10:45:00Z",
+   "actual": "2026-12-21T10:45:00Z"
   }
  },
  "fetched": [
@@ -70,6 +80,7 @@
   "2026-12-21T02:07:28Z",
   "2026-12-21T04:07:43Z",
   "2026-12-21T06:07:29Z",
-  "2026-12-21T08:07:31Z"
+  "2026-12-21T08:07:31Z",
+  "2026-12-21T10:07:31Z"
  ]
 }

@@ -68,7 +68,7 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-21T07:20:00Z",
    "actual": null
   },
@@ -81,6 +81,26 @@
    "status": "Expected",
    "scheduled": "2026-12-21T08:40:00Z",
    "actual": null
+  },
+  "SU 1053|2026-12-21T09:20:00Z": {
+   "number": "SU 1053",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-21T09:20:00Z",
+   "actual": null
+  },
+  "DP 941|2026-12-21T10:30:00Z": {
+   "number": "DP 941",
+   "airline": "Pobeda",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-21T10:30:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -89,6 +109,7 @@
   "2026-12-21T02:07:28Z",
   "2026-12-21T04:07:43Z",
   "2026-12-21T06:07:29Z",
-  "2026-12-21T08:07:31Z"
+  "2026-12-21T08:07:31Z",
+  "2026-12-21T10:07:31Z"
  ]
 }

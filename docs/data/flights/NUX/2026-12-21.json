@@ -150,7 +150,7 @@
    "model": null,
    "status": "Delayed",
    "scheduled": "2026-12-21T07:10:00Z",
-   "actual": "2026-12-21T08:30:00Z"
+   "actual": "2026-12-21T11:00:00Z"
   },
   "FV 6818|2026-12-21T08:40:00Z": {
    "number": "FV 6818",
@@ -158,9 +158,19 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-21T08:40:00Z",
-   "actual": "2026-12-21T08:40:00Z"
+   "actual": "2026-12-21T08:57:00Z"
+  },
+  "RT 276|2026-12-21T10:30:00Z": {
+   "number": "RT 276",
+   "airline": "UVT Aero",
+   "to": "RMZ",
+   "to_name": "Tobolsk",
+   "model": "Bombardier CRJ200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-21T10:30:00Z",
+   "actual": "2026-12-21T10:30:00Z"
   }
  },
  "fetched": [
@@ -170,6 +180,7 @@
   "2026-12-21T02:07:28Z",
   "2026-12-21T04:07:43Z",
   "2026-12-21T06:07:29Z",
-  "2026-12-21T08:07:31Z"
+  "2026-12-21T08:07:31Z",
+  "2026-12-21T10:07:31Z"
  ]
 }

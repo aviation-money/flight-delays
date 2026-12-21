@@ -60,7 +60,7 @@
    "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-12-21T08:00:00Z",
-   "actual": "2026-12-21T07:53:00Z"
+   "actual": "2026-12-21T08:02:00Z"
   },
   "SZ 338|2026-12-21T09:00:00Z": {
    "number": "SZ 338",
@@ -68,9 +68,19 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Boeing 737-900",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-21T09:00:00Z",
-   "actual": "2026-12-21T09:00:00Z"
+   "actual": "2026-12-21T09:12:00Z"
+  },
+  "WZ 559|2026-12-21T09:50:00Z": {
+   "number": "WZ 559",
+   "airline": "Red Wings",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Departed",
+   "scheduled": "2026-12-21T09:50:00Z",
+   "actual": "2026-12-21T09:47:00Z"
   }
  },
  "fetched": [
@@ -79,6 +89,7 @@
   "2026-12-21T02:07:28Z",
   "2026-12-21T04:07:43Z",
   "2026-12-21T06:07:29Z",
-  "2026-12-21T08:07:31Z"
+  "2026-12-21T08:07:31Z",
+  "2026-12-21T10:07:31Z"
  ]
 }

@@ -68,9 +68,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-21T01:40:00Z",
-   "actual": "2026-12-21T01:40:00Z"
+   "actual": "2026-12-21T08:20:00Z"
   },
   "N4 308|2026-12-21T01:45:00Z": {
    "number": "N4 308",
@@ -108,9 +108,9 @@
    "to": "NQZ",
    "to_name": "Astana",
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T04:00:00Z",
-   "actual": "2026-12-21T04:00:00Z"
+   "actual": "2026-12-21T08:15:00Z"
   },
   "S7 5344|2026-12-21T05:45:00Z": {
    "number": "S7 5344",
@@ -128,9 +128,9 @@
    "to": "NJC",
    "to_name": "Nizhnevartovsk",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T08:40:00Z",
-   "actual": "2026-12-21T08:40:00Z"
+   "actual": "2026-12-21T08:47:00Z"
   },
   "Y7 913|2026-12-21T08:45:00Z": {
    "number": "Y7 913",
@@ -138,9 +138,29 @@
    "to": "KRR",
    "to_name": "Krasnodar",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-21T08:45:00Z",
    "actual": "2026-12-21T08:45:00Z"
+  },
+  "S7 5342|2026-12-21T09:10:00Z": {
+   "number": "S7 5342",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-21T09:10:00Z",
+   "actual": "2026-12-21T09:40:00Z"
+  },
+  "UT 140|2026-12-21T10:55:00Z": {
+   "number": "UT 140",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-21T10:55:00Z",
+   "actual": "2026-12-21T10:55:00Z"
   }
  },
  "fetched": [
@@ -151,6 +171,7 @@
   "2026-12-21T02:07:28Z",
   "2026-12-21T04:07:43Z",
   "2026-12-21T06:07:29Z",
-  "2026-12-21T08:07:31Z"
+  "2026-12-21T08:07:31Z",
+  "2026-12-21T10:07:31Z"
  ]
 }
