@@ -588,9 +588,9 @@
    "to": "PKX",
    "to_name": "Beijing",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T13:40:00Z",
-   "actual": "2026-12-21T13:40:00Z"
+   "actual": "2026-12-21T13:49:00Z"
   },
   "B2 966|2026-12-21T13:45:00Z": {
    "number": "B2 966",
@@ -598,9 +598,9 @@
    "to": "MSQ",
    "to_name": "Minsk",
    "model": "Embraer 195",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T13:45:00Z",
-   "actual": "2026-12-21T13:55:00Z"
+   "actual": "2026-12-21T14:05:00Z"
   },
   "U6 173|2026-12-21T13:55:00Z": {
    "number": "U6 173",
@@ -608,9 +608,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T13:55:00Z",
-   "actual": "2026-12-21T13:55:00Z"
+   "actual": "2026-12-21T14:35:00Z"
   },
   "U6 266|2026-12-21T14:00:00Z": {
    "number": "U6 266",
@@ -618,9 +618,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T14:00:00Z",
-   "actual": "2026-12-21T14:00:00Z"
+   "actual": "2026-12-21T14:18:00Z"
   },
   "UT 112|2026-12-21T14:00:00Z": {
    "number": "UT 112",
@@ -628,9 +628,9 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T14:00:00Z",
-   "actual": "2026-12-21T14:00:00Z"
+   "actual": "2026-12-21T14:23:00Z"
   },
   "U6 2951|2026-12-21T14:05:00Z": {
    "number": "U6 2951",
@@ -638,9 +638,9 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T14:05:00Z",
-   "actual": "2026-12-21T14:05:00Z"
+   "actual": "2026-12-21T14:12:00Z"
   },
   "SU 1403|2026-12-21T14:05:00Z": {
    "number": "SU 1403",
@@ -648,9 +648,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T14:05:00Z",
-   "actual": "2026-12-21T14:05:00Z"
+   "actual": "2026-12-21T14:14:00Z"
   },
   "U6 571|2026-12-21T14:10:00Z": {
    "number": "U6 571",
@@ -660,7 +660,7 @@
    "model": "Airbus A320",
    "status": "GateClosed",
    "scheduled": "2026-12-21T14:10:00Z",
-   "actual": "2026-12-21T14:10:00Z"
+   "actual": "2026-12-21T17:00:00Z"
   },
   "DP 6542|2026-12-21T13:45:00Z": {
    "number": "DP 6542",
@@ -668,9 +668,59 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-21T13:45:00Z",
-   "actual": "2026-12-21T14:45:00Z"
+   "actual": "2026-12-21T15:25:00Z"
+  },
+  "UT 177|2026-12-21T15:10:00Z": {
+   "number": "UT 177",
+   "airline": "UTAir",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-12-21T15:10:00Z",
+   "actual": "2026-12-21T15:22:00Z"
+  },
+  "U6 299|2026-12-21T15:40:00Z": {
+   "number": "U6 299",
+   "airline": "Ural",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-21T15:40:00Z",
+   "actual": "2026-12-21T15:40:00Z"
+  },
+  "SU 1405|2026-12-21T16:10:00Z": {
+   "number": "SU 1405",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-21T16:10:00Z",
+   "actual": "2026-12-21T16:10:00Z"
+  },
+  "FV 5971|2026-12-21T14:10:00Z": {
+   "number": "FV 5971",
+   "airline": "Rossiya",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-21T14:10:00Z",
+   "actual": "2026-12-21T16:40:00Z"
+  },
+  "S7 5020|2026-12-21T17:05:00Z": {
+   "number": "S7 5020",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-21T17:05:00Z",
+   "actual": "2026-12-21T17:05:00Z"
   }
  },
  "fetched": [
@@ -683,6 +733,7 @@
   "2026-12-21T08:07:31Z",
   "2026-12-21T10:07:31Z",
   "2026-12-21T12:07:31Z",
-  "2026-12-21T14:07:31Z"
+  "2026-12-21T14:07:31Z",
+  "2026-12-21T16:07:32Z"
  ]
 }

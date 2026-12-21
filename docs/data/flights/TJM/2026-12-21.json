@@ -278,9 +278,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T14:15:00Z",
-   "actual": "2026-12-21T14:15:00Z"
+   "actual": "2026-12-21T14:22:00Z"
   },
   "FV 6764|2026-12-21T15:05:00Z": {
    "number": "FV 6764",
@@ -288,9 +288,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-21T15:05:00Z",
-   "actual": "2026-12-21T15:05:00Z"
+   "actual": "2026-12-21T15:07:00Z"
+  },
+  "UT 102|2026-12-21T16:30:00Z": {
+   "number": "UT 102",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "Boarding",
+   "scheduled": "2026-12-21T16:30:00Z",
+   "actual": "2026-12-21T16:30:00Z"
   }
  },
  "fetched": [
@@ -303,6 +313,7 @@
   "2026-12-21T08:07:31Z",
   "2026-12-21T10:07:31Z",
   "2026-12-21T12:07:31Z",
-  "2026-12-21T14:07:31Z"
+  "2026-12-21T14:07:31Z",
+  "2026-12-21T16:07:32Z"
  ]
 }
