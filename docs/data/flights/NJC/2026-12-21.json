@@ -18,7 +18,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-20T23:00:00Z",
    "actual": null
   },
@@ -41,11 +41,32 @@
    "status": "Expected",
    "scheduled": "2026-12-21T00:45:00Z",
    "actual": null
+  },
+  "FV 6112|2026-12-21T02:05:00Z": {
+   "number": "FV 6112",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-21T02:05:00Z",
+   "actual": null
+  },
+  "WZ 5918|2026-12-21T02:40:00Z": {
+   "number": "WZ 5918",
+   "airline": "Red Wings",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-21T02:40:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-20T20:07:25Z",
   "2026-12-20T22:07:29Z",
-  "2026-12-21T00:07:27Z"
+  "2026-12-21T00:07:27Z",
+  "2026-12-21T02:07:28Z"
  ]
 }

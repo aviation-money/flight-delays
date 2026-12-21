@@ -98,9 +98,9 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-21T00:30:00Z",
-   "actual": "2026-12-21T00:30:00Z"
+   "actual": "2026-12-21T00:39:00Z"
   },
   "HZ 5626|2026-12-20T22:10:00Z": {
    "number": "HZ 5626",
@@ -108,19 +108,49 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-20T22:10:00Z",
-   "actual": "2026-12-21T00:30:00Z"
+   "actual": "2026-12-21T00:51:00Z"
   },
   "НИ 401|2026-12-20T23:20:00Z": {
    "number": "НИ 401",
    "airline": "Khabavia",
-   "to": "Okhotsk",
+   "to": "OHO",
    "to_name": "Okhotsk",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-20T23:20:00Z",
-   "actual": "2026-12-21T01:00:00Z"
+   "actual": "2026-12-21T01:24:00Z"
+  },
+  "HZ 5612|2026-12-21T00:55:00Z": {
+   "number": "HZ 5612",
+   "airline": "Aurora",
+   "to": "GDX",
+   "to_name": "Magadan",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-21T00:55:00Z",
+   "actual": "2026-12-21T01:25:00Z"
+  },
+  "SU 1711|2026-12-21T02:20:00Z": {
+   "number": "SU 1711",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-21T02:20:00Z",
+   "actual": "2026-12-21T02:20:00Z"
+  },
+  "VJ 6843|2026-12-21T01:20:00Z": {
+   "number": "VJ 6843",
+   "airline": "VietJetAir",
+   "to": "Fukuok",
+   "to_name": "Fukuok",
+   "model": "Airbus A321 NEO",
+   "status": "Delayed",
+   "scheduled": "2026-12-21T01:20:00Z",
+   "actual": "2026-12-21T02:20:00Z"
   }
  },
  "fetched": [
@@ -129,6 +159,7 @@
   "2026-12-20T18:07:29Z",
   "2026-12-20T20:07:25Z",
   "2026-12-20T22:07:29Z",
-  "2026-12-21T00:07:27Z"
+  "2026-12-21T00:07:27Z",
+  "2026-12-21T02:07:28Z"
  ]
 }

@@ -78,9 +78,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-20T23:15:00Z",
-   "actual": "2026-12-20T23:50:00Z"
+   "actual": "2026-12-21T00:02:00Z"
   },
   "IO 191|2026-12-20T23:30:00Z": {
    "number": "IO 191",
@@ -88,9 +88,9 @@
    "to": "Deputatskiy",
    "to_name": "Deputatskiy",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-20T23:30:00Z",
-   "actual": "2026-12-20T23:50:00Z"
+   "actual": "2026-12-20T23:57:00Z"
   },
   "PI 231|2026-12-21T00:00:00Z": {
    "number": "PI 231",
@@ -98,9 +98,9 @@
    "to": "Moma",
    "to_name": "Moma",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-21T00:00:00Z",
-   "actual": "2026-12-21T00:00:00Z"
+   "actual": "2026-12-21T00:23:00Z"
   },
   "PI 213|2026-12-20T22:00:00Z": {
    "number": "PI 213",
@@ -110,7 +110,7 @@
    "model": "An-24",
    "status": "Delayed",
    "scheduled": "2026-12-20T22:00:00Z",
-   "actual": "2026-12-21T00:15:00Z"
+   "actual": "2026-12-21T02:15:00Z"
   },
   "PI 235|2026-12-21T00:20:00Z": {
    "number": "PI 235",
@@ -118,9 +118,9 @@
    "to": "Ust-Kuyga",
    "to_name": "Ust-Kuyga",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-12-21T00:20:00Z",
-   "actual": "2026-12-21T00:20:00Z"
+   "actual": "2026-12-21T02:15:00Z"
   },
   "S7 5264|2026-12-21T00:35:00Z": {
    "number": "S7 5264",
@@ -128,9 +128,19 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-21T00:35:00Z",
-   "actual": "2026-12-21T00:35:00Z"
+   "actual": "2026-12-21T01:15:00Z"
+  },
+  "PI 203|2026-12-21T00:40:00Z": {
+   "number": "PI 203",
+   "airline": "Polar",
+   "to": "BGN",
+   "to_name": "Belaya Gora",
+   "model": "An-24",
+   "status": "Delayed",
+   "scheduled": "2026-12-21T00:40:00Z",
+   "actual": "2026-12-21T01:40:00Z"
   }
  },
  "fetched": [
@@ -138,6 +148,7 @@
   "2026-12-20T18:07:29Z",
   "2026-12-20T20:07:25Z",
   "2026-12-20T22:07:29Z",
-  "2026-12-21T00:07:27Z"
+  "2026-12-21T00:07:27Z",
+  "2026-12-21T02:07:28Z"
  ]
 }

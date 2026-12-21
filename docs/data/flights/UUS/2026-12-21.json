@@ -28,9 +28,29 @@
    "to": "NGK",
    "to_name": "Nogliki-Sakhalin Island",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-21T00:00:00Z",
-   "actual": "2026-12-21T00:00:00Z"
+   "actual": "2026-12-20T23:55:00Z"
+  },
+  "ATI 6505|2026-12-21T01:30:00Z": {
+   "number": "ATI 6505",
+   "airline": "ATI",
+   "to": "BQG",
+   "to_name": "Bogorodskoye",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-21T01:30:00Z",
+   "actual": "2026-12-21T01:30:00Z"
+  },
+  "HZ 5627|2026-12-21T00:40:00Z": {
+   "number": "HZ 5627",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-21T00:40:00Z",
+   "actual": "2026-12-21T02:55:00Z"
   }
  },
  "fetched": [
@@ -39,6 +59,7 @@
   "2026-12-20T18:07:29Z",
   "2026-12-20T20:07:25Z",
   "2026-12-20T22:07:29Z",
-  "2026-12-21T00:07:27Z"
+  "2026-12-21T00:07:27Z",
+  "2026-12-21T02:07:28Z"
  ]
 }
