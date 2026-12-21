@@ -108,9 +108,9 @@
    "to": "BQJ",
    "to_name": "Batagay",
    "model": "Dhc8-300",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-20T22:00:00Z",
-   "actual": "2026-12-21T06:30:00Z"
+   "actual": "2026-12-21T07:16:00Z"
   },
   "PI 235|2026-12-21T00:20:00Z": {
    "number": "PI 235",
@@ -118,9 +118,9 @@
    "to": "Ust-Kuyga",
    "to_name": "Ust-Kuyga",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-21T00:20:00Z",
-   "actual": "2026-12-21T05:40:00Z"
+   "actual": "2026-12-21T06:42:00Z"
   },
   "S7 5264|2026-12-21T00:35:00Z": {
    "number": "S7 5264",
@@ -138,9 +138,9 @@
    "to": "BGN",
    "to_name": "Belaya Gora",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-21T00:40:00Z",
-   "actual": "2026-12-21T06:00:00Z"
+   "actual": "2026-12-21T06:56:00Z"
   },
   "PI 271|2026-12-21T03:40:00Z": {
    "number": "PI 271",
@@ -150,7 +150,7 @@
    "model": "Dhc8-300",
    "status": "Delayed",
    "scheduled": "2026-12-21T03:40:00Z",
-   "actual": "2026-12-21T04:15:00Z"
+   "actual": "2026-12-21T07:15:00Z"
   },
   "PI 243|2026-12-21T06:50:00Z": {
    "number": "PI 243",
@@ -158,9 +158,59 @@
    "to": "ZIX",
    "to_name": "Zhigansk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-12-21T06:50:00Z",
-   "actual": "2026-12-21T06:50:00Z"
+   "actual": "2026-12-21T07:40:00Z"
+  },
+  "S7 6208|2026-12-21T07:45:00Z": {
+   "number": "S7 6208",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-21T07:45:00Z",
+   "actual": "2026-12-21T07:53:00Z"
+  },
+  "SU 1751|2026-12-20T23:55:00Z": {
+   "number": "SU 1751",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-20T23:55:00Z",
+   "actual": "2026-12-21T07:55:00Z"
+  },
+  "PI 215|2026-12-21T07:20:00Z": {
+   "number": "PI 215",
+   "airline": "Polar",
+   "to": "SUK",
+   "to_name": "Batagay-Alyta",
+   "model": "An-24",
+   "status": "Delayed",
+   "scheduled": "2026-12-21T07:20:00Z",
+   "actual": "2026-12-21T08:15:00Z"
+  },
+  "IO 285|2026-12-21T08:20:00Z": {
+   "number": "IO 285",
+   "airline": "IrAero",
+   "to": "Olekminsk",
+   "to_name": "Olekminsk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-21T08:20:00Z",
+   "actual": "2026-12-21T08:20:00Z"
+  },
+  "IO 185|2026-12-21T08:20:00Z": {
+   "number": "IO 185",
+   "airline": "IrAero",
+   "to": "Olekminsk",
+   "to_name": "Olekminsk",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-21T08:20:00Z",
+   "actual": "2026-12-21T08:20:00Z"
   }
  },
  "fetched": [
@@ -171,6 +221,7 @@
   "2026-12-21T00:07:27Z",
   "2026-12-21T02:07:28Z",
   "2026-12-21T04:07:43Z",
-  "2026-12-21T06:07:29Z"
+  "2026-12-21T06:07:29Z",
+  "2026-12-21T08:07:31Z"
  ]
 }

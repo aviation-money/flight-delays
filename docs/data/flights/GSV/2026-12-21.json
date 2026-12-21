@@ -1,13 +1,45 @@
 {
  "airport": "GSV",
  "date": "2026-12-21",
- "flights": {},
+ "flights": {
+  "NE 661|2026-12-21T08:00:00Z": {
+   "number": "NE 661",
+   "airline": "Nesma",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-21T08:00:00Z",
+   "actual": "2026-12-21T07:30:00Z"
+  },
+  "SU 1357|2026-12-21T07:55:00Z": {
+   "number": "SU 1357",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-21T07:55:00Z",
+   "actual": "2026-12-21T07:55:00Z"
+  },
+  "DP 6864|2026-12-21T08:05:00Z": {
+   "number": "DP 6864",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-21T08:05:00Z",
+   "actual": "2026-12-21T08:05:00Z"
+  }
+ },
  "fetched": [
   "2026-12-20T20:07:25Z",
   "2026-12-20T22:07:29Z",
   "2026-12-21T00:07:27Z",
   "2026-12-21T02:07:28Z",
   "2026-12-21T04:07:43Z",
-  "2026-12-21T06:07:29Z"
+  "2026-12-21T06:07:29Z",
+  "2026-12-21T08:07:31Z"
  ]
 }

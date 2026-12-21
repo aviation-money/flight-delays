@@ -87,10 +87,10 @@
    "airline": "AZUR Air",
    "to": "HKT",
    "to_name": "Phuket",
-   "model": "A330-3",
-   "status": "Expected",
+   "model": "Boeing 767-300",
+   "status": "Departed",
    "scheduled": "2026-12-21T02:00:00Z",
-   "actual": "2026-12-21T02:00:00Z"
+   "actual": "2026-12-21T07:30:00Z"
   },
   "SU 1639|2026-12-21T02:05:00Z": {
    "number": "SU 1639",
@@ -108,7 +108,7 @@
    "to": "NQZ",
    "to_name": "Astana",
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-21T04:00:00Z",
    "actual": "2026-12-21T04:00:00Z"
   },
@@ -121,6 +121,26 @@
    "status": "Expected",
    "scheduled": "2026-12-21T05:45:00Z",
    "actual": "2026-12-21T05:45:00Z"
+  },
+  "UT 187|2026-12-21T08:40:00Z": {
+   "number": "UT 187",
+   "airline": "UTAir",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-21T08:40:00Z",
+   "actual": "2026-12-21T08:40:00Z"
+  },
+  "Y7 913|2026-12-21T08:45:00Z": {
+   "number": "Y7 913",
+   "airline": "NordStar",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-21T08:45:00Z",
+   "actual": "2026-12-21T08:45:00Z"
   }
  },
  "fetched": [
@@ -130,6 +150,7 @@
   "2026-12-21T00:07:27Z",
   "2026-12-21T02:07:28Z",
   "2026-12-21T04:07:43Z",
-  "2026-12-21T06:07:29Z"
+  "2026-12-21T06:07:29Z",
+  "2026-12-21T08:07:31Z"
  ]
 }

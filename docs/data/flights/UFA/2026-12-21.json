@@ -191,6 +191,66 @@
    "status": "Departed",
    "scheduled": "2026-12-21T04:05:00Z",
    "actual": "2026-12-21T04:12:00Z"
+  },
+  "SU 1237|2026-12-21T07:45:00Z": {
+   "number": "SU 1237",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-21T07:45:00Z",
+   "actual": "2026-12-21T07:55:00Z"
+  },
+  "WZ 1026|2026-12-21T07:50:00Z": {
+   "number": "WZ 1026",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-21T07:50:00Z",
+   "actual": "2026-12-21T07:59:00Z"
+  },
+  "UT 6323|2026-12-21T06:30:00Z": {
+   "number": "UT 6323",
+   "airline": "UTAir",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-21T06:30:00Z",
+   "actual": "2026-12-21T08:00:00Z"
+  },
+  "UT 185|2026-12-21T07:55:00Z": {
+   "number": "UT 185",
+   "airline": "UTAir",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Boeing 737-400",
+   "status": "CheckIn",
+   "scheduled": "2026-12-21T07:55:00Z",
+   "actual": "2026-12-21T08:30:00Z"
+  },
+  "UT 133|2026-12-21T08:55:00Z": {
+   "number": "UT 133",
+   "airline": "UTAir",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-21T08:55:00Z",
+   "actual": "2026-12-21T08:55:00Z"
+  },
+  "KV 9459|2026-12-21T09:00:00Z": {
+   "number": "KV 9459",
+   "airline": "KrasAvia",
+   "to": "KGP",
+   "to_name": "Kogalym",
+   "model": "Yak 42",
+   "status": "CheckIn",
+   "scheduled": "2026-12-21T09:00:00Z",
+   "actual": "2026-12-21T09:00:00Z"
   }
  },
  "fetched": [
@@ -199,6 +259,7 @@
   "2026-12-21T00:07:27Z",
   "2026-12-21T02:07:28Z",
   "2026-12-21T04:07:43Z",
-  "2026-12-21T06:07:29Z"
+  "2026-12-21T06:07:29Z",
+  "2026-12-21T08:07:31Z"
  ]
 }
