@@ -268,7 +268,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Unknown",
+   "status": "Expected",
    "scheduled": "2026-12-21T01:25:00Z",
    "actual": null
   },
@@ -317,7 +317,7 @@
    "airline": "S7",
    "to": "DME",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A319",
    "status": "Unknown",
    "scheduled": "2026-12-21T03:40:00Z",
    "actual": null
@@ -391,6 +391,76 @@
    "status": "Expected",
    "scheduled": "2026-12-21T05:05:00Z",
    "actual": null
+  },
+  "S7 5230|2026-12-21T05:10:00Z": {
+   "number": "S7 5230",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-21T05:10:00Z",
+   "actual": null
+  },
+  "S7 6301|2026-12-21T05:25:00Z": {
+   "number": "S7 6301",
+   "airline": "S7",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-21T05:25:00Z",
+   "actual": null
+  },
+  "IO 8359|2026-12-21T05:30:00Z": {
+   "number": "IO 8359",
+   "airline": "IrAero",
+   "to": "ODO",
+   "to_name": "Bodaybo",
+   "model": "An-24",
+   "status": "Unknown",
+   "scheduled": "2026-12-21T05:30:00Z",
+   "actual": null
+  },
+  "IO 8259|2026-12-21T06:00:00Z": {
+   "number": "IO 8259",
+   "airline": "IrAero",
+   "to": "ODO",
+   "to_name": "Bodaybo",
+   "model": "An-24",
+   "status": "Unknown",
+   "scheduled": "2026-12-21T06:00:00Z",
+   "actual": null
+  },
+  "СЛ 51|2026-12-21T06:00:00Z": {
+   "number": "СЛ 51",
+   "airline": "Sibirskaya legkaya aviatsiya",
+   "to": "Kazachinskoe",
+   "to_name": "Kazachinskoe",
+   "model": "LET L-410",
+   "status": "Unknown",
+   "scheduled": "2026-12-21T06:00:00Z",
+   "actual": null
+  },
+  "S7 6321|2026-12-21T06:25:00Z": {
+   "number": "S7 6321",
+   "airline": "S7",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-21T06:25:00Z",
+   "actual": null
+  },
+  "IO 410|2026-12-21T06:50:00Z": {
+   "number": "IO 410",
+   "airline": "IrAero",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-21T06:50:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -400,6 +470,7 @@
   "2026-12-20T22:07:29Z",
   "2026-12-21T00:07:27Z",
   "2026-12-21T02:07:28Z",
-  "2026-12-21T04:07:43Z"
+  "2026-12-21T04:07:43Z",
+  "2026-12-21T06:07:29Z"
  ]
 }
