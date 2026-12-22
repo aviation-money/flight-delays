@@ -1,11 +1,23 @@
 {
  "airport": "PKC",
  "date": "2026-12-23",
- "flights": {},
+ "flights": {
+  "PTK 9441|2026-12-22T21:00:00Z": {
+   "number": "PTK 9441",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T21:00:00Z",
+   "actual": "2026-12-22T21:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-22T12:07:45Z",
   "2026-12-22T14:07:33Z",
   "2026-12-22T16:07:29Z",
-  "2026-12-22T18:07:31Z"
+  "2026-12-22T18:07:31Z",
+  "2026-12-22T20:07:28Z"
  ]
 }
