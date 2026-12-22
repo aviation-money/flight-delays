@@ -1,8 +1,30 @@
 {
  "airport": "KUF",
  "date": "2026-12-23",
- "flights": {},
+ "flights": {
+  "UT 478|2026-12-22T21:35:00Z": {
+   "number": "UT 478",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-22T21:35:00Z",
+   "actual": "2026-12-22T21:35:00Z"
+  },
+  "UJ 642|2026-12-22T21:30:00Z": {
+   "number": "UJ 642",
+   "airline": "AlMasria",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-22T21:30:00Z",
+   "actual": "2026-12-22T21:49:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-22T20:07:28Z"
+  "2026-12-22T20:07:28Z",
+  "2026-12-22T22:07:30Z"
  ]
 }

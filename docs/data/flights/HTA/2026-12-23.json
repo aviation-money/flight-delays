@@ -18,14 +18,35 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-22T20:45:00Z",
-   "actual": "2026-12-22T20:45:00Z"
+   "actual": "2026-12-22T20:55:00Z"
+  },
+  "IO 105|2026-12-22T22:00:00Z": {
+   "number": "IO 105",
+   "airline": "IrAero",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-22T22:00:00Z",
+   "actual": "2026-12-22T22:20:00Z"
+  },
+  "U6 623|2026-12-22T23:00:00Z": {
+   "number": "U6 623",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T23:00:00Z",
+   "actual": "2026-12-22T23:00:00Z"
   }
  },
  "fetched": [
   "2026-12-22T16:07:29Z",
   "2026-12-22T18:07:31Z",
-  "2026-12-22T20:07:28Z"
+  "2026-12-22T20:07:28Z",
+  "2026-12-22T22:07:30Z"
  ]
 }

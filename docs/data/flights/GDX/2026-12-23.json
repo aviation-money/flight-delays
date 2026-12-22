@@ -8,15 +8,46 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-22T20:35:00Z",
-   "actual": "2026-12-22T20:35:00Z"
+   "actual": "2026-12-22T20:57:00Z"
+  },
+  "СЛ 1095|2026-12-22T22:00:00Z": {
+   "number": "СЛ 1095",
+   "airline": "Sila",
+   "to": "Susuman",
+   "to_name": "Susuman",
+   "model": "An-28",
+   "status": "Expected",
+   "scheduled": "2026-12-22T22:00:00Z",
+   "actual": "2026-12-22T22:00:00Z"
+  },
+  "IO 9135|2026-12-22T22:30:00Z": {
+   "number": "IO 9135",
+   "airline": "IrAero",
+   "to": "Severo-Evensk",
+   "to_name": "Severo-Evensk",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-22T22:30:00Z",
+   "actual": "2026-12-22T22:30:00Z"
+  },
+  "IO 133|2026-12-22T23:00:00Z": {
+   "number": "IO 133",
+   "airline": "IrAero",
+   "to": "KPW",
+   "to_name": "Keperveem",
+   "model": "An-24",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T23:00:00Z",
+   "actual": "2026-12-22T23:00:00Z"
   }
  },
  "fetched": [
   "2026-12-22T14:07:33Z",
   "2026-12-22T16:07:29Z",
   "2026-12-22T18:07:31Z",
-  "2026-12-22T20:07:28Z"
+  "2026-12-22T20:07:28Z",
+  "2026-12-22T22:07:30Z"
  ]
 }

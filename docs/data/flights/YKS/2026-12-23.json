@@ -8,9 +8,9 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-12-22T20:30:00Z",
-   "actual": "2026-12-22T20:30:00Z"
+   "actual": "2026-12-22T22:15:00Z"
   },
   "PI 9967|2026-12-22T21:00:00Z": {
    "number": "PI 9967",
@@ -18,14 +18,65 @@
    "to": "BGN",
    "to_name": "Belaya Gora",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-22T21:00:00Z",
-   "actual": "2026-12-22T21:00:00Z"
+   "actual": "2026-12-22T21:10:00Z"
+  },
+  "S7 6402|2026-12-22T21:25:00Z": {
+   "number": "S7 6402",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-22T21:25:00Z",
+   "actual": "2026-12-22T21:56:00Z"
+  },
+  "IO 9195|2026-12-22T22:00:00Z": {
+   "number": "IO 9195",
+   "airline": "IrAero",
+   "to": "BGN",
+   "to_name": "Belaya Gora",
+   "model": "An-26",
+   "status": "Expected",
+   "scheduled": "2026-12-22T22:00:00Z",
+   "actual": "2026-12-22T22:00:00Z"
+  },
+  "S7 5262|2026-12-22T22:10:00Z": {
+   "number": "S7 5262",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-22T22:10:00Z",
+   "actual": "2026-12-22T22:10:00Z"
+  },
+  "PI 213|2026-12-22T22:20:00Z": {
+   "number": "PI 213",
+   "airline": "Polar",
+   "to": "BQJ",
+   "to_name": "Batagay",
+   "model": "Dhc8-300",
+   "status": "Expected",
+   "scheduled": "2026-12-22T22:20:00Z",
+   "actual": "2026-12-22T22:20:00Z"
+  },
+  "IO 8245|2026-12-22T19:30:00Z": {
+   "number": "IO 8245",
+   "airline": "IrAero",
+   "to": "Ust-Nera",
+   "to_name": "Ust-Nera",
+   "model": "An-24",
+   "status": "Delayed",
+   "scheduled": "2026-12-22T19:30:00Z",
+   "actual": "2026-12-22T22:40:00Z"
   }
  },
  "fetched": [
   "2026-12-22T16:07:29Z",
   "2026-12-22T18:07:31Z",
-  "2026-12-22T20:07:28Z"
+  "2026-12-22T20:07:28Z",
+  "2026-12-22T22:07:30Z"
  ]
 }

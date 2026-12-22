@@ -40,7 +40,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-22T20:50:00Z",
-   "actual": "2026-12-22T20:50:00Z"
+   "actual": "2026-12-22T21:12:00Z"
   },
   "FV 2461|2026-12-22T21:05:00Z": {
    "number": "FV 2461",
@@ -50,13 +50,64 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-22T21:05:00Z",
-   "actual": "2026-12-22T21:05:00Z"
+   "actual": "2026-12-22T21:17:00Z"
+  },
+  "HZ 5614|2026-12-22T21:10:00Z": {
+   "number": "HZ 5614",
+   "airline": "Aurora",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-22T21:10:00Z",
+   "actual": "2026-12-22T21:27:00Z"
+  },
+  "S7 5202|2026-12-22T20:35:00Z": {
+   "number": "S7 5202",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-22T20:35:00Z",
+   "actual": "2026-12-22T21:45:00Z"
+  },
+  "S7 6404|2026-12-22T21:45:00Z": {
+   "number": "S7 6404",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-22T21:45:00Z",
+   "actual": "2026-12-22T21:55:00Z"
+  },
+  "U6 572|2026-12-22T22:20:00Z": {
+   "number": "U6 572",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-22T22:20:00Z",
+   "actual": "2026-12-22T22:35:00Z"
+  },
+  "S7 5204|2026-12-22T22:50:00Z": {
+   "number": "S7 5204",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-22T22:50:00Z",
+   "actual": "2026-12-22T22:50:00Z"
   }
  },
  "fetched": [
   "2026-12-22T14:07:33Z",
   "2026-12-22T16:07:29Z",
   "2026-12-22T18:07:31Z",
-  "2026-12-22T20:07:28Z"
+  "2026-12-22T20:07:28Z",
+  "2026-12-22T22:07:30Z"
  ]
 }
