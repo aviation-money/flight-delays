@@ -448,9 +448,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-22T13:55:00Z",
-   "actual": "2026-12-22T13:55:00Z"
+   "actual": "2026-12-22T14:26:00Z"
   },
   "U6 266|2026-12-22T14:00:00Z": {
    "number": "U6 266",
@@ -458,7 +458,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-22T14:00:00Z",
    "actual": "2026-12-22T14:00:00Z"
   },
@@ -468,9 +468,9 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-22T14:00:00Z",
-   "actual": "2026-12-22T14:00:00Z"
+   "actual": "2026-12-22T14:08:00Z"
   },
   "SU 1403|2026-12-22T14:05:00Z": {
    "number": "SU 1403",
@@ -478,9 +478,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-22T14:05:00Z",
-   "actual": "2026-12-22T14:05:00Z"
+   "actual": "2026-12-22T14:12:00Z"
   },
   "U6 571|2026-12-22T14:10:00Z": {
    "number": "U6 571",
@@ -488,9 +488,59 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-22T14:10:00Z",
-   "actual": "2026-12-22T14:10:00Z"
+   "actual": "2026-12-22T14:29:00Z"
+  },
+  "ZF 4037|2026-12-22T05:35:00Z": {
+   "number": "ZF 4037",
+   "airline": "AZUR Air",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 767-300",
+   "status": "Canceled",
+   "scheduled": "2026-12-22T05:35:00Z",
+   "actual": "2026-12-22T15:35:00Z"
+  },
+  "U6 299|2026-12-22T15:40:00Z": {
+   "number": "U6 299",
+   "airline": "Ural",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-22T15:40:00Z",
+   "actual": "2026-12-22T15:55:00Z"
+  },
+  "U6 2963|2026-12-22T16:00:00Z": {
+   "number": "U6 2963",
+   "airline": "Ural",
+   "to": "NMA",
+   "to_name": "Namangan",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-22T16:00:00Z",
+   "actual": "2026-12-22T16:00:00Z"
+  },
+  "S7 5020|2026-12-22T16:15:00Z": {
+   "number": "S7 5020",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Boarding",
+   "scheduled": "2026-12-22T16:15:00Z",
+   "actual": "2026-12-22T16:15:00Z"
+  },
+  "U6 2961|2026-12-22T17:00:00Z": {
+   "number": "U6 2961",
+   "airline": "Ural",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T17:00:00Z",
+   "actual": "2026-12-22T17:00:00Z"
   }
  },
  "fetched": [
@@ -503,6 +553,7 @@
   "2026-12-22T08:07:28Z",
   "2026-12-22T10:07:29Z",
   "2026-12-22T12:07:45Z",
-  "2026-12-22T14:07:33Z"
+  "2026-12-22T14:07:33Z",
+  "2026-12-22T16:07:29Z"
  ]
 }

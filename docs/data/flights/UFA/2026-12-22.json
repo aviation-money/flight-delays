@@ -367,10 +367,10 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
-   "status": "CheckIn",
+   "model": "Airbus A321",
+   "status": "Departed",
    "scheduled": "2026-12-22T14:40:00Z",
-   "actual": "2026-12-22T14:40:00Z"
+   "actual": "2026-12-22T15:19:00Z"
   },
   "S7 5048|2026-12-22T14:55:00Z": {
    "number": "S7 5048",
@@ -378,9 +378,39 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-22T14:55:00Z",
-   "actual": "2026-12-22T14:55:00Z"
+   "actual": "2026-12-22T15:13:00Z"
+  },
+  "U6 2915|2026-12-22T15:25:00Z": {
+   "number": "U6 2915",
+   "airline": "Ural",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-22T15:25:00Z",
+   "actual": "2026-12-22T16:00:00Z"
+  },
+  "UT 104|2026-12-22T15:45:00Z": {
+   "number": "UT 104",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-400",
+   "status": "Boarding",
+   "scheduled": "2026-12-22T15:45:00Z",
+   "actual": "2026-12-22T16:30:00Z"
+  },
+  "SU 1259|2026-12-22T16:40:00Z": {
+   "number": "SU 1259",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-22T16:40:00Z",
+   "actual": "2026-12-22T16:40:00Z"
   }
  },
  "fetched": [
@@ -393,6 +423,7 @@
   "2026-12-22T08:07:28Z",
   "2026-12-22T10:07:29Z",
   "2026-12-22T12:07:45Z",
-  "2026-12-22T14:07:33Z"
+  "2026-12-22T14:07:33Z",
+  "2026-12-22T16:07:29Z"
  ]
 }

@@ -210,7 +210,37 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-22T14:15:00Z",
-   "actual": "2026-12-22T14:45:00Z"
+   "actual": "2026-12-22T15:30:00Z"
+  },
+  "UT 6128|2026-12-22T15:30:00Z": {
+   "number": "UT 6128",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-400",
+   "status": "Departed",
+   "scheduled": "2026-12-22T15:30:00Z",
+   "actual": "2026-12-22T15:41:00Z"
+  },
+  "UT 139|2026-12-22T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-12-22T08:25:00Z",
+   "actual": "2026-12-22T15:48:00Z"
+  },
+  "UT 477|2026-12-22T16:55:00Z": {
+   "number": "UT 477",
+   "airline": "UTAir",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T16:55:00Z",
+   "actual": "2026-12-22T16:55:00Z"
   }
  },
  "fetched": [
@@ -223,6 +253,7 @@
   "2026-12-22T08:07:28Z",
   "2026-12-22T10:07:29Z",
   "2026-12-22T12:07:45Z",
-  "2026-12-22T14:07:33Z"
+  "2026-12-22T14:07:33Z",
+  "2026-12-22T16:07:29Z"
  ]
 }
