@@ -28,15 +28,66 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-21T23:00:00Z",
-   "actual": "2026-12-21T23:00:00Z"
+   "actual": "2026-12-21T23:28:00Z"
+  },
+  "S7 5224|2026-12-21T23:30:00Z": {
+   "number": "S7 5224",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-21T23:30:00Z",
+   "actual": "2026-12-21T23:45:00Z"
+  },
+  "U6 94|2026-12-22T00:20:00Z": {
+   "number": "U6 94",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-22T00:20:00Z",
+   "actual": "2026-12-22T00:20:00Z"
+  },
+  "АЯ 181|2026-12-22T00:30:00Z": {
+   "number": "АЯ 181",
+   "airline": "Aeroservis",
+   "to": "Tungokochen",
+   "to_name": "Tungokochen",
+   "model": "An-2",
+   "status": "Boarding",
+   "scheduled": "2026-12-22T00:30:00Z",
+   "actual": "2026-12-22T00:30:00Z"
+  },
+  "АЯ 183|2026-12-22T01:00:00Z": {
+   "number": "АЯ 183",
+   "airline": "Aeroservis",
+   "to": "Krasnokamensk",
+   "to_name": "Krasnokamensk",
+   "model": "LET L-410",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T01:00:00Z",
+   "actual": "2026-12-22T01:00:00Z"
+  },
+  "S7 3046|2026-12-22T01:05:00Z": {
+   "number": "S7 3046",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320 NEO",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T01:05:00Z",
+   "actual": "2026-12-22T01:05:00Z"
   }
  },
  "fetched": [
   "2026-12-21T16:07:32Z",
   "2026-12-21T18:07:30Z",
   "2026-12-21T20:07:50Z",
-  "2026-12-21T22:07:33Z"
+  "2026-12-21T22:07:33Z",
+  "2026-12-22T00:07:29Z"
  ]
 }

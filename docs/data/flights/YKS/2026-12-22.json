@@ -18,9 +18,9 @@
    "to": "Srednekolymsk",
    "to_name": "Srednekolymsk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-12-21T21:00:00Z",
-   "actual": "2026-12-21T21:00:00Z"
+   "actual": "2026-12-21T23:30:00Z"
   },
   "S7 5262|2026-12-21T22:10:00Z": {
    "number": "S7 5262",
@@ -28,9 +28,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-21T22:10:00Z",
-   "actual": "2026-12-21T22:10:00Z"
+   "actual": "2026-12-21T22:40:00Z"
   },
   "R3 735|2026-12-21T22:40:00Z": {
    "number": "R3 735",
@@ -38,9 +38,9 @@
    "to": "PWE",
    "to_name": "Pevek",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-21T22:40:00Z",
-   "actual": "2026-12-21T22:40:00Z"
+   "actual": "2026-12-21T23:55:00Z"
   },
   "PI 285|2026-12-21T23:00:00Z": {
    "number": "PI 285",
@@ -48,15 +48,46 @@
    "to": "ZKP",
    "to_name": "Zyryanka",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-21T23:00:00Z",
-   "actual": "2026-12-21T23:00:00Z"
+   "actual": "2026-12-21T23:28:00Z"
+  },
+  "S7 3008|2026-12-21T23:15:00Z": {
+   "number": "S7 3008",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-21T23:15:00Z",
+   "actual": "2026-12-21T23:47:00Z"
+  },
+  "6R 9657|2026-12-22T00:40:00Z": {
+   "number": "6R 9657",
+   "airline": "Alrosa",
+   "to": "SYS",
+   "to_name": "Saskylakh",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-22T00:40:00Z",
+   "actual": "2026-12-22T00:40:00Z"
+  },
+  "IO 8245|2026-12-22T00:50:00Z": {
+   "number": "IO 8245",
+   "airline": "IrAero",
+   "to": "Ust-Nera",
+   "to_name": "Ust-Nera",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-22T00:50:00Z",
+   "actual": "2026-12-22T00:50:00Z"
   }
  },
  "fetched": [
   "2026-12-21T16:07:32Z",
   "2026-12-21T18:07:30Z",
   "2026-12-21T20:07:50Z",
-  "2026-12-21T22:07:33Z"
+  "2026-12-21T22:07:33Z",
+  "2026-12-22T00:07:29Z"
  ]
 }

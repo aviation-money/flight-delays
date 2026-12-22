@@ -1,9 +1,31 @@
 {
  "airport": "PEE",
  "date": "2026-12-22",
- "flights": {},
+ "flights": {
+  "FV 6130|2026-12-22T00:10:00Z": {
+   "number": "FV 6130",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-22T00:10:00Z",
+   "actual": "2026-12-22T00:10:00Z"
+  },
+  "DP 6512|2026-12-22T01:00:00Z": {
+   "number": "DP 6512",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T01:00:00Z",
+   "actual": "2026-12-22T01:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-21T20:07:50Z",
-  "2026-12-21T22:07:33Z"
+  "2026-12-21T22:07:33Z",
+  "2026-12-22T00:07:29Z"
  ]
 }

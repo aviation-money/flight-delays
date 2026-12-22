@@ -11,10 +11,41 @@
    "status": "Departed",
    "scheduled": "2026-12-21T19:30:00Z",
    "actual": "2026-12-21T19:40:00Z"
+  },
+  "DP 6570|2026-12-22T00:30:00Z": {
+   "number": "DP 6570",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-22T00:30:00Z",
+   "actual": "2026-12-22T00:30:00Z"
+  },
+  "DP 324|2026-12-22T00:50:00Z": {
+   "number": "DP 324",
+   "airline": "Pobeda",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T00:50:00Z",
+   "actual": "2026-12-22T00:50:00Z"
+  },
+  "FV 6224|2026-12-22T01:05:00Z": {
+   "number": "FV 6224",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T01:05:00Z",
+   "actual": "2026-12-22T01:05:00Z"
   }
  },
  "fetched": [
   "2026-12-21T20:07:50Z",
-  "2026-12-21T22:07:33Z"
+  "2026-12-21T22:07:33Z",
+  "2026-12-22T00:07:29Z"
  ]
 }
