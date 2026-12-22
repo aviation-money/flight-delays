@@ -108,9 +108,19 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-22T13:00:00Z",
-   "actual": "2026-12-22T13:00:00Z"
+   "actual": "2026-12-22T13:15:00Z"
+  },
+  "A2 132|2026-12-22T13:20:00Z": {
+   "number": "A2 132",
+   "airline": "A2",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "An-24",
+   "status": "Departed",
+   "scheduled": "2026-12-22T13:20:00Z",
+   "actual": "2026-12-22T13:25:00Z"
   }
  },
  "fetched": [
@@ -122,6 +132,7 @@
   "2026-12-22T06:07:30Z",
   "2026-12-22T08:07:28Z",
   "2026-12-22T10:07:29Z",
-  "2026-12-22T12:07:45Z"
+  "2026-12-22T12:07:45Z",
+  "2026-12-22T14:07:33Z"
  ]
 }

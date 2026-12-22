@@ -161,6 +161,56 @@
    "status": "Departed",
    "scheduled": "2026-12-22T11:25:00Z",
    "actual": "2026-12-22T11:25:00Z"
+  },
+  "N4 856|2026-12-22T13:25:00Z": {
+   "number": "N4 856",
+   "airline": "Nordwind",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-22T13:25:00Z",
+   "actual": "2026-12-22T13:28:00Z"
+  },
+  "DP 6582|2026-12-22T13:20:00Z": {
+   "number": "DP 6582",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-22T13:20:00Z",
+   "actual": "2026-12-22T13:30:00Z"
+  },
+  "SZ 212|2026-12-22T14:00:00Z": {
+   "number": "SZ 212",
+   "airline": "Somon Air",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-22T14:00:00Z",
+   "actual": "2026-12-22T14:00:00Z"
+  },
+  "SU 1211|2026-12-22T13:50:00Z": {
+   "number": "SU 1211",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-22T13:50:00Z",
+   "actual": "2026-12-22T14:00:00Z"
+  },
+  "DP 5582|2026-12-22T14:40:00Z": {
+   "number": "DP 5582",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T14:40:00Z",
+   "actual": "2026-12-22T14:40:00Z"
   }
  },
  "fetched": [
@@ -172,6 +222,7 @@
   "2026-12-22T06:07:30Z",
   "2026-12-22T08:07:28Z",
   "2026-12-22T10:07:29Z",
-  "2026-12-22T12:07:45Z"
+  "2026-12-22T12:07:45Z",
+  "2026-12-22T14:07:33Z"
  ]
 }
