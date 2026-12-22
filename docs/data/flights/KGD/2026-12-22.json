@@ -267,10 +267,10 @@
    "airline": "Rossiya",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-900",
-   "status": "GateClosed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-22T15:15:00Z",
-   "actual": "2026-12-22T15:50:00Z"
+   "actual": "2026-12-22T16:08:00Z"
   },
   "DP 6832|2026-12-22T15:35:00Z": {
    "number": "DP 6832",
@@ -287,10 +287,10 @@
    "airline": "Nordwind",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-8KN",
    "status": "Departed",
    "scheduled": "2026-12-22T16:30:00Z",
-   "actual": "2026-12-22T16:30:00Z"
+   "actual": "2026-12-22T16:42:00Z"
   },
   "DP 536|2026-12-22T15:30:00Z": {
    "number": "DP 536",
@@ -298,9 +298,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-22T15:30:00Z",
-   "actual": "2026-12-22T16:30:00Z"
+   "actual": "2026-12-22T17:01:00Z"
   },
   "FV 6330|2026-12-22T17:05:00Z": {
    "number": "FV 6330",
@@ -310,7 +310,47 @@
    "model": "Airbus A319",
    "status": "Departed",
    "scheduled": "2026-12-22T17:05:00Z",
-   "actual": "2026-12-22T17:05:00Z"
+   "actual": "2026-12-22T17:08:00Z"
+  },
+  "SU 1011|2026-12-22T17:15:00Z": {
+   "number": "SU 1011",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-22T17:15:00Z",
+   "actual": "2026-12-22T17:28:00Z"
+  },
+  "U6 168|2026-12-22T17:55:00Z": {
+   "number": "U6 168",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-22T17:55:00Z",
+   "actual": "2026-12-22T17:54:00Z"
+  },
+  "DP 1264|2026-12-22T18:25:00Z": {
+   "number": "DP 1264",
+   "airline": "Pobeda",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T18:25:00Z",
+   "actual": "2026-12-22T18:35:00Z"
+  },
+  "DP 6834|2026-12-22T18:55:00Z": {
+   "number": "DP 6834",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T18:55:00Z",
+   "actual": "2026-12-22T18:55:00Z"
   }
  },
  "fetched": [
@@ -323,6 +363,7 @@
   "2026-12-22T10:07:29Z",
   "2026-12-22T12:07:45Z",
   "2026-12-22T14:07:33Z",
-  "2026-12-22T16:07:29Z"
+  "2026-12-22T16:07:29Z",
+  "2026-12-22T18:07:31Z"
  ]
 }
