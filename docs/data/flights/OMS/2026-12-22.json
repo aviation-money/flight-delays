@@ -78,9 +78,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-22T02:05:00Z",
-   "actual": "2026-12-22T02:05:00Z"
+   "actual": "2026-12-22T02:18:00Z"
+  },
+  "IQ 522|2026-12-22T04:00:00Z": {
+   "number": "IQ 522",
+   "airline": "Qazaq Air",
+   "to": "NQZ",
+   "to_name": "Astana",
+   "model": "Bombardier Dash 8 Q400 / DHC-8-400",
+   "status": "Expected",
+   "scheduled": "2026-12-22T04:00:00Z",
+   "actual": "2026-12-22T04:00:00Z"
   }
  },
  "fetched": [
@@ -88,6 +98,7 @@
   "2026-12-21T20:07:50Z",
   "2026-12-21T22:07:33Z",
   "2026-12-22T00:07:29Z",
-  "2026-12-22T02:07:29Z"
+  "2026-12-22T02:07:29Z",
+  "2026-12-22T04:07:42Z"
  ]
 }

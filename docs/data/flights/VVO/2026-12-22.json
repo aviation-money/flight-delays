@@ -168,7 +168,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-22T00:40:00Z",
    "actual": "2026-12-22T00:50:00Z"
   },
@@ -178,7 +178,7 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-22T01:00:00Z",
    "actual": "2026-12-22T01:15:00Z"
   },
@@ -190,7 +190,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-22T01:30:00Z",
-   "actual": "2026-12-22T01:30:00Z"
+   "actual": "2026-12-22T02:07:00Z"
   },
   "U6 572|2026-12-21T22:20:00Z": {
    "number": "U6 572",
@@ -200,7 +200,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-21T22:20:00Z",
-   "actual": "2026-12-22T01:40:00Z"
+   "actual": "2026-12-22T03:45:00Z"
   },
   "SU 5805|2026-12-22T02:05:00Z": {
    "number": "SU 5805",
@@ -210,7 +210,7 @@
    "model": "Airbus A330-300",
    "status": "Expected",
    "scheduled": "2026-12-22T02:05:00Z",
-   "actual": "2026-12-22T02:05:00Z"
+   "actual": "2026-12-22T02:23:00Z"
   },
   "HU 406|2026-12-22T02:20:00Z": {
    "number": "HU 406",
@@ -220,7 +220,57 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-22T02:20:00Z",
-   "actual": "2026-12-22T02:20:00Z"
+   "actual": "2026-12-22T02:41:00Z"
+  },
+  "JS 472|2026-12-22T03:10:00Z": {
+   "number": "JS 472",
+   "airline": "Air Koryo",
+   "to": "FNJ",
+   "to_name": "Pyongyang-si",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-22T03:10:00Z",
+   "actual": "2026-12-22T03:14:00Z"
+  },
+  "S7 6219|2026-12-22T03:00:00Z": {
+   "number": "S7 6219",
+   "airline": "S7",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-22T03:00:00Z",
+   "actual": "2026-12-22T03:24:00Z"
+  },
+  "SU 5815|2026-12-22T04:10:00Z": {
+   "number": "SU 5815",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A330-200",
+   "status": "Expected",
+   "scheduled": "2026-12-22T04:10:00Z",
+   "actual": "2026-12-22T04:10:00Z"
+  },
+  "S7 6261|2026-12-22T04:30:00Z": {
+   "number": "S7 6261",
+   "airline": "S7",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-22T04:30:00Z",
+   "actual": "2026-12-22T04:30:00Z"
+  },
+  "C6 434|2026-12-22T04:40:00Z": {
+   "number": "C6 434",
+   "airline": "Centrum Air",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-22T04:40:00Z",
+   "actual": "2026-12-22T04:40:00Z"
   }
  },
  "fetched": [
@@ -230,6 +280,7 @@
   "2026-12-21T20:07:50Z",
   "2026-12-21T22:07:33Z",
   "2026-12-22T00:07:29Z",
-  "2026-12-22T02:07:29Z"
+  "2026-12-22T02:07:29Z",
+  "2026-12-22T04:07:42Z"
  ]
 }

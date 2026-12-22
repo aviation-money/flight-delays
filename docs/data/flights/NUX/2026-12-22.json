@@ -8,9 +8,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-22T02:50:00Z",
-   "actual": "2026-12-22T02:50:00Z"
+   "actual": "2026-12-22T03:25:00Z"
   },
   "YC 189|2026-12-22T03:05:00Z": {
    "number": "YC 189",
@@ -18,15 +18,46 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-22T03:05:00Z",
-   "actual": "2026-12-22T03:05:00Z"
+   "actual": "2026-12-22T03:19:00Z"
+  },
+  "UTH 9999|2026-12-22T04:00:00Z": {
+   "number": "UTH 9999",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "Novyy Port",
+   "to_name": "Novyy Port",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T04:00:00Z",
+   "actual": "2026-12-22T04:00:00Z"
+  },
+  "S7 2572|2026-12-22T03:20:00Z": {
+   "number": "S7 2572",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-22T03:20:00Z",
+   "actual": "2026-12-22T04:00:00Z"
+  },
+  "4G 9816|2026-12-22T04:05:00Z": {
+   "number": "4G 9816",
+   "airline": "Gazpromavia",
+   "to": "Yamburg",
+   "to_name": "Yamburg",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-22T04:05:00Z",
+   "actual": "2026-12-22T04:05:00Z"
   }
  },
  "fetched": [
   "2026-12-21T20:07:50Z",
   "2026-12-21T22:07:33Z",
   "2026-12-22T00:07:29Z",
-  "2026-12-22T02:07:29Z"
+  "2026-12-22T02:07:29Z",
+  "2026-12-22T04:07:42Z"
  ]
 }
