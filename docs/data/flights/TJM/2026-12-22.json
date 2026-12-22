@@ -148,9 +148,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-22T04:10:00Z",
-   "actual": "2026-12-22T04:10:00Z"
+   "actual": "2026-12-22T04:19:00Z"
   },
   "UT 131|2026-12-22T04:15:00Z": {
    "number": "UT 131",
@@ -158,9 +158,9 @@
    "to": "Igrim",
    "to_name": "Igrim",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-22T04:15:00Z",
-   "actual": "2026-12-22T04:15:00Z"
+   "actual": "2026-12-22T04:28:00Z"
   },
   "WZ 4665|2026-12-22T04:25:00Z": {
    "number": "WZ 4665",
@@ -168,9 +168,9 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-22T04:25:00Z",
-   "actual": "2026-12-22T04:25:00Z"
+   "actual": "2026-12-22T05:18:00Z"
   },
   "UT 221|2026-12-22T04:30:00Z": {
    "number": "UT 221",
@@ -181,6 +181,16 @@
    "status": "Expected",
    "scheduled": "2026-12-22T04:30:00Z",
    "actual": "2026-12-22T04:30:00Z"
+  },
+  "N4 334|2026-12-22T05:20:00Z": {
+   "number": "N4 334",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-22T05:20:00Z",
+   "actual": "2026-12-22T05:23:00Z"
   }
  },
  "fetched": [
@@ -188,6 +198,7 @@
   "2026-12-21T22:07:33Z",
   "2026-12-22T00:07:29Z",
   "2026-12-22T02:07:29Z",
-  "2026-12-22T04:07:42Z"
+  "2026-12-22T04:07:42Z",
+  "2026-12-22T06:07:30Z"
  ]
 }

@@ -8,9 +8,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-22T02:50:00Z",
-   "actual": "2026-12-22T03:25:00Z"
+   "actual": "2026-12-22T03:58:00Z"
   },
   "YC 189|2026-12-22T03:05:00Z": {
    "number": "YC 189",
@@ -28,9 +28,9 @@
    "to": "Novyy Port",
    "to_name": "Novyy Port",
    "model": null,
-   "status": "CheckIn",
+   "status": "Delayed",
    "scheduled": "2026-12-22T04:00:00Z",
-   "actual": "2026-12-22T04:00:00Z"
+   "actual": "2026-12-22T06:00:00Z"
   },
   "S7 2572|2026-12-22T03:20:00Z": {
    "number": "S7 2572",
@@ -38,9 +38,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-22T03:20:00Z",
-   "actual": "2026-12-22T04:00:00Z"
+   "actual": "2026-12-22T04:55:00Z"
   },
   "4G 9816|2026-12-22T04:05:00Z": {
    "number": "4G 9816",
@@ -51,6 +51,36 @@
    "status": "GateClosed",
    "scheduled": "2026-12-22T04:05:00Z",
    "actual": "2026-12-22T04:05:00Z"
+  },
+  "4G 9816|2026-12-22T04:06:00Z": {
+   "number": "4G 9816",
+   "airline": "Gazpromavia",
+   "to": "Yamburg",
+   "to_name": "Yamburg",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-22T04:06:00Z",
+   "actual": "2026-12-22T04:06:00Z"
+  },
+  "YC 317|2026-12-22T05:25:00Z": {
+   "number": "YC 317",
+   "airline": "Yamal",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-22T05:25:00Z",
+   "actual": "2026-12-22T05:25:00Z"
+  },
+  "ЯЛ 41|2026-12-22T07:00:00Z": {
+   "number": "ЯЛ 41",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "KKQ",
+   "to_name": "Krasnoselkup",
+   "model": "Mil Mi-8",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T07:00:00Z",
+   "actual": "2026-12-22T07:00:00Z"
   }
  },
  "fetched": [
@@ -58,6 +88,7 @@
   "2026-12-21T22:07:33Z",
   "2026-12-22T00:07:29Z",
   "2026-12-22T02:07:29Z",
-  "2026-12-22T04:07:42Z"
+  "2026-12-22T04:07:42Z",
+  "2026-12-22T06:07:30Z"
  ]
 }

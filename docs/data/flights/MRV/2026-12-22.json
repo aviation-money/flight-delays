@@ -51,12 +51,53 @@
    "status": "Departed",
    "scheduled": "2026-12-22T02:35:00Z",
    "actual": "2026-12-22T02:53:00Z"
+  },
+  "U6 2865|2026-12-22T05:30:00Z": {
+   "number": "U6 2865",
+   "airline": "Ural",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-22T05:30:00Z",
+   "actual": "2026-12-22T05:43:00Z"
+  },
+  "A4 6029|2026-12-22T05:40:00Z": {
+   "number": "A4 6029",
+   "airline": "Azimuth",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-22T05:40:00Z",
+   "actual": "2026-12-22T06:40:00Z"
+  },
+  "SU 1315|2026-12-22T06:45:00Z": {
+   "number": "SU 1315",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-22T06:45:00Z",
+   "actual": "2026-12-22T06:45:00Z"
+  },
+  "A4 6201|2026-12-22T07:00:00Z": {
+   "number": "A4 6201",
+   "airline": "Azimuth",
+   "to": "CSY",
+   "to_name": "Cheboksary",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T07:00:00Z",
+   "actual": "2026-12-22T07:00:00Z"
   }
  },
  "fetched": [
   "2026-12-21T22:07:33Z",
   "2026-12-22T00:07:29Z",
   "2026-12-22T02:07:29Z",
-  "2026-12-22T04:07:42Z"
+  "2026-12-22T04:07:42Z",
+  "2026-12-22T06:07:30Z"
  ]
 }
