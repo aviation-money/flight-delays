@@ -258,13 +258,54 @@
    "to": "BEG",
    "to_name": "Belgrade",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-22T01:00:00Z",
-   "actual": "2026-12-22T01:00:00Z"
+   "actual": "2026-12-22T01:18:00Z"
+  },
+  "SU 1968|2026-12-22T02:15:00Z": {
+   "number": "SU 1968",
+   "airline": "Aeroflot",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-22T02:15:00Z",
+   "actual": "2026-12-22T02:15:00Z"
+  },
+  "SU 1720|2026-12-22T02:35:00Z": {
+   "number": "SU 1720",
+   "airline": "Aeroflot",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A350",
+   "status": "Boarding",
+   "scheduled": "2026-12-22T02:35:00Z",
+   "actual": "2026-12-22T02:35:00Z"
+  },
+  "SM 922|2026-12-22T02:55:00Z": {
+   "number": "SM 922",
+   "airline": "Air Cairo",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A320 NEO",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T02:55:00Z",
+   "actual": "2026-12-22T02:55:00Z"
+  },
+  "FV 6039|2026-12-22T03:00:00Z": {
+   "number": "FV 6039",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T03:00:00Z",
+   "actual": "2026-12-22T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-21T22:07:33Z",
-  "2026-12-22T00:07:29Z"
+  "2026-12-22T00:07:29Z",
+  "2026-12-22T02:07:29Z"
  ]
 }

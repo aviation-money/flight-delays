@@ -138,7 +138,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-21T23:20:00Z",
    "actual": "2026-12-21T23:32:00Z"
   },
@@ -160,7 +160,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-22T00:30:00Z",
-   "actual": "2026-12-22T00:30:00Z"
+   "actual": "2026-12-22T01:12:00Z"
   },
   "HZ 5680|2026-12-22T00:40:00Z": {
    "number": "HZ 5680",
@@ -170,7 +170,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-22T00:40:00Z",
-   "actual": "2026-12-22T00:40:00Z"
+   "actual": "2026-12-22T00:50:00Z"
   },
   "FV 5701|2026-12-22T01:00:00Z": {
    "number": "FV 5701",
@@ -180,7 +180,47 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-22T01:00:00Z",
-   "actual": "2026-12-22T01:00:00Z"
+   "actual": "2026-12-22T01:15:00Z"
+  },
+  "JS 372|2026-12-22T01:30:00Z": {
+   "number": "JS 372",
+   "airline": "Air Koryo",
+   "to": "FNJ",
+   "to_name": "Pyongyang-si",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-22T01:30:00Z",
+   "actual": "2026-12-22T01:30:00Z"
+  },
+  "U6 572|2026-12-21T22:20:00Z": {
+   "number": "U6 572",
+   "airline": "Ural",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-21T22:20:00Z",
+   "actual": "2026-12-22T01:40:00Z"
+  },
+  "SU 5805|2026-12-22T02:05:00Z": {
+   "number": "SU 5805",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A330-300",
+   "status": "Expected",
+   "scheduled": "2026-12-22T02:05:00Z",
+   "actual": "2026-12-22T02:05:00Z"
+  },
+  "HU 406|2026-12-22T02:20:00Z": {
+   "number": "HU 406",
+   "airline": "Hainan",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-22T02:20:00Z",
+   "actual": "2026-12-22T02:20:00Z"
   }
  },
  "fetched": [
@@ -189,6 +229,7 @@
   "2026-12-21T18:07:30Z",
   "2026-12-21T20:07:50Z",
   "2026-12-21T22:07:33Z",
-  "2026-12-22T00:07:29Z"
+  "2026-12-22T00:07:29Z",
+  "2026-12-22T02:07:29Z"
  ]
 }

@@ -1,10 +1,32 @@
 {
  "airport": "REN",
  "date": "2026-12-22",
- "flights": {},
+ "flights": {
+  "FV 6454|2026-12-22T01:25:00Z": {
+   "number": "FV 6454",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-22T01:25:00Z",
+   "actual": "2026-12-22T01:25:00Z"
+  },
+  "FV 6172|2026-12-22T01:05:00Z": {
+   "number": "FV 6172",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-22T01:05:00Z",
+   "actual": "2026-12-22T02:05:00Z"
+  }
+ },
  "fetched": [
   "2026-12-21T20:07:50Z",
   "2026-12-21T22:07:33Z",
-  "2026-12-22T00:07:29Z"
+  "2026-12-22T00:07:29Z",
+  "2026-12-22T02:07:29Z"
  ]
 }

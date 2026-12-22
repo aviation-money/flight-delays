@@ -148,9 +148,9 @@
    "to": "NYM",
    "to_name": "Nadym",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-21T23:50:00Z",
-   "actual": "2026-12-21T23:50:00Z"
+   "actual": "2026-12-22T00:08:00Z"
   },
   "VF 292|2026-12-22T00:35:00Z": {
    "number": "VF 292",
@@ -158,9 +158,9 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Boeing 737 MAX 8",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-22T00:35:00Z",
-   "actual": "2026-12-22T00:35:00Z"
+   "actual": "2026-12-22T00:34:00Z"
   },
   "EO 3483|2026-12-22T00:45:00Z": {
    "number": "EO 3483",
@@ -168,13 +168,44 @@
    "to": "HKT",
    "to_name": "Phuket",
    "model": "Boeing 777-200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-22T00:45:00Z",
    "actual": "2026-12-22T00:45:00Z"
+  },
+  "SU 732|2026-12-22T01:10:00Z": {
+   "number": "SU 732",
+   "airline": "Aeroflot",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Airbus A330-300",
+   "status": "Departed",
+   "scheduled": "2026-12-22T01:10:00Z",
+   "actual": "2026-12-22T01:05:00Z"
+  },
+  "JU 125|2026-12-22T01:10:00Z": {
+   "number": "JU 125",
+   "airline": "Air Serbia",
+   "to": "BEG",
+   "to_name": "Belgrade",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Departed",
+   "scheduled": "2026-12-22T01:10:00Z",
+   "actual": "2026-12-22T01:06:00Z"
+  },
+  "FV 6810|2026-12-22T03:00:00Z": {
+   "number": "FV 6810",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-22T03:00:00Z",
+   "actual": "2026-12-22T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-21T22:07:33Z",
-  "2026-12-22T00:07:29Z"
+  "2026-12-22T00:07:29Z",
+  "2026-12-22T02:07:29Z"
  ]
 }
