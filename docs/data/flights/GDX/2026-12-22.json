@@ -185,8 +185,8 @@
   "IO 116|2026-12-22T02:10:00Z": {
    "number": "IO 116",
    "airline": "IrAero",
-   "to": "Chita",
-   "to_name": "Chita",
+   "to": "IKT",
+   "to_name": "Irkutsk",
    "model": "Sukhoi Superjet 100",
    "status": "Departed",
    "scheduled": "2026-12-22T02:10:00Z",
@@ -221,6 +221,16 @@
    "status": "Departed",
    "scheduled": "2026-12-22T04:50:00Z",
    "actual": "2026-12-22T04:51:00Z"
+  },
+  "IO 9707|2026-12-22T06:00:00Z": {
+   "number": "IO 9707",
+   "airline": "IrAero",
+   "to": "Baimskaya",
+   "to_name": "Baimskaya",
+   "model": null,
+   "status": "Canceled",
+   "scheduled": "2026-12-22T06:00:00Z",
+   "actual": "2026-12-22T08:00:00Z"
   }
  },
  "fetched": [
@@ -232,6 +242,7 @@
   "2026-12-22T00:07:29Z",
   "2026-12-22T02:07:29Z",
   "2026-12-22T04:07:42Z",
-  "2026-12-22T06:07:30Z"
+  "2026-12-22T06:07:30Z",
+  "2026-12-22T08:07:28Z"
  ]
 }

@@ -238,9 +238,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-22T07:05:00Z",
-   "actual": "2026-12-22T07:05:00Z"
+   "actual": "2026-12-22T07:24:00Z"
+  },
+  "S7 6513|2026-12-22T08:30:00Z": {
+   "number": "S7 6513",
+   "airline": "S7",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus Industrie А320",
+   "status": "Expected",
+   "scheduled": "2026-12-22T08:30:00Z",
+   "actual": "2026-12-22T08:30:00Z"
+  },
+  "HZ 5601|2026-12-22T09:00:00Z": {
+   "number": "HZ 5601",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-22T09:00:00Z",
+   "actual": "2026-12-22T09:00:00Z"
   }
  },
  "fetched": [
@@ -252,6 +272,7 @@
   "2026-12-22T00:07:29Z",
   "2026-12-22T02:07:29Z",
   "2026-12-22T04:07:42Z",
-  "2026-12-22T06:07:30Z"
+  "2026-12-22T06:07:30Z",
+  "2026-12-22T08:07:28Z"
  ]
 }
