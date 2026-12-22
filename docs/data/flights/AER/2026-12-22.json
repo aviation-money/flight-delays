@@ -135,10 +135,10 @@
   "FV 6729|2026-12-22T09:54:00Z": {
    "number": "FV 6729",
    "airline": "Rossiya",
-   "to": "Istanbul",
+   "to": "IST",
    "to_name": "Istanbul",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-22T09:54:00Z",
    "actual": "2026-12-22T09:54:00Z"
   },
@@ -158,7 +158,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-22T10:20:00Z",
    "actual": "2026-12-22T10:20:00Z"
   },
@@ -191,6 +191,86 @@
    "status": "Expected",
    "scheduled": "2026-12-22T11:05:00Z",
    "actual": "2026-12-22T11:05:00Z"
+  },
+  "S7 5104|2026-12-22T10:05:00Z": {
+   "number": "S7 5104",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-22T10:05:00Z",
+   "actual": "2026-12-22T10:05:00Z"
+  },
+  "EY 858|2026-12-22T10:06:00Z": {
+   "number": "EY 858",
+   "airline": "Etihad",
+   "to": "AUH",
+   "to_name": "Abu Dhabi",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-22T10:06:00Z",
+   "actual": "2026-12-22T10:06:00Z"
+  },
+  "S7 2042|2026-12-22T10:55:00Z": {
+   "number": "S7 2042",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-22T10:55:00Z",
+   "actual": "2026-12-22T10:55:00Z"
+  },
+  "SU 1135|2026-12-22T11:02:00Z": {
+   "number": "SU 1135",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-22T11:02:00Z",
+   "actual": "2026-12-22T11:02:00Z"
+  },
+  "DP 331|2026-12-22T11:06:00Z": {
+   "number": "DP 331",
+   "airline": "Pobeda",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-22T11:06:00Z",
+   "actual": "2026-12-22T11:06:00Z"
+  },
+  "NE 681|2026-12-22T11:52:00Z": {
+   "number": "NE 681",
+   "airline": "Nesma",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-22T11:52:00Z",
+   "actual": "2026-12-22T11:52:00Z"
+  },
+  "FV 6570|2026-12-22T12:35:00Z": {
+   "number": "FV 6570",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-22T12:35:00Z",
+   "actual": "2026-12-22T12:35:00Z"
+  },
+  "SU 1151|2026-12-22T13:05:00Z": {
+   "number": "SU 1151",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-22T13:05:00Z",
+   "actual": "2026-12-22T13:05:00Z"
   }
  },
  "fetched": [
@@ -200,6 +280,7 @@
   "2026-12-22T04:07:42Z",
   "2026-12-22T06:07:30Z",
   "2026-12-22T08:07:28Z",
-  "2026-12-22T10:07:29Z"
+  "2026-12-22T10:07:29Z",
+  "2026-12-22T12:07:45Z"
  ]
 }
