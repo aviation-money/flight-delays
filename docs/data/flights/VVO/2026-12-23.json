@@ -25,12 +25,12 @@
   "CZ 8326|2026-12-22T20:15:00Z": {
    "number": "CZ 8326",
    "airline": "China Southern",
-   "to": "HRB",
-   "to_name": "Harbin",
+   "to": "CAN",
+   "to_name": "Guangzhou",
    "model": "Airbus A320 NEO",
    "status": "Expected",
    "scheduled": "2026-12-22T20:15:00Z",
-   "actual": "2026-12-23T01:00:00Z"
+   "actual": "2026-12-23T01:03:00Z"
   },
   "S7 6241|2026-12-22T20:50:00Z": {
    "number": "S7 6241",
@@ -58,7 +58,7 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-22T21:10:00Z",
    "actual": "2026-12-22T21:27:00Z"
   },
@@ -110,7 +110,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-23T00:40:00Z",
-   "actual": "2026-12-23T00:40:00Z"
+   "actual": "2026-12-23T00:51:00Z"
   },
   "FV 5701|2026-12-23T01:00:00Z": {
    "number": "FV 5701",
@@ -120,7 +120,37 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-23T01:00:00Z",
-   "actual": "2026-12-23T01:00:00Z"
+   "actual": "2026-12-23T01:23:00Z"
+  },
+  "FV 6256|2026-12-23T02:05:00Z": {
+   "number": "FV 6256",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-23T02:05:00Z",
+   "actual": "2026-12-23T02:05:00Z"
+  },
+  "JS 472|2026-12-23T02:30:00Z": {
+   "number": "JS 472",
+   "airline": "Air Koryo",
+   "to": "FNJ",
+   "to_name": "Pyongyang-si",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-23T02:30:00Z",
+   "actual": "2026-12-23T02:30:00Z"
+  },
+  "S7 6205|2026-12-23T02:50:00Z": {
+   "number": "S7 6205",
+   "airline": "S7",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-23T02:50:00Z",
+   "actual": "2026-12-23T02:50:00Z"
   }
  },
  "fetched": [
@@ -129,6 +159,7 @@
   "2026-12-22T18:07:31Z",
   "2026-12-22T20:07:28Z",
   "2026-12-22T22:07:30Z",
-  "2026-12-23T00:07:31Z"
+  "2026-12-23T00:07:31Z",
+  "2026-12-23T02:07:26Z"
  ]
 }

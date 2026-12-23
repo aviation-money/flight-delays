@@ -11,10 +11,31 @@
    "status": "Expected",
    "scheduled": "2026-12-23T00:20:00Z",
    "actual": null
+  },
+  "RJ 869|2026-12-23T02:30:00Z": {
+   "number": "RJ 869",
+   "airline": "Royal Jordanian",
+   "to": "Amman",
+   "to_name": "Amman",
+   "model": "Airbus A320 NEO",
+   "status": "Unknown",
+   "scheduled": "2026-12-23T02:30:00Z",
+   "actual": null
+  },
+  "UT 560|2026-12-23T03:00:00Z": {
+   "number": "UT 560",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-23T03:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-22T22:07:30Z",
-  "2026-12-23T00:07:31Z"
+  "2026-12-23T00:07:31Z",
+  "2026-12-23T02:07:26Z"
  ]
 }
