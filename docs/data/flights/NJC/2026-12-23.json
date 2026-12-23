@@ -28,7 +28,7 @@
    "to": "TOF",
    "to_name": "Tomsk",
    "model": "Bombardier CRJ",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-23T00:50:00Z",
    "actual": null
   },
@@ -41,12 +41,23 @@
    "status": "Expected",
    "scheduled": "2026-12-23T02:50:00Z",
    "actual": null
+  },
+  "7R 816|2026-12-23T05:00:00Z": {
+   "number": "7R 816",
+   "airline": "RusLine",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Bombardier CRJ",
+   "status": "Expected",
+   "scheduled": "2026-12-23T05:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-22T20:07:28Z",
   "2026-12-22T22:07:30Z",
   "2026-12-23T00:07:31Z",
-  "2026-12-23T02:07:26Z"
+  "2026-12-23T02:07:26Z",
+  "2026-12-23T04:07:27Z"
  ]
 }

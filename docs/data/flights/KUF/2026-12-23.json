@@ -38,15 +38,26 @@
    "to": "HRG",
    "to_name": "Hurghada",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-22T23:50:00Z",
-   "actual": "2026-12-23T02:20:00Z"
+   "actual": "2026-12-23T03:01:00Z"
+  },
+  "WZ 1034|2026-12-23T04:00:00Z": {
+   "number": "WZ 1034",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-23T04:00:00Z",
+   "actual": "2026-12-23T04:00:00Z"
   }
  },
  "fetched": [
   "2026-12-22T20:07:28Z",
   "2026-12-22T22:07:30Z",
   "2026-12-23T00:07:31Z",
-  "2026-12-23T02:07:26Z"
+  "2026-12-23T02:07:26Z",
+  "2026-12-23T04:07:27Z"
  ]
 }

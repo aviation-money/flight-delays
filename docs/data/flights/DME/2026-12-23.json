@@ -68,14 +68,35 @@
    "to": "TMJ",
    "to_name": "Termez",
    "model": "Airbus A320-200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-23T02:30:00Z",
-   "actual": "2026-12-23T02:30:00Z"
+   "actual": "2026-12-23T03:22:00Z"
+  },
+  "U6 2141|2026-12-23T03:40:00Z": {
+   "number": "U6 2141",
+   "airline": "Ural",
+   "to": "FEG",
+   "to_name": "Fergana",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-23T03:40:00Z",
+   "actual": "2026-12-23T03:40:00Z"
+  },
+  "U6 2127|2026-12-23T04:00:00Z": {
+   "number": "U6 2127",
+   "airline": "Ural",
+   "to": "KSQ",
+   "to_name": "Khanabad",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-23T04:00:00Z",
+   "actual": "2026-12-23T04:00:00Z"
   }
  },
  "fetched": [
   "2026-12-22T22:07:30Z",
   "2026-12-23T00:07:31Z",
-  "2026-12-23T02:07:26Z"
+  "2026-12-23T02:07:26Z",
+  "2026-12-23T04:07:27Z"
  ]
 }
