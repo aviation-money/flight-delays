@@ -1,12 +1,54 @@
 {
  "airport": "PKC",
  "date": "2026-12-24",
- "flights": {},
+ "flights": {
+  "HZ 5617|2026-12-23T21:30:00Z": {
+   "number": "HZ 5617",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-23T21:30:00Z",
+   "actual": "2026-12-23T21:37:00Z"
+  },
+  "PTK 173|2026-12-23T22:00:00Z": {
+   "number": "PTK 173",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Yak 40",
+   "status": "Expected",
+   "scheduled": "2026-12-23T22:00:00Z",
+   "actual": "2026-12-23T22:00:00Z"
+  },
+  "PTK 123|2026-12-23T22:30:00Z": {
+   "number": "PTK 123",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "Ossora",
+   "to_name": "Ossora",
+   "model": "Yak 40",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T22:30:00Z",
+   "actual": "2026-12-23T22:30:00Z"
+  },
+  "PTK 107Д|2026-12-23T23:00:00Z": {
+   "number": "PTK 107Д",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "Ossora",
+   "to_name": "Ossora",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T23:00:00Z",
+   "actual": "2026-12-23T23:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-23T12:07:44Z",
   "2026-12-23T14:07:30Z",
   "2026-12-23T16:07:32Z",
   "2026-12-23T18:07:29Z",
-  "2026-12-23T20:07:49Z"
+  "2026-12-23T20:07:49Z",
+  "2026-12-23T22:07:27Z"
  ]
 }

@@ -18,12 +18,33 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737 MAX 8",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-23T20:05:00Z",
-   "actual": "2026-12-23T20:20:00Z"
+   "actual": "2026-12-23T21:01:00Z"
+  },
+  "Y7 4011|2026-12-23T22:15:00Z": {
+   "number": "Y7 4011",
+   "airline": "NordStar",
+   "to": "NSK",
+   "to_name": "Norilsk",
+   "model": "Boeing 737-800",
+   "status": "Canceled",
+   "scheduled": "2026-12-23T22:15:00Z",
+   "actual": "2026-12-23T22:15:00Z"
+  },
+  "A4 4039|2026-12-23T22:30:00Z": {
+   "number": "A4 4039",
+   "airline": "Azimuth",
+   "to": "SKD",
+   "to_name": "Samarkand",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T22:30:00Z",
+   "actual": "2026-12-23T22:30:00Z"
   }
  },
  "fetched": [
-  "2026-12-23T20:07:49Z"
+  "2026-12-23T20:07:49Z",
+  "2026-12-23T22:07:27Z"
  ]
 }
