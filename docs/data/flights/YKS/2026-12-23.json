@@ -128,9 +128,9 @@
    "to": "IKS",
    "to_name": "Tiksi",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-12-23T01:20:00Z",
-   "actual": "2026-12-23T01:20:00Z"
+   "actual": "2026-12-23T05:15:00Z"
   },
   "6R 9977|2026-12-23T01:40:00Z": {
    "number": "6R 9977",
@@ -145,12 +145,12 @@
   "R3 479|2026-12-23T02:00:00Z": {
    "number": "R3 479",
    "airline": "Yakutia",
-   "to": "VKO",
-   "to_name": "Moscow",
+   "to": "Moskva Vnk",
+   "to_name": "Moskva Vnk",
    "model": "Boeing 737-800",
    "status": "Delayed",
    "scheduled": "2026-12-23T02:00:00Z",
-   "actual": "2026-12-23T02:15:00Z"
+   "actual": "2026-12-23T05:15:00Z"
   },
   "6R 520|2026-12-23T02:40:00Z": {
    "number": "6R 520",
@@ -161,6 +161,16 @@
    "status": "Departed",
    "scheduled": "2026-12-23T02:40:00Z",
    "actual": "2026-12-23T03:10:00Z"
+  },
+  "PI 271|2026-12-23T04:00:00Z": {
+   "number": "PI 271",
+   "airline": "Polar",
+   "to": "IKS",
+   "to_name": "Tiksi",
+   "model": "Dhc8-300",
+   "status": "Delayed",
+   "scheduled": "2026-12-23T04:00:00Z",
+   "actual": "2026-12-23T05:15:00Z"
   }
  },
  "fetched": [
@@ -170,6 +180,7 @@
   "2026-12-22T22:07:30Z",
   "2026-12-23T00:07:31Z",
   "2026-12-23T02:07:26Z",
-  "2026-12-23T04:07:27Z"
+  "2026-12-23T04:07:27Z",
+  "2026-12-23T06:07:31Z"
  ]
 }

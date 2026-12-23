@@ -8,25 +8,36 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "SSJ 100-95",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-23T02:20:00Z",
-   "actual": "2026-12-23T02:20:00Z"
+   "actual": "2026-12-23T04:00:00Z"
   },
   "UT 376|2026-12-23T03:50:00Z": {
    "number": "UT 376",
    "airline": "UTAir",
    "to": "VKO",
    "to_name": "Moscow",
-   "model": "Boeing 737-500",
-   "status": "Expected",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-23T03:50:00Z",
    "actual": "2026-12-23T03:50:00Z"
+  },
+  "FV 6406|2026-12-23T06:15:00Z": {
+   "number": "FV 6406",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "SSJ 100-95",
+   "status": "Expected",
+   "scheduled": "2026-12-23T06:15:00Z",
+   "actual": "2026-12-23T06:15:00Z"
   }
  },
  "fetched": [
   "2026-12-22T22:07:30Z",
   "2026-12-23T00:07:31Z",
   "2026-12-23T02:07:26Z",
-  "2026-12-23T04:07:27Z"
+  "2026-12-23T04:07:27Z",
+  "2026-12-23T06:07:31Z"
  ]
 }

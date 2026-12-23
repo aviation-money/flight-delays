@@ -38,9 +38,9 @@
    "to": "UUA",
    "to_name": "Bugulma",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T03:50:00Z",
-   "actual": "2026-12-23T03:50:00Z"
+   "actual": "2026-12-23T04:06:00Z"
   },
   "UTH 9999|2026-12-23T04:00:00Z": {
    "number": "UTH 9999",
@@ -48,9 +48,9 @@
    "to": "Novyy Port",
    "to_name": "Novyy Port",
    "model": null,
-   "status": "CheckIn",
+   "status": "Delayed",
    "scheduled": "2026-12-23T04:00:00Z",
-   "actual": "2026-12-23T04:00:00Z"
+   "actual": "2026-12-23T06:00:00Z"
   },
   "RT 556|2026-12-23T04:05:00Z": {
    "number": "RT 556",
@@ -58,9 +58,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T04:05:00Z",
-   "actual": "2026-12-23T04:05:00Z"
+   "actual": "2026-12-23T04:16:00Z"
   },
   "YC 845|2026-12-23T04:40:00Z": {
    "number": "YC 845",
@@ -68,9 +68,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-23T04:40:00Z",
-   "actual": "2026-12-23T04:40:00Z"
+   "actual": "2026-12-23T05:06:00Z"
   },
   "WZ 5304|2026-12-23T03:35:00Z": {
    "number": "WZ 5304",
@@ -78,9 +78,99 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-23T03:35:00Z",
-   "actual": "2026-12-23T04:45:00Z"
+   "actual": "2026-12-23T04:59:00Z"
+  },
+  "YAL 41|2026-12-23T04:00:00Z": {
+   "number": "YAL 41",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "KKQ",
+   "to_name": "Krasnoselkup",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-23T04:00:00Z",
+   "actual": "2026-12-23T04:33:00Z"
+  },
+  "4G 9821|2026-12-23T05:30:00Z": {
+   "number": "4G 9821",
+   "airline": "Gazpromavia",
+   "to": "Tazovskiy",
+   "to_name": "Tazovskiy",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T05:30:00Z",
+   "actual": "2026-12-23T05:30:00Z"
+  },
+  "UTH 8903|2026-12-23T05:30:00Z": {
+   "number": "UTH 8903",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "Novyy Urengoy",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-23T05:30:00Z",
+   "actual": "2026-12-23T05:39:00Z"
+  },
+  "YC 187|2026-12-23T05:40:00Z": {
+   "number": "YC 187",
+   "airline": "Yamal",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-23T05:40:00Z",
+   "actual": "2026-12-23T05:40:00Z"
+  },
+  "4G 9826|2026-12-23T05:40:00Z": {
+   "number": "4G 9826",
+   "airline": "Gazpromavia",
+   "to": "Tazovskiy",
+   "to_name": "Tazovskiy",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T05:40:00Z",
+   "actual": "2026-12-23T05:40:00Z"
+  },
+  "YC 222|2026-12-23T05:25:00Z": {
+   "number": "YC 222",
+   "airline": "Yamal",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-23T05:25:00Z",
+   "actual": "2026-12-23T05:46:00Z"
+  },
+  "4G 9834|2026-12-23T06:20:00Z": {
+   "number": "4G 9834",
+   "airline": "Gazpromavia",
+   "to": "NYM",
+   "to_name": "Nadym",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-23T06:20:00Z",
+   "actual": "2026-12-23T06:20:00Z"
+  },
+  "YC 22|2026-12-23T06:40:00Z": {
+   "number": "YC 22",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T06:40:00Z",
+   "actual": "2026-12-23T06:40:00Z"
+  },
+  "U6 9444|2026-12-23T05:10:00Z": {
+   "number": "U6 9444",
+   "airline": "Ural",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Airbus A321",
+   "status": "Delayed",
+   "scheduled": "2026-12-23T05:10:00Z",
+   "actual": "2026-12-23T06:50:00Z"
   }
  },
  "fetched": [
@@ -88,6 +178,7 @@
   "2026-12-22T22:07:30Z",
   "2026-12-23T00:07:31Z",
   "2026-12-23T02:07:26Z",
-  "2026-12-23T04:07:27Z"
+  "2026-12-23T04:07:27Z",
+  "2026-12-23T06:07:31Z"
  ]
 }
