@@ -18,9 +18,9 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-22T21:30:00Z",
-   "actual": "2026-12-22T21:30:00Z"
+   "actual": "2026-12-22T22:07:00Z"
   },
   "FV 6461|2026-12-22T21:35:00Z": {
    "number": "FV 6461",
@@ -118,9 +118,9 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Airbus A330-300",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-22T22:10:00Z",
-   "actual": "2026-12-22T22:10:00Z"
+   "actual": "2026-12-22T22:14:00Z"
   },
   "5N 501|2026-12-22T22:25:00Z": {
    "number": "5N 501",
@@ -128,9 +128,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-22T22:25:00Z",
-   "actual": "2026-12-22T22:25:00Z"
+   "actual": "2026-12-22T22:22:00Z"
   },
   "5N 591|2026-12-22T22:40:00Z": {
    "number": "5N 591",
@@ -138,12 +138,53 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-22T22:40:00Z",
-   "actual": "2026-12-22T22:40:00Z"
+   "actual": "2026-12-22T22:37:00Z"
+  },
+  "TK 404|2026-12-22T23:10:00Z": {
+   "number": "TK 404",
+   "airline": "Turkish",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-22T23:10:00Z",
+   "actual": "2026-12-22T23:04:00Z"
+  },
+  "PC 397|2026-12-22T23:30:00Z": {
+   "number": "PC 397",
+   "airline": "Pegasus",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-22T23:30:00Z",
+   "actual": "2026-12-22T23:46:00Z"
+  },
+  "YC 846|2026-12-23T00:20:00Z": {
+   "number": "YC 846",
+   "airline": "Yamal",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-23T00:20:00Z",
+   "actual": "2026-12-23T00:20:00Z"
+  },
+  "VF 292|2026-12-23T00:35:00Z": {
+   "number": "VF 292",
+   "airline": "AJet",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Boeing 737 MAX 8",
+   "status": "Expected",
+   "scheduled": "2026-12-23T00:35:00Z",
+   "actual": "2026-12-23T00:35:00Z"
   }
  },
  "fetched": [
-  "2026-12-22T22:07:30Z"
+  "2026-12-22T22:07:30Z",
+  "2026-12-23T00:07:31Z"
  ]
 }

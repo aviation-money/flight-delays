@@ -8,9 +8,9 @@
    "to": "AYT",
    "to_name": "Antalya",
    "model": "Boeing 737 MAX 8",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-22T21:05:00Z",
-   "actual": "2026-12-22T21:45:00Z"
+   "actual": "2026-12-22T22:07:00Z"
   },
   "EO 759|2026-12-22T22:00:00Z": {
    "number": "EO 759",
@@ -18,9 +18,9 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "Embraer 190",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-22T22:00:00Z",
-   "actual": "2026-12-22T22:00:00Z"
+   "actual": "2026-12-22T23:10:00Z"
   },
   "FZ 974|2026-12-22T22:10:00Z": {
    "number": "FZ 974",
@@ -28,12 +28,23 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737 MAX 8",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-22T22:10:00Z",
-   "actual": "2026-12-22T22:40:00Z"
+   "actual": "2026-12-22T23:30:00Z"
+  },
+  "RT 555|2026-12-23T00:05:00Z": {
+   "number": "RT 555",
+   "airline": "UVT Aero",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Canadair CRJ 200",
+   "status": "Boarding",
+   "scheduled": "2026-12-23T00:05:00Z",
+   "actual": "2026-12-23T00:05:00Z"
   }
  },
  "fetched": [
-  "2026-12-22T22:07:30Z"
+  "2026-12-22T22:07:30Z",
+  "2026-12-23T00:07:31Z"
  ]
 }

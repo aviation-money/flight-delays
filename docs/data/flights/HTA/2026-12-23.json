@@ -28,9 +28,9 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Airbus A319",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-22T22:00:00Z",
-   "actual": "2026-12-22T22:20:00Z"
+   "actual": "2026-12-22T22:35:00Z"
   },
   "U6 623|2026-12-22T23:00:00Z": {
    "number": "U6 623",
@@ -38,15 +38,46 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-22T23:00:00Z",
-   "actual": "2026-12-22T23:00:00Z"
+   "actual": "2026-12-22T23:30:00Z"
+  },
+  "U6 94|2026-12-23T00:20:00Z": {
+   "number": "U6 94",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-23T00:20:00Z",
+   "actual": "2026-12-23T00:30:00Z"
+  },
+  "АЯ 187|2026-12-23T01:00:00Z": {
+   "number": "АЯ 187",
+   "airline": "Aeroservis",
+   "to": "Krasnyy Chikoy",
+   "to_name": "Krasnyy Chikoy",
+   "model": "An-2",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T01:00:00Z",
+   "actual": "2026-12-23T01:00:00Z"
+  },
+  "S7 3046|2026-12-23T01:05:00Z": {
+   "number": "S7 3046",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320 NEO",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T01:05:00Z",
+   "actual": "2026-12-23T01:05:00Z"
   }
  },
  "fetched": [
   "2026-12-22T16:07:29Z",
   "2026-12-22T18:07:31Z",
   "2026-12-22T20:07:28Z",
-  "2026-12-22T22:07:30Z"
+  "2026-12-22T22:07:30Z",
+  "2026-12-23T00:07:31Z"
  ]
 }

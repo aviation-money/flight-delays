@@ -28,12 +28,23 @@
    "to": "ASF",
    "to_name": "Astrakhan",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-22T22:35:00Z",
-   "actual": "2026-12-22T22:35:00Z"
+   "actual": "2026-12-23T00:00:00Z"
+  },
+  "SU 1133|2026-12-22T22:22:00Z": {
+   "number": "SU 1133",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-22T22:22:00Z",
+   "actual": "2026-12-22T22:22:00Z"
   }
  },
  "fetched": [
-  "2026-12-22T22:07:30Z"
+  "2026-12-22T22:07:30Z",
+  "2026-12-23T00:07:31Z"
  ]
 }

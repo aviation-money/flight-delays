@@ -1,8 +1,20 @@
 {
  "airport": "KGD",
  "date": "2026-12-23",
- "flights": {},
+ "flights": {
+  "N4 859|2026-12-22T23:30:00Z": {
+   "number": "N4 859",
+   "airline": "Nordwind",
+   "to": "Nizhny Novgorod",
+   "to_name": "Nizhny Novgorod",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-22T23:30:00Z",
+   "actual": "2026-12-22T23:30:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-22T22:07:30Z"
+  "2026-12-22T22:07:30Z",
+  "2026-12-23T00:07:31Z"
  ]
 }
