@@ -108,9 +108,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T11:00:00Z",
-   "actual": "2026-12-23T11:40:00Z"
+   "actual": "2026-12-23T12:15:00Z"
   },
   "S7 5040|2026-12-23T12:10:00Z": {
    "number": "S7 5040",
@@ -118,9 +118,49 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-23T12:10:00Z",
-   "actual": "2026-12-23T12:20:00Z"
+   "actual": "2026-12-23T12:51:00Z"
+  },
+  "DP 434|2026-12-23T12:30:00Z": {
+   "number": "DP 434",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-23T12:30:00Z",
+   "actual": "2026-12-23T13:30:00Z"
+  },
+  "N4 883|2026-12-23T13:25:00Z": {
+   "number": "N4 883",
+   "airline": "Nordwind",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-23T13:25:00Z",
+   "actual": "2026-12-23T13:49:00Z"
+  },
+  "5G 777|2026-12-23T13:15:00Z": {
+   "number": "5G 777",
+   "airline": "Shirak Avia",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-23T13:15:00Z",
+   "actual": "2026-12-23T13:55:00Z"
+  },
+  "RT 245|2026-12-23T15:00:00Z": {
+   "number": "RT 245",
+   "airline": "UVT Aero",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Bombardier",
+   "status": "Expected",
+   "scheduled": "2026-12-23T15:00:00Z",
+   "actual": "2026-12-23T15:00:00Z"
   }
  },
  "fetched": [
@@ -132,6 +172,7 @@
   "2026-12-23T06:07:31Z",
   "2026-12-23T08:07:25Z",
   "2026-12-23T10:07:27Z",
-  "2026-12-23T12:07:44Z"
+  "2026-12-23T12:07:44Z",
+  "2026-12-23T14:07:30Z"
  ]
 }

@@ -235,7 +235,7 @@
   "YC 185|2026-12-23T09:10:00Z": {
    "number": "YC 185",
    "airline": "Yamal",
-   "to": "AER",
+   "to": "Sochi",
    "to_name": "Sochi",
    "model": "Airbus A320",
    "status": "Departed",
@@ -268,9 +268,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-23T12:35:00Z",
-   "actual": "2026-12-23T12:35:00Z"
+   "actual": "2026-12-23T12:42:00Z"
   },
   "UT 464|2026-12-23T13:00:00Z": {
    "number": "UT 464",
@@ -278,9 +278,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-23T13:00:00Z",
-   "actual": "2026-12-23T13:00:00Z"
+   "actual": "2026-12-23T13:06:00Z"
   },
   "UT 749|2026-12-23T13:05:00Z": {
    "number": "UT 749",
@@ -288,9 +288,19 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-23T13:05:00Z",
-   "actual": "2026-12-23T13:05:00Z"
+   "actual": "2026-12-23T13:41:00Z"
+  },
+  "UT 209|2026-12-23T14:00:00Z": {
+   "number": "UT 209",
+   "airline": "UTAir",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-23T14:00:00Z",
+   "actual": "2026-12-23T14:00:00Z"
   }
  },
  "fetched": [
@@ -302,6 +312,7 @@
   "2026-12-23T06:07:31Z",
   "2026-12-23T08:07:25Z",
   "2026-12-23T10:07:27Z",
-  "2026-12-23T12:07:44Z"
+  "2026-12-23T12:07:44Z",
+  "2026-12-23T14:07:30Z"
  ]
 }

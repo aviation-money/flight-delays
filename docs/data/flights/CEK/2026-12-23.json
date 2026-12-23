@@ -98,9 +98,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-23T12:30:00Z",
-   "actual": "2026-12-23T12:30:00Z"
+   "actual": "2026-12-23T12:44:00Z"
   },
   "S7 5028|2026-12-23T12:00:00Z": {
    "number": "S7 5028",
@@ -108,9 +108,29 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-23T12:00:00Z",
-   "actual": "2026-12-23T12:55:00Z"
+   "actual": "2026-12-23T13:07:00Z"
+  },
+  "DP 324|2026-12-23T14:10:00Z": {
+   "number": "DP 324",
+   "airline": "Pobeda",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-23T14:10:00Z",
+   "actual": "2026-12-23T14:10:00Z"
+  },
+  "SU 1423|2026-12-23T14:30:00Z": {
+   "number": "SU 1423",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Expected",
+   "scheduled": "2026-12-23T14:30:00Z",
+   "actual": "2026-12-23T14:30:00Z"
   }
  },
  "fetched": [
@@ -122,6 +142,7 @@
   "2026-12-23T06:07:31Z",
   "2026-12-23T08:07:25Z",
   "2026-12-23T10:07:27Z",
-  "2026-12-23T12:07:44Z"
+  "2026-12-23T12:07:44Z",
+  "2026-12-23T14:07:30Z"
  ]
 }
