@@ -178,9 +178,9 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": null,
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-23T04:20:00Z",
-   "actual": "2026-12-23T08:15:00Z"
+   "actual": "2026-12-23T09:27:00Z"
   },
   "UT 9115|2026-12-23T07:10:00Z": {
    "number": "UT 9115",
@@ -188,9 +188,9 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": null,
-   "status": "Boarding",
+   "status": "GateClosed",
    "scheduled": "2026-12-23T07:10:00Z",
-   "actual": "2026-12-23T08:30:00Z"
+   "actual": "2026-12-23T10:00:00Z"
   },
   "4G 268|2026-12-23T08:50:00Z": {
    "number": "4G 268",
@@ -198,9 +198,39 @@
    "to": "Yamburg",
    "to_name": "Yamburg",
    "model": null,
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-12-23T08:50:00Z",
-   "actual": "2026-12-23T08:50:00Z"
+   "actual": "2026-12-23T09:00:00Z"
+  },
+  "4G 9816|2026-12-23T04:00:00Z": {
+   "number": "4G 9816",
+   "airline": "Gazpromavia",
+   "to": "NYM",
+   "to_name": "Nadym",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-23T04:00:00Z",
+   "actual": "2026-12-23T06:04:00Z"
+  },
+  "UT 9025|2026-12-23T06:00:00Z": {
+   "number": "UT 9025",
+   "airline": "UTAir",
+   "to": "Sabetta",
+   "to_name": "Sabetta",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-23T06:00:00Z",
+   "actual": "2026-12-23T10:30:00Z"
+  },
+  "4G 271|2026-12-23T10:45:00Z": {
+   "number": "4G 271",
+   "airline": "Gazpromavia",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T10:45:00Z",
+   "actual": "2026-12-23T10:45:00Z"
   }
  },
  "fetched": [
@@ -210,6 +240,7 @@
   "2026-12-23T02:07:26Z",
   "2026-12-23T04:07:27Z",
   "2026-12-23T06:07:31Z",
-  "2026-12-23T08:07:25Z"
+  "2026-12-23T08:07:25Z",
+  "2026-12-23T10:07:27Z"
  ]
 }
