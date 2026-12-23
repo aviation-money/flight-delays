@@ -88,7 +88,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-23T11:40:00Z",
    "actual": null
   },
@@ -98,7 +98,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-23T12:20:00Z",
    "actual": null
   },
@@ -121,6 +121,36 @@
    "status": "Expected",
    "scheduled": "2026-12-23T13:40:00Z",
    "actual": null
+  },
+  "SU 1057|2026-12-23T15:20:00Z": {
+   "number": "SU 1057",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-23T15:20:00Z",
+   "actual": null
+  },
+  "DP 6922|2026-12-23T16:00:00Z": {
+   "number": "DP 6922",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-23T16:00:00Z",
+   "actual": null
+  },
+  "WZ 5917|2026-12-23T16:20:00Z": {
+   "number": "WZ 5917",
+   "airline": "Red Wings",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-23T16:20:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -132,6 +162,7 @@
   "2026-12-23T08:07:25Z",
   "2026-12-23T10:07:27Z",
   "2026-12-23T12:07:44Z",
-  "2026-12-23T14:07:30Z"
+  "2026-12-23T14:07:30Z",
+  "2026-12-23T16:07:32Z"
  ]
 }

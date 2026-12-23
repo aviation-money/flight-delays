@@ -198,9 +198,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-23T13:00:00Z",
-   "actual": "2026-12-23T13:50:00Z"
+   "actual": "2026-12-23T14:29:00Z"
   },
   "UT 119|2026-12-23T13:45:00Z": {
    "number": "UT 119",
@@ -211,6 +211,26 @@
    "status": "Departed",
    "scheduled": "2026-12-23T13:45:00Z",
    "actual": "2026-12-23T13:55:00Z"
+  },
+  "EO 776|2026-12-23T16:00:00Z": {
+   "number": "EO 776",
+   "airline": "Pegas Fly",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Embraer 190",
+   "status": "Expected",
+   "scheduled": "2026-12-23T16:00:00Z",
+   "actual": "2026-12-23T16:00:00Z"
+  },
+  "АЬ 776|2026-12-23T16:00:00Z": {
+   "number": "АЬ 776",
+   "airline": "Ikar",
+   "to": "Kazan Osnovnoy",
+   "to_name": "Kazan Osnovnoy",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-23T16:00:00Z",
+   "actual": "2026-12-23T16:00:00Z"
   }
  },
  "fetched": [
@@ -223,6 +243,7 @@
   "2026-12-23T08:07:25Z",
   "2026-12-23T10:07:27Z",
   "2026-12-23T12:07:44Z",
-  "2026-12-23T14:07:30Z"
+  "2026-12-23T14:07:30Z",
+  "2026-12-23T16:07:32Z"
  ]
 }
