@@ -338,9 +338,9 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-23T16:55:00Z",
-   "actual": "2026-12-23T16:55:00Z"
+   "actual": "2026-12-23T17:14:00Z"
   },
   "MU 5066|2026-12-23T17:00:00Z": {
    "number": "MU 5066",
@@ -348,9 +348,69 @@
    "to": "PVG",
    "to_name": "Shanghai",
    "model": "Airbus A330",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-23T17:00:00Z",
-   "actual": "2026-12-23T17:00:00Z"
+   "actual": "2026-12-23T17:26:00Z"
+  },
+  "SU 1195|2026-12-23T17:35:00Z": {
+   "number": "SU 1195",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-23T17:35:00Z",
+   "actual": "2026-12-23T17:47:00Z"
+  },
+  "UT 210|2026-12-23T17:40:00Z": {
+   "number": "UT 210",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72-500",
+   "status": "Departed",
+   "scheduled": "2026-12-23T17:40:00Z",
+   "actual": "2026-12-23T17:49:00Z"
+  },
+  "RT 559|2026-12-23T18:15:00Z": {
+   "number": "RT 559",
+   "airline": "UVT Aero",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Canadair CRJ 200",
+   "status": "Boarding",
+   "scheduled": "2026-12-23T18:15:00Z",
+   "actual": "2026-12-23T18:15:00Z"
+  },
+  "FV 6596|2026-12-23T18:20:00Z": {
+   "number": "FV 6596",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-23T18:20:00Z",
+   "actual": "2026-12-23T18:20:00Z"
+  },
+  "SU 1193|2026-12-23T18:35:00Z": {
+   "number": "SU 1193",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Boarding",
+   "scheduled": "2026-12-23T18:35:00Z",
+   "actual": "2026-12-23T18:35:00Z"
+  },
+  "7R 695|2026-12-23T08:05:00Z": {
+   "number": "7R 695",
+   "airline": "RusLine",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Canadair CRJ 200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T08:05:00Z",
+   "actual": "2026-12-23T18:45:00Z"
   }
  },
  "fetched": [
@@ -363,6 +423,7 @@
   "2026-12-23T10:07:27Z",
   "2026-12-23T12:07:44Z",
   "2026-12-23T14:07:30Z",
-  "2026-12-23T16:07:32Z"
+  "2026-12-23T16:07:32Z",
+  "2026-12-23T18:07:29Z"
  ]
 }

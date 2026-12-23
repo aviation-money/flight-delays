@@ -208,9 +208,9 @@
    "to": "Yamburg",
    "to_name": "Yamburg",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T06:45:00Z",
-   "actual": "2026-12-23T16:00:00Z"
+   "actual": "2026-12-23T16:25:00Z"
   },
   "4G 270|2026-12-23T07:45:00Z": {
    "number": "4G 270",
@@ -308,9 +308,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T15:05:00Z",
-   "actual": "2026-12-23T15:40:00Z"
+   "actual": "2026-12-23T15:45:00Z"
   },
   "UT 751|2026-12-23T15:40:00Z": {
    "number": "UT 751",
@@ -318,9 +318,29 @@
    "to": "LBD",
    "to_name": "Khudzhand",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T15:40:00Z",
-   "actual": "2026-12-23T15:40:00Z"
+   "actual": "2026-12-23T16:05:00Z"
+  },
+  "UT 299|2026-12-23T17:35:00Z": {
+   "number": "UT 299",
+   "airline": "UTAir",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-23T17:35:00Z",
+   "actual": "2026-12-23T17:35:00Z"
+  },
+  "UT 543|2026-12-23T15:00:00Z": {
+   "number": "UT 543",
+   "airline": "UTAir",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-500",
+   "status": "Boarding",
+   "scheduled": "2026-12-23T15:00:00Z",
+   "actual": "2026-12-23T17:50:00Z"
   }
  },
  "fetched": [
@@ -334,6 +354,7 @@
   "2026-12-23T10:07:27Z",
   "2026-12-23T12:07:44Z",
   "2026-12-23T14:07:30Z",
-  "2026-12-23T16:07:32Z"
+  "2026-12-23T16:07:32Z",
+  "2026-12-23T18:07:29Z"
  ]
 }
