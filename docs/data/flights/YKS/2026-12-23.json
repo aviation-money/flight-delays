@@ -178,9 +178,9 @@
    "to": "CYX",
    "to_name": "Cherskiy",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-22T21:35:00Z",
-   "actual": "2026-12-23T09:20:00Z"
+   "actual": "2026-12-23T10:14:00Z"
   },
   "IO 8401|2026-12-23T09:20:00Z": {
    "number": "IO 8401",
@@ -191,6 +191,16 @@
    "status": "Expected",
    "scheduled": "2026-12-23T09:20:00Z",
    "actual": "2026-12-23T09:20:00Z"
+  },
+  "R3 443|2026-12-23T08:50:00Z": {
+   "number": "R3 443",
+   "airline": "Yakutia",
+   "to": "Chokurdakh",
+   "to_name": "Chokurdakh",
+   "model": null,
+   "status": "Unknown",
+   "scheduled": "2026-12-23T08:50:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -203,6 +213,7 @@
   "2026-12-23T04:07:27Z",
   "2026-12-23T06:07:31Z",
   "2026-12-23T08:07:25Z",
-  "2026-12-23T10:07:27Z"
+  "2026-12-23T10:07:27Z",
+  "2026-12-23T12:07:44Z"
  ]
 }

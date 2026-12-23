@@ -250,7 +250,7 @@
    "model": "Boeing 737-400",
    "status": "GateClosed",
    "scheduled": "2026-12-23T07:55:00Z",
-   "actual": "2026-12-23T10:15:00Z"
+   "actual": "2026-12-23T11:10:00Z"
   },
   "UT 6143|2026-12-23T07:40:00Z": {
    "number": "UT 6143",
@@ -268,16 +268,16 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T09:30:00Z",
-   "actual": "2026-12-23T09:30:00Z"
+   "actual": "2026-12-23T10:06:00Z"
   },
   "SU 1231|2026-12-23T09:10:00Z": {
    "number": "SU 1231",
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-23T09:10:00Z",
    "actual": "2026-12-23T09:34:00Z"
@@ -298,9 +298,9 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T09:45:00Z",
-   "actual": "2026-12-23T09:45:00Z"
+   "actual": "2026-12-23T10:12:00Z"
   },
   "A4 6022|2026-12-23T09:25:00Z": {
    "number": "A4 6022",
@@ -318,9 +318,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-23T08:55:00Z",
-   "actual": "2026-12-23T10:30:00Z"
+   "actual": "2026-12-23T10:55:00Z"
   },
   "S7 1136|2026-12-23T10:55:00Z": {
    "number": "S7 1136",
@@ -328,9 +328,39 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-23T10:55:00Z",
-   "actual": "2026-12-23T10:55:00Z"
+   "actual": "2026-12-23T11:33:00Z"
+  },
+  "B2 962|2026-12-23T10:10:00Z": {
+   "number": "B2 962",
+   "airline": "Belavia",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Boeing 737-300",
+   "status": "Departed",
+   "scheduled": "2026-12-23T10:10:00Z",
+   "actual": "2026-12-23T11:24:00Z"
+  },
+  "S7 5046|2026-12-23T11:25:00Z": {
+   "number": "S7 5046",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-23T11:25:00Z",
+   "actual": "2026-12-23T11:25:00Z"
+  },
+  "SU 1235|2026-12-23T11:35:00Z": {
+   "number": "SU 1235",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-23T11:35:00Z",
+   "actual": "2026-12-23T11:55:00Z"
   }
  },
  "fetched": [
@@ -341,6 +371,7 @@
   "2026-12-23T04:07:27Z",
   "2026-12-23T06:07:31Z",
   "2026-12-23T08:07:25Z",
-  "2026-12-23T10:07:27Z"
+  "2026-12-23T10:07:27Z",
+  "2026-12-23T12:07:44Z"
  ]
 }

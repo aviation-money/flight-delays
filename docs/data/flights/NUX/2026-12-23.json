@@ -188,9 +188,9 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T07:10:00Z",
-   "actual": "2026-12-23T10:00:00Z"
+   "actual": "2026-12-23T10:19:00Z"
   },
   "4G 268|2026-12-23T08:50:00Z": {
    "number": "4G 268",
@@ -200,7 +200,7 @@
    "model": null,
    "status": "Delayed",
    "scheduled": "2026-12-23T08:50:00Z",
-   "actual": "2026-12-23T09:00:00Z"
+   "actual": "2026-12-23T12:00:00Z"
   },
   "4G 9816|2026-12-23T04:00:00Z": {
    "number": "4G 9816",
@@ -220,7 +220,7 @@
    "model": null,
    "status": "Delayed",
    "scheduled": "2026-12-23T06:00:00Z",
-   "actual": "2026-12-23T10:30:00Z"
+   "actual": "2026-12-23T11:00:00Z"
   },
   "4G 271|2026-12-23T10:45:00Z": {
    "number": "4G 271",
@@ -228,9 +228,29 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-23T10:45:00Z",
    "actual": "2026-12-23T10:45:00Z"
+  },
+  "4G 467|2026-12-23T11:20:00Z": {
+   "number": "4G 467",
+   "airline": "Gazpromavia",
+   "to": "Yamburg",
+   "to_name": "Yamburg",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2026-12-23T11:20:00Z",
+   "actual": "2026-12-23T11:20:00Z"
+  },
+  "YC 146|2026-12-23T11:45:00Z": {
+   "number": "YC 146",
+   "airline": "Yamal",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T11:45:00Z",
+   "actual": "2026-12-23T13:00:00Z"
   }
  },
  "fetched": [
@@ -241,6 +261,7 @@
   "2026-12-23T04:07:27Z",
   "2026-12-23T06:07:31Z",
   "2026-12-23T08:07:25Z",
-  "2026-12-23T10:07:27Z"
+  "2026-12-23T10:07:27Z",
+  "2026-12-23T12:07:44Z"
  ]
 }

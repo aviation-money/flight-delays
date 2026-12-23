@@ -598,9 +598,9 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T08:15:00Z",
-   "actual": "2026-12-23T09:30:00Z"
+   "actual": "2026-12-23T09:58:00Z"
   },
   "J2 808|2026-12-23T09:20:00Z": {
    "number": "J2 808",
@@ -608,9 +608,9 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Boeing 767-300",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T09:20:00Z",
-   "actual": "2026-12-23T09:55:00Z"
+   "actual": "2026-12-23T10:11:00Z"
   },
   "DV 1010|2026-12-23T09:35:00Z": {
    "number": "DV 1010",
@@ -618,9 +618,9 @@
    "to": "NQZ",
    "to_name": "Astana",
    "model": "Boeing 737 MAX 8",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T09:35:00Z",
-   "actual": "2026-12-23T10:05:00Z"
+   "actual": "2026-12-23T10:19:00Z"
   },
   "UT 445|2026-12-23T10:15:00Z": {
    "number": "UT 445",
@@ -628,19 +628,19 @@
    "to": "KGP",
    "to_name": "Kogalym",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T10:15:00Z",
-   "actual": "2026-12-23T10:15:00Z"
+   "actual": "2026-12-23T10:21:00Z"
   },
   "KA 504|2026-12-23T08:45:00Z": {
    "number": "KA 504",
    "airline": "Cathay Dragon",
-   "to": "BSZ",
+   "to": "Bishkek",
    "to_name": "Bishkek",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T08:45:00Z",
-   "actual": "2026-12-23T10:15:00Z"
+   "actual": "2026-12-23T10:23:00Z"
   },
   "DP 421|2026-12-23T10:25:00Z": {
    "number": "DP 421",
@@ -648,9 +648,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-23T10:25:00Z",
-   "actual": "2026-12-23T10:25:00Z"
+   "actual": "2026-12-23T11:16:00Z"
   },
   "FV 6010|2026-12-23T10:30:00Z": {
    "number": "FV 6010",
@@ -658,9 +658,79 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100-95",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-23T10:30:00Z",
-   "actual": "2026-12-23T10:30:00Z"
+   "actual": "2026-12-23T10:51:00Z"
+  },
+  "A9 925|2026-12-23T11:30:00Z": {
+   "number": "A9 925",
+   "airline": "Georgian",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-23T11:30:00Z",
+   "actual": "2026-12-23T11:35:00Z"
+  },
+  "TK 414|2026-12-23T11:00:00Z": {
+   "number": "TK 414",
+   "airline": "Turkish",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A330-300",
+   "status": "Departed",
+   "scheduled": "2026-12-23T11:00:00Z",
+   "actual": "2026-12-23T11:44:00Z"
+  },
+  "FZ 990|2026-12-23T12:00:00Z": {
+   "number": "FZ 990",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737 MAX 8",
+   "status": "Boarding",
+   "scheduled": "2026-12-23T12:00:00Z",
+   "actual": "2026-12-23T12:00:00Z"
+  },
+  "PC 1581|2026-12-23T12:20:00Z": {
+   "number": "PC 1581",
+   "airline": "Pegasus",
+   "to": "AYT",
+   "to_name": "Antalya",
+   "model": "Airbus A320 NEO",
+   "status": "Boarding",
+   "scheduled": "2026-12-23T12:20:00Z",
+   "actual": "2026-12-23T12:20:00Z"
+  },
+  "FV 6028|2026-12-23T12:30:00Z": {
+   "number": "FV 6028",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T12:30:00Z",
+   "actual": "2026-12-23T12:40:00Z"
+  },
+  "6R 544|2026-12-23T12:45:00Z": {
+   "number": "6R 544",
+   "airline": "Alrosa",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T12:45:00Z",
+   "actual": "2026-12-23T12:45:00Z"
+  },
+  "FV 6024|2026-12-23T13:00:00Z": {
+   "number": "FV 6024",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T13:00:00Z",
+   "actual": "2026-12-23T13:00:00Z"
   }
  },
  "fetched": [
@@ -670,6 +740,7 @@
   "2026-12-23T04:07:27Z",
   "2026-12-23T06:07:31Z",
   "2026-12-23T08:07:25Z",
-  "2026-12-23T10:07:27Z"
+  "2026-12-23T10:07:27Z",
+  "2026-12-23T12:07:44Z"
  ]
 }

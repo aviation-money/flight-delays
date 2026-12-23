@@ -88,9 +88,29 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T08:10:00Z",
-   "actual": "2026-12-23T09:20:00Z"
+   "actual": "2026-12-23T10:24:00Z"
+  },
+  "SU 1679|2026-12-23T09:40:00Z": {
+   "number": "SU 1679",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-23T09:40:00Z",
+   "actual": "2026-12-23T11:10:00Z"
+  },
+  "DP 6964|2026-12-23T12:25:00Z": {
+   "number": "DP 6964",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T12:25:00Z",
+   "actual": "2026-12-23T12:55:00Z"
   }
  },
  "fetched": [
@@ -101,6 +121,7 @@
   "2026-12-23T04:07:27Z",
   "2026-12-23T06:07:31Z",
   "2026-12-23T08:07:25Z",
-  "2026-12-23T10:07:27Z"
+  "2026-12-23T10:07:27Z",
+  "2026-12-23T12:07:44Z"
  ]
 }

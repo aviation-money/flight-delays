@@ -128,9 +128,19 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T09:50:00Z",
-   "actual": "2026-12-23T09:50:00Z"
+   "actual": "2026-12-23T10:23:00Z"
+  },
+  "IO 168|2026-12-23T12:50:00Z": {
+   "number": "IO 168",
+   "airline": "IrAero",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Bombardier CRJ",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T12:50:00Z",
+   "actual": "2026-12-23T12:50:00Z"
   }
  },
  "fetched": [
@@ -143,6 +153,7 @@
   "2026-12-23T04:07:27Z",
   "2026-12-23T06:07:31Z",
   "2026-12-23T08:07:25Z",
-  "2026-12-23T10:07:27Z"
+  "2026-12-23T10:07:27Z",
+  "2026-12-23T12:07:44Z"
  ]
 }

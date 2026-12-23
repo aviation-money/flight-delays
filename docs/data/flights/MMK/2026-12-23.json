@@ -18,9 +18,9 @@
    "to": "CEE",
    "to_name": "Cherepovets",
    "model": "Bombardier CRJ200",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-23T06:00:00Z",
-   "actual": "2026-12-23T10:30:00Z"
+   "actual": "2026-12-23T10:53:00Z"
   },
   "D2 52|2026-12-23T08:00:00Z": {
    "number": "D2 52",
@@ -37,7 +37,7 @@
    "airline": "Rossiya",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-23T08:55:00Z",
    "actual": "2026-12-23T09:05:00Z"
@@ -70,7 +70,27 @@
    "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-23T10:15:00Z",
-   "actual": "2026-12-23T10:45:00Z"
+   "actual": "2026-12-23T11:00:00Z"
+  },
+  "5N 522|2026-12-23T10:50:00Z": {
+   "number": "5N 522",
+   "airline": "Smartavia",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-23T10:50:00Z",
+   "actual": "2026-12-23T11:41:00Z"
+  },
+  "FV 6342|2026-12-23T12:10:00Z": {
+   "number": "FV 6342",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-23T12:10:00Z",
+   "actual": "2026-12-23T12:10:00Z"
   }
  },
  "fetched": [
@@ -80,6 +100,7 @@
   "2026-12-23T04:07:27Z",
   "2026-12-23T06:07:31Z",
   "2026-12-23T08:07:25Z",
-  "2026-12-23T10:07:27Z"
+  "2026-12-23T10:07:27Z",
+  "2026-12-23T12:07:44Z"
  ]
 }
