@@ -38,9 +38,29 @@
    "to": "Amderma-2",
    "to_name": "Amderma-2",
    "model": "Yak 42",
-   "status": "Expected",
+   "status": "CheckIn",
    "scheduled": "2026-12-23T07:00:00Z",
    "actual": "2026-12-23T07:00:00Z"
+  },
+  "FV 6304|2026-12-23T07:20:00Z": {
+   "number": "FV 6304",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Departed",
+   "scheduled": "2026-12-23T07:20:00Z",
+   "actual": "2026-12-23T07:24:00Z"
+  },
+  "5N 145|2026-12-23T08:15:00Z": {
+   "number": "5N 145",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T08:15:00Z",
+   "actual": "2026-12-23T08:15:00Z"
   }
  },
  "fetched": [
@@ -48,6 +68,7 @@
   "2026-12-23T00:07:31Z",
   "2026-12-23T02:07:26Z",
   "2026-12-23T04:07:27Z",
-  "2026-12-23T06:07:31Z"
+  "2026-12-23T06:07:31Z",
+  "2026-12-23T08:07:25Z"
  ]
 }

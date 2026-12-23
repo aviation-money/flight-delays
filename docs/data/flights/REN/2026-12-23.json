@@ -27,7 +27,7 @@
    "airline": "Air Cairo",
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
-   "model": "Airbus A320",
+   "model": "Airbus A320 NEO",
    "status": "Departed",
    "scheduled": "2026-12-23T04:35:00Z",
    "actual": "2026-12-23T05:33:00Z"
@@ -41,6 +41,16 @@
    "status": "Departed",
    "scheduled": "2026-12-23T04:50:00Z",
    "actual": "2026-12-23T05:05:00Z"
+  },
+  "SU 1247|2026-12-23T08:40:00Z": {
+   "number": "SU 1247",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T08:40:00Z",
+   "actual": "2026-12-23T08:40:00Z"
   }
  },
  "fetched": [
@@ -49,6 +59,7 @@
   "2026-12-23T00:07:31Z",
   "2026-12-23T02:07:26Z",
   "2026-12-23T04:07:27Z",
-  "2026-12-23T06:07:31Z"
+  "2026-12-23T06:07:31Z",
+  "2026-12-23T08:07:25Z"
  ]
 }

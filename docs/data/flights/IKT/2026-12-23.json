@@ -435,7 +435,7 @@
   "IO 9241|2026-12-23T05:20:00Z": {
    "number": "IO 9241",
    "airline": "IrAero",
-   "to": "ODO",
+   "to": "Bodaybo",
    "to_name": "Bodaybo",
    "model": "An-24",
    "status": "Unknown",
@@ -465,11 +465,21 @@
   "IO 9341|2026-12-23T06:30:00Z": {
    "number": "IO 9341",
    "airline": "IrAero",
-   "to": "ODO",
+   "to": "Bodaybo",
    "to_name": "Bodaybo",
    "model": "An-24",
    "status": "Unknown",
    "scheduled": "2026-12-23T06:30:00Z",
+   "actual": null
+  },
+  "HY 9822|2026-12-23T08:00:00Z": {
+   "number": "HY 9822",
+   "airline": "Uzbekistan",
+   "to": "NMA",
+   "to_name": "Namangan",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-23T08:00:00Z",
    "actual": null
   }
  },
@@ -481,6 +491,7 @@
   "2026-12-23T00:07:31Z",
   "2026-12-23T02:07:26Z",
   "2026-12-23T04:07:27Z",
-  "2026-12-23T06:07:31Z"
+  "2026-12-23T06:07:31Z",
+  "2026-12-23T08:07:25Z"
  ]
 }

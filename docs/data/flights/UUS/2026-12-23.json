@@ -128,9 +128,39 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T06:30:00Z",
-   "actual": "2026-12-23T06:30:00Z"
+   "actual": "2026-12-23T06:20:00Z"
+  },
+  "HZ 5621|2026-12-23T04:25:00Z": {
+   "number": "HZ 5621",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-23T04:25:00Z",
+   "actual": "2026-12-23T07:01:00Z"
+  },
+  "S7 6202|2026-12-23T08:00:00Z": {
+   "number": "S7 6202",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T08:00:00Z",
+   "actual": "2026-12-23T09:00:00Z"
+  },
+  "HZ 5607|2026-12-23T09:05:00Z": {
+   "number": "HZ 5607",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T09:05:00Z",
+   "actual": "2026-12-23T09:05:00Z"
   }
  },
  "fetched": [
@@ -142,6 +172,7 @@
   "2026-12-23T00:07:31Z",
   "2026-12-23T02:07:26Z",
   "2026-12-23T04:07:27Z",
-  "2026-12-23T06:07:31Z"
+  "2026-12-23T06:07:31Z",
+  "2026-12-23T08:07:25Z"
  ]
 }

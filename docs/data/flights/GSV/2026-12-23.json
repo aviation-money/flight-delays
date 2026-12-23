@@ -8,9 +8,29 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-23T06:35:00Z",
-   "actual": "2026-12-23T06:35:00Z"
+   "actual": "2026-12-23T07:06:00Z"
+  },
+  "WZ 1751|2026-12-23T07:40:00Z": {
+   "number": "WZ 1751",
+   "airline": "Red Wings",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-23T07:40:00Z",
+   "actual": "2026-12-23T07:42:00Z"
+  },
+  "SU 1357|2026-12-23T07:55:00Z": {
+   "number": "SU 1357",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-23T07:55:00Z",
+   "actual": "2026-12-23T07:55:00Z"
   }
  },
  "fetched": [
@@ -19,6 +39,7 @@
   "2026-12-23T00:07:31Z",
   "2026-12-23T02:07:26Z",
   "2026-12-23T04:07:27Z",
-  "2026-12-23T06:07:31Z"
+  "2026-12-23T06:07:31Z",
+  "2026-12-23T08:07:25Z"
  ]
 }
