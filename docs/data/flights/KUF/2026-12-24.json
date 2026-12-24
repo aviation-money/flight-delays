@@ -108,9 +108,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-24T09:50:00Z",
-   "actual": "2026-12-24T09:50:00Z"
+   "actual": "2026-12-24T10:14:00Z"
   },
   "SU 1605|2026-12-24T09:55:00Z": {
    "number": "SU 1605",
@@ -118,9 +118,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-24T09:55:00Z",
-   "actual": "2026-12-24T09:55:00Z"
+   "actual": "2026-12-24T10:10:00Z"
+  },
+  "S7 5032|2026-12-24T11:25:00Z": {
+   "number": "S7 5032",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-24T11:25:00Z",
+   "actual": "2026-12-24T11:25:00Z"
+  },
+  "DP 332|2026-12-24T11:25:00Z": {
+   "number": "DP 332",
+   "airline": "Pobeda",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-24T11:25:00Z",
+   "actual": "2026-12-24T11:47:00Z"
+  },
+  "DP 6582|2026-12-24T12:45:00Z": {
+   "number": "DP 6582",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-24T12:45:00Z",
+   "actual": "2026-12-24T12:45:00Z"
   }
  },
  "fetched": [
@@ -131,6 +161,7 @@
   "2026-12-24T04:07:27Z",
   "2026-12-24T06:07:30Z",
   "2026-12-24T08:07:26Z",
-  "2026-12-24T10:07:29Z"
+  "2026-12-24T10:07:29Z",
+  "2026-12-24T12:07:42Z"
  ]
 }
