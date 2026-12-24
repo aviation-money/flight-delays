@@ -198,9 +198,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-24T11:55:00Z",
-   "actual": "2026-12-24T11:55:00Z"
+   "actual": "2026-12-24T12:47:00Z"
   },
   "UT 6124|2026-12-24T11:00:00Z": {
    "number": "UT 6124",
@@ -208,9 +208,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-500",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-24T11:00:00Z",
-   "actual": "2026-12-24T12:00:00Z"
+   "actual": "2026-12-24T13:20:00Z"
   },
   "РФ 9606|2026-12-24T10:15:00Z": {
    "number": "РФ 9606",
@@ -218,9 +218,9 @@
    "to": "Sabetta",
    "to_name": "Sabetta",
    "model": null,
-   "status": "Delayed",
+   "status": "GateClosed",
    "scheduled": "2026-12-24T10:15:00Z",
-   "actual": "2026-12-24T12:00:00Z"
+   "actual": "2026-12-24T13:30:00Z"
   },
   "UT 186|2026-12-24T11:30:00Z": {
    "number": "UT 186",
@@ -228,9 +228,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-24T11:30:00Z",
-   "actual": "2026-12-24T12:10:00Z"
+   "actual": "2026-12-24T12:41:00Z"
   },
   "UT 6120|2026-12-24T11:15:00Z": {
    "number": "UT 6120",
@@ -238,9 +238,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Boeing 737-500",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-24T11:15:00Z",
-   "actual": "2026-12-24T12:20:00Z"
+   "actual": "2026-12-24T12:50:00Z"
   }
  },
  "fetched": [
@@ -252,6 +252,7 @@
   "2026-12-24T06:07:30Z",
   "2026-12-24T08:07:26Z",
   "2026-12-24T10:07:29Z",
-  "2026-12-24T12:07:42Z"
+  "2026-12-24T12:07:42Z",
+  "2026-12-24T14:07:29Z"
  ]
 }

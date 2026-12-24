@@ -37,7 +37,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A321-211",
    "status": "Departed",
    "scheduled": "2026-12-24T10:15:00Z",
    "actual": "2026-12-24T10:37:00Z"
@@ -88,9 +88,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T11:40:00Z",
-   "actual": "2026-12-24T11:40:00Z"
+   "actual": "2026-12-24T13:26:00Z"
   },
   "FV 6342|2026-12-24T12:15:00Z": {
    "number": "FV 6342",
@@ -98,9 +98,19 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-24T12:15:00Z",
-   "actual": "2026-12-24T12:15:00Z"
+   "actual": "2026-12-24T12:29:00Z"
+  },
+  "FV 6548|2026-12-24T14:40:00Z": {
+   "number": "FV 6548",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-24T14:40:00Z",
+   "actual": "2026-12-24T14:40:00Z"
   }
  },
  "fetched": [
@@ -111,6 +121,7 @@
   "2026-12-24T06:07:30Z",
   "2026-12-24T08:07:26Z",
   "2026-12-24T10:07:29Z",
-  "2026-12-24T12:07:42Z"
+  "2026-12-24T12:07:42Z",
+  "2026-12-24T14:07:29Z"
  ]
 }
