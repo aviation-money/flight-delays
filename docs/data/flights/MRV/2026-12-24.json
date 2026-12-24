@@ -18,13 +18,24 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-24T00:30:00Z",
-   "actual": "2026-12-24T00:30:00Z"
+   "actual": "2026-12-24T01:18:00Z"
+  },
+  "A4 6071|2026-12-24T02:40:00Z": {
+   "number": "A4 6071",
+   "airline": "Azimuth",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-24T02:40:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-23T22:07:27Z",
-  "2026-12-24T00:07:48Z"
+  "2026-12-24T00:07:48Z",
+  "2026-12-24T02:07:44Z"
  ]
 }

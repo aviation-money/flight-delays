@@ -48,9 +48,29 @@
    "to": "Ossora",
    "to_name": "Ossora",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T23:40:00Z",
-   "actual": "2026-12-23T23:55:00Z"
+   "actual": "2026-12-24T00:03:00Z"
+  },
+  "S7 6216|2026-12-23T21:35:00Z": {
+   "number": "S7 6216",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-23T21:35:00Z",
+   "actual": "2026-12-24T01:29:00Z"
+  },
+  "SU 1731|2026-12-24T01:25:00Z": {
+   "number": "SU 1731",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Departed",
+   "scheduled": "2026-12-24T01:25:00Z",
+   "actual": "2026-12-24T01:35:00Z"
   }
  },
  "fetched": [
@@ -60,6 +80,7 @@
   "2026-12-23T18:07:29Z",
   "2026-12-23T20:07:49Z",
   "2026-12-23T22:07:27Z",
-  "2026-12-24T00:07:48Z"
+  "2026-12-24T00:07:48Z",
+  "2026-12-24T02:07:44Z"
  ]
 }

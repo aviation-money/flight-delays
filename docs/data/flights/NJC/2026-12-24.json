@@ -38,7 +38,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-23T23:00:00Z",
    "actual": null
   },
@@ -61,11 +61,32 @@
    "status": "Expected",
    "scheduled": "2026-12-24T00:50:00Z",
    "actual": null
+  },
+  "A4 6068|2026-12-24T01:20:00Z": {
+   "number": "A4 6068",
+   "airline": "Azimuth",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-24T01:20:00Z",
+   "actual": null
+  },
+  "A4 4048|2026-12-24T01:40:00Z": {
+   "number": "A4 4048",
+   "airline": "Azimuth",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-24T01:40:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-23T20:07:49Z",
   "2026-12-23T22:07:27Z",
-  "2026-12-24T00:07:48Z"
+  "2026-12-24T00:07:48Z",
+  "2026-12-24T02:07:44Z"
  ]
 }

@@ -28,7 +28,7 @@
    "to": "ZKP",
    "to_name": "Zyryanka",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Canceled",
    "scheduled": "2026-12-23T23:00:00Z",
    "actual": "2026-12-23T23:00:00Z"
   },
@@ -38,9 +38,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-23T23:15:00Z",
-   "actual": "2026-12-23T23:41:00Z"
+   "actual": "2026-12-24T00:03:00Z"
   },
   "PI 9955|2026-12-23T23:30:00Z": {
    "number": "PI 9955",
@@ -58,9 +58,9 @@
    "to": "Kharbin",
    "to_name": "Kharbin",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T00:20:00Z",
-   "actual": "2026-12-24T00:20:00Z"
+   "actual": "2026-12-24T00:48:00Z"
   },
   "PI 9847|2026-12-24T00:35:00Z": {
    "number": "PI 9847",
@@ -68,9 +68,9 @@
    "to": "Batagay",
    "to_name": "Batagay",
    "model": "Dhc8-300",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T00:35:00Z",
-   "actual": "2026-12-24T00:35:00Z"
+   "actual": "2026-12-24T00:55:00Z"
   },
   "IO 8245|2026-12-24T00:50:00Z": {
    "number": "IO 8245",
@@ -78,9 +78,9 @@
    "to": "Ust-Nera",
    "to_name": "Ust-Nera",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T00:50:00Z",
-   "actual": "2026-12-24T00:50:00Z"
+   "actual": "2026-12-24T00:59:00Z"
   },
   "6R 9657|2026-12-24T01:00:00Z": {
    "number": "6R 9657",
@@ -91,6 +91,56 @@
    "status": "Expected",
    "scheduled": "2026-12-24T01:00:00Z",
    "actual": "2026-12-24T01:00:00Z"
+  },
+  "S7 6402|2026-12-23T21:25:00Z": {
+   "number": "S7 6402",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-23T21:25:00Z",
+   "actual": "2026-12-24T01:10:00Z"
+  },
+  "6R 9977|2026-12-24T01:30:00Z": {
+   "number": "6R 9977",
+   "airline": "Alrosa",
+   "to": "Molodo",
+   "to_name": "Molodo",
+   "model": "An-38",
+   "status": "Expected",
+   "scheduled": "2026-12-24T01:30:00Z",
+   "actual": "2026-12-24T01:30:00Z"
+  },
+  "S7 5262|2026-12-23T22:10:00Z": {
+   "number": "S7 5262",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-23T22:10:00Z",
+   "actual": "2026-12-24T01:37:00Z"
+  },
+  "PI 215|2026-12-24T01:40:00Z": {
+   "number": "PI 215",
+   "airline": "Polar",
+   "to": "SUK",
+   "to_name": "Batagay-Alyta",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-24T01:40:00Z",
+   "actual": "2026-12-24T01:40:00Z"
+  },
+  "PI 9947|2026-12-24T02:00:00Z": {
+   "number": "PI 9947",
+   "airline": "Polar",
+   "to": "Ust-Kuyga",
+   "to_name": "Ust-Kuyga",
+   "model": "An-24",
+   "status": "Canceled",
+   "scheduled": "2026-12-24T02:00:00Z",
+   "actual": "2026-12-24T02:00:00Z"
   }
  },
  "fetched": [
@@ -98,6 +148,7 @@
   "2026-12-23T18:07:29Z",
   "2026-12-23T20:07:49Z",
   "2026-12-23T22:07:27Z",
-  "2026-12-24T00:07:48Z"
+  "2026-12-24T00:07:48Z",
+  "2026-12-24T02:07:44Z"
  ]
 }

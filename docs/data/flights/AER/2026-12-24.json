@@ -28,13 +28,34 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-23T23:35:00Z",
    "actual": "2026-12-23T23:50:00Z"
+  },
+  "A4 5051|2026-12-24T02:30:00Z": {
+   "number": "A4 5051",
+   "airline": "Azimuth",
+   "to": "AYT",
+   "to_name": "Antalya",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-24T02:30:00Z",
+   "actual": "2026-12-24T02:30:00Z"
+  },
+  "WZ 910|2026-12-24T02:15:00Z": {
+   "number": "WZ 910",
+   "airline": "Red Wings",
+   "to": "ZIA",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Expected",
+   "scheduled": "2026-12-24T02:15:00Z",
+   "actual": "2026-12-24T02:50:00Z"
   }
  },
  "fetched": [
   "2026-12-23T22:07:27Z",
-  "2026-12-24T00:07:48Z"
+  "2026-12-24T00:07:48Z",
+  "2026-12-24T02:07:44Z"
  ]
 }

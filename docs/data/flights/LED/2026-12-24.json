@@ -128,9 +128,9 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Airbus A321 NEO",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-23T23:30:00Z",
-   "actual": "2026-12-24T00:00:00Z"
+   "actual": "2026-12-24T00:06:00Z"
   },
   "YC 846|2026-12-24T00:20:00Z": {
    "number": "YC 846",
@@ -138,9 +138,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-24T00:20:00Z",
-   "actual": "2026-12-24T00:20:00Z"
+   "actual": "2026-12-24T00:12:00Z"
   },
   "NE 697|2026-12-23T23:45:00Z": {
    "number": "NE 697",
@@ -148,9 +148,9 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-23T23:45:00Z",
-   "actual": "2026-12-24T00:30:00Z"
+   "actual": "2026-12-24T01:17:00Z"
   },
   "VF 292|2026-12-24T00:35:00Z": {
    "number": "VF 292",
@@ -158,13 +158,44 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-24T00:35:00Z",
-   "actual": "2026-12-24T00:35:00Z"
+   "actual": "2026-12-24T00:39:00Z"
+  },
+  "SM 902|2026-12-24T01:10:00Z": {
+   "number": "SM 902",
+   "airline": "Air Cairo",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A320 NEO",
+   "status": "Departed",
+   "scheduled": "2026-12-24T01:10:00Z",
+   "actual": "2026-12-24T01:08:00Z"
+  },
+  "JU 125|2026-12-24T01:10:00Z": {
+   "number": "JU 125",
+   "airline": "Air Serbia",
+   "to": "BEG",
+   "to_name": "Belgrade",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-24T01:10:00Z",
+   "actual": "2026-12-24T01:22:00Z"
+  },
+  "N4 3541|2026-12-24T01:45:00Z": {
+   "number": "N4 3541",
+   "airline": "Nordwind",
+   "to": "CXR",
+   "to_name": "Nha Trang",
+   "model": "Boeing 777",
+   "status": "Departed",
+   "scheduled": "2026-12-24T01:45:00Z",
+   "actual": "2026-12-24T01:51:00Z"
   }
  },
  "fetched": [
   "2026-12-23T22:07:27Z",
-  "2026-12-24T00:07:48Z"
+  "2026-12-24T00:07:48Z",
+  "2026-12-24T02:07:44Z"
  ]
 }
