@@ -258,7 +258,7 @@
    "to": "PEK",
    "to_name": "Beijing",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T06:45:00Z",
    "actual": "2026-12-24T06:52:00Z"
   },
@@ -270,7 +270,7 @@
    "model": "Airbus A320",
    "status": "Expected",
    "scheduled": "2026-12-24T08:20:00Z",
-   "actual": "2026-12-24T08:20:00Z"
+   "actual": "2026-12-24T08:29:00Z"
   },
   "KN 878|2026-12-24T09:05:00Z": {
    "number": "KN 878",
@@ -280,7 +280,37 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-24T09:05:00Z",
-   "actual": "2026-12-24T09:05:00Z"
+   "actual": "2026-12-24T09:16:00Z"
+  },
+  "HZ 4210|2026-12-24T10:20:00Z": {
+   "number": "HZ 4210",
+   "airline": "Aurora",
+   "to": "UUD",
+   "to_name": "Ulan-Ude",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-24T10:20:00Z",
+   "actual": "2026-12-24T10:20:00Z"
+  },
+  "K6 423|2026-12-24T10:40:00Z": {
+   "number": "K6 423",
+   "airline": "Cambodia Angkor Air",
+   "to": "SYX",
+   "to_name": "Sanya",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-24T10:40:00Z",
+   "actual": "2026-12-24T10:40:00Z"
+  },
+  "S7 6219|2026-12-24T11:05:00Z": {
+   "number": "S7 6219",
+   "airline": "S7",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-24T11:05:00Z",
+   "actual": "2026-12-24T11:05:00Z"
   }
  },
  "fetched": [
@@ -293,6 +323,7 @@
   "2026-12-24T02:07:44Z",
   "2026-12-24T04:07:27Z",
   "2026-12-24T06:07:30Z",
-  "2026-12-24T08:07:26Z"
+  "2026-12-24T08:07:26Z",
+  "2026-12-24T10:07:29Z"
  ]
 }

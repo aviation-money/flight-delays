@@ -178,9 +178,9 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T08:15:00Z",
-   "actual": "2026-12-24T08:15:00Z"
+   "actual": "2026-12-24T08:47:00Z"
   },
   "SU 1505|2026-12-24T08:25:00Z": {
    "number": "SU 1505",
@@ -188,9 +188,49 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-24T08:25:00Z",
-   "actual": "2026-12-24T08:25:00Z"
+   "actual": "2026-12-24T08:33:00Z"
+  },
+  "N4 2332|2026-12-24T09:25:00Z": {
+   "number": "N4 2332",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-24T09:25:00Z",
+   "actual": "2026-12-24T09:41:00Z"
+  },
+  "YC 956|2026-12-24T10:10:00Z": {
+   "number": "YC 956",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-24T10:10:00Z",
+   "actual": "2026-12-24T10:10:00Z"
+  },
+  "UT 125|2026-12-24T10:30:00Z": {
+   "number": "UT 125",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "ATR 72",
+   "status": "Boarding",
+   "scheduled": "2026-12-24T10:30:00Z",
+   "actual": "2026-12-24T10:30:00Z"
+  },
+  "UT 6451|2026-12-24T10:50:00Z": {
+   "number": "UT 6451",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-24T10:50:00Z",
+   "actual": "2026-12-24T10:50:00Z"
   }
  },
  "fetched": [
@@ -200,6 +240,7 @@
   "2026-12-24T02:07:44Z",
   "2026-12-24T04:07:27Z",
   "2026-12-24T06:07:30Z",
-  "2026-12-24T08:07:26Z"
+  "2026-12-24T08:07:26Z",
+  "2026-12-24T10:07:29Z"
  ]
 }
