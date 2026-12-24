@@ -268,7 +268,7 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-24T16:30:00Z",
    "actual": "2026-12-24T16:30:00Z"
   },
@@ -308,9 +308,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-24T17:35:00Z",
-   "actual": "2026-12-24T17:50:00Z"
+   "actual": "2026-12-24T18:14:00Z"
   },
   "U6 168|2026-12-24T17:55:00Z": {
    "number": "U6 168",
@@ -318,9 +318,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-24T17:55:00Z",
-   "actual": "2026-12-24T17:55:00Z"
+   "actual": "2026-12-24T18:17:00Z"
   },
   "N4 288|2026-12-24T18:20:00Z": {
    "number": "N4 288",
@@ -338,9 +338,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-24T15:15:00Z",
-   "actual": "2026-12-24T18:30:00Z"
+   "actual": "2026-12-24T19:54:00Z"
+  },
+  "5N 514|2026-12-24T19:45:00Z": {
+   "number": "5N 514",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-24T19:45:00Z",
+   "actual": "2026-12-24T19:47:00Z"
+  },
+  "DP 1536|2026-12-24T19:30:00Z": {
+   "number": "DP 1536",
+   "airline": "Pobeda",
+   "to": "Saint Petersburg",
+   "to_name": "Saint Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-24T19:30:00Z",
+   "actual": "2026-12-24T19:55:00Z"
   }
  },
  "fetched": [
@@ -354,6 +374,7 @@
   "2026-12-24T12:07:42Z",
   "2026-12-24T14:07:29Z",
   "2026-12-24T16:07:31Z",
-  "2026-12-24T18:07:43Z"
+  "2026-12-24T18:07:43Z",
+  "2026-12-24T20:07:30Z"
  ]
 }

@@ -497,7 +497,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A321",
+   "model": "Boeing 737-8LJ",
    "status": "Departed",
    "scheduled": "2026-12-24T16:23:00Z",
    "actual": "2026-12-24T16:23:00Z"
@@ -505,9 +505,9 @@
   "HY 686|2026-12-24T16:55:00Z": {
    "number": "HY 686",
    "airline": "Uzbekistan",
-   "to": "Tashkent",
+   "to": "TAS",
    "to_name": "Tashkent",
-   "model": null,
+   "model": "Airbus A320 NEO",
    "status": "Departed",
    "scheduled": "2026-12-24T16:55:00Z",
    "actual": "2026-12-24T16:55:00Z"
@@ -541,6 +541,26 @@
    "status": "Boarding",
    "scheduled": "2026-12-24T18:40:00Z",
    "actual": "2026-12-24T18:40:00Z"
+  },
+  "FV 6876|2026-12-24T18:46:00Z": {
+   "number": "FV 6876",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-24T18:46:00Z",
+   "actual": "2026-12-24T18:46:00Z"
+  },
+  "DP 323|2026-12-24T19:50:00Z": {
+   "number": "DP 323",
+   "airline": "Pobeda",
+   "to": "CEK",
+   "to_name": "Chelyabinsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-24T19:50:00Z",
+   "actual": "2026-12-24T19:50:00Z"
   }
  },
  "fetched": [
@@ -554,6 +574,7 @@
   "2026-12-24T12:07:42Z",
   "2026-12-24T14:07:29Z",
   "2026-12-24T16:07:31Z",
-  "2026-12-24T18:07:43Z"
+  "2026-12-24T18:07:43Z",
+  "2026-12-24T20:07:30Z"
  ]
 }

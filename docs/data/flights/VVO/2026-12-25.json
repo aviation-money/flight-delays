@@ -10,7 +10,7 @@
    "model": "Airbus A330-300",
    "status": "Expected",
    "scheduled": "2026-12-24T18:10:00Z",
-   "actual": "2026-12-24T18:10:00Z"
+   "actual": "2026-12-24T19:08:00Z"
   },
   "FV 6645|2026-12-24T19:00:00Z": {
    "number": "FV 6645",
@@ -20,12 +20,43 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-24T19:00:00Z",
-   "actual": "2026-12-24T19:00:00Z"
+   "actual": "2026-12-24T19:43:00Z"
+  },
+  "S7 5202|2026-12-24T19:50:00Z": {
+   "number": "S7 5202",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-24T19:50:00Z",
+   "actual": "2026-12-24T19:50:00Z"
+  },
+  "CZ 8326|2026-12-24T20:15:00Z": {
+   "number": "CZ 8326",
+   "airline": "China Southern",
+   "to": "HRB",
+   "to_name": "Harbin",
+   "model": "Airbus A320 NEO",
+   "status": "Expected",
+   "scheduled": "2026-12-24T20:15:00Z",
+   "actual": "2026-12-24T20:15:00Z"
+  },
+  "FV 2461|2026-12-24T20:30:00Z": {
+   "number": "FV 2461",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-24T20:30:00Z",
+   "actual": "2026-12-24T20:30:00Z"
   }
  },
  "fetched": [
   "2026-12-24T14:07:29Z",
   "2026-12-24T16:07:31Z",
-  "2026-12-24T18:07:43Z"
+  "2026-12-24T18:07:43Z",
+  "2026-12-24T20:07:30Z"
  ]
 }
