@@ -98,9 +98,9 @@
    "to": "OHH",
    "to_name": "Okha",
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-24T03:45:00Z",
-   "actual": "2026-12-24T03:45:00Z"
+   "actual": "2026-12-24T03:40:00Z"
   },
   "TG 2661|2026-12-24T03:50:00Z": {
    "number": "TG 2661",
@@ -118,9 +118,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300ER",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T03:50:00Z",
-   "actual": "2026-12-24T03:50:00Z"
+   "actual": "2026-12-24T03:45:00Z"
   },
   "HZ 3018|2026-12-24T04:15:00Z": {
    "number": "HZ 3018",
@@ -130,7 +130,37 @@
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
    "status": "GateClosed",
    "scheduled": "2026-12-24T04:15:00Z",
-   "actual": "2026-12-24T04:50:00Z"
+   "actual": "2026-12-24T05:30:00Z"
+  },
+  "FV 2476|2026-12-24T05:25:00Z": {
+   "number": "FV 2476",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-24T05:25:00Z",
+   "actual": "2026-12-24T05:16:00Z"
+  },
+  "SU 5823|2026-12-24T06:00:00Z": {
+   "number": "SU 5823",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A330-300",
+   "status": "GateClosed",
+   "scheduled": "2026-12-24T06:00:00Z",
+   "actual": "2026-12-24T06:15:00Z"
+  },
+  "FV 5708|2026-12-24T06:30:00Z": {
+   "number": "FV 5708",
+   "airline": "Rossiya",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-24T06:30:00Z",
+   "actual": "2026-12-24T06:30:00Z"
   }
  },
  "fetched": [
@@ -141,6 +171,7 @@
   "2026-12-23T22:07:27Z",
   "2026-12-24T00:07:48Z",
   "2026-12-24T02:07:44Z",
-  "2026-12-24T04:07:27Z"
+  "2026-12-24T04:07:27Z",
+  "2026-12-24T06:07:30Z"
  ]
 }

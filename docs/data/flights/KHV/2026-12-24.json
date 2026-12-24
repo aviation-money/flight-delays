@@ -188,9 +188,9 @@
    "to": "HRB",
    "to_name": "Harbin",
    "model": "Comac C909/ARJ21-700",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T03:55:00Z",
-   "actual": "2026-12-24T03:55:00Z"
+   "actual": "2026-12-24T04:15:00Z"
   },
   "HZ 5628|2026-12-24T04:00:00Z": {
    "number": "HZ 5628",
@@ -208,9 +208,9 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T04:00:00Z",
-   "actual": "2026-12-24T04:00:00Z"
+   "actual": "2026-12-24T04:12:00Z"
   },
   "HZ 3102|2026-12-24T04:15:00Z": {
    "number": "HZ 3102",
@@ -218,9 +218,9 @@
    "to": "Nikolayevsk-na-Amure Airport",
    "to_name": "Nikolayevsk-na-Amure Airport",
    "model": "De Havilland DHC-8-400 Dash 8",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T04:15:00Z",
-   "actual": "2026-12-24T04:15:00Z"
+   "actual": "2026-12-24T04:26:00Z"
   },
   "IO 311|2026-12-24T04:45:00Z": {
    "number": "IO 311",
@@ -228,9 +228,19 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T04:45:00Z",
-   "actual": "2026-12-24T04:45:00Z"
+   "actual": "2026-12-24T05:00:00Z"
+  },
+  "SU 5807|2026-12-24T07:05:00Z": {
+   "number": "SU 5807",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus Industrie А330-200",
+   "status": "Expected",
+   "scheduled": "2026-12-24T07:05:00Z",
+   "actual": "2026-12-24T07:05:00Z"
   }
  },
  "fetched": [
@@ -241,6 +251,7 @@
   "2026-12-23T22:07:27Z",
   "2026-12-24T00:07:48Z",
   "2026-12-24T02:07:44Z",
-  "2026-12-24T04:07:27Z"
+  "2026-12-24T04:07:27Z",
+  "2026-12-24T06:07:30Z"
  ]
 }

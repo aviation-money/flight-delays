@@ -68,9 +68,9 @@
    "to": "Chara",
    "to_name": "Chara",
    "model": "An-24",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-24T04:15:00Z",
-   "actual": "2026-12-24T04:15:00Z"
+   "actual": "2026-12-24T04:24:00Z"
   },
   "АЯ 187|2026-12-24T05:00:00Z": {
    "number": "АЯ 187",
@@ -78,9 +78,29 @@
    "to": "Krasnyy Chikoy",
    "to_name": "Krasnyy Chikoy",
    "model": "LET L-410",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-24T05:00:00Z",
-   "actual": "2026-12-24T05:00:00Z"
+   "actual": "2026-12-24T05:03:00Z"
+  },
+  "R3 9936|2026-12-24T05:50:00Z": {
+   "number": "R3 9936",
+   "airline": "Yakutia",
+   "to": "Neryungri",
+   "to_name": "Neryungri",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-24T05:50:00Z",
+   "actual": "2026-12-24T05:50:00Z"
+  },
+  "R3 2133|2026-12-24T06:30:00Z": {
+   "number": "R3 2133",
+   "airline": "Yakutia",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-24T06:30:00Z",
+   "actual": "2026-12-24T06:30:00Z"
   }
  },
  "fetched": [
@@ -90,6 +110,7 @@
   "2026-12-23T22:07:27Z",
   "2026-12-24T00:07:48Z",
   "2026-12-24T02:07:44Z",
-  "2026-12-24T04:07:27Z"
+  "2026-12-24T04:07:27Z",
+  "2026-12-24T06:07:30Z"
  ]
 }

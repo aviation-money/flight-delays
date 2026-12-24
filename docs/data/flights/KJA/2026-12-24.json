@@ -228,7 +228,7 @@
    "to": "UUD",
    "to_name": "Ulan-Ude",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T02:55:00Z",
    "actual": null
   },
@@ -238,7 +238,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T03:00:00Z",
    "actual": null
   },
@@ -247,7 +247,7 @@
    "airline": "Rossiya",
    "to": "SVX",
    "to_name": "Ekaterinburg",
-   "model": "Boeing 737-800",
+   "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-24T03:05:00Z",
    "actual": null
@@ -281,6 +281,16 @@
    "status": "Expected",
    "scheduled": "2026-12-24T04:05:00Z",
    "actual": null
+  },
+  "KV 177|2026-12-24T06:20:00Z": {
+   "number": "KV 177",
+   "airline": "KrasAvia",
+   "to": "IAA",
+   "to_name": "Igarka",
+   "model": "Yak 42",
+   "status": "Unknown",
+   "scheduled": "2026-12-24T06:20:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -289,6 +299,7 @@
   "2026-12-23T22:07:27Z",
   "2026-12-24T00:07:48Z",
   "2026-12-24T02:07:44Z",
-  "2026-12-24T04:07:27Z"
+  "2026-12-24T04:07:27Z",
+  "2026-12-24T06:07:30Z"
  ]
 }
