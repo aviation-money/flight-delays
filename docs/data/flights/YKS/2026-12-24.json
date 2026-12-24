@@ -31,12 +31,73 @@
    "status": "Expected",
    "scheduled": "2026-12-23T23:00:00Z",
    "actual": "2026-12-23T23:00:00Z"
+  },
+  "S7 3008|2026-12-23T23:15:00Z": {
+   "number": "S7 3008",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Delayed",
+   "scheduled": "2026-12-23T23:15:00Z",
+   "actual": "2026-12-23T23:41:00Z"
+  },
+  "PI 9955|2026-12-23T23:30:00Z": {
+   "number": "PI 9955",
+   "airline": "Polar",
+   "to": "Deputatskiy",
+   "to_name": "Deputatskiy",
+   "model": "An-26",
+   "status": "Departed",
+   "scheduled": "2026-12-23T23:30:00Z",
+   "actual": "2026-12-23T23:52:00Z"
+  },
+  "R3 501|2026-12-24T00:20:00Z": {
+   "number": "R3 501",
+   "airline": "Yakutia",
+   "to": "Kharbin",
+   "to_name": "Kharbin",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-24T00:20:00Z",
+   "actual": "2026-12-24T00:20:00Z"
+  },
+  "PI 9847|2026-12-24T00:35:00Z": {
+   "number": "PI 9847",
+   "airline": "Polar",
+   "to": "Batagay",
+   "to_name": "Batagay",
+   "model": "Dhc8-300",
+   "status": "Expected",
+   "scheduled": "2026-12-24T00:35:00Z",
+   "actual": "2026-12-24T00:35:00Z"
+  },
+  "IO 8245|2026-12-24T00:50:00Z": {
+   "number": "IO 8245",
+   "airline": "IrAero",
+   "to": "Ust-Nera",
+   "to_name": "Ust-Nera",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-24T00:50:00Z",
+   "actual": "2026-12-24T00:50:00Z"
+  },
+  "6R 9657|2026-12-24T01:00:00Z": {
+   "number": "6R 9657",
+   "airline": "Alrosa",
+   "to": "SYS",
+   "to_name": "Saskylakh",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-24T01:00:00Z",
+   "actual": "2026-12-24T01:00:00Z"
   }
  },
  "fetched": [
   "2026-12-23T16:07:32Z",
   "2026-12-23T18:07:29Z",
   "2026-12-23T20:07:49Z",
-  "2026-12-23T22:07:27Z"
+  "2026-12-23T22:07:27Z",
+  "2026-12-24T00:07:48Z"
  ]
 }

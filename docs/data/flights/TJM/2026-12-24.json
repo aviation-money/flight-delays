@@ -17,14 +17,45 @@
    "airline": "flydubai",
    "to": "DXB",
    "to_name": "Dubai",
-   "model": "Boeing 737",
-   "status": "Expected",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-12-23T21:35:00Z",
-   "actual": "2026-12-23T21:35:00Z"
+   "actual": "2026-12-23T22:16:00Z"
+  },
+  "UT 6119|2026-12-24T00:40:00Z": {
+   "number": "UT 6119",
+   "airline": "UTAir",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-24T00:40:00Z",
+   "actual": "2026-12-24T00:40:00Z"
+  },
+  "FV 6452|2026-12-24T00:45:00Z": {
+   "number": "FV 6452",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-24T00:45:00Z",
+   "actual": "2026-12-24T00:45:00Z"
+  },
+  "UT 125|2026-12-24T01:05:00Z": {
+   "number": "UT 125",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-24T01:05:00Z",
+   "actual": "2026-12-24T01:05:00Z"
   }
  },
  "fetched": [
   "2026-12-23T20:07:49Z",
-  "2026-12-23T22:07:27Z"
+  "2026-12-23T22:07:27Z",
+  "2026-12-24T00:07:48Z"
  ]
 }

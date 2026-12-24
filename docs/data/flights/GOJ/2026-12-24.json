@@ -1,8 +1,20 @@
 {
  "airport": "GOJ",
  "date": "2026-12-24",
- "flights": {},
+ "flights": {
+  "FV 5965|2026-12-23T23:50:00Z": {
+   "number": "FV 5965",
+   "airline": "Rossiya",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-23T23:50:00Z",
+   "actual": "2026-12-24T00:50:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-23T22:07:27Z"
+  "2026-12-23T22:07:27Z",
+  "2026-12-24T00:07:48Z"
  ]
 }

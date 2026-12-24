@@ -1,8 +1,20 @@
 {
  "airport": "KGD",
  "date": "2026-12-24",
- "flights": {},
+ "flights": {
+  "SM 926|2026-12-24T00:35:00Z": {
+   "number": "SM 926",
+   "airline": "Air Cairo",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-24T00:35:00Z",
+   "actual": "2026-12-24T00:35:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-23T22:07:27Z"
+  "2026-12-23T22:07:27Z",
+  "2026-12-24T00:07:48Z"
  ]
 }
