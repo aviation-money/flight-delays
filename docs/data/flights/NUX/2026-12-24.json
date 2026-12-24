@@ -8,9 +8,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-24T02:50:00Z",
-   "actual": "2026-12-24T02:50:00Z"
+   "actual": "2026-12-24T03:11:00Z"
   },
   "ATI 25566|2026-12-24T03:00:00Z": {
    "number": "ATI 25566",
@@ -28,15 +28,76 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-24T03:05:00Z",
-   "actual": "2026-12-24T03:05:00Z"
+   "actual": "2026-12-24T03:25:00Z"
+  },
+  "S7 2572|2026-12-24T03:20:00Z": {
+   "number": "S7 2572",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-24T03:20:00Z",
+   "actual": "2026-12-24T03:49:00Z"
+  },
+  "WZ 1082|2026-12-24T03:35:00Z": {
+   "number": "WZ 1082",
+   "airline": "Red Wings",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-24T03:35:00Z",
+   "actual": "2026-12-24T03:55:00Z"
+  },
+  "4G 9834|2026-12-24T04:00:00Z": {
+   "number": "4G 9834",
+   "airline": "Gazpromavia",
+   "to": "NYM",
+   "to_name": "Nadym",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-24T04:00:00Z",
+   "actual": "2026-12-24T04:00:00Z"
+  },
+  "UTH 9999|2026-12-24T04:00:00Z": {
+   "number": "UTH 9999",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "Novyy Port",
+   "to_name": "Novyy Port",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-24T04:00:00Z",
+   "actual": "2026-12-24T04:00:00Z"
+  },
+  "4G 9826|2026-12-24T04:00:00Z": {
+   "number": "4G 9826",
+   "airline": "Gazpromavia",
+   "to": "Tazovskiy",
+   "to_name": "Tazovskiy",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-24T04:00:00Z",
+   "actual": "2026-12-24T04:00:00Z"
+  },
+  "YC 845|2026-12-24T04:45:00Z": {
+   "number": "YC 845",
+   "airline": "Yamal",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-24T04:45:00Z",
+   "actual": "2026-12-24T04:45:00Z"
   }
  },
  "fetched": [
   "2026-12-23T20:07:49Z",
   "2026-12-23T22:07:27Z",
   "2026-12-24T00:07:48Z",
-  "2026-12-24T02:07:44Z"
+  "2026-12-24T02:07:44Z",
+  "2026-12-24T04:07:27Z"
  ]
 }

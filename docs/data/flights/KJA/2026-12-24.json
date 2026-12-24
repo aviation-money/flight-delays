@@ -118,7 +118,7 @@
    "to": "NOZ",
    "to_name": "Novokuznetsk",
    "model": "Yak 42",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T01:30:00Z",
    "actual": null
   },
@@ -251,6 +251,36 @@
    "status": "Expected",
    "scheduled": "2026-12-24T03:05:00Z",
    "actual": null
+  },
+  "IO 476|2026-12-24T03:20:00Z": {
+   "number": "IO 476",
+   "airline": "IrAero",
+   "to": "Irkutsk",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Unknown",
+   "scheduled": "2026-12-24T03:20:00Z",
+   "actual": null
+  },
+  "N4 302|2026-12-24T03:25:00Z": {
+   "number": "N4 302",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-24T03:25:00Z",
+   "actual": null
+  },
+  "SU 1483|2026-12-24T04:05:00Z": {
+   "number": "SU 1483",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-24T04:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -258,6 +288,7 @@
   "2026-12-23T20:07:49Z",
   "2026-12-23T22:07:27Z",
   "2026-12-24T00:07:48Z",
-  "2026-12-24T02:07:44Z"
+  "2026-12-24T02:07:44Z",
+  "2026-12-24T04:07:27Z"
  ]
 }

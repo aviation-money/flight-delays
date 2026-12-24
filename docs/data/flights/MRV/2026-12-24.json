@@ -31,11 +31,32 @@
    "status": "Unknown",
    "scheduled": "2026-12-24T02:40:00Z",
    "actual": null
+  },
+  "U6 2685|2026-12-24T02:10:00Z": {
+   "number": "U6 2685",
+   "airline": "Ural",
+   "to": "LBD",
+   "to_name": "Khudzhand",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-24T02:10:00Z",
+   "actual": "2026-12-24T03:40:00Z"
+  },
+  "SU 612|2026-12-24T04:40:00Z": {
+   "number": "SU 612",
+   "airline": "Aeroflot",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-24T04:40:00Z",
+   "actual": "2026-12-24T04:40:00Z"
   }
  },
  "fetched": [
   "2026-12-23T22:07:27Z",
   "2026-12-24T00:07:48Z",
-  "2026-12-24T02:07:44Z"
+  "2026-12-24T02:07:44Z",
+  "2026-12-24T04:07:27Z"
  ]
 }

@@ -38,9 +38,29 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-24T02:00:00Z",
-   "actual": "2026-12-24T02:00:00Z"
+   "actual": "2026-12-24T02:18:00Z"
+  },
+  "KV 106|2026-12-24T03:55:00Z": {
+   "number": "KV 106",
+   "airline": "KrasAvia",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Yak 42",
+   "status": "Departed",
+   "scheduled": "2026-12-24T03:55:00Z",
+   "actual": "2026-12-24T03:50:00Z"
+  },
+  "S7 7010|2026-12-24T04:45:00Z": {
+   "number": "S7 7010",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-24T04:45:00Z",
+   "actual": "2026-12-24T04:45:00Z"
   }
  },
  "fetched": [
@@ -48,6 +68,7 @@
   "2026-12-23T20:07:49Z",
   "2026-12-23T22:07:27Z",
   "2026-12-24T00:07:48Z",
-  "2026-12-24T02:07:44Z"
+  "2026-12-24T02:07:44Z",
+  "2026-12-24T04:07:27Z"
  ]
 }
