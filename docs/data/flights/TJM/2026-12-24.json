@@ -171,6 +171,26 @@
    "status": "Departed",
    "scheduled": "2026-12-24T04:30:00Z",
    "actual": "2026-12-24T04:37:00Z"
+  },
+  "4G 483|2026-12-24T08:15:00Z": {
+   "number": "4G 483",
+   "airline": "Gazpromavia",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-24T08:15:00Z",
+   "actual": "2026-12-24T08:15:00Z"
+  },
+  "SU 1505|2026-12-24T08:25:00Z": {
+   "number": "SU 1505",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-24T08:25:00Z",
+   "actual": "2026-12-24T08:25:00Z"
   }
  },
  "fetched": [
@@ -179,6 +199,7 @@
   "2026-12-24T00:07:48Z",
   "2026-12-24T02:07:44Z",
   "2026-12-24T04:07:27Z",
-  "2026-12-24T06:07:30Z"
+  "2026-12-24T06:07:30Z",
+  "2026-12-24T08:07:26Z"
  ]
 }

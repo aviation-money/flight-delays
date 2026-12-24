@@ -168,9 +168,29 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-24T01:20:00Z",
-   "actual": "2026-12-24T07:00:00Z"
+   "actual": "2026-12-24T07:22:00Z"
+  },
+  "RT 456|2026-12-24T08:05:00Z": {
+   "number": "RT 456",
+   "airline": "Yuvtaero",
+   "to": "NBC",
+   "to_name": "Nizhnekamsk",
+   "model": "Bombardier CRJ200",
+   "status": "Expected",
+   "scheduled": "2026-12-24T08:05:00Z",
+   "actual": "2026-12-24T08:05:00Z"
+  },
+  "UT 139|2026-12-24T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "Boarding",
+   "scheduled": "2026-12-24T08:25:00Z",
+   "actual": "2026-12-24T08:25:00Z"
   }
  },
  "fetched": [
@@ -179,6 +199,7 @@
   "2026-12-24T00:07:48Z",
   "2026-12-24T02:07:44Z",
   "2026-12-24T04:07:27Z",
-  "2026-12-24T06:07:30Z"
+  "2026-12-24T06:07:30Z",
+  "2026-12-24T08:07:26Z"
  ]
 }
