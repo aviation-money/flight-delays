@@ -328,9 +328,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T13:20:00Z",
-   "actual": "2026-12-25T13:50:00Z"
+   "actual": "2026-12-25T14:14:00Z"
   },
   "VJ 5229|2026-12-25T13:15:00Z": {
    "number": "VJ 5229",
@@ -338,9 +338,9 @@
    "to": "CXR",
    "to_name": "Nha Trang",
    "model": "Airbus A330-300",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T13:15:00Z",
-   "actual": "2026-12-25T14:30:00Z"
+   "actual": "2026-12-25T15:04:00Z"
   },
   "N4 2068|2026-12-25T14:45:00Z": {
    "number": "N4 2068",
@@ -348,9 +348,59 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T14:45:00Z",
-   "actual": "2026-12-25T14:45:00Z"
+   "actual": "2026-12-25T14:54:00Z"
+  },
+  "N4 830|2026-12-25T15:25:00Z": {
+   "number": "N4 830",
+   "airline": "Nordwind",
+   "to": "GOJ",
+   "to_name": "Nizhniy Novgorod",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-25T15:25:00Z",
+   "actual": "2026-12-25T15:34:00Z"
+  },
+  "FV 6538|2026-12-25T14:40:00Z": {
+   "number": "FV 6538",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-25T14:40:00Z",
+   "actual": "2026-12-25T15:54:00Z"
+  },
+  "UT 151|2026-12-25T16:00:00Z": {
+   "number": "UT 151",
+   "airline": "UTAir",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Boeing 737-400",
+   "status": "Expected",
+   "scheduled": "2026-12-25T16:00:00Z",
+   "actual": "2026-12-25T16:00:00Z"
+  },
+  "UT 104|2026-12-25T15:45:00Z": {
+   "number": "UT 104",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-25T15:45:00Z",
+   "actual": "2026-12-25T16:30:00Z"
+  },
+  "SU 1259|2026-12-25T16:40:00Z": {
+   "number": "SU 1259",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-25T16:40:00Z",
+   "actual": "2026-12-25T16:40:00Z"
   }
  },
  "fetched": [
@@ -363,6 +413,7 @@
   "2026-12-25T08:07:29Z",
   "2026-12-25T10:07:39Z",
   "2026-12-25T12:07:32Z",
-  "2026-12-25T14:07:27Z"
+  "2026-12-25T14:07:27Z",
+  "2026-12-25T16:07:29Z"
  ]
 }

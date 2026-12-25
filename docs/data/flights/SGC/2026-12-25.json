@@ -247,7 +247,7 @@
    "airline": "UTAir",
    "to": "LBD",
    "to_name": "Khudzhand",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-800 (winglets)",
    "status": "Departed",
    "scheduled": "2026-12-25T12:50:00Z",
    "actual": "2026-12-25T13:28:00Z"
@@ -268,9 +268,29 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T13:45:00Z",
-   "actual": "2026-12-25T14:30:00Z"
+   "actual": "2026-12-25T14:45:00Z"
+  },
+  "UT 415|2026-12-25T15:30:00Z": {
+   "number": "UT 415",
+   "airline": "UTAir",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-25T15:30:00Z",
+   "actual": "2026-12-25T15:38:00Z"
+  },
+  "UT 477|2026-12-25T16:55:00Z": {
+   "number": "UT 477",
+   "airline": "UTAir",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-25T16:55:00Z",
+   "actual": "2026-12-25T16:55:00Z"
   }
  },
  "fetched": [
@@ -283,6 +303,7 @@
   "2026-12-25T08:07:29Z",
   "2026-12-25T10:07:39Z",
   "2026-12-25T12:07:32Z",
-  "2026-12-25T14:07:27Z"
+  "2026-12-25T14:07:27Z",
+  "2026-12-25T16:07:29Z"
  ]
 }

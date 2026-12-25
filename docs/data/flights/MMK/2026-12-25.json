@@ -87,7 +87,7 @@
    "airline": "Smartavia",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-12-25T11:50:00Z",
    "actual": "2026-12-25T12:06:00Z"
@@ -118,9 +118,29 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T14:40:00Z",
-   "actual": "2026-12-25T14:40:00Z"
+   "actual": "2026-12-25T14:59:00Z"
+  },
+  "SU 1329|2026-12-25T15:55:00Z": {
+   "number": "SU 1329",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-25T15:55:00Z",
+   "actual": "2026-12-25T15:55:00Z"
+  },
+  "EO 2294|2026-12-25T16:30:00Z": {
+   "number": "EO 2294",
+   "airline": "Pegas Fly",
+   "to": "Saint-Petersburg",
+   "to_name": "Saint-Petersburg",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-25T16:30:00Z",
+   "actual": "2026-12-25T16:44:00Z"
   }
  },
  "fetched": [
@@ -132,6 +152,7 @@
   "2026-12-25T08:07:29Z",
   "2026-12-25T10:07:39Z",
   "2026-12-25T12:07:32Z",
-  "2026-12-25T14:07:27Z"
+  "2026-12-25T14:07:27Z",
+  "2026-12-25T16:07:29Z"
  ]
 }

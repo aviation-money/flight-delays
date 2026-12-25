@@ -368,7 +368,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T12:25:00Z",
    "actual": null
   },
@@ -378,7 +378,7 @@
    "to": "PVG",
    "to_name": "Shanghai",
    "model": "Boeing 737-800",
-   "status": "Unknown",
+   "status": "Expected",
    "scheduled": "2026-12-25T12:50:00Z",
    "actual": null
   },
@@ -417,8 +417,8 @@
    "airline": "IrAero",
    "to": "GYD",
    "to_name": "Baku",
-   "model": "Sukhoi Superjet 100-95",
-   "status": "Unknown",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
    "scheduled": "2026-12-25T14:00:00Z",
    "actual": null
   },
@@ -447,9 +447,29 @@
    "airline": "Rossiya",
    "to": "Bishkek",
    "to_name": "Bishkek",
-   "model": "Sukhoi Superjet 100-95",
+   "model": "Sukhoi Superjet 100",
    "status": "Unknown",
    "scheduled": "2026-12-25T15:05:00Z",
+   "actual": null
+  },
+  "FV 6845|2026-12-25T16:05:00Z": {
+   "number": "FV 6845",
+   "airline": "Rossiya",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Expected",
+   "scheduled": "2026-12-25T16:05:00Z",
+   "actual": null
+  },
+  "SU 1489|2026-12-25T16:25:00Z": {
+   "number": "SU 1489",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-25T16:25:00Z",
    "actual": null
   }
  },
@@ -464,6 +484,7 @@
   "2026-12-25T08:07:29Z",
   "2026-12-25T10:07:39Z",
   "2026-12-25T12:07:32Z",
-  "2026-12-25T14:07:27Z"
+  "2026-12-25T14:07:27Z",
+  "2026-12-25T16:07:29Z"
  ]
 }
