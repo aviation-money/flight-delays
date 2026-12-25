@@ -190,7 +190,7 @@
    "model": "An-24",
    "status": "Delayed",
    "scheduled": "2026-12-25T04:00:00Z",
-   "actual": "2026-12-25T05:00:00Z"
+   "actual": "2026-12-25T08:00:00Z"
   },
   "IO 8415|2026-12-25T06:00:00Z": {
    "number": "IO 8415",
@@ -208,9 +208,9 @@
    "to": "Deputatskiy",
    "to_name": "Deputatskiy",
    "model": null,
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-25T05:30:00Z",
-   "actual": "2026-12-25T07:00:00Z"
+   "actual": "2026-12-25T07:24:00Z"
   },
   "6R 520|2026-12-25T05:40:00Z": {
    "number": "6R 520",
@@ -220,7 +220,27 @@
    "model": "An-24",
    "status": "Delayed",
    "scheduled": "2026-12-25T05:40:00Z",
-   "actual": "2026-12-25T07:00:00Z"
+   "actual": "2026-12-25T09:00:00Z"
+  },
+  "6R 9922|2026-12-25T07:30:00Z": {
+   "number": "6R 9922",
+   "airline": "Alrosa",
+   "to": "MJZ",
+   "to_name": "Mirny",
+   "model": "An-24",
+   "status": "Canceled",
+   "scheduled": "2026-12-25T07:30:00Z",
+   "actual": "2026-12-25T07:30:00Z"
+  },
+  "FV 2456|2026-12-25T07:05:00Z": {
+   "number": "FV 2456",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-25T07:05:00Z",
+   "actual": "2026-12-25T08:05:00Z"
   }
  },
  "fetched": [
@@ -231,6 +251,7 @@
   "2026-12-25T00:07:27Z",
   "2026-12-25T02:07:29Z",
   "2026-12-25T04:07:31Z",
-  "2026-12-25T06:07:32Z"
+  "2026-12-25T06:07:32Z",
+  "2026-12-25T08:07:29Z"
  ]
 }

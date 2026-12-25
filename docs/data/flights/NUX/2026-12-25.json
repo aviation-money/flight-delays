@@ -128,9 +128,9 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T06:40:00Z",
-   "actual": "2026-12-25T06:40:00Z"
+   "actual": "2026-12-25T06:42:00Z"
   },
   "OVD 9601|2026-12-25T07:00:00Z": {
    "number": "OVD 9601",
@@ -138,9 +138,29 @@
    "to": "SCW",
    "to_name": "Syktyvkar",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T07:00:00Z",
-   "actual": "2026-12-25T07:00:00Z"
+   "actual": "2026-12-25T07:07:00Z"
+  },
+  "UT 542|2026-12-25T07:30:00Z": {
+   "number": "UT 542",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2026-12-25T07:30:00Z",
+   "actual": "2026-12-25T07:33:00Z"
+  },
+  "RT 276|2026-12-25T08:00:00Z": {
+   "number": "RT 276",
+   "airline": "UVT Aero",
+   "to": "RMZ",
+   "to_name": "Tobolsk",
+   "model": "Bombardier CRJ200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T08:00:00Z",
+   "actual": "2026-12-25T08:00:00Z"
   }
  },
  "fetched": [
@@ -149,6 +169,7 @@
   "2026-12-25T00:07:27Z",
   "2026-12-25T02:07:29Z",
   "2026-12-25T04:07:31Z",
-  "2026-12-25T06:07:32Z"
+  "2026-12-25T06:07:32Z",
+  "2026-12-25T08:07:29Z"
  ]
 }

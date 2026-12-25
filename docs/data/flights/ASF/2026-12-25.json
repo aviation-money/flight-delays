@@ -48,9 +48,59 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Embraer 190",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-25T06:30:00Z",
-   "actual": "2026-12-25T06:30:00Z"
+   "actual": "2026-12-25T06:54:00Z"
+  },
+  "ЛЩ 9657|2026-12-25T05:40:00Z": {
+   "number": "ЛЩ 9657",
+   "airline": "Mars Avia",
+   "to": "Korchagina-MLSP",
+   "to_name": "Korchagina-MLSP",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-25T05:40:00Z",
+   "actual": "2026-12-25T05:45:00Z"
+  },
+  "ЛЩ 9655|2026-12-25T07:30:00Z": {
+   "number": "ЛЩ 9655",
+   "airline": "Mars Avia",
+   "to": "Korchagina-MLSP",
+   "to_name": "Korchagina-MLSP",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T07:30:00Z",
+   "actual": "2026-12-25T07:30:00Z"
+  },
+  "DP 6962|2026-12-25T07:40:00Z": {
+   "number": "DP 6962",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T07:40:00Z",
+   "actual": "2026-12-25T07:55:00Z"
+  },
+  "ЛЩ 9659|2026-12-25T08:30:00Z": {
+   "number": "ЛЩ 9659",
+   "airline": "Mars Avia",
+   "to": "Korchagina-MLSP",
+   "to_name": "Korchagina-MLSP",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-25T08:30:00Z",
+   "actual": "2026-12-25T08:30:00Z"
+  },
+  "WZ 1115|2026-12-25T08:45:00Z": {
+   "number": "WZ 1115",
+   "airline": "Red Wings",
+   "to": "Elista",
+   "to_name": "Elista",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-25T08:45:00Z",
+   "actual": "2026-12-25T08:45:00Z"
   }
  },
  "fetched": [
@@ -59,6 +109,7 @@
   "2026-12-25T00:07:27Z",
   "2026-12-25T02:07:29Z",
   "2026-12-25T04:07:31Z",
-  "2026-12-25T06:07:32Z"
+  "2026-12-25T06:07:32Z",
+  "2026-12-25T08:07:29Z"
  ]
 }

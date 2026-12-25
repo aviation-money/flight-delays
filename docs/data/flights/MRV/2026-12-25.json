@@ -78,16 +78,16 @@
    "to": "AYT",
    "to_name": "Antalya",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T02:00:00Z",
-   "actual": "2026-12-25T05:20:00Z"
+   "actual": "2026-12-25T05:27:00Z"
   },
   "SU 812|2026-12-25T04:30:00Z": {
    "number": "SU 812",
    "airline": "Aeroflot",
    "to": "Istanbul",
    "to_name": "Istanbul",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-25T04:30:00Z",
    "actual": "2026-12-25T04:57:00Z"
@@ -110,7 +110,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "GateClosed",
    "scheduled": "2026-12-25T06:05:00Z",
-   "actual": "2026-12-25T06:05:00Z"
+   "actual": "2026-12-25T07:45:00Z"
   },
   "A4 6029|2026-12-25T06:00:00Z": {
    "number": "A4 6029",
@@ -118,9 +118,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T06:00:00Z",
-   "actual": "2026-12-25T06:40:00Z"
+   "actual": "2026-12-25T07:17:00Z"
   },
   "A4 6073|2026-12-25T04:50:00Z": {
    "number": "A4 6073",
@@ -128,9 +128,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Boarding",
    "scheduled": "2026-12-25T04:50:00Z",
-   "actual": "2026-12-25T06:40:00Z"
+   "actual": "2026-12-25T08:20:00Z"
   },
   "SU 1315|2026-12-25T06:45:00Z": {
    "number": "SU 1315",
@@ -138,9 +138,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T06:45:00Z",
-   "actual": "2026-12-25T06:45:00Z"
+   "actual": "2026-12-25T06:46:00Z"
+  },
+  "U6 206|2026-12-25T08:20:00Z": {
+   "number": "U6 206",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T08:20:00Z",
+   "actual": "2026-12-25T08:20:00Z"
   }
  },
  "fetched": [
@@ -148,6 +158,7 @@
   "2026-12-25T00:07:27Z",
   "2026-12-25T02:07:29Z",
   "2026-12-25T04:07:31Z",
-  "2026-12-25T06:07:32Z"
+  "2026-12-25T06:07:32Z",
+  "2026-12-25T08:07:29Z"
  ]
 }
