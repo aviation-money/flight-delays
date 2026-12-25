@@ -97,10 +97,40 @@
    "airline": "Belavia",
    "to": "MSQ",
    "to_name": "Minsk",
-   "model": "Embraer 190",
-   "status": "CheckIn",
+   "model": "Embraer 195",
+   "status": "Departed",
    "scheduled": "2026-12-25T12:35:00Z",
-   "actual": "2026-12-25T12:35:00Z"
+   "actual": "2026-12-25T12:38:00Z"
+  },
+  "WZ 565|2026-12-25T14:00:00Z": {
+   "number": "WZ 565",
+   "airline": "Red Wings",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Boarding",
+   "scheduled": "2026-12-25T14:00:00Z",
+   "actual": "2026-12-25T14:00:00Z"
+  },
+  "U6 2453|2026-12-25T11:55:00Z": {
+   "number": "U6 2453",
+   "airline": "Ural",
+   "to": "NQZ",
+   "to_name": "Astana",
+   "model": "Airbus A320",
+   "status": "Delayed",
+   "scheduled": "2026-12-25T11:55:00Z",
+   "actual": "2026-12-25T14:00:00Z"
+  },
+  "WZ 15|2026-12-25T14:40:00Z": {
+   "number": "WZ 15",
+   "airline": "Red Wings",
+   "to": "TLV",
+   "to_name": "Tel Aviv Yafo",
+   "model": "Tu-204",
+   "status": "CheckIn",
+   "scheduled": "2026-12-25T14:40:00Z",
+   "actual": "2026-12-25T14:40:00Z"
   }
  },
  "fetched": [
@@ -111,6 +141,7 @@
   "2026-12-25T06:07:32Z",
   "2026-12-25T08:07:29Z",
   "2026-12-25T10:07:39Z",
-  "2026-12-25T12:07:32Z"
+  "2026-12-25T12:07:32Z",
+  "2026-12-25T14:07:27Z"
  ]
 }

@@ -278,7 +278,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T11:10:00Z",
    "actual": "2026-12-25T11:38:00Z"
   },
@@ -288,7 +288,7 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T12:05:00Z",
    "actual": "2026-12-25T12:05:00Z"
   },
@@ -307,10 +307,10 @@
    "airline": "UTAir",
    "to": "VKO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
-   "status": "Expected",
+   "model": "Boeing 737-400",
+   "status": "Departed",
    "scheduled": "2026-12-25T12:10:00Z",
-   "actual": "2026-12-25T12:40:00Z"
+   "actual": "2026-12-25T13:09:00Z"
   },
   "U6 280|2026-12-25T13:00:00Z": {
    "number": "U6 280",
@@ -327,10 +327,60 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
-   "status": "Expected",
+   "model": "Airbus A321",
+   "status": "Departed",
    "scheduled": "2026-12-25T13:05:00Z",
-   "actual": "2026-12-25T13:05:00Z"
+   "actual": "2026-12-25T13:27:00Z"
+  },
+  "JU 179|2026-12-25T12:31:00Z": {
+   "number": "JU 179",
+   "airline": "Air Serbia",
+   "to": "BEG",
+   "to_name": "Belgrade",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-25T12:31:00Z",
+   "actual": "2026-12-25T12:31:00Z"
+  },
+  "U6 280|2026-12-25T13:04:00Z": {
+   "number": "U6 280",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-25T13:04:00Z",
+   "actual": "2026-12-25T13:04:00Z"
+  },
+  "SU 1125|2026-12-25T14:05:00Z": {
+   "number": "SU 1125",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T14:05:00Z",
+   "actual": "2026-12-25T14:05:00Z"
+  },
+  "Y7 401|2026-12-25T13:15:00Z": {
+   "number": "Y7 401",
+   "airline": "NordStar",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T13:15:00Z",
+   "actual": "2026-12-25T14:30:00Z"
+  },
+  "A4 5069|2026-12-25T15:00:00Z": {
+   "number": "A4 5069",
+   "airline": "Azimuth",
+   "to": "Istanbul",
+   "to_name": "Istanbul",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-25T15:00:00Z",
+   "actual": "2026-12-25T15:00:00Z"
   }
  },
  "fetched": [
@@ -341,6 +391,7 @@
   "2026-12-25T06:07:32Z",
   "2026-12-25T08:07:29Z",
   "2026-12-25T10:07:39Z",
-  "2026-12-25T12:07:32Z"
+  "2026-12-25T12:07:32Z",
+  "2026-12-25T14:07:27Z"
  ]
 }

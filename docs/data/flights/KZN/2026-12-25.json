@@ -288,9 +288,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-25T11:05:00Z",
-   "actual": "2026-12-25T11:45:00Z"
+   "actual": "2026-12-25T12:11:00Z"
   },
   "TK 430|2026-12-25T12:05:00Z": {
    "number": "TK 430",
@@ -298,9 +298,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-25T12:05:00Z",
-   "actual": "2026-12-25T12:05:00Z"
+   "actual": "2026-12-25T12:21:00Z"
   },
   "SU 1197|2026-12-25T12:35:00Z": {
    "number": "SU 1197",
@@ -308,9 +308,49 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T12:35:00Z",
-   "actual": "2026-12-25T12:35:00Z"
+   "actual": "2026-12-25T13:16:00Z"
+  },
+  "SU 862|2026-12-25T13:10:00Z": {
+   "number": "SU 862",
+   "airline": "Aeroflot",
+   "to": "SYX",
+   "to_name": "Sanya",
+   "model": "Airbus A330-300",
+   "status": "Departed",
+   "scheduled": "2026-12-25T13:10:00Z",
+   "actual": "2026-12-25T13:47:00Z"
+  },
+  "SU 1285|2026-12-25T14:15:00Z": {
+   "number": "SU 1285",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Boarding",
+   "scheduled": "2026-12-25T14:15:00Z",
+   "actual": "2026-12-25T14:15:00Z"
+  },
+  "N4 705|2026-12-25T14:30:00Z": {
+   "number": "N4 705",
+   "airline": "Nordwind",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-25T14:30:00Z",
+   "actual": "2026-12-25T14:30:00Z"
+  },
+  "DP 6844|2026-12-25T14:20:00Z": {
+   "number": "DP 6844",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800 (winglets)",
+   "status": "CheckIn",
+   "scheduled": "2026-12-25T14:20:00Z",
+   "actual": "2026-12-25T14:40:00Z"
   }
  },
  "fetched": [
@@ -321,6 +361,7 @@
   "2026-12-25T06:07:32Z",
   "2026-12-25T08:07:29Z",
   "2026-12-25T10:07:39Z",
-  "2026-12-25T12:07:32Z"
+  "2026-12-25T12:07:32Z",
+  "2026-12-25T14:07:27Z"
  ]
 }
