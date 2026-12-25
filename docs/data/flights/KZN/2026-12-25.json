@@ -48,9 +48,9 @@
    "to": "BEG",
    "to_name": "Belgrade",
    "model": "Airbus A319",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-25T00:15:00Z",
-   "actual": "2026-12-25T00:15:00Z"
+   "actual": "2026-12-25T00:19:00Z"
   },
   "RT 585|2026-12-25T00:45:00Z": {
    "number": "RT 585",
@@ -58,13 +58,24 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Canadair CRJ 200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T00:45:00Z",
-   "actual": "2026-12-25T00:45:00Z"
+   "actual": "2026-12-25T01:00:00Z"
+  },
+  "HY 9652|2026-12-25T01:20:00Z": {
+   "number": "HY 9652",
+   "airline": "Uzbekistan",
+   "to": "FEG",
+   "to_name": "Fergana",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-25T01:20:00Z",
+   "actual": "2026-12-25T01:43:00Z"
   }
  },
  "fetched": [
   "2026-12-24T22:07:34Z",
-  "2026-12-25T00:07:27Z"
+  "2026-12-25T00:07:27Z",
+  "2026-12-25T02:07:29Z"
  ]
 }

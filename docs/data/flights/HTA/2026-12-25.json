@@ -58,9 +58,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T00:20:00Z",
-   "actual": "2026-12-25T00:20:00Z"
+   "actual": "2026-12-25T01:15:00Z"
   },
   "АЯ 175|2026-12-25T00:30:00Z": {
    "number": "АЯ 175",
@@ -68,9 +68,9 @@
    "to": "Krasnyy Chikoy",
    "to_name": "Krasnyy Chikoy",
    "model": "An-2",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T00:30:00Z",
-   "actual": "2026-12-25T00:30:00Z"
+   "actual": "2026-12-25T00:33:00Z"
   },
   "АЯ 9185|2026-12-25T01:00:00Z": {
    "number": "АЯ 9185",
@@ -88,9 +88,9 @@
    "to": "Gazimurskiy Zavod",
    "to_name": "Gazimurskiy Zavod",
    "model": "LET L-410",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T01:00:00Z",
-   "actual": "2026-12-25T01:00:00Z"
+   "actual": "2026-12-25T01:10:00Z"
   },
   "S7 3046|2026-12-25T01:05:00Z": {
    "number": "S7 3046",
@@ -98,9 +98,19 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320 NEO",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T01:05:00Z",
-   "actual": "2026-12-25T01:05:00Z"
+   "actual": "2026-12-25T01:21:00Z"
+  },
+  "S7 5224|2026-12-24T23:30:00Z": {
+   "number": "S7 5224",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-24T23:30:00Z",
+   "actual": "2026-12-25T00:15:00Z"
   }
  },
  "fetched": [
@@ -108,6 +118,7 @@
   "2026-12-24T18:07:43Z",
   "2026-12-24T20:07:30Z",
   "2026-12-24T22:07:34Z",
-  "2026-12-25T00:07:27Z"
+  "2026-12-25T00:07:27Z",
+  "2026-12-25T02:07:29Z"
  ]
 }
