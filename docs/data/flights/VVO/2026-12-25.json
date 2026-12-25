@@ -268,7 +268,7 @@
    "to": "HTA",
    "to_name": "Chita",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T06:20:00Z",
    "actual": "2026-12-25T07:07:00Z"
   },
@@ -340,7 +340,27 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-25T09:40:00Z",
-   "actual": "2026-12-25T10:30:00Z"
+   "actual": "2026-12-25T10:37:00Z"
+  },
+  "SU 856|2026-12-25T11:45:00Z": {
+   "number": "SU 856",
+   "airline": "Aeroflot",
+   "to": "SYX",
+   "to_name": "Sanya",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-25T11:45:00Z",
+   "actual": "2026-12-25T11:45:00Z"
+  },
+  "FV 6647|2026-12-25T12:25:00Z": {
+   "number": "FV 6647",
+   "airline": "Rossiya",
+   "to": "PVG",
+   "to_name": "Shanghai",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-25T12:25:00Z",
+   "actual": "2026-12-25T12:25:00Z"
   }
  },
  "fetched": [
@@ -354,6 +374,7 @@
   "2026-12-25T04:07:31Z",
   "2026-12-25T06:07:32Z",
   "2026-12-25T08:07:29Z",
-  "2026-12-25T10:07:39Z"
+  "2026-12-25T10:07:39Z",
+  "2026-12-25T12:07:32Z"
  ]
 }

@@ -68,9 +68,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T10:00:00Z",
-   "actual": "2026-12-25T10:00:00Z"
+   "actual": "2026-12-25T11:00:00Z"
+  },
+  "5N 147|2026-12-25T13:00:00Z": {
+   "number": "5N 147",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-25T13:00:00Z",
+   "actual": "2026-12-25T13:00:00Z"
   }
  },
  "fetched": [
@@ -80,6 +90,7 @@
   "2026-12-25T04:07:31Z",
   "2026-12-25T06:07:32Z",
   "2026-12-25T08:07:29Z",
-  "2026-12-25T10:07:39Z"
+  "2026-12-25T10:07:39Z",
+  "2026-12-25T12:07:32Z"
  ]
 }

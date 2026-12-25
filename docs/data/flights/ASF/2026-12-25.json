@@ -128,9 +128,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-25T09:40:00Z",
-   "actual": "2026-12-25T10:00:00Z"
+   "actual": "2026-12-25T10:30:00Z"
   },
   "ЛЩ 9661|2026-12-25T10:30:00Z": {
    "number": "ЛЩ 9661",
@@ -141,6 +141,26 @@
    "status": "Boarding",
    "scheduled": "2026-12-25T10:30:00Z",
    "actual": "2026-12-25T10:30:00Z"
+  },
+  "WZ 1116|2026-12-25T10:20:00Z": {
+   "number": "WZ 1116",
+   "airline": "Red Wings",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-25T10:20:00Z",
+   "actual": "2026-12-25T10:25:00Z"
+  },
+  "ЛЩ 9661|2026-12-25T10:50:00Z": {
+   "number": "ЛЩ 9661",
+   "airline": "Mars Avia",
+   "to": "Korchagina-MLSP",
+   "to_name": "Korchagina-MLSP",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-25T10:50:00Z",
+   "actual": "2026-12-25T10:52:00Z"
   }
  },
  "fetched": [
@@ -151,6 +171,7 @@
   "2026-12-25T04:07:31Z",
   "2026-12-25T06:07:32Z",
   "2026-12-25T08:07:29Z",
-  "2026-12-25T10:07:39Z"
+  "2026-12-25T10:07:39Z",
+  "2026-12-25T12:07:32Z"
  ]
 }
