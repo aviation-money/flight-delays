@@ -138,7 +138,7 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T00:20:00Z",
    "actual": "2026-12-25T01:28:00Z"
   },
@@ -158,7 +158,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T00:40:00Z",
    "actual": "2026-12-25T01:33:00Z"
   },
@@ -180,7 +180,7 @@
    "model": "Airbus A350-900",
    "status": "Expected",
    "scheduled": "2026-12-25T02:05:00Z",
-   "actual": "2026-12-25T02:05:00Z"
+   "actual": "2026-12-25T02:15:00Z"
   },
   "HU 406|2026-12-25T02:20:00Z": {
    "number": "HU 406",
@@ -190,7 +190,67 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-25T02:20:00Z",
-   "actual": "2026-12-25T02:20:00Z"
+   "actual": "2026-12-25T02:36:00Z"
+  },
+  "S7 6269|2026-12-25T03:25:00Z": {
+   "number": "S7 6269",
+   "airline": "S7",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-25T03:25:00Z",
+   "actual": "2026-12-25T03:25:00Z"
+  },
+  "JS 272|2026-12-25T04:05:00Z": {
+   "number": "JS 272",
+   "airline": "Air Koryo",
+   "to": "FNJ",
+   "to_name": "Pyongyang-si",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-25T04:05:00Z",
+   "actual": "2026-12-25T04:05:00Z"
+  },
+  "FV 6260|2026-12-25T04:10:00Z": {
+   "number": "FV 6260",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 747-400",
+   "status": "Expected",
+   "scheduled": "2026-12-25T04:10:00Z",
+   "actual": "2026-12-25T04:10:00Z"
+  },
+  "IO 106|2026-12-25T03:55:00Z": {
+   "number": "IO 106",
+   "airline": "IrAero",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-25T03:55:00Z",
+   "actual": "2026-12-25T04:20:00Z"
+  },
+  "S7 6261|2026-12-25T04:30:00Z": {
+   "number": "S7 6261",
+   "airline": "S7",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-25T04:30:00Z",
+   "actual": "2026-12-25T04:30:00Z"
+  },
+  "JS 372|2026-12-25T04:40:00Z": {
+   "number": "JS 372",
+   "airline": "Air Koryo",
+   "to": "FNJ",
+   "to_name": "Pyongyang-si",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-25T04:40:00Z",
+   "actual": "2026-12-25T04:40:00Z"
   }
  },
  "fetched": [
@@ -200,6 +260,7 @@
   "2026-12-24T20:07:30Z",
   "2026-12-24T22:07:34Z",
   "2026-12-25T00:07:27Z",
-  "2026-12-25T02:07:29Z"
+  "2026-12-25T02:07:29Z",
+  "2026-12-25T04:07:31Z"
  ]
 }

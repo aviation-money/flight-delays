@@ -57,7 +57,7 @@
    "airline": "Ural",
    "to": "DME",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus",
    "status": "Departed",
    "scheduled": "2026-12-25T00:20:00Z",
    "actual": "2026-12-25T01:15:00Z"
@@ -111,6 +111,16 @@
    "status": "Departed",
    "scheduled": "2026-12-24T23:30:00Z",
    "actual": "2026-12-25T00:15:00Z"
+  },
+  "IO 176|2026-12-25T04:15:00Z": {
+   "number": "IO 176",
+   "airline": "IrAero",
+   "to": "Chara",
+   "to_name": "Chara",
+   "model": "An-24",
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T04:15:00Z",
+   "actual": "2026-12-25T04:15:00Z"
   }
  },
  "fetched": [
@@ -119,6 +129,7 @@
   "2026-12-24T20:07:30Z",
   "2026-12-24T22:07:34Z",
   "2026-12-25T00:07:27Z",
-  "2026-12-25T02:07:29Z"
+  "2026-12-25T02:07:29Z",
+  "2026-12-25T04:07:31Z"
  ]
 }
