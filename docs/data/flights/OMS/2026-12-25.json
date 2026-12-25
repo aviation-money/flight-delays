@@ -88,9 +88,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T03:50:00Z",
-   "actual": "2026-12-25T03:50:00Z"
+   "actual": "2026-12-25T05:32:00Z"
   },
   "IQ 522|2026-12-25T04:00:00Z": {
    "number": "IQ 522",
@@ -98,9 +98,19 @@
    "to": "NQZ",
    "to_name": "Astana",
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T04:00:00Z",
-   "actual": "2026-12-25T04:00:00Z"
+   "actual": "2026-12-25T04:30:00Z"
+  },
+  "S7 5344|2026-12-25T05:45:00Z": {
+   "number": "S7 5344",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "EMB170",
+   "status": "Canceled",
+   "scheduled": "2026-12-25T05:45:00Z",
+   "actual": "2026-12-25T05:45:00Z"
   }
  },
  "fetched": [
@@ -109,6 +119,7 @@
   "2026-12-24T22:07:34Z",
   "2026-12-25T00:07:27Z",
   "2026-12-25T02:07:29Z",
-  "2026-12-25T04:07:31Z"
+  "2026-12-25T04:07:31Z",
+  "2026-12-25T06:07:32Z"
  ]
 }

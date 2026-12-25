@@ -1,11 +1,23 @@
 {
  "airport": "CSY",
  "date": "2026-12-25",
- "flights": {},
+ "flights": {
+  "DP 6808|2026-12-25T06:00:00Z": {
+   "number": "DP 6808",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-25T06:00:00Z",
+   "actual": null
+  }
+ },
  "fetched": [
   "2026-12-24T22:07:34Z",
   "2026-12-25T00:07:27Z",
   "2026-12-25T02:07:29Z",
-  "2026-12-25T04:07:31Z"
+  "2026-12-25T04:07:31Z",
+  "2026-12-25T06:07:32Z"
  ]
 }

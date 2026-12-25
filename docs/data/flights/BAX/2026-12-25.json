@@ -47,10 +47,10 @@
    "airline": "Nordwind",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-25T03:40:00Z",
-   "actual": "2026-12-25T03:40:00Z"
+   "actual": "2026-12-25T04:01:00Z"
   },
   "S7 7002|2026-12-25T04:30:00Z": {
    "number": "S7 7002",
@@ -58,9 +58,19 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T04:30:00Z",
-   "actual": "2026-12-25T04:30:00Z"
+   "actual": "2026-12-25T05:08:00Z"
+  },
+  "WZ 5076|2026-12-25T05:20:00Z": {
+   "number": "WZ 5076",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T05:20:00Z",
+   "actual": "2026-12-25T05:20:00Z"
   }
  },
  "fetched": [
@@ -69,6 +79,7 @@
   "2026-12-24T22:07:34Z",
   "2026-12-25T00:07:27Z",
   "2026-12-25T02:07:29Z",
-  "2026-12-25T04:07:31Z"
+  "2026-12-25T04:07:31Z",
+  "2026-12-25T06:07:32Z"
  ]
 }

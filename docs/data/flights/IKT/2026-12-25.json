@@ -298,7 +298,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Unknown",
+   "status": "Expected",
    "scheduled": "2026-12-25T01:25:00Z",
    "actual": null
   },
@@ -377,7 +377,7 @@
    "airline": "S7",
    "to": "DME",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A319",
    "status": "Unknown",
    "scheduled": "2026-12-25T03:40:00Z",
    "actual": null
@@ -441,6 +441,36 @@
    "status": "Expected",
    "scheduled": "2026-12-25T05:05:00Z",
    "actual": null
+  },
+  "S7 5230|2026-12-25T05:10:00Z": {
+   "number": "S7 5230",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-25T05:10:00Z",
+   "actual": null
+  },
+  "S7 6419|2026-12-25T05:35:00Z": {
+   "number": "S7 6419",
+   "airline": "S7",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-25T05:35:00Z",
+   "actual": null
+  },
+  "IO 419|2026-12-25T06:10:00Z": {
+   "number": "IO 419",
+   "airline": "IrAero",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-25T06:10:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -450,6 +480,7 @@
   "2026-12-24T22:07:34Z",
   "2026-12-25T00:07:27Z",
   "2026-12-25T02:07:29Z",
-  "2026-12-25T04:07:31Z"
+  "2026-12-25T04:07:31Z",
+  "2026-12-25T06:07:32Z"
  ]
 }

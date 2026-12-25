@@ -98,9 +98,9 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T03:30:00Z",
-   "actual": "2026-12-25T03:30:00Z"
+   "actual": "2026-12-25T03:45:00Z"
   },
   "HZ 3018|2026-12-25T04:15:00Z": {
    "number": "HZ 3018",
@@ -108,9 +108,9 @@
    "to": "Kurilsk",
    "to_name": "Kurilsk",
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T04:15:00Z",
-   "actual": "2026-12-25T04:15:00Z"
+   "actual": "2026-12-25T04:09:00Z"
   },
   "TG 2661|2026-12-25T03:50:00Z": {
    "number": "TG 2661",
@@ -118,9 +118,19 @@
    "to": "GVN",
    "to_name": "Sovetskaya Gavan",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T03:50:00Z",
    "actual": "2026-12-25T04:20:00Z"
+  },
+  "HZ 5629|2026-12-25T06:30:00Z": {
+   "number": "HZ 5629",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-25T06:30:00Z",
+   "actual": "2026-12-25T06:30:00Z"
   }
  },
  "fetched": [
@@ -131,6 +141,7 @@
   "2026-12-24T22:07:34Z",
   "2026-12-25T00:07:27Z",
   "2026-12-25T02:07:29Z",
-  "2026-12-25T04:07:31Z"
+  "2026-12-25T04:07:31Z",
+  "2026-12-25T06:07:32Z"
  ]
 }

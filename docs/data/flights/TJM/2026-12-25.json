@@ -127,7 +127,7 @@
    "airline": "Azimuth",
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
-   "model": "Sukhoi Superjet 100",
+   "model": "Sukhoi Superjet 100-95",
    "status": "Departed",
    "scheduled": "2026-12-25T02:30:00Z",
    "actual": "2026-12-25T02:54:00Z"
@@ -168,19 +168,19 @@
    "to": "NYA",
    "to_name": "Nyagan",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T03:00:00Z",
-   "actual": "2026-12-25T05:00:00Z"
+   "actual": "2026-12-25T05:05:00Z"
   },
   "UT 761|2026-12-25T03:30:00Z": {
    "number": "UT 761",
    "airline": "UTAir",
    "to": "DWC",
    "to_name": "Jebel Ali",
-   "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-25T03:30:00Z",
-   "actual": "2026-12-25T03:30:00Z"
+   "actual": "2026-12-25T04:03:00Z"
   },
   "UT 541|2026-12-25T04:10:00Z": {
    "number": "UT 541",
@@ -188,9 +188,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T04:10:00Z",
-   "actual": "2026-12-25T04:10:00Z"
+   "actual": "2026-12-25T04:22:00Z"
   },
   "UT 229|2026-12-25T04:30:00Z": {
    "number": "UT 229",
@@ -198,9 +198,9 @@
    "to": "OVS",
    "to_name": "Sovetskiy",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T04:30:00Z",
-   "actual": "2026-12-25T04:30:00Z"
+   "actual": "2026-12-25T04:42:00Z"
   },
   "FV 6906|2026-12-25T05:00:00Z": {
    "number": "FV 6906",
@@ -208,9 +208,29 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T05:00:00Z",
-   "actual": "2026-12-25T05:00:00Z"
+   "actual": "2026-12-25T05:28:00Z"
+  },
+  "YC 9846|2026-12-25T05:10:00Z": {
+   "number": "YC 9846",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-25T05:10:00Z",
+   "actual": "2026-12-25T05:21:00Z"
+  },
+  "4G 489|2026-12-25T05:30:00Z": {
+   "number": "4G 489",
+   "airline": "Gazpromavia",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-25T05:30:00Z",
+   "actual": "2026-12-25T05:38:00Z"
   }
  },
  "fetched": [
@@ -218,6 +238,7 @@
   "2026-12-24T22:07:34Z",
   "2026-12-25T00:07:27Z",
   "2026-12-25T02:07:29Z",
-  "2026-12-25T04:07:31Z"
+  "2026-12-25T04:07:31Z",
+  "2026-12-25T06:07:32Z"
  ]
 }

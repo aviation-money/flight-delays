@@ -198,9 +198,9 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T03:45:00Z",
-   "actual": "2026-12-25T03:45:00Z"
+   "actual": "2026-12-25T04:05:00Z"
   },
   "FV 2467|2026-12-25T02:55:00Z": {
    "number": "FV 2467",
@@ -218,19 +218,19 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T04:00:00Z",
-   "actual": "2026-12-25T04:00:00Z"
+   "actual": "2026-12-25T04:15:00Z"
   },
   "НИ 469|2026-12-25T04:00:00Z": {
    "number": "НИ 469",
    "airline": "Khabavia",
    "to": "BQG",
    "to_name": "Bogorodskoye",
-   "model": "An-24",
-   "status": "Expected",
+   "model": "LET L-410",
+   "status": "Departed",
    "scheduled": "2026-12-25T04:00:00Z",
-   "actual": "2026-12-25T04:00:00Z"
+   "actual": "2026-12-25T04:17:00Z"
   },
   "НИ 469Д|2026-12-25T04:30:00Z": {
    "number": "НИ 469Д",
@@ -238,9 +238,9 @@
    "to": "Bogorodskoye",
    "to_name": "Bogorodskoye",
    "model": "LET L-410",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T04:30:00Z",
-   "actual": "2026-12-25T04:30:00Z"
+   "actual": "2026-12-25T04:45:00Z"
   },
   "HZ 4010|2026-12-25T04:30:00Z": {
    "number": "HZ 4010",
@@ -258,9 +258,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus Industrie А330-300",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T04:35:00Z",
-   "actual": "2026-12-25T04:35:00Z"
+   "actual": "2026-12-25T05:00:00Z"
   },
   "HZ 3102|2026-12-25T04:40:00Z": {
    "number": "HZ 3102",
@@ -268,9 +268,19 @@
    "to": "Nikolayevsk-na-Amure Airport",
    "to_name": "Nikolayevsk-na-Amure Airport",
    "model": "De Havilland DHC-8-400 Dash 8",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T04:40:00Z",
-   "actual": "2026-12-25T04:40:00Z"
+   "actual": "2026-12-25T04:52:00Z"
+  },
+  "SU 5807|2026-12-25T07:05:00Z": {
+   "number": "SU 5807",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus Industrie А330-200",
+   "status": "Expected",
+   "scheduled": "2026-12-25T07:05:00Z",
+   "actual": "2026-12-25T07:05:00Z"
   }
  },
  "fetched": [
@@ -281,6 +291,7 @@
   "2026-12-24T22:07:34Z",
   "2026-12-25T00:07:27Z",
   "2026-12-25T02:07:29Z",
-  "2026-12-25T04:07:31Z"
+  "2026-12-25T04:07:31Z",
+  "2026-12-25T06:07:32Z"
  ]
 }

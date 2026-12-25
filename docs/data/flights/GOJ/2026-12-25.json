@@ -1,11 +1,33 @@
 {
  "airport": "GOJ",
  "date": "2026-12-25",
- "flights": {},
+ "flights": {
+  "FV 6226|2026-12-25T06:00:00Z": {
+   "number": "FV 6226",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T06:00:00Z",
+   "actual": "2026-12-25T06:00:00Z"
+  },
+  "WZ 5344|2026-12-25T06:30:00Z": {
+   "number": "WZ 5344",
+   "airline": "Red Wings",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-25T06:30:00Z",
+   "actual": "2026-12-25T06:30:00Z"
+  }
+ },
  "fetched": [
   "2026-12-24T22:07:34Z",
   "2026-12-25T00:07:27Z",
   "2026-12-25T02:07:29Z",
-  "2026-12-25T04:07:31Z"
+  "2026-12-25T04:07:31Z",
+  "2026-12-25T06:07:32Z"
  ]
 }
