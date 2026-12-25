@@ -1,8 +1,20 @@
 {
  "airport": "CEK",
  "date": "2026-12-26",
- "flights": {},
+ "flights": {
+  "UJ 698|2026-12-25T21:40:00Z": {
+   "number": "UJ 698",
+   "airline": "AlMasria",
+   "to": "Sharm el Sheikh",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-25T21:40:00Z",
+   "actual": "2026-12-25T22:50:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-25T20:07:27Z"
+  "2026-12-25T20:07:27Z",
+  "2026-12-25T22:07:26Z"
  ]
 }

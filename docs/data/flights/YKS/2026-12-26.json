@@ -18,14 +18,55 @@
    "to": "Cherskiy",
    "to_name": "Cherskiy",
    "model": "An-26",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-25T19:50:00Z",
-   "actual": "2026-12-25T21:00:00Z"
+   "actual": "2026-12-25T21:21:00Z"
+  },
+  "6R 522|2026-12-25T21:20:00Z": {
+   "number": "6R 522",
+   "airline": "Alrosa",
+   "to": "MJZ",
+   "to_name": "Mirny",
+   "model": "An-24",
+   "status": "Departed",
+   "scheduled": "2026-12-25T21:20:00Z",
+   "actual": "2026-12-25T21:31:00Z"
+  },
+  "IO 8417|2026-12-25T21:40:00Z": {
+   "number": "IO 8417",
+   "airline": "IrAero",
+   "to": "Ust-Nera",
+   "to_name": "Ust-Nera",
+   "model": null,
+   "status": "Canceled",
+   "scheduled": "2026-12-25T21:40:00Z",
+   "actual": "2026-12-25T21:40:00Z"
+  },
+  "S7 6402|2026-12-25T21:25:00Z": {
+   "number": "S7 6402",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-25T21:25:00Z",
+   "actual": "2026-12-25T21:52:00Z"
+  },
+  "S7 5262|2026-12-25T22:10:00Z": {
+   "number": "S7 5262",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-25T22:10:00Z",
+   "actual": "2026-12-25T22:10:00Z"
   }
  },
  "fetched": [
   "2026-12-25T16:07:29Z",
   "2026-12-25T18:07:30Z",
-  "2026-12-25T20:07:27Z"
+  "2026-12-25T20:07:27Z",
+  "2026-12-25T22:07:26Z"
  ]
 }
