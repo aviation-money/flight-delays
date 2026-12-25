@@ -37,10 +37,10 @@
    "airline": "AZAL Azerbaijan",
    "to": "GYD",
    "to_name": "Baku",
-   "model": "Embraer 190",
-   "status": "GateClosed",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-12-24T21:50:00Z",
-   "actual": "2026-12-24T21:50:00Z"
+   "actual": "2026-12-24T22:00:00Z"
   },
   "Y7 918|2026-12-24T20:45:00Z": {
    "number": "Y7 918",
@@ -48,13 +48,54 @@
    "to": "NSK",
    "to_name": "Norilsk",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-24T20:45:00Z",
-   "actual": "2026-12-24T21:50:00Z"
+   "actual": "2026-12-24T22:12:00Z"
+  },
+  "DP 516|2026-12-25T00:30:00Z": {
+   "number": "DP 516",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-25T00:30:00Z",
+   "actual": "2026-12-25T00:30:00Z"
+  },
+  "DP 6544|2026-12-25T00:45:00Z": {
+   "number": "DP 6544",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-25T00:45:00Z",
+   "actual": "2026-12-25T00:45:00Z"
+  },
+  "FZ 980|2026-12-24T21:20:00Z": {
+   "number": "FZ 980",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-24T21:20:00Z",
+   "actual": "2026-12-25T00:50:00Z"
+  },
+  "DP 6542|2026-12-25T01:00:00Z": {
+   "number": "DP 6542",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-25T01:00:00Z",
+   "actual": "2026-12-25T01:00:00Z"
   }
  },
  "fetched": [
   "2026-12-24T20:07:30Z",
-  "2026-12-24T22:07:34Z"
+  "2026-12-24T22:07:34Z",
+  "2026-12-25T00:07:27Z"
  ]
 }

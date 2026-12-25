@@ -8,9 +8,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-24T21:45:00Z",
-   "actual": "2026-12-24T21:45:00Z"
+   "actual": "2026-12-24T22:06:00Z"
   },
   "A4 6023|2026-12-24T21:25:00Z": {
    "number": "A4 6023",
@@ -18,9 +18,9 @@
    "to": "CEK",
    "to_name": "Chelyabinsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-24T21:25:00Z",
-   "actual": "2026-12-24T21:55:00Z"
+   "actual": "2026-12-24T22:33:00Z"
   },
   "A4 6307|2026-12-24T22:30:00Z": {
    "number": "A4 6307",
@@ -38,12 +38,23 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-24T23:00:00Z",
-   "actual": "2026-12-24T23:00:00Z"
+   "actual": "2026-12-24T23:47:00Z"
+  },
+  "FZ 978|2026-12-25T00:30:00Z": {
+   "number": "FZ 978",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-12-25T00:30:00Z",
+   "actual": "2026-12-25T00:30:00Z"
   }
  },
  "fetched": [
-  "2026-12-24T22:07:34Z"
+  "2026-12-24T22:07:34Z",
+  "2026-12-25T00:07:27Z"
  ]
 }

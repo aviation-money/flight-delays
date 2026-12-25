@@ -1,10 +1,32 @@
 {
  "airport": "KEJ",
  "date": "2026-12-25",
- "flights": {},
+ "flights": {
+  "SU 1451|2026-12-24T23:50:00Z": {
+   "number": "SU 1451",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-24T23:50:00Z",
+   "actual": "2026-12-25T00:10:00Z"
+  },
+  "WZ 5042|2026-12-25T00:15:00Z": {
+   "number": "WZ 5042",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T00:15:00Z",
+   "actual": "2026-12-25T00:15:00Z"
+  }
+ },
  "fetched": [
   "2026-12-24T18:07:43Z",
   "2026-12-24T20:07:30Z",
-  "2026-12-24T22:07:34Z"
+  "2026-12-24T22:07:34Z",
+  "2026-12-25T00:07:27Z"
  ]
 }
