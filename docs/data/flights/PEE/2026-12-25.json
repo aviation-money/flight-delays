@@ -158,9 +158,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T15:25:00Z",
-   "actual": "2026-12-25T15:25:00Z"
+   "actual": "2026-12-25T15:57:00Z"
+  },
+  "DP 6514|2026-12-25T17:00:00Z": {
+   "number": "DP 6514",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-25T17:00:00Z",
+   "actual": "2026-12-25T17:29:00Z"
+  },
+  "SU 1205|2026-12-25T17:40:00Z": {
+   "number": "SU 1205",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Departed",
+   "scheduled": "2026-12-25T17:40:00Z",
+   "actual": "2026-12-25T17:49:00Z"
+  },
+  "RT 245|2026-12-25T18:05:00Z": {
+   "number": "RT 245",
+   "airline": "UVT Aero",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Bombardier",
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T18:05:00Z",
+   "actual": "2026-12-25T18:05:00Z"
   }
  },
  "fetched": [
@@ -174,6 +204,7 @@
   "2026-12-25T10:07:39Z",
   "2026-12-25T12:07:32Z",
   "2026-12-25T14:07:27Z",
-  "2026-12-25T16:07:29Z"
+  "2026-12-25T16:07:29Z",
+  "2026-12-25T18:07:30Z"
  ]
 }

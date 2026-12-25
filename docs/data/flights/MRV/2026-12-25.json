@@ -337,7 +337,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-25T14:50:00Z",
    "actual": "2026-12-25T14:58:00Z"
@@ -355,9 +355,9 @@
   "A4 1170|2026-12-25T15:25:00Z": {
    "number": "A4 1170",
    "airline": "Azimuth",
-   "to": "Moscow",
+   "to": "DME",
    "to_name": "Moscow",
-   "model": null,
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-25T15:25:00Z",
    "actual": "2026-12-25T15:42:00Z"
@@ -378,9 +378,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T16:05:00Z",
-   "actual": "2026-12-25T16:10:00Z"
+   "actual": "2026-12-25T16:33:00Z"
   },
   "U6 1877|2026-12-25T16:50:00Z": {
    "number": "U6 1877",
@@ -388,9 +388,9 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T16:50:00Z",
-   "actual": "2026-12-25T16:50:00Z"
+   "actual": "2026-12-25T17:21:00Z"
   },
   "A4 6067|2026-12-25T14:50:00Z": {
    "number": "A4 6067",
@@ -398,9 +398,49 @@
    "to": "NJC",
    "to_name": "Nizhnevartovsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Expected",
    "scheduled": "2026-12-25T14:50:00Z",
-   "actual": "2026-12-25T16:50:00Z"
+   "actual": "2026-12-25T19:00:00Z"
+  },
+  "5N 542|2026-12-25T17:30:00Z": {
+   "number": "5N 542",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-25T17:30:00Z",
+   "actual": "2026-12-25T17:30:00Z"
+  },
+  "A4 6131|2026-12-25T17:10:00Z": {
+   "number": "A4 6131",
+   "airline": "Azimuth",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-25T17:10:00Z",
+   "actual": "2026-12-25T17:47:00Z"
+  },
+  "FV 6567|2026-12-25T17:45:00Z": {
+   "number": "FV 6567",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-25T17:45:00Z",
+   "actual": "2026-12-25T17:48:00Z"
+  },
+  "U6 348|2026-12-25T17:20:00Z": {
+   "number": "U6 348",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-25T17:20:00Z",
+   "actual": "2026-12-25T18:20:00Z"
   }
  },
  "fetched": [
@@ -413,6 +453,7 @@
   "2026-12-25T10:07:39Z",
   "2026-12-25T12:07:32Z",
   "2026-12-25T14:07:27Z",
-  "2026-12-25T16:07:29Z"
+  "2026-12-25T16:07:29Z",
+  "2026-12-25T18:07:30Z"
  ]
 }

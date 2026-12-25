@@ -347,7 +347,7 @@
    "airline": "Nordwind",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-12-25T14:45:00Z",
    "actual": "2026-12-25T14:54:00Z"
@@ -398,9 +398,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-25T16:40:00Z",
-   "actual": "2026-12-25T16:40:00Z"
+   "actual": "2026-12-25T17:09:00Z"
+  },
+  "FV 6414|2026-12-25T17:20:00Z": {
+   "number": "FV 6414",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-25T17:20:00Z",
+   "actual": "2026-12-25T17:31:00Z"
+  },
+  "KV 9487|2026-12-25T17:40:00Z": {
+   "number": "KV 9487",
+   "airline": "KrasAvia",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Yak 42",
+   "status": "Departed",
+   "scheduled": "2026-12-25T17:40:00Z",
+   "actual": "2026-12-25T17:52:00Z"
+  },
+  "N4 1425|2026-12-25T15:35:00Z": {
+   "number": "N4 1425",
+   "airline": "Nordwind",
+   "to": "LBD",
+   "to_name": "Khudzhand",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-25T15:35:00Z",
+   "actual": "2026-12-25T18:15:00Z"
   }
  },
  "fetched": [
@@ -414,6 +444,7 @@
   "2026-12-25T10:07:39Z",
   "2026-12-25T12:07:32Z",
   "2026-12-25T14:07:27Z",
-  "2026-12-25T16:07:29Z"
+  "2026-12-25T16:07:29Z",
+  "2026-12-25T18:07:30Z"
  ]
 }
