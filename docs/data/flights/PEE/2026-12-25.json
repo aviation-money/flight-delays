@@ -88,9 +88,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T07:50:00Z",
-   "actual": "2026-12-25T07:50:00Z"
+   "actual": "2026-12-25T08:23:00Z"
   },
   "FV 6434|2026-12-25T07:50:00Z": {
    "number": "FV 6434",
@@ -101,6 +101,46 @@
    "status": "Canceled",
    "scheduled": "2026-12-25T07:50:00Z",
    "actual": "2026-12-25T07:50:00Z"
+  },
+  "7R 844|2026-12-25T09:10:00Z": {
+   "number": "7R 844",
+   "airline": "RusLine",
+   "to": "NNM",
+   "to_name": "Naryan Mar",
+   "model": "Bombardier",
+   "status": "Departed",
+   "scheduled": "2026-12-25T09:10:00Z",
+   "actual": "2026-12-25T09:22:00Z"
+  },
+  "RT 705|2026-12-25T09:30:00Z": {
+   "number": "RT 705",
+   "airline": "UVT Aero",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Bombardier",
+   "status": "Departed",
+   "scheduled": "2026-12-25T09:30:00Z",
+   "actual": "2026-12-25T10:01:00Z"
+  },
+  "WZ 5711|2026-12-25T10:35:00Z": {
+   "number": "WZ 5711",
+   "airline": "Red Wings",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-25T10:35:00Z",
+   "actual": "2026-12-25T10:35:00Z"
+  },
+  "SU 1203|2026-12-25T11:00:00Z": {
+   "number": "SU 1203",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "CheckIn",
+   "scheduled": "2026-12-25T11:00:00Z",
+   "actual": "2026-12-25T11:00:00Z"
   }
  },
  "fetched": [
@@ -110,6 +150,7 @@
   "2026-12-25T02:07:29Z",
   "2026-12-25T04:07:31Z",
   "2026-12-25T06:07:32Z",
-  "2026-12-25T08:07:29Z"
+  "2026-12-25T08:07:29Z",
+  "2026-12-25T10:07:39Z"
  ]
 }

@@ -18,7 +18,7 @@
    "to": "ARH",
    "to_name": "Arkhangelsk",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T08:00:00Z",
    "actual": "2026-12-25T08:00:00Z"
   },
@@ -28,9 +28,39 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T09:05:00Z",
-   "actual": "2026-12-25T09:05:00Z"
+   "actual": "2026-12-25T09:20:00Z"
+  },
+  "5N 508|2026-12-25T09:40:00Z": {
+   "number": "5N 508",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-25T09:40:00Z",
+   "actual": "2026-12-25T09:45:00Z"
+  },
+  "FV 6478|2026-12-25T08:55:00Z": {
+   "number": "FV 6478",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-25T08:55:00Z",
+   "actual": "2026-12-25T10:25:00Z"
+  },
+  "SU 1323|2026-12-25T10:15:00Z": {
+   "number": "SU 1323",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-25T10:15:00Z",
+   "actual": "2026-12-25T10:35:00Z"
   }
  },
  "fetched": [
@@ -39,6 +69,7 @@
   "2026-12-25T02:07:29Z",
   "2026-12-25T04:07:31Z",
   "2026-12-25T06:07:32Z",
-  "2026-12-25T08:07:29Z"
+  "2026-12-25T08:07:29Z",
+  "2026-12-25T10:07:39Z"
  ]
 }

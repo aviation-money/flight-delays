@@ -107,10 +107,20 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2026-12-25T07:30:00Z",
    "actual": "2026-12-25T07:48:00Z"
+  },
+  "SU 1095|2026-12-25T09:55:00Z": {
+   "number": "SU 1095",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T09:55:00Z",
+   "actual": "2026-12-25T10:10:00Z"
   }
  },
  "fetched": [
@@ -120,6 +130,7 @@
   "2026-12-25T02:07:29Z",
   "2026-12-25T04:07:31Z",
   "2026-12-25T06:07:32Z",
-  "2026-12-25T08:07:29Z"
+  "2026-12-25T08:07:29Z",
+  "2026-12-25T10:07:39Z"
  ]
 }

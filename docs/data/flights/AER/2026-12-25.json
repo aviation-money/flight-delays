@@ -111,6 +111,116 @@
    "status": "Expected",
    "scheduled": "2026-12-25T08:55:00Z",
    "actual": "2026-12-25T08:55:00Z"
+  },
+  "SU 1153|2026-12-25T08:06:00Z": {
+   "number": "SU 1153",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-25T08:06:00Z",
+   "actual": "2026-12-25T08:06:00Z"
+  },
+  "U6 220|2026-12-25T08:53:00Z": {
+   "number": "U6 220",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-25T08:53:00Z",
+   "actual": "2026-12-25T08:53:00Z"
+  },
+  "SU 1123|2026-12-25T09:15:00Z": {
+   "number": "SU 1123",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-25T09:15:00Z",
+   "actual": "2026-12-25T09:15:00Z"
+  },
+  "FV 6729|2026-12-25T09:59:00Z": {
+   "number": "FV 6729",
+   "airline": "Rossiya",
+   "to": "Istanbul",
+   "to_name": "Istanbul",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-25T09:59:00Z",
+   "actual": "2026-12-25T09:59:00Z"
+  },
+  "N4 411|2026-12-25T10:05:00Z": {
+   "number": "N4 411",
+   "airline": "Nordwind",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T10:05:00Z",
+   "actual": "2026-12-25T10:05:00Z"
+  },
+  "DP 347|2026-12-25T09:35:00Z": {
+   "number": "DP 347",
+   "airline": "Pobeda",
+   "to": "KVX",
+   "to_name": "Kirov",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-25T09:35:00Z",
+   "actual": "2026-12-25T10:10:00Z"
+  },
+  "S7 5104|2026-12-25T10:10:00Z": {
+   "number": "S7 5104",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T10:10:00Z",
+   "actual": "2026-12-25T10:10:00Z"
+  },
+  "DP 329|2026-12-25T10:15:00Z": {
+   "number": "DP 329",
+   "airline": "Pobeda",
+   "to": "GSV",
+   "to_name": "Saratov",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-25T10:15:00Z",
+   "actual": "2026-12-25T10:15:00Z"
+  },
+  "DP 315|2026-12-25T10:05:00Z": {
+   "number": "DP 315",
+   "airline": "Pobeda",
+   "to": "ULV",
+   "to_name": "Ulyanovsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-25T10:05:00Z",
+   "actual": "2026-12-25T10:55:00Z"
+  },
+  "DP 337|2026-12-25T10:40:00Z": {
+   "number": "DP 337",
+   "airline": "Pobeda",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-25T10:40:00Z",
+   "actual": "2026-12-25T11:00:00Z"
+  },
+  "S7 2042|2026-12-25T11:05:00Z": {
+   "number": "S7 2042",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-25T11:05:00Z",
+   "actual": "2026-12-25T11:05:00Z"
   }
  },
  "fetched": [
@@ -119,6 +229,7 @@
   "2026-12-25T02:07:29Z",
   "2026-12-25T04:07:31Z",
   "2026-12-25T06:07:32Z",
-  "2026-12-25T08:07:29Z"
+  "2026-12-25T08:07:29Z",
+  "2026-12-25T10:07:39Z"
  ]
 }

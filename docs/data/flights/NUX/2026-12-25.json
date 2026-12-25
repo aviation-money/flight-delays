@@ -137,7 +137,7 @@
    "airline": "State Corportation of Air Traffic Control (Russia)",
    "to": "SCW",
    "to_name": "Syktyvkar",
-   "model": null,
+   "model": "Beechcraft 350 Super King Air",
    "status": "Departed",
    "scheduled": "2026-12-25T07:00:00Z",
    "actual": "2026-12-25T07:07:00Z"
@@ -158,9 +158,39 @@
    "to": "RMZ",
    "to_name": "Tobolsk",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T08:00:00Z",
    "actual": "2026-12-25T08:00:00Z"
+  },
+  "4G 9826|2026-12-25T08:20:00Z": {
+   "number": "4G 9826",
+   "airline": "Gazpromavia",
+   "to": "Tazovskiy",
+   "to_name": "Tazovskiy",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-25T08:20:00Z",
+   "actual": "2026-12-25T08:23:00Z"
+  },
+  "KV 9412|2026-12-25T10:30:00Z": {
+   "number": "KV 9412",
+   "airline": "KrasAvia",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Yak 42",
+   "status": "Boarding",
+   "scheduled": "2026-12-25T10:30:00Z",
+   "actual": "2026-12-25T10:30:00Z"
+  },
+  "YC 377|2026-12-25T10:45:00Z": {
+   "number": "YC 377",
+   "airline": "Yamal",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-25T10:45:00Z",
+   "actual": "2026-12-25T10:45:00Z"
   }
  },
  "fetched": [
@@ -170,6 +200,7 @@
   "2026-12-25T02:07:29Z",
   "2026-12-25T04:07:31Z",
   "2026-12-25T06:07:32Z",
-  "2026-12-25T08:07:29Z"
+  "2026-12-25T08:07:29Z",
+  "2026-12-25T10:07:39Z"
  ]
 }

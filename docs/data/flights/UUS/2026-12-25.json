@@ -138,9 +138,9 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T08:00:00Z",
-   "actual": "2026-12-25T08:00:00Z"
+   "actual": "2026-12-25T08:07:00Z"
   },
   "HZ 5607|2026-12-25T09:05:00Z": {
    "number": "HZ 5607",
@@ -148,9 +148,19 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T09:05:00Z",
-   "actual": "2026-12-25T09:05:00Z"
+   "actual": "2026-12-25T09:26:00Z"
+  },
+  "SU 5823|2026-12-25T11:05:00Z": {
+   "number": "SU 5823",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A330-300",
+   "status": "CheckIn",
+   "scheduled": "2026-12-25T11:05:00Z",
+   "actual": "2026-12-25T11:05:00Z"
   }
  },
  "fetched": [
@@ -163,6 +173,7 @@
   "2026-12-25T02:07:29Z",
   "2026-12-25T04:07:31Z",
   "2026-12-25T06:07:32Z",
-  "2026-12-25T08:07:29Z"
+  "2026-12-25T08:07:29Z",
+  "2026-12-25T10:07:39Z"
  ]
 }
