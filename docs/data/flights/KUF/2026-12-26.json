@@ -61,6 +61,36 @@
    "status": "Departed",
    "scheduled": "2026-12-25T23:30:00Z",
    "actual": "2026-12-26T00:45:00Z"
+  },
+  "FV 5963|2026-12-26T04:25:00Z": {
+   "number": "FV 5963",
+   "airline": "Rossiya",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-26T04:25:00Z",
+   "actual": "2026-12-26T06:25:00Z"
+  },
+  "WZ 1301|2026-12-26T06:35:00Z": {
+   "number": "WZ 1301",
+   "airline": "Red Wings",
+   "to": "BUS",
+   "to_name": "Batumi",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T06:35:00Z",
+   "actual": "2026-12-26T06:35:00Z"
+  },
+  "WZ 1034|2026-12-26T04:30:00Z": {
+   "number": "WZ 1034",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T04:30:00Z",
+   "actual": "2026-12-26T07:00:00Z"
   }
  },
  "fetched": [
@@ -68,6 +98,7 @@
   "2026-12-25T22:07:26Z",
   "2026-12-26T00:07:26Z",
   "2026-12-26T02:07:26Z",
-  "2026-12-26T04:07:30Z"
+  "2026-12-26T04:07:30Z",
+  "2026-12-26T06:07:30Z"
  ]
 }

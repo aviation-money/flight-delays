@@ -120,7 +120,7 @@
    "model": "An-24",
    "status": "Departed",
    "scheduled": "2026-12-26T01:30:00Z",
-   "actual": "2026-12-26T03:54:00Z"
+   "actual": "2026-12-26T04:00:00Z"
   },
   "IO 9707|2026-12-26T02:30:00Z": {
    "number": "IO 9707",
@@ -128,9 +128,9 @@
    "to": "Baimskaya",
    "to_name": "Baimskaya",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-26T02:30:00Z",
-   "actual": "2026-12-26T03:30:00Z"
+   "actual": "2026-12-26T05:14:00Z"
   },
   "IO 114|2026-12-26T03:00:00Z": {
    "number": "IO 114",
@@ -138,9 +138,9 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T03:00:00Z",
-   "actual": "2026-12-26T03:30:00Z"
+   "actual": "2026-12-26T04:23:00Z"
   },
   "FV 6290|2026-12-26T03:35:00Z": {
    "number": "FV 6290",
@@ -148,9 +148,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300ER",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T03:35:00Z",
-   "actual": "2026-12-26T04:00:00Z"
+   "actual": "2026-12-26T04:14:00Z"
   },
   "HZ 5613|2026-12-26T04:50:00Z": {
    "number": "HZ 5613",
@@ -158,9 +158,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-26T04:50:00Z",
-   "actual": "2026-12-26T04:50:00Z"
+   "actual": "2026-12-26T04:57:00Z"
   }
  },
  "fetched": [
@@ -171,6 +171,7 @@
   "2026-12-25T22:07:26Z",
   "2026-12-26T00:07:26Z",
   "2026-12-26T02:07:26Z",
-  "2026-12-26T04:07:30Z"
+  "2026-12-26T04:07:30Z",
+  "2026-12-26T06:07:30Z"
  ]
 }
