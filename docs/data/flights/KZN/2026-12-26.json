@@ -18,9 +18,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737 MAX 8",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T22:10:00Z",
-   "actual": "2026-12-25T22:10:00Z"
+   "actual": "2026-12-25T23:20:00Z"
   },
   "N4 753|2026-12-25T22:45:00Z": {
    "number": "N4 753",
@@ -28,9 +28,9 @@
    "to": "NOZ",
    "to_name": "Novokuznetsk",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T22:45:00Z",
-   "actual": "2026-12-25T22:45:00Z"
+   "actual": "2026-12-25T22:58:00Z"
   },
   "N4 1325|2026-12-25T21:50:00Z": {
    "number": "N4 1325",
@@ -38,12 +38,33 @@
    "to": "SKD",
    "to_name": "Samarkand",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T21:50:00Z",
-   "actual": "2026-12-25T23:00:00Z"
+   "actual": "2026-12-25T23:16:00Z"
+  },
+  "FV 5961|2026-12-25T23:20:00Z": {
+   "number": "FV 5961",
+   "airline": "Rossiya",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-25T23:20:00Z",
+   "actual": "2026-12-25T23:35:00Z"
+  },
+  "RT 555|2026-12-25T23:20:00Z": {
+   "number": "RT 555",
+   "airline": "UVT Aero",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Bombardier CRJ200",
+   "status": "Departed",
+   "scheduled": "2026-12-25T23:20:00Z",
+   "actual": "2026-12-25T23:39:00Z"
   }
  },
  "fetched": [
-  "2026-12-25T22:07:26Z"
+  "2026-12-25T22:07:26Z",
+  "2026-12-26T00:07:26Z"
  ]
 }

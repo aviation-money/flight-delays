@@ -18,9 +18,9 @@
    "to": "Kubaka",
    "to_name": "Kubaka",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T22:20:00Z",
-   "actual": "2026-12-25T22:20:00Z"
+   "actual": "2026-12-25T22:22:00Z"
   },
   "АЯ 1091|2026-12-25T22:55:00Z": {
    "number": "АЯ 1091",
@@ -28,9 +28,9 @@
    "to": "Yagodnoe",
    "to_name": "Yagodnoe",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T22:55:00Z",
-   "actual": "2026-12-25T22:55:00Z"
+   "actual": "2026-12-25T23:10:00Z"
   },
   "IO 9801|2026-12-25T23:00:00Z": {
    "number": "IO 9801",
@@ -38,9 +38,79 @@
    "to": "Kupol",
    "to_name": "Kupol",
    "model": null,
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-25T23:00:00Z",
    "actual": "2026-12-25T23:00:00Z"
+  },
+  "S7 5220|2026-12-25T23:10:00Z": {
+   "number": "S7 5220",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-25T23:10:00Z",
+   "actual": "2026-12-25T23:17:00Z"
+  },
+  "PTK 2602|2026-12-26T00:05:00Z": {
+   "number": "PTK 2602",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "P.-Kamchatskiy",
+   "to_name": "P.-Kamchatskiy",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2026-12-26T00:05:00Z",
+   "actual": "2026-12-25T23:45:00Z"
+  },
+  "IO 9605|2026-12-25T23:30:00Z": {
+   "number": "IO 9605",
+   "airline": "IrAero",
+   "to": "Kupol",
+   "to_name": "Kupol",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-25T23:30:00Z",
+   "actual": "2026-12-25T23:54:00Z"
+  },
+  "PTK 9449|2026-12-25T23:30:00Z": {
+   "number": "PTK 9449",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "Okhotsk",
+   "to_name": "Okhotsk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-25T23:30:00Z",
+   "actual": "2026-12-26T00:10:00Z"
+  },
+  "IO 9803|2026-12-26T00:30:00Z": {
+   "number": "IO 9803",
+   "airline": "IrAero",
+   "to": "Kupol",
+   "to_name": "Kupol",
+   "model": null,
+   "status": "Canceled",
+   "scheduled": "2026-12-26T00:30:00Z",
+   "actual": "2026-12-26T00:30:00Z"
+  },
+  "IO 9603|2026-12-26T01:00:00Z": {
+   "number": "IO 9603",
+   "airline": "IrAero",
+   "to": "Kupol",
+   "to_name": "Kupol",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-26T01:00:00Z",
+   "actual": "2026-12-26T01:00:00Z"
+  },
+  "IO 9128|2026-12-26T01:00:00Z": {
+   "number": "IO 9128",
+   "airline": "IrAero",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-26T01:00:00Z",
+   "actual": "2026-12-26T01:00:00Z"
   }
  },
  "fetched": [
@@ -48,6 +118,7 @@
   "2026-12-25T16:07:29Z",
   "2026-12-25T18:07:30Z",
   "2026-12-25T20:07:27Z",
-  "2026-12-25T22:07:26Z"
+  "2026-12-25T22:07:26Z",
+  "2026-12-26T00:07:26Z"
  ]
 }

@@ -8,13 +8,44 @@
    "to": "TLK",
    "to_name": "Talakan",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T21:00:00Z",
-   "actual": "2026-12-25T22:50:00Z"
+   "actual": "2026-12-25T23:58:00Z"
+  },
+  "DP 502|2026-12-26T00:05:00Z": {
+   "number": "DP 502",
+   "airline": "Pobeda",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-26T00:05:00Z",
+   "actual": "2026-12-26T00:05:00Z"
+  },
+  "FV 6442|2026-12-26T00:10:00Z": {
+   "number": "FV 6442",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-26T00:10:00Z",
+   "actual": "2026-12-26T00:10:00Z"
+  },
+  "FV 6524|2026-12-25T23:30:00Z": {
+   "number": "FV 6524",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-25T23:30:00Z",
+   "actual": "2026-12-26T00:20:00Z"
   }
  },
  "fetched": [
   "2026-12-25T20:07:27Z",
-  "2026-12-25T22:07:26Z"
+  "2026-12-25T22:07:26Z",
+  "2026-12-26T00:07:26Z"
  ]
 }

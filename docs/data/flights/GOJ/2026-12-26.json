@@ -1,8 +1,20 @@
 {
  "airport": "GOJ",
  "date": "2026-12-26",
- "flights": {},
+ "flights": {
+  "JU 187|2026-12-26T00:25:00Z": {
+   "number": "JU 187",
+   "airline": "Air Serbia",
+   "to": "BEG",
+   "to_name": "Belgrade",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T00:25:00Z",
+   "actual": "2026-12-26T00:25:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-25T22:07:26Z"
+  "2026-12-25T22:07:26Z",
+  "2026-12-26T00:07:26Z"
  ]
 }
