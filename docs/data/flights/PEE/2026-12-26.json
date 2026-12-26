@@ -118,9 +118,29 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-26T12:30:00Z",
-   "actual": "2026-12-26T13:05:00Z"
+   "actual": "2026-12-26T13:50:00Z"
+  },
+  "QNT 713|2026-12-26T12:40:00Z": {
+   "number": "QNT 713",
+   "airline": "A/K Kanot Shark",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Departed",
+   "scheduled": "2026-12-26T12:40:00Z",
+   "actual": "2026-12-26T12:45:00Z"
+  },
+  "FV 6434|2026-12-26T08:00:00Z": {
+   "number": "FV 6434",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Delayed",
+   "scheduled": "2026-12-26T08:00:00Z",
+   "actual": "2026-12-26T14:00:00Z"
   }
  },
  "fetched": [
@@ -132,6 +152,7 @@
   "2026-12-26T06:07:30Z",
   "2026-12-26T08:07:29Z",
   "2026-12-26T10:07:29Z",
-  "2026-12-26T12:07:31Z"
+  "2026-12-26T12:07:31Z",
+  "2026-12-26T14:07:32Z"
  ]
 }

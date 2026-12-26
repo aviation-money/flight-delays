@@ -188,9 +188,9 @@
    "to": "OSS",
    "to_name": "Osh",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-26T11:25:00Z",
-   "actual": "2026-12-26T12:25:00Z"
+   "actual": "2026-12-26T13:40:00Z"
   },
   "UT 296|2026-12-26T13:00:00Z": {
    "number": "UT 296",
@@ -198,9 +198,19 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-26T13:00:00Z",
-   "actual": "2026-12-26T13:00:00Z"
+   "actual": "2026-12-26T13:43:00Z"
+  },
+  "UT 119|2026-12-26T13:45:00Z": {
+   "number": "UT 119",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-26T13:45:00Z",
+   "actual": "2026-12-26T13:45:00Z"
   }
  },
  "fetched": [
@@ -212,6 +222,7 @@
   "2026-12-26T06:07:30Z",
   "2026-12-26T08:07:29Z",
   "2026-12-26T10:07:29Z",
-  "2026-12-26T12:07:31Z"
+  "2026-12-26T12:07:31Z",
+  "2026-12-26T14:07:32Z"
  ]
 }
