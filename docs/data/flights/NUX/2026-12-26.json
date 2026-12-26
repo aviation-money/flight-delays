@@ -100,7 +100,7 @@
    "model": null,
    "status": "Delayed",
    "scheduled": "2026-12-26T02:40:00Z",
-   "actual": "2026-12-26T07:30:00Z"
+   "actual": "2026-12-26T10:00:00Z"
   },
   "4G 9821|2026-12-26T04:30:00Z": {
    "number": "4G 9821",
@@ -151,6 +151,26 @@
    "status": "Departed",
    "scheduled": "2026-12-26T07:00:00Z",
    "actual": "2026-12-26T07:04:00Z"
+  },
+  "4B 9623|2026-12-26T08:50:00Z": {
+   "number": "4B 9623",
+   "airline": "Aviastar-TU",
+   "to": "NSK",
+   "to_name": "Norilsk",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-26T08:50:00Z",
+   "actual": "2026-12-26T09:02:00Z"
+  },
+  "VI 4242|2026-12-26T10:45:00Z": {
+   "number": "VI 4242",
+   "airline": "Volga-Dnepr",
+   "to": "Sabetta",
+   "to_name": "Sabetta",
+   "model": null,
+   "status": "Canceled",
+   "scheduled": "2026-12-26T10:45:00Z",
+   "actual": "2026-12-26T10:45:00Z"
   }
  },
  "fetched": [
@@ -160,6 +180,7 @@
   "2026-12-26T02:07:26Z",
   "2026-12-26T04:07:30Z",
   "2026-12-26T06:07:30Z",
-  "2026-12-26T08:07:29Z"
+  "2026-12-26T08:07:29Z",
+  "2026-12-26T10:07:29Z"
  ]
 }

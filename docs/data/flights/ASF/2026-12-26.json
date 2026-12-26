@@ -68,9 +68,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Sukhoi Superjet 100",
-   "status": "Boarding",
+   "status": "GateClosed",
    "scheduled": "2026-12-26T06:40:00Z",
-   "actual": "2026-12-26T06:40:00Z"
+   "actual": "2026-12-26T11:00:00Z"
   },
   "ЛЩ 9685|2026-12-26T07:30:00Z": {
    "number": "ЛЩ 9685",
@@ -101,6 +101,36 @@
    "status": "Boarding",
    "scheduled": "2026-12-26T08:30:00Z",
    "actual": "2026-12-26T08:30:00Z"
+  },
+  "ЛЩ 9691|2026-12-26T10:00:00Z": {
+   "number": "ЛЩ 9691",
+   "airline": "Mars Avia",
+   "to": "Makhachkala",
+   "to_name": "Makhachkala",
+   "model": null,
+   "status": "Canceled",
+   "scheduled": "2026-12-26T10:00:00Z",
+   "actual": "2026-12-26T10:00:00Z"
+  },
+  "U6 2634|2026-12-26T10:00:00Z": {
+   "number": "U6 2634",
+   "airline": "Ural",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T10:00:00Z",
+   "actual": "2026-12-26T10:30:00Z"
+  },
+  "A4 4063|2026-12-26T06:25:00Z": {
+   "number": "A4 4063",
+   "airline": "Azimuth",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-26T06:25:00Z",
+   "actual": "2026-12-26T10:30:00Z"
   }
  },
  "fetched": [
@@ -110,6 +140,7 @@
   "2026-12-26T02:07:26Z",
   "2026-12-26T04:07:30Z",
   "2026-12-26T06:07:30Z",
-  "2026-12-26T08:07:29Z"
+  "2026-12-26T08:07:29Z",
+  "2026-12-26T10:07:29Z"
  ]
 }
