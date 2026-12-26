@@ -197,10 +197,20 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus",
-   "status": "Expected",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-12-26T14:30:00Z",
    "actual": "2026-12-26T16:30:00Z"
+  },
+  "S7 7046|2026-12-26T17:55:00Z": {
+   "number": "S7 7046",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-26T17:55:00Z",
+   "actual": "2026-12-26T18:30:00Z"
   }
  },
  "fetched": [
@@ -214,6 +224,7 @@
   "2026-12-26T10:07:29Z",
   "2026-12-26T12:07:31Z",
   "2026-12-26T14:07:32Z",
-  "2026-12-26T16:07:25Z"
+  "2026-12-26T16:07:25Z",
+  "2026-12-26T18:07:42Z"
  ]
 }

@@ -41,6 +41,26 @@
    "status": "Expected",
    "scheduled": "2026-12-26T16:00:00Z",
    "actual": null
+  },
+  "DP 526|2026-12-26T17:45:00Z": {
+   "number": "DP 526",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-26T17:45:00Z",
+   "actual": null
+  },
+  "DP 6816|2026-12-26T18:25:00Z": {
+   "number": "DP 6816",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Canceled",
+   "scheduled": "2026-12-26T18:25:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -53,6 +73,7 @@
   "2026-12-26T10:07:29Z",
   "2026-12-26T12:07:31Z",
   "2026-12-26T14:07:32Z",
-  "2026-12-26T16:07:25Z"
+  "2026-12-26T16:07:25Z",
+  "2026-12-26T18:07:42Z"
  ]
 }

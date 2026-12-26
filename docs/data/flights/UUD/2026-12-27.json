@@ -1,8 +1,20 @@
 {
  "airport": "UUD",
  "date": "2026-12-27",
- "flights": {},
+ "flights": {
+  "IO 315|2026-12-26T17:30:00Z": {
+   "number": "IO 315",
+   "airline": "IrAero",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-26T17:30:00Z",
+   "actual": "2026-12-26T17:30:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-26T16:07:25Z"
+  "2026-12-26T16:07:25Z",
+  "2026-12-26T18:07:42Z"
  ]
 }

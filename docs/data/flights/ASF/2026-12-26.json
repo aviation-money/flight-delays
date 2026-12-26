@@ -18,9 +18,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Boarding",
    "scheduled": "2026-12-26T03:00:00Z",
-   "actual": "2026-12-26T07:00:00Z"
+   "actual": "2026-12-26T18:30:00Z"
   },
   "U6 2634|2026-12-26T03:10:00Z": {
    "number": "U6 2634",
@@ -128,9 +128,9 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T06:25:00Z",
-   "actual": "2026-12-26T15:45:00Z"
+   "actual": "2026-12-26T16:09:00Z"
   },
   "U6 2634|2026-12-26T11:05:00Z": {
    "number": "U6 2634",
@@ -188,7 +188,7 @@
    "to": "Grayfer",
    "to_name": "Grayfer",
    "model": null,
-   "status": "GateClosed",
+   "status": "Canceled",
    "scheduled": "2026-12-26T14:30:00Z",
    "actual": "2026-12-26T14:30:00Z"
   },
@@ -218,9 +218,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T09:40:00Z",
-   "actual": "2026-12-26T15:40:00Z"
+   "actual": "2026-12-26T16:20:00Z"
   },
   "LUK 9663|2026-12-26T16:00:00Z": {
    "number": "LUK 9663",
@@ -228,9 +228,19 @@
    "to": "Grayfer",
    "to_name": "Grayfer",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T16:00:00Z",
-   "actual": "2026-12-26T16:00:00Z"
+   "actual": "2026-12-26T16:03:00Z"
+  },
+  "SU 1175|2026-12-26T16:20:00Z": {
+   "number": "SU 1175",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-26T16:20:00Z",
+   "actual": "2026-12-26T17:20:00Z"
   }
  },
  "fetched": [
@@ -244,6 +254,7 @@
   "2026-12-26T10:07:29Z",
   "2026-12-26T12:07:31Z",
   "2026-12-26T14:07:32Z",
-  "2026-12-26T16:07:25Z"
+  "2026-12-26T16:07:25Z",
+  "2026-12-26T18:07:42Z"
  ]
 }

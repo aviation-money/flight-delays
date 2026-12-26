@@ -65,9 +65,9 @@
   "5N 175|2026-12-26T14:35:00Z": {
    "number": "5N 175",
    "airline": "Smartavia",
-   "to": "Kaliningrad",
+   "to": "KGD",
    "to_name": "Kaliningrad",
-   "model": "Boeing 737",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-26T14:35:00Z",
    "actual": "2026-12-26T15:13:00Z"
@@ -78,7 +78,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-26T15:55:00Z",
    "actual": "2026-12-26T15:55:00Z"
   },
@@ -88,9 +88,9 @@
    "to": "S.Peterburg",
    "to_name": "S.Peterburg",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-26T17:00:00Z",
-   "actual": "2026-12-26T17:00:00Z"
+   "actual": "2026-12-26T17:20:00Z"
   },
   "N4 6505|2026-12-26T17:00:00Z": {
    "number": "N4 6505",
@@ -101,6 +101,26 @@
    "status": "Canceled",
    "scheduled": "2026-12-26T17:00:00Z",
    "actual": "2026-12-26T17:00:00Z"
+  },
+  "5N 149|2026-12-26T17:45:00Z": {
+   "number": "5N 149",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-26T17:45:00Z",
+   "actual": "2026-12-26T17:45:00Z"
+  },
+  "FV 6308|2026-12-26T18:00:00Z": {
+   "number": "FV 6308",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-26T18:00:00Z",
+   "actual": "2026-12-26T18:00:00Z"
   }
  },
  "fetched": [
@@ -113,6 +133,7 @@
   "2026-12-26T10:07:29Z",
   "2026-12-26T12:07:31Z",
   "2026-12-26T14:07:32Z",
-  "2026-12-26T16:07:25Z"
+  "2026-12-26T16:07:25Z",
+  "2026-12-26T18:07:42Z"
  ]
 }
