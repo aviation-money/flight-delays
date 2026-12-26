@@ -98,9 +98,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300ER",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T03:50:00Z",
-   "actual": "2026-12-26T09:20:00Z"
+   "actual": "2026-12-26T10:10:00Z"
   },
   "HZ 5681|2026-12-26T03:30:00Z": {
    "number": "HZ 5681",
@@ -108,9 +108,19 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T03:30:00Z",
    "actual": "2026-12-26T10:00:00Z"
+  },
+  "HZ 4040|2026-12-26T10:50:00Z": {
+   "number": "HZ 4040",
+   "airline": "Aurora",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-26T10:50:00Z",
+   "actual": "2026-12-26T12:30:00Z"
   }
  },
  "fetched": [
@@ -124,6 +134,7 @@
   "2026-12-26T04:07:30Z",
   "2026-12-26T06:07:30Z",
   "2026-12-26T08:07:29Z",
-  "2026-12-26T10:07:29Z"
+  "2026-12-26T10:07:29Z",
+  "2026-12-26T12:07:31Z"
  ]
 }

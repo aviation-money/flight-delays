@@ -78,9 +78,9 @@
    "to": "GRV",
    "to_name": "Grozny",
    "model": "Bombardier CRJ200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-26T06:50:00Z",
-   "actual": "2026-12-26T10:20:00Z"
+   "actual": "2026-12-26T10:48:00Z"
   },
   "N4 1441|2026-12-26T07:30:00Z": {
    "number": "N4 1441",
@@ -90,7 +90,7 @@
    "model": "Boeing 737-800",
    "status": "CheckIn",
    "scheduled": "2026-12-26T07:30:00Z",
-   "actual": "2026-12-26T08:50:00Z"
+   "actual": "2026-12-26T13:00:00Z"
   },
   "U6 2989|2026-12-26T05:50:00Z": {
    "number": "U6 2989",
@@ -101,6 +101,126 @@
    "status": "CheckIn",
    "scheduled": "2026-12-26T05:50:00Z",
    "actual": "2026-12-26T08:30:00Z"
+  },
+  "DP 6842|2026-12-26T08:05:00Z": {
+   "number": "DP 6842",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-26T08:05:00Z",
+   "actual": "2026-12-26T11:45:00Z"
+  },
+  "N4 60|2026-12-26T08:40:00Z": {
+   "number": "N4 60",
+   "airline": "Nordwind",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-26T08:40:00Z",
+   "actual": "2026-12-26T11:48:00Z"
+  },
+  "SU 1277|2026-12-26T07:50:00Z": {
+   "number": "SU 1277",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-26T07:50:00Z",
+   "actual": "2026-12-26T11:50:00Z"
+  },
+  "DP 779|2026-12-26T06:25:00Z": {
+   "number": "DP 779",
+   "airline": "Pobeda",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-26T06:25:00Z",
+   "actual": "2026-12-26T11:50:00Z"
+  },
+  "WZ 1068|2026-12-26T06:00:00Z": {
+   "number": "WZ 1068",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-26T06:00:00Z",
+   "actual": "2026-12-26T11:55:00Z"
+  },
+  "FV 6594|2026-12-26T08:00:00Z": {
+   "number": "FV 6594",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-26T08:00:00Z",
+   "actual": "2026-12-26T12:00:00Z"
+  },
+  "S7 5036|2026-12-26T11:05:00Z": {
+   "number": "S7 5036",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T11:05:00Z",
+   "actual": "2026-12-26T12:15:00Z"
+  },
+  "5N 598|2026-12-26T09:35:00Z": {
+   "number": "5N 598",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-26T09:35:00Z",
+   "actual": "2026-12-26T12:20:00Z"
+  },
+  "YC 844|2026-12-26T09:30:00Z": {
+   "number": "YC 844",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T09:30:00Z",
+   "actual": "2026-12-26T12:30:00Z"
+  },
+  "TK 430|2026-12-26T12:05:00Z": {
+   "number": "TK 430",
+   "airline": "Turkish",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737",
+   "status": "Canceled",
+   "scheduled": "2026-12-26T12:05:00Z",
+   "actual": "2026-12-26T12:35:00Z"
+  },
+  "N4 244|2026-12-26T08:50:00Z": {
+   "number": "N4 244",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T08:50:00Z",
+   "actual": "2026-12-26T12:40:00Z"
+  },
+  "N4 709|2026-12-26T08:55:00Z": {
+   "number": "N4 709",
+   "airline": "Nordwind",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Boeing 737-900",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T08:55:00Z",
+   "actual": "2026-12-26T12:50:00Z"
   }
  },
  "fetched": [
@@ -110,6 +230,7 @@
   "2026-12-26T04:07:30Z",
   "2026-12-26T06:07:30Z",
   "2026-12-26T08:07:29Z",
-  "2026-12-26T10:07:29Z"
+  "2026-12-26T10:07:29Z",
+  "2026-12-26T12:07:31Z"
  ]
 }

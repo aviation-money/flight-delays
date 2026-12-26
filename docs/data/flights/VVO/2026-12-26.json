@@ -278,7 +278,7 @@
    "to": "PEK",
    "to_name": "Beijing",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-26T08:20:00Z",
    "actual": "2026-12-26T08:34:00Z"
   },
@@ -288,7 +288,7 @@
    "to": "YKS",
    "to_name": "Yakutsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-26T08:30:00Z",
    "actual": "2026-12-26T08:37:00Z"
   },
@@ -310,7 +310,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-26T07:55:00Z",
-   "actual": "2026-12-26T10:00:00Z"
+   "actual": "2026-12-26T10:31:00Z"
   },
   "SU 5815|2026-12-26T10:00:00Z": {
    "number": "SU 5815",
@@ -320,7 +320,17 @@
    "model": "Airbus A330-300",
    "status": "Expected",
    "scheduled": "2026-12-26T10:00:00Z",
-   "actual": "2026-12-26T10:30:00Z"
+   "actual": "2026-12-26T10:37:00Z"
+  },
+  "S7 6219|2026-12-26T11:45:00Z": {
+   "number": "S7 6219",
+   "airline": "S7",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-26T11:45:00Z",
+   "actual": "2026-12-26T11:45:00Z"
   }
  },
  "fetched": [
@@ -334,6 +344,7 @@
   "2026-12-26T04:07:30Z",
   "2026-12-26T06:07:30Z",
   "2026-12-26T08:07:29Z",
-  "2026-12-26T10:07:29Z"
+  "2026-12-26T10:07:29Z",
+  "2026-12-26T12:07:31Z"
  ]
 }

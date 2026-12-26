@@ -87,10 +87,10 @@
    "airline": "UTAir",
    "to": "SGC",
    "to_name": "Surgut",
-   "model": "Boeing 737-400",
-   "status": "CheckIn",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-25T22:10:00Z",
-   "actual": "2026-12-26T10:00:00Z"
+   "actual": "2026-12-26T10:56:00Z"
   },
   "DP 6504|2026-12-26T00:05:00Z": {
    "number": "DP 6504",
@@ -208,7 +208,7 @@
    "to": "NNM",
    "to_name": "Naryan Mar",
    "model": "Boeing 737-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T03:35:00Z",
    "actual": "2026-12-26T10:00:00Z"
   },
@@ -238,9 +238,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Boeing 737-900",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-26T05:30:00Z",
-   "actual": "2026-12-26T10:00:00Z"
+   "actual": "2026-12-26T10:49:00Z"
   },
   "N4 2066|2026-12-26T08:00:00Z": {
    "number": "N4 2066",
@@ -248,19 +248,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-26T08:00:00Z",
-   "actual": "2026-12-26T11:05:00Z"
+   "actual": "2026-12-26T11:23:00Z"
   },
   "UT 6145|2026-12-26T07:40:00Z": {
    "number": "UT 6145",
    "airline": "UTAir",
    "to": "NUX",
    "to_name": "Novyy Urengoy",
-   "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-26T07:40:00Z",
-   "actual": "2026-12-26T10:00:00Z"
+   "actual": "2026-12-26T10:41:00Z"
   },
   "WZ 701|2026-12-26T05:45:00Z": {
    "number": "WZ 701",
@@ -268,9 +268,9 @@
    "to": "TBS",
    "to_name": "Tbilisi",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Delayed",
    "scheduled": "2026-12-26T05:45:00Z",
-   "actual": "2026-12-26T10:15:00Z"
+   "actual": "2026-12-26T12:30:00Z"
   },
   "UT 356|2026-12-26T06:45:00Z": {
    "number": "UT 356",
@@ -278,9 +278,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-26T06:45:00Z",
-   "actual": "2026-12-26T09:40:00Z"
+   "actual": "2026-12-26T10:29:00Z"
   },
   "SU 2865|2026-12-26T07:45:00Z": {
    "number": "SU 2865",
@@ -288,9 +288,9 @@
    "to": "KRR",
    "to_name": "Krasnodar",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-26T07:45:00Z",
-   "actual": "2026-12-26T10:15:00Z"
+   "actual": "2026-12-26T11:17:00Z"
   },
   "UT 185|2026-12-26T07:55:00Z": {
    "number": "UT 185",
@@ -300,7 +300,67 @@
    "model": "Boeing 737-500",
    "status": "CheckIn",
    "scheduled": "2026-12-26T07:55:00Z",
-   "actual": "2026-12-26T11:00:00Z"
+   "actual": "2026-12-26T12:05:00Z"
+  },
+  "S7 1136|2026-12-26T10:55:00Z": {
+   "number": "S7 1136",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-26T10:55:00Z",
+   "actual": "2026-12-26T12:10:00Z"
+  },
+  "RT 236|2026-12-26T11:10:00Z": {
+   "number": "RT 236",
+   "airline": "UVT Aero",
+   "to": "USK",
+   "to_name": "Usinsk",
+   "model": "Bombardier CRJ2",
+   "status": "GateClosed",
+   "scheduled": "2026-12-26T11:10:00Z",
+   "actual": "2026-12-26T12:10:00Z"
+  },
+  "YC 247|2026-12-26T09:15:00Z": {
+   "number": "YC 247",
+   "airline": "Yamal",
+   "to": "NYM",
+   "to_name": "Nadym",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-26T09:15:00Z",
+   "actual": "2026-12-26T12:15:00Z"
+  },
+  "UT 133|2026-12-26T08:55:00Z": {
+   "number": "UT 133",
+   "airline": "UTAir",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T08:55:00Z",
+   "actual": "2026-12-26T12:20:00Z"
+  },
+  "S7 6420|2026-12-26T09:45:00Z": {
+   "number": "S7 6420",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T09:45:00Z",
+   "actual": "2026-12-26T12:35:00Z"
+  },
+  "WZ 1026|2026-12-26T07:50:00Z": {
+   "number": "WZ 1026",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-26T07:50:00Z",
+   "actual": "2026-12-26T13:00:00Z"
   }
  },
  "fetched": [
@@ -311,6 +371,7 @@
   "2026-12-26T04:07:30Z",
   "2026-12-26T06:07:30Z",
   "2026-12-26T08:07:29Z",
-  "2026-12-26T10:07:29Z"
+  "2026-12-26T10:07:29Z",
+  "2026-12-26T12:07:31Z"
  ]
 }
