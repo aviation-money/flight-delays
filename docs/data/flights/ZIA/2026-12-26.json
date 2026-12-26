@@ -148,9 +148,29 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Airbus A321",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-26T18:25:00Z",
-   "actual": "2026-12-26T19:00:00Z"
+   "actual": "2026-12-26T19:58:00Z"
+  },
+  "U6 2425|2026-12-26T19:40:00Z": {
+   "number": "U6 2425",
+   "airline": "Ural",
+   "to": "LBD",
+   "to_name": "Khudzhand",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-26T19:40:00Z",
+   "actual": "2026-12-26T19:40:00Z"
+  },
+  "SZ 276|2026-12-26T20:50:00Z": {
+   "number": "SZ 276",
+   "airline": "Somon Air",
+   "to": "LBD",
+   "to_name": "Khudzhand",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T20:50:00Z",
+   "actual": "2026-12-26T20:50:00Z"
   }
  },
  "fetched": [
@@ -164,6 +184,7 @@
   "2026-12-26T12:07:31Z",
   "2026-12-26T14:07:32Z",
   "2026-12-26T16:07:25Z",
-  "2026-12-26T18:07:42Z"
+  "2026-12-26T18:07:42Z",
+  "2026-12-26T20:07:30Z"
  ]
 }

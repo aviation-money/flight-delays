@@ -318,9 +318,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-26T18:20:00Z",
-   "actual": "2026-12-26T18:20:00Z"
+   "actual": "2026-12-26T19:07:00Z"
   },
   "DP 338|2026-12-26T13:25:00Z": {
    "number": "DP 338",
@@ -328,9 +328,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-26T13:25:00Z",
-   "actual": "2026-12-26T18:35:00Z"
+   "actual": "2026-12-26T19:17:00Z"
   },
   "S7 5038|2026-12-26T18:30:00Z": {
    "number": "S7 5038",
@@ -338,9 +338,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-26T18:30:00Z",
-   "actual": "2026-12-26T18:50:00Z"
+   "actual": "2026-12-26T19:45:00Z"
   },
   "EO 725|2026-12-26T15:45:00Z": {
    "number": "EO 725",
@@ -348,9 +348,9 @@
    "to": "ASF",
    "to_name": "Astrakhan",
    "model": "Embraer 190",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-26T15:45:00Z",
-   "actual": "2026-12-26T19:00:00Z"
+   "actual": "2026-12-26T19:40:00Z"
   },
   "SU 1195|2026-12-26T17:35:00Z": {
    "number": "SU 1195",
@@ -358,9 +358,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-26T17:35:00Z",
-   "actual": "2026-12-26T19:05:00Z"
+   "actual": "2026-12-26T19:42:00Z"
+  },
+  "N4 248|2026-12-26T18:10:00Z": {
+   "number": "N4 248",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "Boarding",
+   "scheduled": "2026-12-26T18:10:00Z",
+   "actual": "2026-12-26T19:20:00Z"
+  },
+  "RT 549|2026-12-26T18:25:00Z": {
+   "number": "RT 549",
+   "airline": "UVT Aero",
+   "to": "IAR",
+   "to_name": "Yaroslavl",
+   "model": "Bombardier CRJ200",
+   "status": "Boarding",
+   "scheduled": "2026-12-26T18:25:00Z",
+   "actual": "2026-12-26T19:50:00Z"
+  },
+  "FZ 984|2026-12-26T20:10:00Z": {
+   "number": "FZ 984",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737 MAX 8",
+   "status": "Boarding",
+   "scheduled": "2026-12-26T20:10:00Z",
+   "actual": "2026-12-26T20:10:00Z"
   }
  },
  "fetched": [
@@ -374,6 +404,7 @@
   "2026-12-26T12:07:31Z",
   "2026-12-26T14:07:32Z",
   "2026-12-26T16:07:25Z",
-  "2026-12-26T18:07:42Z"
+  "2026-12-26T18:07:42Z",
+  "2026-12-26T20:07:30Z"
  ]
 }

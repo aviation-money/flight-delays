@@ -1,8 +1,20 @@
 {
  "airport": "NOZ",
  "date": "2026-12-27",
- "flights": {},
+ "flights": {
+  "VJ 6869|2026-12-26T19:15:00Z": {
+   "number": "VJ 6869",
+   "airline": "VietJetAir",
+   "to": "CXR",
+   "to_name": "Nha Trang",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T19:15:00Z",
+   "actual": "2026-12-26T20:20:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-26T18:07:42Z"
+  "2026-12-26T18:07:42Z",
+  "2026-12-26T20:07:30Z"
  ]
 }

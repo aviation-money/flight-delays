@@ -98,9 +98,39 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-26T19:00:00Z",
-   "actual": "2026-12-26T19:00:00Z"
+   "actual": "2026-12-26T19:20:00Z"
+  },
+  "D2 9420|2026-12-26T19:30:00Z": {
+   "number": "D2 9420",
+   "airline": "Severstal Aircompany",
+   "to": "CEE",
+   "to_name": "Cherepovets",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T19:30:00Z",
+   "actual": "2026-12-26T19:30:00Z"
+  },
+  "5N 2510|2026-12-26T20:40:00Z": {
+   "number": "5N 2510",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T20:40:00Z",
+   "actual": "2026-12-26T20:40:00Z"
+  },
+  "S7 5056|2026-12-26T19:50:00Z": {
+   "number": "S7 5056",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T19:50:00Z",
+   "actual": "2026-12-26T20:40:00Z"
   }
  },
  "fetched": [
@@ -114,6 +144,7 @@
   "2026-12-26T12:07:31Z",
   "2026-12-26T14:07:32Z",
   "2026-12-26T16:07:25Z",
-  "2026-12-26T18:07:42Z"
+  "2026-12-26T18:07:42Z",
+  "2026-12-26T20:07:30Z"
  ]
 }
