@@ -137,7 +137,7 @@
    "airline": "Rossiya",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-900",
+   "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-12-26T08:25:00Z",
    "actual": "2026-12-26T13:03:00Z"
@@ -178,9 +178,9 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T09:30:00Z",
-   "actual": "2026-12-26T13:30:00Z"
+   "actual": "2026-12-26T14:05:00Z"
   },
   "N4 856|2026-12-26T13:25:00Z": {
    "number": "N4 856",
@@ -188,9 +188,9 @@
    "to": "KGD",
    "to_name": "Kaliningrad",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T13:25:00Z",
-   "actual": "2026-12-26T13:55:00Z"
+   "actual": "2026-12-26T14:17:00Z"
   },
   "U6 95|2026-12-26T05:25:00Z": {
    "number": "U6 95",
@@ -198,9 +198,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T05:25:00Z",
-   "actual": "2026-12-26T14:00:00Z"
+   "actual": "2026-12-26T14:24:00Z"
   },
   "Y7 4214|2026-12-26T13:40:00Z": {
    "number": "Y7 4214",
@@ -208,9 +208,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T13:40:00Z",
-   "actual": "2026-12-26T14:10:00Z"
+   "actual": "2026-12-26T14:01:00Z"
   },
   "DP 484|2026-12-26T07:25:00Z": {
    "number": "DP 484",
@@ -218,9 +218,39 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-26T07:25:00Z",
-   "actual": "2026-12-26T15:05:00Z"
+   "actual": "2026-12-26T15:20:00Z"
+  },
+  "N4 2258|2026-12-26T16:40:00Z": {
+   "number": "N4 2258",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-900",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T16:40:00Z",
+   "actual": "2026-12-26T16:40:00Z"
+  },
+  "S7 1074|2026-12-26T16:50:00Z": {
+   "number": "S7 1074",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T16:50:00Z",
+   "actual": "2026-12-26T16:50:00Z"
+  },
+  "IO 466|2026-12-26T16:25:00Z": {
+   "number": "IO 466",
+   "airline": "IrAero",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T16:25:00Z",
+   "actual": "2026-12-26T17:00:00Z"
   }
  },
  "fetched": [
@@ -233,6 +263,7 @@
   "2026-12-26T08:07:29Z",
   "2026-12-26T10:07:29Z",
   "2026-12-26T12:07:31Z",
-  "2026-12-26T14:07:32Z"
+  "2026-12-26T14:07:32Z",
+  "2026-12-26T16:07:25Z"
  ]
 }

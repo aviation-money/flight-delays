@@ -447,7 +447,7 @@
    "airline": "EgyptAir",
    "to": "CAI",
    "to_name": "Cairo",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-800 (winglets)",
    "status": "Departed",
    "scheduled": "2026-12-26T12:45:00Z",
    "actual": "2026-12-26T13:45:00Z"
@@ -457,7 +457,7 @@
    "airline": "Centrum Air",
    "to": "TAS",
    "to_name": "Tashkent",
-   "model": "Airbus A320-200",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-26T12:55:00Z",
    "actual": "2026-12-26T13:46:00Z"
@@ -468,7 +468,7 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-26T13:00:00Z",
    "actual": "2026-12-26T13:00:00Z"
   },
@@ -508,9 +508,9 @@
    "to": "AMM",
    "to_name": "Amman",
    "model": "Airbus A321-200 (Sharklets)",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T14:05:00Z",
-   "actual": "2026-12-26T14:05:00Z"
+   "actual": "2026-12-26T14:55:00Z"
   },
   "S7 1073|2026-12-26T14:15:00Z": {
    "number": "S7 1073",
@@ -518,9 +518,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Airbus A320-200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T14:15:00Z",
-   "actual": "2026-12-26T14:15:00Z"
+   "actual": "2026-12-26T14:31:00Z"
   },
   "U6 267|2026-12-26T14:45:00Z": {
    "number": "U6 267",
@@ -528,9 +528,89 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320-200",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-26T14:45:00Z",
    "actual": "2026-12-26T14:45:00Z"
+  },
+  "S7 3007|2026-12-26T15:20:00Z": {
+   "number": "S7 3007",
+   "airline": "S7",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Airbus A321-200 (Sharklets)",
+   "status": "Departed",
+   "scheduled": "2026-12-26T15:20:00Z",
+   "actual": "2026-12-26T15:25:00Z"
+  },
+  "S7 3031|2026-12-26T15:50:00Z": {
+   "number": "S7 3031",
+   "airline": "S7",
+   "to": "UUD",
+   "to_name": "Ulan-Ude",
+   "model": "Airbus A320-200",
+   "status": "Departed",
+   "scheduled": "2026-12-26T15:50:00Z",
+   "actual": "2026-12-26T15:59:00Z"
+  },
+  "EK 132|2026-12-26T16:00:00Z": {
+   "number": "EK 132",
+   "airline": "Emirates",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Airbus A380-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-26T16:00:00Z",
+   "actual": "2026-12-26T16:00:00Z"
+  },
+  "U6 349|2026-12-26T16:15:00Z": {
+   "number": "U6 349",
+   "airline": "Ural",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Airbus A321-200 (Sharklets)",
+   "status": "Boarding",
+   "scheduled": "2026-12-26T16:15:00Z",
+   "actual": "2026-12-26T16:15:00Z"
+  },
+  "U6 105|2026-12-26T16:25:00Z": {
+   "number": "U6 105",
+   "airline": "Ural",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Airbus A320-200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T16:25:00Z",
+   "actual": "2026-12-26T16:25:00Z"
+  },
+  "U6 93|2026-12-26T16:40:00Z": {
+   "number": "U6 93",
+   "airline": "Ural",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Airbus A320-200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T16:40:00Z",
+   "actual": "2026-12-26T16:40:00Z"
+  },
+  "U6 2771|2026-12-26T16:45:00Z": {
+   "number": "U6 2771",
+   "airline": "Ural",
+   "to": "SKD",
+   "to_name": "Samarkand",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T16:45:00Z",
+   "actual": "2026-12-26T16:45:00Z"
+  },
+  "B2 956|2026-12-26T16:55:00Z": {
+   "number": "B2 956",
+   "airline": "Belavia",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T16:55:00Z",
+   "actual": "2026-12-26T16:55:00Z"
   }
  },
  "fetched": [
@@ -542,6 +622,7 @@
   "2026-12-26T08:07:29Z",
   "2026-12-26T10:07:29Z",
   "2026-12-26T12:07:31Z",
-  "2026-12-26T14:07:32Z"
+  "2026-12-26T14:07:32Z",
+  "2026-12-26T16:07:25Z"
  ]
 }

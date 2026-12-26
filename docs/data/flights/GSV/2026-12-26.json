@@ -31,6 +31,26 @@
    "status": "Departed",
    "scheduled": "2026-12-26T07:55:00Z",
    "actual": "2026-12-26T12:30:00Z"
+  },
+  "SU 1359|2026-12-26T15:55:00Z": {
+   "number": "SU 1359",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-26T15:55:00Z",
+   "actual": "2026-12-26T15:55:00Z"
+  },
+  "DP 6862|2026-12-26T12:50:00Z": {
+   "number": "DP 6862",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T12:50:00Z",
+   "actual": "2026-12-26T16:55:00Z"
   }
  },
  "fetched": [
@@ -43,6 +63,7 @@
   "2026-12-26T08:07:29Z",
   "2026-12-26T10:07:29Z",
   "2026-12-26T12:07:31Z",
-  "2026-12-26T14:07:32Z"
+  "2026-12-26T14:07:32Z",
+  "2026-12-26T16:07:25Z"
  ]
 }

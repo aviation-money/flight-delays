@@ -181,6 +181,26 @@
    "status": "Departed",
    "scheduled": "2026-12-26T12:00:00Z",
    "actual": "2026-12-26T12:04:00Z"
+  },
+  "SU 1421|2026-12-26T12:30:00Z": {
+   "number": "SU 1421",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Departed",
+   "scheduled": "2026-12-26T12:30:00Z",
+   "actual": "2026-12-26T15:20:00Z"
+  },
+  "SU 1423|2026-12-26T14:30:00Z": {
+   "number": "SU 1423",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Expected",
+   "scheduled": "2026-12-26T14:30:00Z",
+   "actual": "2026-12-26T16:30:00Z"
   }
  },
  "fetched": [
@@ -193,6 +213,7 @@
   "2026-12-26T08:07:29Z",
   "2026-12-26T10:07:29Z",
   "2026-12-26T12:07:31Z",
-  "2026-12-26T14:07:32Z"
+  "2026-12-26T14:07:32Z",
+  "2026-12-26T16:07:25Z"
  ]
 }
