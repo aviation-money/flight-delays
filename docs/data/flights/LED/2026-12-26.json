@@ -228,9 +228,9 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-25T22:30:00Z",
-   "actual": "2026-12-26T00:20:00Z"
+   "actual": "2026-12-26T00:29:00Z"
   },
   "VF 292|2026-12-26T00:35:00Z": {
    "number": "VF 292",
@@ -238,13 +238,34 @@
    "to": "SAW",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-26T00:35:00Z",
-   "actual": "2026-12-26T00:35:00Z"
+   "actual": "2026-12-26T00:32:00Z"
+  },
+  "WZ 701|2026-12-26T01:20:00Z": {
+   "number": "WZ 701",
+   "airline": "Red Wings",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Departed",
+   "scheduled": "2026-12-26T01:20:00Z",
+   "actual": "2026-12-26T01:48:00Z"
+  },
+  "SU 23|2026-12-26T03:00:00Z": {
+   "number": "SU 23",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T03:00:00Z",
+   "actual": "2026-12-26T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-25T22:07:26Z",
-  "2026-12-26T00:07:26Z"
+  "2026-12-26T00:07:26Z",
+  "2026-12-26T02:07:26Z"
  ]
 }

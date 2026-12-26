@@ -38,9 +38,9 @@
    "to": "HKT",
    "to_name": "Phuket",
    "model": "Boeing 767-300",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-25T22:10:00Z",
-   "actual": "2026-12-25T23:40:00Z"
+   "actual": "2026-12-26T00:09:00Z"
   },
   "FZ 978|2026-12-26T00:30:00Z": {
    "number": "FZ 978",
@@ -48,13 +48,24 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-26T00:30:00Z",
-   "actual": "2026-12-26T00:30:00Z"
+   "actual": "2026-12-26T01:40:00Z"
+  },
+  "UJ 122|2026-12-26T01:40:00Z": {
+   "number": "UJ 122",
+   "airline": "Al Masria",
+   "to": "Sharm el Sheikh",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-26T01:40:00Z",
+   "actual": "2026-12-26T01:49:00Z"
   }
  },
  "fetched": [
   "2026-12-25T22:07:26Z",
-  "2026-12-26T00:07:26Z"
+  "2026-12-26T00:07:26Z",
+  "2026-12-26T02:07:26Z"
  ]
 }

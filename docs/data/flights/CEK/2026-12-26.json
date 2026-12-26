@@ -18,7 +18,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-26T00:30:00Z",
    "actual": "2026-12-26T00:30:00Z"
   },
@@ -28,14 +28,85 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-26T00:40:00Z",
-   "actual": "2026-12-26T00:40:00Z"
+   "actual": "2026-12-26T00:47:00Z"
+  },
+  "SM 912|2026-12-26T01:10:00Z": {
+   "number": "SM 912",
+   "airline": "Air Cairo",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus",
+   "status": "Departed",
+   "scheduled": "2026-12-26T01:10:00Z",
+   "actual": "2026-12-26T01:16:00Z"
+  },
+  "DP 414|2026-12-26T01:30:00Z": {
+   "number": "DP 414",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-26T01:30:00Z",
+   "actual": "2026-12-26T01:30:00Z"
+  },
+  "DP 1550|2026-12-26T01:40:00Z": {
+   "number": "DP 1550",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-26T01:40:00Z",
+   "actual": "2026-12-26T01:40:00Z"
+  },
+  "FV 6224|2026-12-26T01:05:00Z": {
+   "number": "FV 6224",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-26T01:05:00Z",
+   "actual": "2026-12-26T01:45:00Z"
+  },
+  "FV 6462|2026-12-26T01:20:00Z": {
+   "number": "FV 6462",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-26T01:20:00Z",
+   "actual": "2026-12-26T01:50:00Z"
+  },
+  "DP 6570|2026-12-26T01:00:00Z": {
+   "number": "DP 6570",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-26T01:00:00Z",
+   "actual": "2026-12-26T02:20:00Z"
+  },
+  "5N 528|2026-12-26T03:00:00Z": {
+   "number": "5N 528",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-26T03:00:00Z",
+   "actual": "2026-12-26T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-25T20:07:27Z",
   "2026-12-25T22:07:26Z",
-  "2026-12-26T00:07:26Z"
+  "2026-12-26T00:07:26Z",
+  "2026-12-26T02:07:26Z"
  ]
 }
