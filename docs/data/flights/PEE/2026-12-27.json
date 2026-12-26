@@ -8,9 +8,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T19:45:00Z",
-   "actual": "2026-12-26T19:45:00Z"
+   "actual": "2026-12-26T19:59:00Z"
   },
   "UJ 630|2026-12-26T20:50:00Z": {
    "number": "UJ 630",
@@ -18,12 +18,23 @@
    "to": "Hurghada",
    "to_name": "Hurghada",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-26T20:50:00Z",
-   "actual": "2026-12-26T20:50:00Z"
+   "actual": "2026-12-26T21:15:00Z"
+  },
+  "ZF 4065|2026-12-26T22:00:00Z": {
+   "number": "ZF 4065",
+   "airline": "AZUR Air",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 767",
+   "status": "GateClosed",
+   "scheduled": "2026-12-26T22:00:00Z",
+   "actual": "2026-12-26T22:00:00Z"
   }
  },
  "fetched": [
-  "2026-12-26T20:07:30Z"
+  "2026-12-26T20:07:30Z",
+  "2026-12-26T22:07:29Z"
  ]
 }
