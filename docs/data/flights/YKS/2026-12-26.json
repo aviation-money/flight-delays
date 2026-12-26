@@ -158,9 +158,9 @@
    "to": "CYX",
    "to_name": "Cherskiy",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-25T20:30:00Z",
-   "actual": "2026-12-26T06:10:00Z"
+   "actual": "2026-12-26T06:46:00Z"
   },
   "IO 181|2026-12-26T05:20:00Z": {
    "number": "IO 181",
@@ -168,9 +168,19 @@
    "to": "ULK",
    "to_name": "Lensk",
    "model": "An-26",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-26T05:20:00Z",
-   "actual": "2026-12-26T06:30:00Z"
+   "actual": "2026-12-26T07:54:00Z"
+  },
+  "FV 2456|2026-12-26T07:10:00Z": {
+   "number": "FV 2456",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-26T07:10:00Z",
+   "actual": "2026-12-26T07:16:00Z"
   }
  },
  "fetched": [
@@ -181,6 +191,7 @@
   "2026-12-26T00:07:26Z",
   "2026-12-26T02:07:26Z",
   "2026-12-26T04:07:30Z",
-  "2026-12-26T06:07:30Z"
+  "2026-12-26T06:07:30Z",
+  "2026-12-26T08:07:29Z"
  ]
 }
