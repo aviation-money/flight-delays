@@ -88,9 +88,39 @@
    "to": "NOZ",
    "to_name": "Novokuznetsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-26T02:05:00Z",
-   "actual": "2026-12-26T02:05:00Z"
+   "actual": "2026-12-26T02:07:00Z"
+  },
+  "R3 2133|2026-12-26T04:00:00Z": {
+   "number": "R3 2133",
+   "airline": "Yakutia",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-26T04:00:00Z",
+   "actual": "2026-12-26T04:00:00Z"
+  },
+  "IO 176|2026-12-26T04:15:00Z": {
+   "number": "IO 176",
+   "airline": "IrAero",
+   "to": "Chara",
+   "to_name": "Chara",
+   "model": "An-24",
+   "status": "Boarding",
+   "scheduled": "2026-12-26T04:15:00Z",
+   "actual": "2026-12-26T04:15:00Z"
+  },
+  "АЯ 187|2026-12-26T05:00:00Z": {
+   "number": "АЯ 187",
+   "airline": "Aeroservis",
+   "to": "Krasnyy Chikoy",
+   "to_name": "Krasnyy Chikoy",
+   "model": "LET L-410",
+   "status": "CheckIn",
+   "scheduled": "2026-12-26T05:00:00Z",
+   "actual": "2026-12-26T05:00:00Z"
   }
  },
  "fetched": [
@@ -99,6 +129,7 @@
   "2026-12-25T20:07:27Z",
   "2026-12-25T22:07:26Z",
   "2026-12-26T00:07:26Z",
-  "2026-12-26T02:07:26Z"
+  "2026-12-26T02:07:26Z",
+  "2026-12-26T04:07:30Z"
  ]
 }

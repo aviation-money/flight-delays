@@ -28,7 +28,7 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-26T02:00:00Z",
    "actual": null
   },
@@ -41,11 +41,32 @@
    "status": "Expected",
    "scheduled": "2026-12-26T03:00:00Z",
    "actual": null
+  },
+  "WZ 1423|2026-12-26T03:10:00Z": {
+   "number": "WZ 1423",
+   "airline": "Red Wings",
+   "to": "NMA",
+   "to_name": "Namangan",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-26T03:10:00Z",
+   "actual": null
+  },
+  "DP 6926|2026-12-26T05:00:00Z": {
+   "number": "DP 6926",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-26T05:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-25T22:07:26Z",
   "2026-12-26T00:07:26Z",
-  "2026-12-26T02:07:26Z"
+  "2026-12-26T02:07:26Z",
+  "2026-12-26T04:07:30Z"
  ]
 }

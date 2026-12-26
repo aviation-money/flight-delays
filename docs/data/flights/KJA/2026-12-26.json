@@ -257,7 +257,7 @@
    "airline": "Rossiya",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Airbus A320",
+   "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-26T02:55:00Z",
    "actual": null
@@ -281,6 +281,56 @@
    "status": "Expected",
    "scheduled": "2026-12-26T03:05:00Z",
    "actual": null
+  },
+  "KV 183|2026-12-26T03:10:00Z": {
+   "number": "KV 183",
+   "airline": "KrasAvia",
+   "to": "Motygino",
+   "to_name": "Motygino",
+   "model": "An-24",
+   "status": "Unknown",
+   "scheduled": "2026-12-26T03:10:00Z",
+   "actual": null
+  },
+  "N4 2124|2026-12-26T03:15:00Z": {
+   "number": "N4 2124",
+   "airline": "Nordwind",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-26T03:15:00Z",
+   "actual": null
+  },
+  "SU 1483|2026-12-26T04:05:00Z": {
+   "number": "SU 1483",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-26T04:05:00Z",
+   "actual": null
+  },
+  "HZ 5645|2026-12-26T04:40:00Z": {
+   "number": "HZ 5645",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-26T04:40:00Z",
+   "actual": null
+  },
+  "HY 9684|2026-12-26T05:05:00Z": {
+   "number": "HY 9684",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-26T05:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -288,6 +338,7 @@
   "2026-12-25T20:07:27Z",
   "2026-12-25T22:07:26Z",
   "2026-12-26T00:07:26Z",
-  "2026-12-26T02:07:26Z"
+  "2026-12-26T02:07:26Z",
+  "2026-12-26T04:07:30Z"
  ]
 }
