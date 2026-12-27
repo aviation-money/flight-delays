@@ -95,9 +95,9 @@
   "4G 101|2026-12-27T06:55:00Z": {
    "number": "4G 101",
    "airline": "Gazpromavia",
-   "to": "Novosibirsk",
+   "to": "OVB",
    "to_name": "Novosibirsk",
-   "model": null,
+   "model": "Boeing 737-700",
    "status": "Departed",
    "scheduled": "2026-12-27T06:55:00Z",
    "actual": "2026-12-27T06:55:00Z"
@@ -121,6 +121,126 @@
    "status": "Boarding",
    "scheduled": "2026-12-27T08:05:00Z",
    "actual": "2026-12-27T08:05:00Z"
+  },
+  "SU 1153|2026-12-27T08:34:00Z": {
+   "number": "SU 1153",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-27T08:34:00Z",
+   "actual": "2026-12-27T08:34:00Z"
+  },
+  "UJ 726|2026-12-27T09:11:00Z": {
+   "number": "UJ 726",
+   "airline": "AlMasria",
+   "to": "Sharm El Sheikh",
+   "to_name": "Sharm El Sheikh",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-27T09:11:00Z",
+   "actual": "2026-12-27T09:11:00Z"
+  },
+  "SU 1123|2026-12-27T09:15:00Z": {
+   "number": "SU 1123",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-27T09:15:00Z",
+   "actual": "2026-12-27T09:15:00Z"
+  },
+  "DP 112|2026-12-27T05:55:00Z": {
+   "number": "DP 112",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T05:55:00Z",
+   "actual": "2026-12-27T09:35:00Z"
+  },
+  "FV 6729|2026-12-27T10:00:00Z": {
+   "number": "FV 6729",
+   "airline": "Rossiya",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T10:00:00Z",
+   "actual": "2026-12-27T10:00:00Z"
+  },
+  "S7 5104|2026-12-27T10:10:00Z": {
+   "number": "S7 5104",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-27T10:10:00Z",
+   "actual": "2026-12-27T10:10:00Z"
+  },
+  "SU 1137|2026-12-27T10:20:00Z": {
+   "number": "SU 1137",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T10:20:00Z",
+   "actual": "2026-12-27T10:20:00Z"
+  },
+  "U6 220|2026-12-27T08:55:00Z": {
+   "number": "U6 220",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T08:55:00Z",
+   "actual": "2026-12-27T10:20:00Z"
+  },
+  "DP 6946|2026-12-27T06:05:00Z": {
+   "number": "DP 6946",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-27T06:05:00Z",
+   "actual": "2026-12-27T10:20:00Z"
+  },
+  "UJ 132|2026-12-27T10:30:00Z": {
+   "number": "UJ 132",
+   "airline": "AlMasria",
+   "to": "Sharm El Sheikh",
+   "to_name": "Sharm El Sheikh",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-27T10:30:00Z",
+   "actual": "2026-12-27T10:30:00Z"
+  },
+  "EY 858|2026-12-27T10:45:00Z": {
+   "number": "EY 858",
+   "airline": "Etihad",
+   "to": "AUH",
+   "to_name": "Abu Dhabi",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-27T10:45:00Z",
+   "actual": "2026-12-27T10:45:00Z"
+  },
+  "S7 2042|2026-12-27T11:05:00Z": {
+   "number": "S7 2042",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-27T11:05:00Z",
+   "actual": "2026-12-27T11:05:00Z"
   }
  },
  "fetched": [
@@ -129,6 +249,7 @@
   "2026-12-27T02:07:31Z",
   "2026-12-27T04:07:42Z",
   "2026-12-27T06:07:26Z",
-  "2026-12-27T08:07:41Z"
+  "2026-12-27T08:07:41Z",
+  "2026-12-27T10:07:26Z"
  ]
 }

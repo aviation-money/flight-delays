@@ -188,9 +188,19 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T08:25:00Z",
-   "actual": "2026-12-27T08:25:00Z"
+   "actual": "2026-12-27T08:28:00Z"
+  },
+  "UT 205|2026-12-27T10:15:00Z": {
+   "number": "UT 205",
+   "airline": "UTAir",
+   "to": "PEE",
+   "to_name": "Perm",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T10:15:00Z",
+   "actual": "2026-12-27T10:15:00Z"
   }
  },
  "fetched": [
@@ -200,6 +210,7 @@
   "2026-12-27T02:07:31Z",
   "2026-12-27T04:07:42Z",
   "2026-12-27T06:07:26Z",
-  "2026-12-27T08:07:41Z"
+  "2026-12-27T08:07:41Z",
+  "2026-12-27T10:07:26Z"
  ]
 }
