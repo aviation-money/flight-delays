@@ -128,9 +128,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-27T04:10:00Z",
-   "actual": "2026-12-27T04:10:00Z"
+   "actual": "2026-12-27T04:32:00Z"
   },
   "UT 131|2026-12-27T04:15:00Z": {
    "number": "UT 131",
@@ -138,9 +138,9 @@
    "to": "Igrim",
    "to_name": "Igrim",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-27T04:15:00Z",
-   "actual": "2026-12-27T04:15:00Z"
+   "actual": "2026-12-27T04:40:00Z"
   },
   "DP 6562|2026-12-27T01:20:00Z": {
    "number": "DP 6562",
@@ -148,9 +148,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T01:20:00Z",
-   "actual": "2026-12-27T04:50:00Z"
+   "actual": "2026-12-27T05:39:00Z"
   },
   "UT 125|2026-12-27T04:25:00Z": {
    "number": "UT 125",
@@ -158,9 +158,9 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-27T04:25:00Z",
-   "actual": "2026-12-27T05:00:00Z"
+   "actual": "2026-12-27T05:30:00Z"
   },
   "FV 6822|2026-12-27T05:00:00Z": {
    "number": "FV 6822",
@@ -168,9 +168,19 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T05:00:00Z",
-   "actual": "2026-12-27T05:00:00Z"
+   "actual": "2026-12-27T05:10:00Z"
+  },
+  "YC 9846|2026-12-27T05:10:00Z": {
+   "number": "YC 9846",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-27T05:10:00Z",
+   "actual": "2026-12-27T05:37:00Z"
   }
  },
  "fetched": [
@@ -178,6 +188,7 @@
   "2026-12-26T22:07:29Z",
   "2026-12-27T00:07:28Z",
   "2026-12-27T02:07:31Z",
-  "2026-12-27T04:07:42Z"
+  "2026-12-27T04:07:42Z",
+  "2026-12-27T06:07:26Z"
  ]
 }

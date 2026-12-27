@@ -58,9 +58,9 @@
    "to": "Novyy Port",
    "to_name": "Novyy Port",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T04:30:00Z",
-   "actual": "2026-12-27T04:30:00Z"
+   "actual": "2026-12-27T05:02:00Z"
   },
   "UT 6172|2026-12-27T04:35:00Z": {
    "number": "UT 6172",
@@ -78,9 +78,39 @@
    "to": "Novyy Urengoy",
    "to_name": "Novyy Urengoy",
    "model": null,
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-12-27T05:00:00Z",
-   "actual": "2026-12-27T05:00:00Z"
+   "actual": "2026-12-27T06:30:00Z"
+  },
+  "YC 945|2026-12-27T05:10:00Z": {
+   "number": "YC 945",
+   "airline": "Yamal",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-27T05:10:00Z",
+   "actual": "2026-12-27T05:42:00Z"
+  },
+  "YC 222|2026-12-27T05:25:00Z": {
+   "number": "YC 222",
+   "airline": "Yamal",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-27T05:25:00Z",
+   "actual": "2026-12-27T05:44:00Z"
+  },
+  "S7 5338|2026-12-27T06:35:00Z": {
+   "number": "S7 5338",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-27T06:35:00Z",
+   "actual": "2026-12-27T06:35:00Z"
   }
  },
  "fetched": [
@@ -88,6 +118,7 @@
   "2026-12-26T22:07:29Z",
   "2026-12-27T00:07:28Z",
   "2026-12-27T02:07:31Z",
-  "2026-12-27T04:07:42Z"
+  "2026-12-27T04:07:42Z",
+  "2026-12-27T06:07:26Z"
  ]
 }

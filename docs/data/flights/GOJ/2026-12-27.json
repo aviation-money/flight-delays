@@ -1,11 +1,23 @@
 {
  "airport": "GOJ",
  "date": "2026-12-27",
- "flights": {},
+ "flights": {
+  "WZ 1347|2026-12-27T05:20:00Z": {
+   "number": "WZ 1347",
+   "airline": "Red Wings",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T05:20:00Z",
+   "actual": "2026-12-27T06:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-26T22:07:29Z",
   "2026-12-27T00:07:28Z",
   "2026-12-27T02:07:31Z",
-  "2026-12-27T04:07:42Z"
+  "2026-12-27T04:07:42Z",
+  "2026-12-27T06:07:26Z"
  ]
 }
