@@ -448,9 +448,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-27T17:30:00Z",
-   "actual": "2026-12-27T18:00:00Z"
+   "actual": "2026-12-27T18:26:00Z"
   },
   "UT 482|2026-12-27T16:50:00Z": {
    "number": "UT 482",
@@ -458,9 +458,9 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-27T16:50:00Z",
-   "actual": "2026-12-27T18:00:00Z"
+   "actual": "2026-12-27T18:48:00Z"
   },
   "U6 348|2026-12-27T17:20:00Z": {
    "number": "U6 348",
@@ -468,9 +468,59 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T17:20:00Z",
-   "actual": "2026-12-27T18:50:00Z"
+   "actual": "2026-12-27T18:55:00Z"
+  },
+  "A4 6133|2026-12-27T19:30:00Z": {
+   "number": "A4 6133",
+   "airline": "Azimuth",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T19:30:00Z",
+   "actual": "2026-12-27T19:30:00Z"
+  },
+  "HY 646|2026-12-27T19:20:00Z": {
+   "number": "HY 646",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-27T19:20:00Z",
+   "actual": "2026-12-27T19:47:00Z"
+  },
+  "A4 6109|2026-12-27T19:55:00Z": {
+   "number": "A4 6109",
+   "airline": "Azimuth",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Sukhoi Superjet 100",
+   "status": "Canceled",
+   "scheduled": "2026-12-27T19:55:00Z",
+   "actual": "2026-12-27T19:55:00Z"
+  },
+  "A4 6185|2026-12-27T20:40:00Z": {
+   "number": "A4 6185",
+   "airline": "Azimuth",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-27T20:40:00Z",
+   "actual": "2026-12-27T20:40:00Z"
+  },
+  "SU 2816|2026-12-27T20:55:00Z": {
+   "number": "SU 2816",
+   "airline": "Aeroflot",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-27T20:55:00Z",
+   "actual": "2026-12-27T20:55:00Z"
   }
  },
  "fetched": [
@@ -484,6 +534,7 @@
   "2026-12-27T12:07:29Z",
   "2026-12-27T14:07:42Z",
   "2026-12-27T16:07:25Z",
-  "2026-12-27T18:07:26Z"
+  "2026-12-27T18:07:26Z",
+  "2026-12-27T20:07:37Z"
  ]
 }

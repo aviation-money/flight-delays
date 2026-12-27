@@ -158,9 +158,49 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T18:25:00Z",
-   "actual": "2026-12-27T18:25:00Z"
+   "actual": "2026-12-27T19:07:00Z"
+  },
+  "SZ 332|2026-12-27T19:00:00Z": {
+   "number": "SZ 332",
+   "airline": "Somon Air",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-27T19:00:00Z",
+   "actual": "2026-12-27T19:45:00Z"
+  },
+  "U6 2425|2026-12-27T19:40:00Z": {
+   "number": "U6 2425",
+   "airline": "Ural",
+   "to": "LBD",
+   "to_name": "Khudzhand",
+   "model": "Airbus A321",
+   "status": "Delayed",
+   "scheduled": "2026-12-27T19:40:00Z",
+   "actual": "2026-12-27T20:20:00Z"
+  },
+  "U6 2463|2026-12-27T20:40:00Z": {
+   "number": "U6 2463",
+   "airline": "Ural",
+   "to": "ALA",
+   "to_name": "Almaty",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-27T20:40:00Z",
+   "actual": "2026-12-27T20:40:00Z"
+  },
+  "SZ 276|2026-12-27T20:50:00Z": {
+   "number": "SZ 276",
+   "airline": "Somon Air",
+   "to": "LBD",
+   "to_name": "Khudzhand",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-27T20:50:00Z",
+   "actual": "2026-12-27T20:50:00Z"
   }
  },
  "fetched": [
@@ -174,6 +214,7 @@
   "2026-12-27T12:07:29Z",
   "2026-12-27T14:07:42Z",
   "2026-12-27T16:07:25Z",
-  "2026-12-27T18:07:26Z"
+  "2026-12-27T18:07:26Z",
+  "2026-12-27T20:07:37Z"
  ]
 }
