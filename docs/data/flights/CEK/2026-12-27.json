@@ -58,15 +58,26 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T03:00:00Z",
-   "actual": "2026-12-27T03:00:00Z"
+   "actual": "2026-12-27T03:01:00Z"
+  },
+  "DP 414|2026-12-27T01:15:00Z": {
+   "number": "DP 414",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-27T01:15:00Z",
+   "actual": "2026-12-27T04:55:00Z"
   }
  },
  "fetched": [
   "2026-12-26T20:07:30Z",
   "2026-12-26T22:07:29Z",
   "2026-12-27T00:07:28Z",
-  "2026-12-27T02:07:31Z"
+  "2026-12-27T02:07:31Z",
+  "2026-12-27T04:07:42Z"
  ]
 }

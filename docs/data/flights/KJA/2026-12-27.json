@@ -148,7 +148,7 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Embraer 190",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-27T01:05:00Z",
    "actual": null
   },
@@ -198,7 +198,7 @@
    "to": "NOZ",
    "to_name": "Novokuznetsk",
    "model": "Yak 42",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-27T02:00:00Z",
    "actual": null
   },
@@ -251,6 +251,36 @@
    "status": "Expected",
    "scheduled": "2026-12-27T03:05:00Z",
    "actual": null
+  },
+  "N4 302|2026-12-27T03:25:00Z": {
+   "number": "N4 302",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-27T03:25:00Z",
+   "actual": null
+  },
+  "FV 6797|2026-12-27T03:50:00Z": {
+   "number": "FV 6797",
+   "airline": "Rossiya",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Expected",
+   "scheduled": "2026-12-27T03:50:00Z",
+   "actual": null
+  },
+  "SU 1483|2026-12-27T04:05:00Z": {
+   "number": "SU 1483",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-27T04:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -258,6 +288,7 @@
   "2026-12-26T20:07:30Z",
   "2026-12-26T22:07:29Z",
   "2026-12-27T00:07:28Z",
-  "2026-12-27T02:07:31Z"
+  "2026-12-27T02:07:31Z",
+  "2026-12-27T04:07:42Z"
  ]
 }
