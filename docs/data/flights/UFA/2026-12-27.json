@@ -268,9 +268,9 @@
    "to": "SYX",
    "to_name": "Sanya",
    "model": "Airbus A330-300",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-27T11:00:00Z",
-   "actual": "2026-12-27T12:00:00Z"
+   "actual": "2026-12-27T12:45:00Z"
   },
   "SU 1235|2026-12-27T11:35:00Z": {
    "number": "SU 1235",
@@ -298,9 +298,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-27T11:25:00Z",
-   "actual": "2026-12-27T12:00:00Z"
+   "actual": "2026-12-27T12:18:00Z"
   },
   "YC 349|2026-12-27T09:15:00Z": {
    "number": "YC 349",
@@ -308,9 +308,29 @@
    "to": "NOJ",
    "to_name": "Noyabrsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T09:15:00Z",
-   "actual": "2026-12-27T12:20:00Z"
+   "actual": "2026-12-27T12:37:00Z"
+  },
+  "EO 770|2026-12-27T10:15:00Z": {
+   "number": "EO 770",
+   "airline": "Pegas Fly",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Embraer 190",
+   "status": "Departed",
+   "scheduled": "2026-12-27T10:15:00Z",
+   "actual": "2026-12-27T13:20:00Z"
+  },
+  "N4 1417|2026-12-27T14:25:00Z": {
+   "number": "N4 1417",
+   "airline": "Nordwind",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-27T14:25:00Z",
+   "actual": "2026-12-27T14:25:00Z"
   }
  },
  "fetched": [
@@ -322,6 +342,7 @@
   "2026-12-27T06:07:26Z",
   "2026-12-27T08:07:41Z",
   "2026-12-27T10:07:26Z",
-  "2026-12-27T12:07:29Z"
+  "2026-12-27T12:07:29Z",
+  "2026-12-27T14:07:42Z"
  ]
 }

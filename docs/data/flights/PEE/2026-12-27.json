@@ -138,9 +138,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-27T11:00:00Z",
-   "actual": "2026-12-27T11:45:00Z"
+   "actual": "2026-12-27T12:32:00Z"
   },
   "RT 542|2026-12-27T10:30:00Z": {
    "number": "RT 542",
@@ -148,9 +148,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Bombardier",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-27T10:30:00Z",
-   "actual": "2026-12-27T12:30:00Z"
+   "actual": "2026-12-27T12:41:00Z"
   },
   "S7 5040|2026-12-27T12:10:00Z": {
    "number": "S7 5040",
@@ -160,7 +160,17 @@
    "model": "Embraer 170",
    "status": "Departed",
    "scheduled": "2026-12-27T12:10:00Z",
-   "actual": "2026-12-27T12:40:00Z"
+   "actual": "2026-12-27T13:19:00Z"
+  },
+  "UT 206|2026-12-27T14:05:00Z": {
+   "number": "UT 206",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T14:05:00Z",
+   "actual": "2026-12-27T14:05:00Z"
   }
  },
  "fetched": [
@@ -172,6 +182,7 @@
   "2026-12-27T06:07:26Z",
   "2026-12-27T08:07:41Z",
   "2026-12-27T10:07:26Z",
-  "2026-12-27T12:07:29Z"
+  "2026-12-27T12:07:29Z",
+  "2026-12-27T14:07:42Z"
  ]
 }
