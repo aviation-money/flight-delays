@@ -188,9 +188,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-900",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-27T15:55:00Z",
-   "actual": "2026-12-27T15:55:00Z"
+   "actual": "2026-12-27T16:02:00Z"
   },
   "WZ 4519|2026-12-27T13:00:00Z": {
    "number": "WZ 4519",
@@ -208,9 +208,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-27T13:20:00Z",
-   "actual": "2026-12-27T16:10:00Z"
+   "actual": "2026-12-27T16:30:00Z"
   },
   "5N 582|2026-12-27T16:10:00Z": {
    "number": "5N 582",
@@ -218,9 +218,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-27T16:10:00Z",
-   "actual": "2026-12-27T16:10:00Z"
+   "actual": "2026-12-27T16:15:00Z"
   },
   "S7 1074|2026-12-27T16:50:00Z": {
    "number": "S7 1074",
@@ -228,9 +228,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T16:50:00Z",
-   "actual": "2026-12-27T16:50:00Z"
+   "actual": "2026-12-27T17:05:00Z"
   },
   "SU 1215|2026-12-27T16:55:00Z": {
    "number": "SU 1215",
@@ -238,9 +238,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T16:55:00Z",
-   "actual": "2026-12-27T16:55:00Z"
+   "actual": "2026-12-27T17:21:00Z"
+  },
+  "WZ 5331|2026-12-27T17:45:00Z": {
+   "number": "WZ 5331",
+   "airline": "Red Wings",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T17:45:00Z",
+   "actual": "2026-12-27T17:45:00Z"
+  },
+  "FV 6238|2026-12-27T18:20:00Z": {
+   "number": "FV 6238",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-27T18:20:00Z",
+   "actual": "2026-12-27T18:20:00Z"
+  },
+  "SU 1217|2026-12-27T18:55:00Z": {
+   "number": "SU 1217",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-27T18:55:00Z",
+   "actual": "2026-12-27T18:55:00Z"
   }
  },
  "fetched": [
@@ -254,6 +284,7 @@
   "2026-12-27T10:07:26Z",
   "2026-12-27T12:07:29Z",
   "2026-12-27T14:07:42Z",
-  "2026-12-27T16:07:25Z"
+  "2026-12-27T16:07:25Z",
+  "2026-12-27T18:07:26Z"
  ]
 }

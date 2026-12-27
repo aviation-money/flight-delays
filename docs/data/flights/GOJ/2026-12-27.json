@@ -88,19 +88,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T16:25:00Z",
-   "actual": "2026-12-27T16:25:00Z"
+   "actual": "2026-12-27T16:26:00Z"
   },
   "Y7 3329|2026-12-27T16:45:00Z": {
    "number": "Y7 3329",
    "airline": "NordStar",
    "to": "DME",
    "to_name": "Moscow",
-   "model": null,
-   "status": "CheckIn",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-12-27T16:45:00Z",
-   "actual": "2026-12-27T16:45:00Z"
+   "actual": "2026-12-27T16:47:00Z"
+  },
+  "FV 6108|2026-12-27T17:25:00Z": {
+   "number": "FV 6108",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-27T17:25:00Z",
+   "actual": "2026-12-27T17:27:00Z"
+  },
+  "HY 9672|2026-12-27T19:00:00Z": {
+   "number": "HY 9672",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-27T19:00:00Z",
+   "actual": "2026-12-27T19:00:00Z"
   }
  },
  "fetched": [
@@ -113,6 +133,7 @@
   "2026-12-27T10:07:26Z",
   "2026-12-27T12:07:29Z",
   "2026-12-27T14:07:42Z",
-  "2026-12-27T16:07:25Z"
+  "2026-12-27T16:07:25Z",
+  "2026-12-27T18:07:26Z"
  ]
 }
