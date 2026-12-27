@@ -108,9 +108,39 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-27T10:40:00Z",
-   "actual": "2026-12-27T10:40:00Z"
+   "actual": "2026-12-27T10:56:00Z"
+  },
+  "WZ 5008|2026-12-27T11:40:00Z": {
+   "number": "WZ 5008",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T11:40:00Z",
+   "actual": "2026-12-27T11:40:00Z"
+  },
+  "SU 1323|2026-12-27T10:15:00Z": {
+   "number": "SU 1323",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T10:15:00Z",
+   "actual": "2026-12-27T12:05:00Z"
+  },
+  "FV 6342|2026-12-27T12:10:00Z": {
+   "number": "FV 6342",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-27T12:10:00Z",
+   "actual": "2026-12-27T12:10:00Z"
   }
  },
  "fetched": [
@@ -120,6 +150,7 @@
   "2026-12-27T04:07:42Z",
   "2026-12-27T06:07:26Z",
   "2026-12-27T08:07:41Z",
-  "2026-12-27T10:07:26Z"
+  "2026-12-27T10:07:26Z",
+  "2026-12-27T12:07:29Z"
  ]
 }

@@ -88,7 +88,7 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Boeing 737-800",
-   "status": "Unknown",
+   "status": "Expected",
    "scheduled": "2026-12-27T10:30:00Z",
    "actual": null
   },
@@ -97,9 +97,29 @@
    "airline": "Nordwind",
    "to": "SGC",
    "to_name": "Surgut",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-8KN",
    "status": "Expected",
    "scheduled": "2026-12-27T10:40:00Z",
+   "actual": null
+  },
+  "SU 1055|2026-12-27T11:40:00Z": {
+   "number": "SU 1055",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-27T11:40:00Z",
+   "actual": null
+  },
+  "U6 1344|2026-12-27T12:20:00Z": {
+   "number": "U6 1344",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-27T12:20:00Z",
    "actual": null
   }
  },
@@ -110,6 +130,7 @@
   "2026-12-27T04:07:42Z",
   "2026-12-27T06:07:26Z",
   "2026-12-27T08:07:41Z",
-  "2026-12-27T10:07:26Z"
+  "2026-12-27T10:07:26Z",
+  "2026-12-27T12:07:29Z"
  ]
 }

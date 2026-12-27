@@ -268,9 +268,9 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-27T09:10:00Z",
-   "actual": "2026-12-27T09:45:00Z"
+   "actual": "2026-12-27T10:12:00Z"
   },
   "FV 6280|2026-12-27T10:55:00Z": {
    "number": "FV 6280",
@@ -278,9 +278,39 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 747-400",
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-12-27T10:55:00Z",
-   "actual": "2026-12-27T10:55:00Z"
+   "actual": "2026-12-27T11:30:00Z"
+  },
+  "HZ 5652|2026-12-27T11:55:00Z": {
+   "number": "HZ 5652",
+   "airline": "Aurora",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-27T11:55:00Z",
+   "actual": "2026-12-27T11:55:00Z"
+  },
+  "SU 850|2026-12-27T12:20:00Z": {
+   "number": "SU 850",
+   "airline": "Aeroflot",
+   "to": "SYX",
+   "to_name": "Sanya",
+   "model": "del2",
+   "status": "Expected",
+   "scheduled": "2026-12-27T12:20:00Z",
+   "actual": "2026-12-27T12:20:00Z"
+  },
+  "HZ 5476|2026-12-27T13:00:00Z": {
+   "number": "HZ 5476",
+   "airline": "Aurora",
+   "to": "PVG",
+   "to_name": "Shanghai",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-27T13:00:00Z",
+   "actual": "2026-12-27T13:00:00Z"
   }
  },
  "fetched": [
@@ -294,6 +324,7 @@
   "2026-12-27T04:07:42Z",
   "2026-12-27T06:07:26Z",
   "2026-12-27T08:07:41Z",
-  "2026-12-27T10:07:26Z"
+  "2026-12-27T10:07:26Z",
+  "2026-12-27T12:07:29Z"
  ]
 }
