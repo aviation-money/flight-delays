@@ -1,9 +1,21 @@
 {
  "airport": "BAX",
  "date": "2026-12-28",
- "flights": {},
+ "flights": {
+  "WZ 5085|2026-12-27T22:00:00Z": {
+   "number": "WZ 5085",
+   "airline": "Red Wings",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-27T22:00:00Z",
+   "actual": "2026-12-27T22:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-27T18:07:26Z",
-  "2026-12-27T20:07:37Z"
+  "2026-12-27T20:07:37Z",
+  "2026-12-27T22:07:27Z"
  ]
 }

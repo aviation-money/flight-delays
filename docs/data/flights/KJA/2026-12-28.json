@@ -1,9 +1,41 @@
 {
  "airport": "KJA",
  "date": "2026-12-28",
- "flights": {},
+ "flights": {
+  "S7 5310|2026-12-27T21:15:00Z": {
+   "number": "S7 5310",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-27T21:15:00Z",
+   "actual": null
+  },
+  "FV 6877|2026-12-27T21:45:00Z": {
+   "number": "FV 6877",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-27T21:45:00Z",
+   "actual": null
+  },
+  "DP 6550|2026-12-27T23:00:00Z": {
+   "number": "DP 6550",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-27T23:00:00Z",
+   "actual": null
+  }
+ },
  "fetched": [
   "2026-12-27T18:07:26Z",
-  "2026-12-27T20:07:37Z"
+  "2026-12-27T20:07:37Z",
+  "2026-12-27T22:07:27Z"
  ]
 }

@@ -1,12 +1,44 @@
 {
  "airport": "PKC",
  "date": "2026-12-28",
- "flights": {},
+ "flights": {
+  "S7 6216|2026-12-27T21:35:00Z": {
+   "number": "S7 6216",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-27T21:35:00Z",
+   "actual": "2026-12-27T21:33:00Z"
+  },
+  "PTK 191|2026-12-27T22:15:00Z": {
+   "number": "PTK 191",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Yak 40",
+   "status": "CheckIn",
+   "scheduled": "2026-12-27T22:15:00Z",
+   "actual": "2026-12-27T22:15:00Z"
+  },
+  "PTK 185|2026-12-27T23:00:00Z": {
+   "number": "PTK 185",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Yak 40",
+   "status": "CheckIn",
+   "scheduled": "2026-12-27T23:00:00Z",
+   "actual": "2026-12-27T23:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-27T12:07:29Z",
   "2026-12-27T14:07:42Z",
   "2026-12-27T16:07:25Z",
   "2026-12-27T18:07:26Z",
-  "2026-12-27T20:07:37Z"
+  "2026-12-27T20:07:37Z",
+  "2026-12-27T22:07:27Z"
  ]
 }
