@@ -27,7 +27,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus",
+   "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-27T10:55:00Z",
    "actual": "2026-12-27T11:31:00Z"
@@ -41,6 +41,16 @@
    "status": "Departed",
    "scheduled": "2026-12-27T12:15:00Z",
    "actual": "2026-12-27T13:33:00Z"
+  },
+  "SU 1365|2026-12-27T16:20:00Z": {
+   "number": "SU 1365",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Boarding",
+   "scheduled": "2026-12-27T16:20:00Z",
+   "actual": "2026-12-27T16:20:00Z"
   }
  },
  "fetched": [
@@ -52,6 +62,7 @@
   "2026-12-27T08:07:41Z",
   "2026-12-27T10:07:26Z",
   "2026-12-27T12:07:29Z",
-  "2026-12-27T14:07:42Z"
+  "2026-12-27T14:07:42Z",
+  "2026-12-27T16:07:25Z"
  ]
 }

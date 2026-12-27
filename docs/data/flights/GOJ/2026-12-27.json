@@ -58,9 +58,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-27T14:00:00Z",
-   "actual": "2026-12-27T14:00:00Z"
+   "actual": "2026-12-27T14:03:00Z"
   },
   "WZ 2030|2026-12-27T14:15:00Z": {
    "number": "WZ 2030",
@@ -68,9 +68,39 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T14:15:00Z",
-   "actual": "2026-12-27T14:15:00Z"
+   "actual": "2026-12-27T14:54:00Z"
+  },
+  "RT 581|2026-12-27T14:50:00Z": {
+   "number": "RT 581",
+   "airline": "UVT Aero",
+   "to": "CEK",
+   "to_name": "Chelyabinsk",
+   "model": "Bombardier CRJ200",
+   "status": "Departed",
+   "scheduled": "2026-12-27T14:50:00Z",
+   "actual": "2026-12-27T15:55:00Z"
+  },
+  "SU 1225|2026-12-27T16:25:00Z": {
+   "number": "SU 1225",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-27T16:25:00Z",
+   "actual": "2026-12-27T16:25:00Z"
+  },
+  "Y7 3329|2026-12-27T16:45:00Z": {
+   "number": "Y7 3329",
+   "airline": "NordStar",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-27T16:45:00Z",
+   "actual": "2026-12-27T16:45:00Z"
   }
  },
  "fetched": [
@@ -82,6 +112,7 @@
   "2026-12-27T08:07:41Z",
   "2026-12-27T10:07:26Z",
   "2026-12-27T12:07:29Z",
-  "2026-12-27T14:07:42Z"
+  "2026-12-27T14:07:42Z",
+  "2026-12-27T16:07:25Z"
  ]
 }
