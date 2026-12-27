@@ -27,7 +27,7 @@
    "airline": "Rossiya",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-900",
+   "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-12-27T01:05:00Z",
    "actual": "2026-12-27T04:51:00Z"
@@ -48,9 +48,19 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T05:15:00Z",
-   "actual": "2026-12-27T06:55:00Z"
+   "actual": "2026-12-27T06:56:00Z"
+  },
+  "SU 1247|2026-12-27T08:40:00Z": {
+   "number": "SU 1247",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-27T08:40:00Z",
+   "actual": "2026-12-27T08:40:00Z"
   }
  },
  "fetched": [
@@ -59,6 +69,7 @@
   "2026-12-27T00:07:28Z",
   "2026-12-27T02:07:31Z",
   "2026-12-27T04:07:42Z",
-  "2026-12-27T06:07:26Z"
+  "2026-12-27T06:07:26Z",
+  "2026-12-27T08:07:41Z"
  ]
 }

@@ -158,16 +158,16 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-27T04:25:00Z",
-   "actual": "2026-12-27T05:30:00Z"
+   "actual": "2026-12-27T06:08:00Z"
   },
   "FV 6822|2026-12-27T05:00:00Z": {
    "number": "FV 6822",
    "airline": "Rossiya",
    "to": "KJA",
    "to_name": "Krasnoyarsk",
-   "model": "Sukhoi Superjet 100",
+   "model": "Embraer 190",
    "status": "Departed",
    "scheduled": "2026-12-27T05:00:00Z",
    "actual": "2026-12-27T05:10:00Z"
@@ -181,6 +181,26 @@
    "status": "Departed",
    "scheduled": "2026-12-27T05:10:00Z",
    "actual": "2026-12-27T05:37:00Z"
+  },
+  "SU 1505|2026-12-27T08:25:00Z": {
+   "number": "SU 1505",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-27T08:25:00Z",
+   "actual": "2026-12-27T08:25:00Z"
+  },
+  "UT 209|2026-12-27T08:50:00Z": {
+   "number": "UT 209",
+   "airline": "UTAir",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-27T08:50:00Z",
+   "actual": "2026-12-27T08:50:00Z"
   }
  },
  "fetched": [
@@ -189,6 +209,7 @@
   "2026-12-27T00:07:28Z",
   "2026-12-27T02:07:31Z",
   "2026-12-27T04:07:42Z",
-  "2026-12-27T06:07:26Z"
+  "2026-12-27T06:07:26Z",
+  "2026-12-27T08:07:41Z"
  ]
 }

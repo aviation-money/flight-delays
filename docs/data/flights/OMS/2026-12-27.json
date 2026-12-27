@@ -18,9 +18,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-26T23:20:00Z",
-   "actual": "2026-12-26T23:20:00Z"
+   "actual": "2026-12-27T06:14:00Z"
   },
   "FV 6872|2026-12-26T23:50:00Z": {
    "number": "FV 6872",
@@ -28,9 +28,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-26T23:50:00Z",
-   "actual": "2026-12-26T23:50:00Z"
+   "actual": "2026-12-27T06:27:00Z"
   },
   "S7 2566|2026-12-27T00:25:00Z": {
    "number": "S7 2566",
@@ -68,9 +68,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-27T01:05:00Z",
-   "actual": "2026-12-27T01:05:00Z"
+   "actual": "2026-12-27T06:48:00Z"
   },
   "SU 1639|2026-12-27T02:05:00Z": {
    "number": "SU 1639",
@@ -88,9 +88,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Embraer 190",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-27T02:25:00Z",
-   "actual": "2026-12-27T02:25:00Z"
+   "actual": "2026-12-27T07:22:00Z"
   },
   "IQ 522|2026-12-27T04:00:00Z": {
    "number": "IQ 522",
@@ -111,6 +111,26 @@
    "status": "Departed",
    "scheduled": "2026-12-27T05:45:00Z",
    "actual": "2026-12-27T05:59:00Z"
+  },
+  "YC 618|2026-12-27T08:10:00Z": {
+   "number": "YC 618",
+   "airline": "Yamal",
+   "to": "NYM",
+   "to_name": "Nadym",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T08:10:00Z",
+   "actual": "2026-12-27T08:10:00Z"
+  },
+  "UT 187|2026-12-27T08:40:00Z": {
+   "number": "UT 187",
+   "airline": "UTAir",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T08:40:00Z",
+   "actual": "2026-12-27T08:40:00Z"
   }
  },
  "fetched": [
@@ -120,6 +140,7 @@
   "2026-12-27T00:07:28Z",
   "2026-12-27T02:07:31Z",
   "2026-12-27T04:07:42Z",
-  "2026-12-27T06:07:26Z"
+  "2026-12-27T06:07:26Z",
+  "2026-12-27T08:07:41Z"
  ]
 }
