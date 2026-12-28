@@ -151,6 +151,36 @@
    "status": "Departed",
    "scheduled": "2026-12-28T14:30:00Z",
    "actual": "2026-12-28T15:26:00Z"
+  },
+  "SU 1427|2026-12-28T17:30:00Z": {
+   "number": "SU 1427",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T17:30:00Z",
+   "actual": "2026-12-28T18:15:00Z"
+  },
+  "S7 5030|2026-12-28T17:55:00Z": {
+   "number": "S7 5030",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-28T17:55:00Z",
+   "actual": "2026-12-28T18:45:00Z"
+  },
+  "FV 6844|2026-12-28T18:50:00Z": {
+   "number": "FV 6844",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T18:50:00Z",
+   "actual": "2026-12-28T18:50:00Z"
   }
  },
  "fetched": [
@@ -164,6 +194,7 @@
   "2026-12-28T10:07:44Z",
   "2026-12-28T12:07:47Z",
   "2026-12-28T14:07:29Z",
-  "2026-12-28T16:07:31Z"
+  "2026-12-28T16:07:31Z",
+  "2026-12-28T18:07:29Z"
  ]
 }

@@ -297,10 +297,10 @@
    "airline": "UTAir",
    "to": "SGC",
    "to_name": "Surgut",
-   "model": "Boeing 737-400",
-   "status": "GateClosed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-28T15:45:00Z",
-   "actual": "2026-12-28T15:45:00Z"
+   "actual": "2026-12-28T16:00:00Z"
   },
   "S7 5048|2026-12-28T14:55:00Z": {
    "number": "S7 5048",
@@ -317,10 +317,10 @@
    "airline": "Nordwind",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-28T13:25:00Z",
-   "actual": "2026-12-28T16:05:00Z"
+   "actual": "2026-12-28T16:21:00Z"
   },
   "FV 6538|2026-12-28T14:40:00Z": {
    "number": "FV 6538",
@@ -328,9 +328,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-28T14:40:00Z",
-   "actual": "2026-12-28T16:15:00Z"
+   "actual": "2026-12-28T16:58:00Z"
   },
   "SU 1259|2026-12-28T16:40:00Z": {
    "number": "SU 1259",
@@ -338,9 +338,49 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T16:40:00Z",
-   "actual": "2026-12-28T16:40:00Z"
+   "actual": "2026-12-28T17:15:00Z"
+  },
+  "FV 6414|2026-12-28T17:20:00Z": {
+   "number": "FV 6414",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-28T17:20:00Z",
+   "actual": "2026-12-28T17:29:00Z"
+  },
+  "UT 1126|2026-12-28T17:40:00Z": {
+   "number": "UT 1126",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2026-12-28T17:40:00Z",
+   "actual": "2026-12-28T17:45:00Z"
+  },
+  "EO 770|2026-12-28T17:05:00Z": {
+   "number": "EO 770",
+   "airline": "Pegas Fly",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Embraer 190",
+   "status": "Departed",
+   "scheduled": "2026-12-28T17:05:00Z",
+   "actual": "2026-12-28T17:50:00Z"
+  },
+  "ZF 4327|2026-12-28T18:10:00Z": {
+   "number": "ZF 4327",
+   "airline": "AZUR Air",
+   "to": "HRI",
+   "to_name": "Hambantota",
+   "model": "Boeing 767-300",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T18:10:00Z",
+   "actual": "2026-12-28T18:10:00Z"
   }
  },
  "fetched": [
@@ -354,6 +394,7 @@
   "2026-12-28T10:07:44Z",
   "2026-12-28T12:07:47Z",
   "2026-12-28T14:07:29Z",
-  "2026-12-28T16:07:31Z"
+  "2026-12-28T16:07:31Z",
+  "2026-12-28T18:07:29Z"
  ]
 }

@@ -228,9 +228,29 @@
    "to": "LBD",
    "to_name": "Khudzhand",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T16:50:00Z",
-   "actual": "2026-12-28T16:50:00Z"
+   "actual": "2026-12-28T17:05:00Z"
+  },
+  "S7 5350|2026-12-28T17:40:00Z": {
+   "number": "S7 5350",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-28T17:40:00Z",
+   "actual": "2026-12-28T17:40:00Z"
+  },
+  "UT 421|2026-12-28T18:45:00Z": {
+   "number": "UT 421",
+   "airline": "UTAir",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T18:45:00Z",
+   "actual": "2026-12-28T18:45:00Z"
   }
  },
  "fetched": [
@@ -244,6 +264,7 @@
   "2026-12-28T10:07:44Z",
   "2026-12-28T12:07:47Z",
   "2026-12-28T14:07:29Z",
-  "2026-12-28T16:07:31Z"
+  "2026-12-28T16:07:31Z",
+  "2026-12-28T18:07:29Z"
  ]
 }

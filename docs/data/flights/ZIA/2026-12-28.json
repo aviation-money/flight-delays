@@ -118,9 +118,9 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A321",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-28T15:10:00Z",
-   "actual": "2026-12-28T15:40:00Z"
+   "actual": "2026-12-28T16:01:00Z"
   },
   "U6 2447|2026-12-28T16:00:00Z": {
    "number": "U6 2447",
@@ -128,9 +128,19 @@
    "to": "OSS",
    "to_name": "Osh",
    "model": "Airbus A321",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-28T16:00:00Z",
-   "actual": "2026-12-28T16:00:00Z"
+   "actual": "2026-12-28T16:30:00Z"
+  },
+  "U6 2441|2026-12-28T18:25:00Z": {
+   "number": "U6 2441",
+   "airline": "Ural",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Airbus A321",
+   "status": "Delayed",
+   "scheduled": "2026-12-28T18:25:00Z",
+   "actual": "2026-12-28T19:05:00Z"
   }
  },
  "fetched": [
@@ -143,6 +153,7 @@
   "2026-12-28T10:07:44Z",
   "2026-12-28T12:07:47Z",
   "2026-12-28T14:07:29Z",
-  "2026-12-28T16:07:31Z"
+  "2026-12-28T16:07:31Z",
+  "2026-12-28T18:07:29Z"
  ]
 }
