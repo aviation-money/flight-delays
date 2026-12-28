@@ -1,9 +1,61 @@
 {
  "airport": "UFA",
  "date": "2026-12-28",
- "flights": {},
+ "flights": {
+  "UT 6109|2026-12-27T23:40:00Z": {
+   "number": "UT 6109",
+   "airline": "UTAir",
+   "to": "IAA",
+   "to_name": "Igarka",
+   "model": "Boeing 737-400",
+   "status": "Canceled",
+   "scheduled": "2026-12-27T23:40:00Z",
+   "actual": "2026-12-27T23:40:00Z"
+  },
+  "WZ 1081|2026-12-27T23:50:00Z": {
+   "number": "WZ 1081",
+   "airline": "Red Wings",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T23:50:00Z",
+   "actual": "2026-12-27T23:50:00Z"
+  },
+  "Y7 4701|2026-12-28T00:10:00Z": {
+   "number": "Y7 4701",
+   "airline": "NordStar",
+   "to": "Bovanenkovo",
+   "to_name": "Bovanenkovo",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T00:10:00Z",
+   "actual": "2026-12-28T00:10:00Z"
+  },
+  "FV 6412|2026-12-28T00:30:00Z": {
+   "number": "FV 6412",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T00:30:00Z",
+   "actual": "2026-12-28T00:30:00Z"
+  },
+  "UT 6561|2026-12-28T00:45:00Z": {
+   "number": "UT 6561",
+   "airline": "UTAir",
+   "to": "KGP",
+   "to_name": "Kogalym",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T00:45:00Z",
+   "actual": "2026-12-28T00:45:00Z"
+  }
+ },
  "fetched": [
   "2026-12-27T20:07:37Z",
-  "2026-12-27T22:07:27Z"
+  "2026-12-27T22:07:27Z",
+  "2026-12-28T00:07:28Z"
  ]
 }

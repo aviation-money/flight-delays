@@ -78,7 +78,7 @@
    "to": "HTA",
    "to_name": "Chita",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-27T19:45:00Z",
    "actual": null
   },
@@ -108,7 +108,7 @@
    "to": "UUD",
    "to_name": "Ulan-Ude",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-27T20:20:00Z",
    "actual": null
   },
@@ -201,12 +201,113 @@
    "status": "Unknown",
    "scheduled": "2026-12-27T23:00:00Z",
    "actual": null
+  },
+  "IO 185|2026-12-27T23:20:00Z": {
+   "number": "IO 185",
+   "airline": "IrAero",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-27T23:20:00Z",
+   "actual": null
+  },
+  "S7 6443|2026-12-27T23:30:00Z": {
+   "number": "S7 6443",
+   "airline": "S7",
+   "to": "BTK",
+   "to_name": "Bratsk",
+   "model": "Embraer 170",
+   "status": "Unknown",
+   "scheduled": "2026-12-27T23:30:00Z",
+   "actual": null
+  },
+  "U6 106|2026-12-27T23:35:00Z": {
+   "number": "U6 106",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Unknown",
+   "scheduled": "2026-12-27T23:35:00Z",
+   "actual": null
+  },
+  "IO 9587|2026-12-27T23:50:00Z": {
+   "number": "IO 9587",
+   "airline": "IrAero",
+   "to": "MJZ",
+   "to_name": "Mirny",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-27T23:50:00Z",
+   "actual": null
+  },
+  "IO 83|2026-12-28T00:05:00Z": {
+   "number": "IO 83",
+   "airline": "IrAero",
+   "to": "KCK",
+   "to_name": "Kirensk",
+   "model": "An-24",
+   "status": "Unknown",
+   "scheduled": "2026-12-28T00:05:00Z",
+   "actual": null
+  },
+  "IO 153|2026-12-28T00:10:00Z": {
+   "number": "IO 153",
+   "airline": "IrAero",
+   "to": "ODO",
+   "to_name": "Bodaybo",
+   "model": "An-24",
+   "status": "Unknown",
+   "scheduled": "2026-12-28T00:10:00Z",
+   "actual": null
+  },
+  "IO 410|2026-12-28T00:10:00Z": {
+   "number": "IO 410",
+   "airline": "IrAero",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-28T00:10:00Z",
+   "actual": null
+  },
+  "IO 121|2026-12-28T00:10:00Z": {
+   "number": "IO 121",
+   "airline": "IrAero",
+   "to": "UIK",
+   "to_name": "Ust-Ilimsk",
+   "model": "An-24",
+   "status": "Unknown",
+   "scheduled": "2026-12-28T00:10:00Z",
+   "actual": null
+  },
+  "S7 5232|2026-12-28T00:30:00Z": {
+   "number": "S7 5232",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-28T00:30:00Z",
+   "actual": null
+  },
+  "IO 9415|2026-12-28T00:50:00Z": {
+   "number": "IO 9415",
+   "airline": "IrAero",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2026-12-28T00:50:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-27T16:07:25Z",
   "2026-12-27T18:07:26Z",
   "2026-12-27T20:07:37Z",
-  "2026-12-27T22:07:27Z"
+  "2026-12-27T22:07:27Z",
+  "2026-12-28T00:07:28Z"
  ]
 }

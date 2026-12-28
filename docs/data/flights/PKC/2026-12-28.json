@@ -18,9 +18,9 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Yak 40",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T22:15:00Z",
-   "actual": "2026-12-27T22:15:00Z"
+   "actual": "2026-12-27T22:26:00Z"
   },
   "PTK 185|2026-12-27T23:00:00Z": {
    "number": "PTK 185",
@@ -31,6 +31,16 @@
    "status": "CheckIn",
    "scheduled": "2026-12-27T23:00:00Z",
    "actual": "2026-12-27T23:00:00Z"
+  },
+  "PTK 107|2026-12-27T23:30:00Z": {
+   "number": "PTK 107",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "An-26",
+   "status": "GateClosed",
+   "scheduled": "2026-12-27T23:30:00Z",
+   "actual": "2026-12-27T23:48:00Z"
   }
  },
  "fetched": [
@@ -39,6 +49,7 @@
   "2026-12-27T16:07:25Z",
   "2026-12-27T18:07:26Z",
   "2026-12-27T20:07:37Z",
-  "2026-12-27T22:07:27Z"
+  "2026-12-27T22:07:27Z",
+  "2026-12-28T00:07:28Z"
  ]
 }
