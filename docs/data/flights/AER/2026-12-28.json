@@ -48,9 +48,9 @@
    "to": "TLV",
    "to_name": "Tel Aviv Yafo",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T06:30:00Z",
-   "actual": "2026-12-28T09:45:00Z"
+   "actual": "2026-12-28T09:56:00Z"
   },
   "A4 6032|2026-12-28T06:30:00Z": {
    "number": "A4 6032",
@@ -158,9 +158,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T10:20:00Z",
-   "actual": "2026-12-28T10:20:00Z"
+   "actual": "2026-12-28T10:28:00Z"
   },
   "3F 3356|2026-12-28T10:25:00Z": {
    "number": "3F 3356",
@@ -178,9 +178,119 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T08:05:00Z",
-   "actual": "2026-12-28T10:35:00Z"
+   "actual": "2026-12-28T10:47:00Z"
+  },
+  "UT 512|2026-12-28T10:06:00Z": {
+   "number": "UT 512",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-28T10:06:00Z",
+   "actual": "2026-12-28T10:06:00Z"
+  },
+  "S7 5104|2026-12-28T10:08:00Z": {
+   "number": "S7 5104",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-28T10:08:00Z",
+   "actual": "2026-12-28T10:08:00Z"
+  },
+  "3F 3356|2026-12-28T10:20:00Z": {
+   "number": "3F 3356",
+   "airline": "FlyOne Armenia",
+   "to": "LWN",
+   "to_name": "Gyumri",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-28T10:20:00Z",
+   "actual": "2026-12-28T10:20:00Z"
+  },
+  "DP 315|2026-12-28T07:45:00Z": {
+   "number": "DP 315",
+   "airline": "Pobeda",
+   "to": "ULV",
+   "to_name": "Ulyanovsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-28T07:45:00Z",
+   "actual": "2026-12-28T11:21:00Z"
+  },
+  "SU 1123|2026-12-28T09:20:00Z": {
+   "number": "SU 1123",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-28T09:20:00Z",
+   "actual": "2026-12-28T11:28:00Z"
+  },
+  "S7 2042|2026-12-28T11:05:00Z": {
+   "number": "S7 2042",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T11:05:00Z",
+   "actual": "2026-12-28T12:00:00Z"
+  },
+  "DP 337|2026-12-28T10:35:00Z": {
+   "number": "DP 337",
+   "airline": "Pobeda",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T10:35:00Z",
+   "actual": "2026-12-28T12:05:00Z"
+  },
+  "FV 6729|2026-12-28T12:30:00Z": {
+   "number": "FV 6729",
+   "airline": "Rossiya",
+   "to": "Istanbul",
+   "to_name": "Istanbul",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T12:30:00Z",
+   "actual": "2026-12-28T12:30:00Z"
+  },
+  "A4 5025|2026-12-28T06:30:00Z": {
+   "number": "A4 5025",
+   "airline": "Azimuth",
+   "to": "TLV",
+   "to_name": "Tel Aviv Yafo",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-28T06:30:00Z",
+   "actual": "2026-12-28T12:35:00Z"
+  },
+  "FV 6570|2026-12-28T12:35:00Z": {
+   "number": "FV 6570",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-28T12:35:00Z",
+   "actual": "2026-12-28T12:35:00Z"
+  },
+  "5N 546|2026-12-28T12:45:00Z": {
+   "number": "5N 546",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-28T12:45:00Z",
+   "actual": "2026-12-28T12:45:00Z"
   }
  },
  "fetched": [
@@ -190,6 +300,7 @@
   "2026-12-28T04:07:26Z",
   "2026-12-28T06:07:29Z",
   "2026-12-28T08:07:28Z",
-  "2026-12-28T10:07:44Z"
+  "2026-12-28T10:07:44Z",
+  "2026-12-28T12:07:47Z"
  ]
 }

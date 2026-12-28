@@ -158,9 +158,9 @@
    "to": "Sabetta",
    "to_name": "Sabetta",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-28T10:30:00Z",
-   "actual": "2026-12-28T10:30:00Z"
+   "actual": "2026-12-28T10:37:00Z"
   },
   "WZ 2304|2026-12-28T10:45:00Z": {
    "number": "WZ 2304",
@@ -168,9 +168,49 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T10:45:00Z",
-   "actual": "2026-12-28T10:45:00Z"
+   "actual": "2026-12-28T11:17:00Z"
+  },
+  "YAL 25160|2026-12-28T10:10:00Z": {
+   "number": "YAL 25160",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "Novyy Urengoy",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-28T10:10:00Z",
+   "actual": "2026-12-28T10:12:00Z"
+  },
+  "RT 276|2026-12-28T10:30:00Z": {
+   "number": "RT 276",
+   "airline": "UVT Aero",
+   "to": "RMZ",
+   "to_name": "Tobolsk",
+   "model": "Bombardier CRJ200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T10:30:00Z",
+   "actual": "2026-12-28T11:10:00Z"
+  },
+  "UT 186|2026-12-28T11:30:00Z": {
+   "number": "UT 186",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-400",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T11:30:00Z",
+   "actual": "2026-12-28T11:30:00Z"
+  },
+  "YC 146|2026-12-28T11:45:00Z": {
+   "number": "YC 146",
+   "airline": "Yamal",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T11:45:00Z",
+   "actual": "2026-12-28T11:45:00Z"
   }
  },
  "fetched": [
@@ -181,6 +221,7 @@
   "2026-12-28T04:07:26Z",
   "2026-12-28T06:07:29Z",
   "2026-12-28T08:07:28Z",
-  "2026-12-28T10:07:44Z"
+  "2026-12-28T10:07:44Z",
+  "2026-12-28T12:07:47Z"
  ]
 }

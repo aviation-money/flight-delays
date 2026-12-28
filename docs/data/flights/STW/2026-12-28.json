@@ -8,7 +8,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Canceled",
    "scheduled": "2026-12-28T08:05:00Z",
    "actual": "2026-12-28T10:20:00Z"
   },
@@ -18,9 +18,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "CheckIn",
+   "status": "Canceled",
    "scheduled": "2026-12-28T10:55:00Z",
    "actual": "2026-12-28T10:55:00Z"
+  },
+  "DP 538|2026-12-28T09:15:00Z": {
+   "number": "DP 538",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "Canceled",
+   "scheduled": "2026-12-28T09:15:00Z",
+   "actual": "2026-12-28T11:40:00Z"
+  },
+  "SU 1363|2026-12-28T12:15:00Z": {
+   "number": "SU 1363",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T12:15:00Z",
+   "actual": "2026-12-28T12:15:00Z"
   }
  },
  "fetched": [
@@ -30,6 +50,7 @@
   "2026-12-28T04:07:26Z",
   "2026-12-28T06:07:29Z",
   "2026-12-28T08:07:28Z",
-  "2026-12-28T10:07:44Z"
+  "2026-12-28T10:07:44Z",
+  "2026-12-28T12:07:47Z"
  ]
 }

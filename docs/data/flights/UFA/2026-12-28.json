@@ -228,7 +228,7 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T10:40:00Z",
    "actual": "2026-12-28T10:40:00Z"
   },
@@ -237,10 +237,40 @@
    "airline": "S7",
    "to": "DME",
    "to_name": "Moscow",
-   "model": "Airbus A319",
-   "status": "CheckIn",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-12-28T10:55:00Z",
-   "actual": "2026-12-28T10:55:00Z"
+   "actual": "2026-12-28T11:18:00Z"
+  },
+  "7R 257|2026-12-28T10:50:00Z": {
+   "number": "7R 257",
+   "airline": "RusLine",
+   "to": "NNM",
+   "to_name": "Naryan Mar",
+   "model": "Bombardier CRJ1",
+   "status": "Departed",
+   "scheduled": "2026-12-28T10:50:00Z",
+   "actual": "2026-12-28T11:29:00Z"
+  },
+  "SU 1235|2026-12-28T11:35:00Z": {
+   "number": "SU 1235",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-28T11:35:00Z",
+   "actual": "2026-12-28T11:50:00Z"
+  },
+  "S7 5046|2026-12-28T11:25:00Z": {
+   "number": "S7 5046",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-28T11:25:00Z",
+   "actual": "2026-12-28T11:53:00Z"
   }
  },
  "fetched": [
@@ -251,6 +281,7 @@
   "2026-12-28T04:07:26Z",
   "2026-12-28T06:07:29Z",
   "2026-12-28T08:07:28Z",
-  "2026-12-28T10:07:44Z"
+  "2026-12-28T10:07:44Z",
+  "2026-12-28T12:07:47Z"
  ]
 }

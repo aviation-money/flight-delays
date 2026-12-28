@@ -708,9 +708,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100-95",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T09:30:00Z",
-   "actual": "2026-12-28T09:30:00Z"
+   "actual": "2026-12-28T09:58:00Z"
   },
   "DP 157|2026-12-28T04:10:00Z": {
    "number": "DP 157",
@@ -728,9 +728,9 @@
    "to": "NQZ",
    "to_name": "Astana",
    "model": "Boeing 737 MAX 8",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T09:35:00Z",
-   "actual": "2026-12-28T09:55:00Z"
+   "actual": "2026-12-28T10:08:00Z"
   },
   "DP 421|2026-12-28T06:30:00Z": {
    "number": "DP 421",
@@ -738,9 +738,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T06:30:00Z",
-   "actual": "2026-12-28T10:05:00Z"
+   "actual": "2026-12-28T10:40:00Z"
   },
   "DP 793|2026-12-28T07:35:00Z": {
    "number": "DP 793",
@@ -748,9 +748,9 @@
    "to": "DWC",
    "to_name": "Jebel Ali",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T07:35:00Z",
-   "actual": "2026-12-28T10:05:00Z"
+   "actual": "2026-12-28T10:42:00Z"
   },
   "UT 445|2026-12-28T10:15:00Z": {
    "number": "UT 445",
@@ -758,9 +758,9 @@
    "to": "KGP",
    "to_name": "Kogalym",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T10:15:00Z",
-   "actual": "2026-12-28T10:15:00Z"
+   "actual": "2026-12-28T10:35:00Z"
   },
   "FV 6010|2026-12-28T10:30:00Z": {
    "number": "FV 6010",
@@ -768,9 +768,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100-95",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T10:30:00Z",
-   "actual": "2026-12-28T10:30:00Z"
+   "actual": "2026-12-28T11:00:00Z"
   },
   "TK 414|2026-12-28T11:00:00Z": {
    "number": "TK 414",
@@ -778,9 +778,129 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Airbus A330-300",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T11:00:00Z",
-   "actual": "2026-12-28T11:05:00Z"
+   "actual": "2026-12-28T11:23:00Z"
+  },
+  "5G 510|2026-12-28T11:35:00Z": {
+   "number": "5G 510",
+   "airline": "Shirak Avia",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-28T11:35:00Z",
+   "actual": "2026-12-28T11:40:00Z"
+  },
+  "DP 155|2026-12-28T08:15:00Z": {
+   "number": "DP 155",
+   "airline": "Pobeda",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-28T08:15:00Z",
+   "actual": "2026-12-28T11:44:00Z"
+  },
+  "UT 575|2026-12-28T10:00:00Z": {
+   "number": "UT 575",
+   "airline": "UTAir",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T10:00:00Z",
+   "actual": "2026-12-28T11:45:00Z"
+  },
+  "A9 925|2026-12-28T11:30:00Z": {
+   "number": "A9 925",
+   "airline": "Georgian",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-28T11:30:00Z",
+   "actual": "2026-12-28T11:47:00Z"
+  },
+  "FV 6026|2026-12-28T11:30:00Z": {
+   "number": "FV 6026",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Departed",
+   "scheduled": "2026-12-28T11:30:00Z",
+   "actual": "2026-12-28T11:51:00Z"
+  },
+  "FV 6006B|2026-12-28T10:25:00Z": {
+   "number": "FV 6006B",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Departed",
+   "scheduled": "2026-12-28T10:25:00Z",
+   "actual": "2026-12-28T11:55:00Z"
+  },
+  "DP 159|2026-12-28T12:00:00Z": {
+   "number": "DP 159",
+   "airline": "Pobeda",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T12:00:00Z",
+   "actual": "2026-12-28T12:00:00Z"
+  },
+  "FZ 990|2026-12-28T12:00:00Z": {
+   "number": "FZ 990",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737 MAX 8",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T12:00:00Z",
+   "actual": "2026-12-28T12:00:00Z"
+  },
+  "PC 1581|2026-12-28T12:20:00Z": {
+   "number": "PC 1581",
+   "airline": "Pegasus",
+   "to": "AYT",
+   "to_name": "Antalya",
+   "model": "Airbus A320 NEO",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T12:20:00Z",
+   "actual": "2026-12-28T12:20:00Z"
+  },
+  "FV 6028|2026-12-28T12:30:00Z": {
+   "number": "FV 6028",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T12:30:00Z",
+   "actual": "2026-12-28T12:30:00Z"
+  },
+  "6R 544|2026-12-28T12:45:00Z": {
+   "number": "6R 544",
+   "airline": "Alrosa",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T12:45:00Z",
+   "actual": "2026-12-28T12:45:00Z"
+  },
+  "UT 179|2026-12-28T12:45:00Z": {
+   "number": "UT 179",
+   "airline": "UTAir",
+   "to": "UCT",
+   "to_name": "Ukhta",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T12:45:00Z",
+   "actual": "2026-12-28T12:45:00Z"
   }
  },
  "fetched": [
@@ -790,6 +910,7 @@
   "2026-12-28T04:07:26Z",
   "2026-12-28T06:07:29Z",
   "2026-12-28T08:07:28Z",
-  "2026-12-28T10:07:44Z"
+  "2026-12-28T10:07:44Z",
+  "2026-12-28T12:07:47Z"
  ]
 }

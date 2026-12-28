@@ -48,9 +48,9 @@
    "to": "Filanovskogo-1",
    "to_name": "Filanovskogo-1",
    "model": null,
-   "status": "GateClosed",
+   "status": "Canceled",
    "scheduled": "2026-12-28T04:30:00Z",
-   "actual": "2026-12-28T10:00:00Z"
+   "actual": "2026-12-28T11:00:00Z"
   },
   "ЛЩ 9673|2026-12-28T05:00:00Z": {
    "number": "ЛЩ 9673",
@@ -58,9 +58,9 @@
    "to": "Filanovskogo-1",
    "to_name": "Filanovskogo-1",
    "model": null,
-   "status": "GateClosed",
+   "status": "Canceled",
    "scheduled": "2026-12-28T05:00:00Z",
-   "actual": "2026-12-28T10:30:00Z"
+   "actual": "2026-12-28T11:30:00Z"
   },
   "A4 6258|2026-12-28T05:55:00Z": {
    "number": "A4 6258",
@@ -88,9 +88,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T09:40:00Z",
-   "actual": "2026-12-28T10:15:00Z"
+   "actual": "2026-12-28T10:23:00Z"
   },
   "ЛЩ 9653|2026-12-28T10:30:00Z": {
    "number": "ЛЩ 9653",
@@ -101,6 +101,26 @@
    "status": "Boarding",
    "scheduled": "2026-12-28T10:30:00Z",
    "actual": "2026-12-28T10:30:00Z"
+  },
+  "SU 1677|2026-12-28T12:10:00Z": {
+   "number": "SU 1677",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T12:10:00Z",
+   "actual": "2026-12-28T12:10:00Z"
+  },
+  "ЛЩ 9675|2026-12-28T07:30:00Z": {
+   "number": "ЛЩ 9675",
+   "airline": "Mars Avia",
+   "to": "Filanovskogo-1",
+   "to_name": "Filanovskogo-1",
+   "model": null,
+   "status": "Canceled",
+   "scheduled": "2026-12-28T07:30:00Z",
+   "actual": "2026-12-28T13:00:00Z"
   }
  },
  "fetched": [
@@ -111,6 +131,7 @@
   "2026-12-28T04:07:26Z",
   "2026-12-28T06:07:29Z",
   "2026-12-28T08:07:28Z",
-  "2026-12-28T10:07:44Z"
+  "2026-12-28T10:07:44Z",
+  "2026-12-28T12:07:47Z"
  ]
 }
