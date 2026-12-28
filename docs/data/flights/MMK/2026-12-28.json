@@ -240,7 +240,37 @@
    "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-28T17:40:00Z",
-   "actual": "2026-12-28T18:20:00Z"
+   "actual": "2026-12-28T18:42:00Z"
+  },
+  "FV 6340|2026-12-28T19:20:00Z": {
+   "number": "FV 6340",
+   "airline": "Rossiya",
+   "to": "Saint-Petersburg",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-28T19:20:00Z",
+   "actual": "2026-12-28T19:25:00Z"
+  },
+  "EO 734|2026-12-28T16:20:00Z": {
+   "number": "EO 734",
+   "airline": "Pegas Fly",
+   "to": "Kazan",
+   "to_name": "Kazan",
+   "model": "Embraer 190",
+   "status": "Departed",
+   "scheduled": "2026-12-28T16:20:00Z",
+   "actual": "2026-12-28T19:33:00Z"
+  },
+  "5N 519|2026-12-28T20:15:00Z": {
+   "number": "5N 519",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T20:15:00Z",
+   "actual": "2026-12-28T20:15:00Z"
   }
  },
  "fetched": [
@@ -254,6 +284,7 @@
   "2026-12-28T12:07:47Z",
   "2026-12-28T14:07:29Z",
   "2026-12-28T16:07:31Z",
-  "2026-12-28T18:07:29Z"
+  "2026-12-28T18:07:29Z",
+  "2026-12-28T20:07:29Z"
  ]
 }

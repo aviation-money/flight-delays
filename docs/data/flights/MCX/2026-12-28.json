@@ -188,7 +188,7 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Canceled",
    "scheduled": "2026-12-28T17:00:00Z",
    "actual": null
   },
@@ -221,6 +221,26 @@
    "status": "Expected",
    "scheduled": "2026-12-28T19:00:00Z",
    "actual": null
+  },
+  "A4 9285|2026-12-28T20:10:00Z": {
+   "number": "A4 9285",
+   "airline": "Azimuth",
+   "to": "MED",
+   "to_name": "Medina",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-28T20:10:00Z",
+   "actual": null
+  },
+  "N4 706|2026-12-28T20:20:00Z": {
+   "number": "N4 706",
+   "airline": "Nordwind",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-28T20:20:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -234,6 +254,7 @@
   "2026-12-28T12:07:47Z",
   "2026-12-28T14:07:29Z",
   "2026-12-28T16:07:31Z",
-  "2026-12-28T18:07:29Z"
+  "2026-12-28T18:07:29Z",
+  "2026-12-28T20:07:29Z"
  ]
 }

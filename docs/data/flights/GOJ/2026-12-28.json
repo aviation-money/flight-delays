@@ -108,9 +108,9 @@
    "to": "BEG",
    "to_name": "Belgrade",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T17:10:00Z",
-   "actual": "2026-12-28T17:50:00Z"
+   "actual": "2026-12-28T18:08:00Z"
   },
   "N4 805|2026-12-28T18:20:00Z": {
    "number": "N4 805",
@@ -118,9 +118,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T18:20:00Z",
-   "actual": "2026-12-28T18:20:00Z"
+   "actual": "2026-12-28T18:53:00Z"
   },
   "5N 2510|2026-12-28T19:05:00Z": {
    "number": "5N 2510",
@@ -128,9 +128,29 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T19:05:00Z",
-   "actual": "2026-12-28T19:05:00Z"
+   "actual": "2026-12-28T19:35:00Z"
+  },
+  "UJ 746|2026-12-28T20:05:00Z": {
+   "number": "UJ 746",
+   "airline": "AlMasria",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T20:05:00Z",
+   "actual": "2026-12-28T20:05:00Z"
+  },
+  "Y7 3331|2026-12-28T20:55:00Z": {
+   "number": "Y7 3331",
+   "airline": "NordStar",
+   "to": "IAR",
+   "to_name": "Yaroslavl",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-28T20:55:00Z",
+   "actual": "2026-12-28T20:55:00Z"
   }
  },
  "fetched": [
@@ -144,6 +164,7 @@
   "2026-12-28T12:07:47Z",
   "2026-12-28T14:07:29Z",
   "2026-12-28T16:07:31Z",
-  "2026-12-28T18:07:29Z"
+  "2026-12-28T18:07:29Z",
+  "2026-12-28T20:07:29Z"
  ]
 }

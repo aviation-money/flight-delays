@@ -1,9 +1,21 @@
 {
  "airport": "YKS",
  "date": "2026-12-29",
- "flights": {},
+ "flights": {
+  "PI 217|2026-12-28T21:00:00Z": {
+   "number": "PI 217",
+   "airline": "Polar",
+   "to": "Srednekolymsk",
+   "to_name": "Srednekolymsk",
+   "model": "Dhc8-300",
+   "status": "Expected",
+   "scheduled": "2026-12-28T21:00:00Z",
+   "actual": "2026-12-28T21:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-28T16:07:31Z",
-  "2026-12-28T18:07:29Z"
+  "2026-12-28T18:07:29Z",
+  "2026-12-28T20:07:29Z"
  ]
 }

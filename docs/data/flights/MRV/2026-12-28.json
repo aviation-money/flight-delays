@@ -287,7 +287,7 @@
    "airline": "Pobeda",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-28T14:00:00Z",
    "actual": "2026-12-28T15:50:00Z"
@@ -368,9 +368,9 @@
    "to": "MCX",
    "to_name": "Makhachkala",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T16:40:00Z",
-   "actual": "2026-12-28T17:10:00Z"
+   "actual": "2026-12-28T18:16:00Z"
   },
   "A4 6131|2026-12-28T17:25:00Z": {
    "number": "A4 6131",
@@ -378,9 +378,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T17:25:00Z",
-   "actual": "2026-12-28T17:25:00Z"
+   "actual": "2026-12-28T18:40:00Z"
   },
   "A4 6039|2026-12-28T17:40:00Z": {
    "number": "A4 6039",
@@ -408,9 +408,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T17:25:00Z",
-   "actual": "2026-12-28T18:55:00Z"
+   "actual": "2026-12-28T19:37:00Z"
   },
   "A4 6119|2026-12-28T17:35:00Z": {
    "number": "A4 6119",
@@ -418,9 +418,19 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T17:35:00Z",
-   "actual": "2026-12-28T19:00:00Z"
+   "actual": "2026-12-28T19:45:00Z"
+  },
+  "U6 348|2026-12-28T17:20:00Z": {
+   "number": "U6 348",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-28T17:20:00Z",
+   "actual": "2026-12-28T19:31:00Z"
   }
  },
  "fetched": [
@@ -434,6 +444,7 @@
   "2026-12-28T12:07:47Z",
   "2026-12-28T14:07:29Z",
   "2026-12-28T16:07:31Z",
-  "2026-12-28T18:07:29Z"
+  "2026-12-28T18:07:29Z",
+  "2026-12-28T20:07:29Z"
  ]
 }
