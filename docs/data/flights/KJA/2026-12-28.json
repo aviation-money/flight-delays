@@ -227,7 +227,7 @@
    "airline": "S7",
    "to": "OVB",
    "to_name": "Novosibirsk",
-   "model": "Embraer 170",
+   "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-28T03:00:00Z",
    "actual": null
@@ -261,6 +261,26 @@
    "status": "Expected",
    "scheduled": "2026-12-28T05:05:00Z",
    "actual": null
+  },
+  "U6 9986|2026-12-28T06:40:00Z": {
+   "number": "U6 9986",
+   "airline": "Ural",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-28T06:40:00Z",
+   "actual": null
+  },
+  "KV 9361|2026-12-28T07:00:00Z": {
+   "number": "KV 9361",
+   "airline": "KrasAvia",
+   "to": "Khatanga",
+   "to_name": "Khatanga",
+   "model": "Yak 42",
+   "status": "Unknown",
+   "scheduled": "2026-12-28T07:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -269,6 +289,7 @@
   "2026-12-27T22:07:27Z",
   "2026-12-28T00:07:28Z",
   "2026-12-28T02:07:34Z",
-  "2026-12-28T04:07:26Z"
+  "2026-12-28T04:07:26Z",
+  "2026-12-28T06:07:29Z"
  ]
 }

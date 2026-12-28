@@ -128,7 +128,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T00:35:00Z",
    "actual": "2026-12-28T04:05:00Z"
   },
@@ -138,9 +138,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T04:05:00Z",
-   "actual": "2026-12-28T04:05:00Z"
+   "actual": "2026-12-28T04:10:00Z"
   },
   "N4 256|2026-12-28T01:25:00Z": {
    "number": "N4 256",
@@ -148,9 +148,19 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T01:25:00Z",
-   "actual": "2026-12-28T04:30:00Z"
+   "actual": "2026-12-28T05:12:00Z"
+  },
+  "KV 9457|2026-12-28T06:55:00Z": {
+   "number": "KV 9457",
+   "airline": "KrasAvia",
+   "to": "NNM",
+   "to_name": "Naryan Mar",
+   "model": "Yak 42",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T06:55:00Z",
+   "actual": "2026-12-28T06:55:00Z"
   }
  },
  "fetched": [
@@ -158,6 +168,7 @@
   "2026-12-27T22:07:27Z",
   "2026-12-28T00:07:28Z",
   "2026-12-28T02:07:34Z",
-  "2026-12-28T04:07:26Z"
+  "2026-12-28T04:07:26Z",
+  "2026-12-28T06:07:29Z"
  ]
 }

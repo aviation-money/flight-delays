@@ -188,9 +188,9 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-28T03:50:00Z",
-   "actual": "2026-12-28T03:50:00Z"
+   "actual": "2026-12-28T04:04:00Z"
   },
   "HZ 5628|2026-12-28T04:00:00Z": {
    "number": "HZ 5628",
@@ -208,9 +208,9 @@
    "to": "OHH",
    "to_name": "Okha",
    "model": "De Havilland DHC-8-400 Dash 8",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-28T04:30:00Z",
-   "actual": "2026-12-28T04:30:00Z"
+   "actual": "2026-12-28T04:39:00Z"
   },
   "FV 2477|2026-12-28T04:45:00Z": {
    "number": "FV 2477",
@@ -218,19 +218,59 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-28T04:45:00Z",
-   "actual": "2026-12-28T04:45:00Z"
+   "actual": "2026-12-28T04:55:00Z"
   },
   "S7 6523|2026-12-28T05:00:00Z": {
    "number": "S7 6523",
    "airline": "S7",
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
-   "model": "del2",
-   "status": "Expected",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-12-28T05:00:00Z",
-   "actual": "2026-12-28T05:00:00Z"
+   "actual": "2026-12-28T05:27:00Z"
+  },
+  "HZ 3102|2026-12-28T05:10:00Z": {
+   "number": "HZ 3102",
+   "airline": "Aurora",
+   "to": "Nikolayevsk-na-Amure Airport",
+   "to_name": "Nikolayevsk-na-Amure Airport",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Departed",
+   "scheduled": "2026-12-28T05:10:00Z",
+   "actual": "2026-12-28T05:28:00Z"
+  },
+  "SU 5807|2026-12-28T05:15:00Z": {
+   "number": "SU 5807",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus Industrie А330-200",
+   "status": "Departed",
+   "scheduled": "2026-12-28T05:15:00Z",
+   "actual": "2026-12-28T05:38:00Z"
+  },
+  "SU 1723|2026-12-27T19:40:00Z": {
+   "number": "SU 1723",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus Industrie А330-300",
+   "status": "Delayed",
+   "scheduled": "2026-12-27T19:40:00Z",
+   "actual": "2026-12-28T06:40:00Z"
+  },
+  "FV 6280|2026-12-28T07:05:00Z": {
+   "number": "FV 6280",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 747-400",
+   "status": "Expected",
+   "scheduled": "2026-12-28T07:05:00Z",
+   "actual": "2026-12-28T07:05:00Z"
   }
  },
  "fetched": [
@@ -241,6 +281,7 @@
   "2026-12-27T22:07:27Z",
   "2026-12-28T00:07:28Z",
   "2026-12-28T02:07:34Z",
-  "2026-12-28T04:07:26Z"
+  "2026-12-28T04:07:26Z",
+  "2026-12-28T06:07:29Z"
  ]
 }
