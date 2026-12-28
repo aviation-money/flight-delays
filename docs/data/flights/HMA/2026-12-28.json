@@ -18,9 +18,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T00:25:00Z",
-   "actual": "2026-12-28T00:25:00Z"
+   "actual": "2026-12-28T00:26:00Z"
   },
   "S7 7092|2026-12-27T23:45:00Z": {
    "number": "S7 7092",
@@ -28,14 +28,35 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-27T23:45:00Z",
-   "actual": "2026-12-28T00:25:00Z"
+   "actual": "2026-12-28T00:59:00Z"
+  },
+  "SU 1383|2026-12-28T01:50:00Z": {
+   "number": "SU 1383",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T01:50:00Z",
+   "actual": "2026-12-28T01:50:00Z"
+  },
+  "NF 986|2026-12-28T03:00:00Z": {
+   "number": "NF 986",
+   "airline": "Air Vanuatu",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "Mil Mi",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T03:00:00Z",
+   "actual": "2026-12-28T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-27T20:07:37Z",
   "2026-12-27T22:07:27Z",
-  "2026-12-28T00:07:28Z"
+  "2026-12-28T00:07:28Z",
+  "2026-12-28T02:07:34Z"
  ]
 }

@@ -1,10 +1,42 @@
 {
  "airport": "REN",
  "date": "2026-12-28",
- "flights": {},
+ "flights": {
+  "FV 6454|2026-12-28T01:25:00Z": {
+   "number": "FV 6454",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-28T01:25:00Z",
+   "actual": "2026-12-28T01:35:00Z"
+  },
+  "FV 6172|2026-12-28T01:05:00Z": {
+   "number": "FV 6172",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-28T01:05:00Z",
+   "actual": "2026-12-28T02:15:00Z"
+  },
+  "5N 232|2026-12-28T03:00:00Z": {
+   "number": "5N 232",
+   "airline": "Smartavia",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T03:00:00Z",
+   "actual": "2026-12-28T03:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-27T20:07:37Z",
   "2026-12-27T22:07:27Z",
-  "2026-12-28T00:07:28Z"
+  "2026-12-28T00:07:28Z",
+  "2026-12-28T02:07:34Z"
  ]
 }

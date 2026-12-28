@@ -1,10 +1,52 @@
 {
  "airport": "PEE",
  "date": "2026-12-28",
- "flights": {},
+ "flights": {
+  "DP 366|2026-12-28T01:10:00Z": {
+   "number": "DP 366",
+   "airline": "Pobeda",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-28T01:10:00Z",
+   "actual": "2026-12-28T01:20:00Z"
+  },
+  "FV 6582|2026-12-28T01:30:00Z": {
+   "number": "FV 6582",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus",
+   "status": "Departed",
+   "scheduled": "2026-12-28T01:30:00Z",
+   "actual": "2026-12-28T01:41:00Z"
+  },
+  "SU 1395|2026-12-28T02:20:00Z": {
+   "number": "SU 1395",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T02:20:00Z",
+   "actual": "2026-12-28T02:20:00Z"
+  },
+  "5N 584|2026-12-28T02:45:00Z": {
+   "number": "5N 584",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T02:45:00Z",
+   "actual": "2026-12-28T02:45:00Z"
+  }
+ },
  "fetched": [
   "2026-12-27T20:07:37Z",
   "2026-12-27T22:07:27Z",
-  "2026-12-28T00:07:28Z"
+  "2026-12-28T00:07:28Z",
+  "2026-12-28T02:07:34Z"
  ]
 }

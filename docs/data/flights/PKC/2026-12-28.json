@@ -28,9 +28,9 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Yak 40",
-   "status": "CheckIn",
+   "status": "Delayed",
    "scheduled": "2026-12-27T23:00:00Z",
-   "actual": "2026-12-27T23:00:00Z"
+   "actual": "2026-12-28T02:30:00Z"
   },
   "PTK 107|2026-12-27T23:30:00Z": {
    "number": "PTK 107",
@@ -41,6 +41,26 @@
    "status": "GateClosed",
    "scheduled": "2026-12-27T23:30:00Z",
    "actual": "2026-12-27T23:48:00Z"
+  },
+  "SU 1731|2026-12-28T01:25:00Z": {
+   "number": "SU 1731",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T01:25:00Z",
+   "actual": "2026-12-28T01:25:00Z"
+  },
+  "HZ 5639|2026-12-28T02:30:00Z": {
+   "number": "HZ 5639",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T02:30:00Z",
+   "actual": "2026-12-28T02:30:00Z"
   }
  },
  "fetched": [
@@ -50,6 +70,7 @@
   "2026-12-27T18:07:26Z",
   "2026-12-27T20:07:37Z",
   "2026-12-27T22:07:27Z",
-  "2026-12-28T00:07:28Z"
+  "2026-12-28T00:07:28Z",
+  "2026-12-28T02:07:34Z"
  ]
 }

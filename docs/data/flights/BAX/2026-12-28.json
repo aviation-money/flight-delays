@@ -17,10 +17,10 @@
    "airline": "Ural",
    "to": "DME",
    "to_name": "Moscow",
-   "model": "Airbus A321",
-   "status": "CheckIn",
+   "model": "Airbus A320-200",
+   "status": "Departed",
    "scheduled": "2026-12-28T00:30:00Z",
-   "actual": "2026-12-28T00:30:00Z"
+   "actual": "2026-12-28T00:45:00Z"
   },
   "S7 2602|2026-12-28T00:50:00Z": {
    "number": "S7 2602",
@@ -28,15 +28,56 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T00:50:00Z",
-   "actual": "2026-12-28T00:50:00Z"
+   "actual": "2026-12-28T01:18:00Z"
+  },
+  "SU 1537|2026-12-28T01:20:00Z": {
+   "number": "SU 1537",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-28T01:20:00Z",
+   "actual": "2026-12-28T01:27:00Z"
+  },
+  "N4 758|2026-12-28T02:05:00Z": {
+   "number": "N4 758",
+   "airline": "Nordwind",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-28T02:05:00Z",
+   "actual": "2026-12-28T02:05:00Z"
+  },
+  "DP 6532|2026-12-27T22:45:00Z": {
+   "number": "DP 6532",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-27T22:45:00Z",
+   "actual": "2026-12-28T02:35:00Z"
+  },
+  "SU 1431|2026-12-28T03:00:00Z": {
+   "number": "SU 1431",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T03:00:00Z",
+   "actual": "2026-12-28T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-27T18:07:26Z",
   "2026-12-27T20:07:37Z",
   "2026-12-27T22:07:27Z",
-  "2026-12-28T00:07:28Z"
+  "2026-12-28T00:07:28Z",
+  "2026-12-28T02:07:34Z"
  ]
 }

@@ -100,7 +100,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-27T20:35:00Z",
-   "actual": "2026-12-28T00:00:00Z"
+   "actual": "2026-12-28T00:25:00Z"
   },
   "S7 5204|2026-12-27T22:50:00Z": {
    "number": "S7 5204",
@@ -118,7 +118,7 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-27T23:05:00Z",
    "actual": "2026-12-27T23:25:00Z"
   },
@@ -140,7 +140,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-28T00:05:00Z",
-   "actual": "2026-12-28T00:05:00Z"
+   "actual": "2026-12-28T00:14:00Z"
   },
   "FV 6260|2026-12-28T00:20:00Z": {
    "number": "FV 6260",
@@ -150,7 +150,7 @@
    "model": "Boeing 777-300",
    "status": "Expected",
    "scheduled": "2026-12-28T00:20:00Z",
-   "actual": "2026-12-28T00:20:00Z"
+   "actual": "2026-12-28T00:31:00Z"
   },
   "U6 9986|2026-12-28T00:30:00Z": {
    "number": "U6 9986",
@@ -160,7 +160,7 @@
    "model": "Airbus A320",
    "status": "Expected",
    "scheduled": "2026-12-28T00:30:00Z",
-   "actual": "2026-12-28T00:30:00Z"
+   "actual": "2026-12-28T00:53:00Z"
   },
   "HZ 5680|2026-12-28T00:40:00Z": {
    "number": "HZ 5680",
@@ -170,7 +170,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-28T00:40:00Z",
-   "actual": "2026-12-28T00:40:00Z"
+   "actual": "2026-12-28T00:49:00Z"
   },
   "FV 5701|2026-12-28T01:00:00Z": {
    "number": "FV 5701",
@@ -180,7 +180,37 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-28T01:00:00Z",
-   "actual": "2026-12-28T01:00:00Z"
+   "actual": "2026-12-28T01:11:00Z"
+  },
+  "S7 6219|2026-12-28T02:20:00Z": {
+   "number": "S7 6219",
+   "airline": "S7",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-28T02:20:00Z",
+   "actual": "2026-12-28T02:20:00Z"
+  },
+  "SU 5805|2026-12-28T02:05:00Z": {
+   "number": "SU 5805",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A330-300",
+   "status": "Expected",
+   "scheduled": "2026-12-28T02:05:00Z",
+   "actual": "2026-12-28T02:40:00Z"
+  },
+  "EU 2718|2026-12-28T03:00:00Z": {
+   "number": "EU 2718",
+   "airline": "Chengdu",
+   "to": "HRB",
+   "to_name": "Harbin",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-28T03:00:00Z",
+   "actual": "2026-12-28T03:00:00Z"
   }
  },
  "fetched": [
@@ -189,6 +219,7 @@
   "2026-12-27T18:07:26Z",
   "2026-12-27T20:07:37Z",
   "2026-12-27T22:07:27Z",
-  "2026-12-28T00:07:28Z"
+  "2026-12-28T00:07:28Z",
+  "2026-12-28T02:07:34Z"
  ]
 }
