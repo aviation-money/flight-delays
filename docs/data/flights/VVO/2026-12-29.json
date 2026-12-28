@@ -90,7 +90,7 @@
    "model": "Airbus A320 NEO",
    "status": "Expected",
    "scheduled": "2026-12-28T20:15:00Z",
-   "actual": "2026-12-28T20:15:00Z"
+   "actual": "2026-12-28T20:27:00Z"
   },
   "S7 6241|2026-12-28T20:35:00Z": {
    "number": "S7 6241",
@@ -100,7 +100,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-28T20:35:00Z",
-   "actual": "2026-12-28T20:35:00Z"
+   "actual": "2026-12-28T20:41:00Z"
   },
   "FV 2461|2026-12-28T21:05:00Z": {
    "number": "FV 2461",
@@ -110,13 +110,64 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-28T21:05:00Z",
-   "actual": "2026-12-28T21:05:00Z"
+   "actual": "2026-12-28T21:23:00Z"
+  },
+  "S7 8933|2026-12-28T20:10:00Z": {
+   "number": "S7 8933",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-28T20:10:00Z",
+   "actual": "2026-12-28T20:21:00Z"
+  },
+  "S7 6404|2026-12-28T21:45:00Z": {
+   "number": "S7 6404",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-28T21:45:00Z",
+   "actual": "2026-12-28T21:47:00Z"
+  },
+  "HZ 5600|2026-12-28T22:00:00Z": {
+   "number": "HZ 5600",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-28T22:00:00Z",
+   "actual": "2026-12-28T22:00:00Z"
+  },
+  "U6 572|2026-12-28T22:20:00Z": {
+   "number": "U6 572",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-28T22:20:00Z",
+   "actual": "2026-12-28T22:30:00Z"
+  },
+  "S7 5204|2026-12-28T22:50:00Z": {
+   "number": "S7 5204",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-28T22:50:00Z",
+   "actual": "2026-12-28T22:50:00Z"
   }
  },
  "fetched": [
   "2026-12-28T14:07:29Z",
   "2026-12-28T16:07:31Z",
   "2026-12-28T18:07:29Z",
-  "2026-12-28T20:07:29Z"
+  "2026-12-28T20:07:29Z",
+  "2026-12-28T22:07:29Z"
  ]
 }

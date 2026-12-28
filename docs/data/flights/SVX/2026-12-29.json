@@ -8,9 +8,9 @@
    "to": "TOF",
    "to_name": "Tomsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T19:50:00Z",
-   "actual": "2026-12-28T19:50:00Z"
+   "actual": "2026-12-28T20:21:00Z"
   },
   "Y7 918|2026-12-28T20:45:00Z": {
    "number": "Y7 918",
@@ -18,9 +18,9 @@
    "to": "NSK",
    "to_name": "Norilsk",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T20:45:00Z",
-   "actual": "2026-12-28T20:45:00Z"
+   "actual": "2026-12-28T20:49:00Z"
   },
   "NE 437|2026-12-28T20:45:00Z": {
    "number": "NE 437",
@@ -28,12 +28,23 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Airbus A321",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-28T20:45:00Z",
-   "actual": "2026-12-28T21:00:00Z"
+   "actual": "2026-12-28T21:46:00Z"
+  },
+  "FZ 980|2026-12-28T21:20:00Z": {
+   "number": "FZ 980",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T21:20:00Z",
+   "actual": "2026-12-28T22:00:00Z"
   }
  },
  "fetched": [
-  "2026-12-28T20:07:29Z"
+  "2026-12-28T20:07:29Z",
+  "2026-12-28T22:07:29Z"
  ]
 }
