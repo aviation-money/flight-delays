@@ -35,12 +35,12 @@
   "DP 6945|2026-12-28T00:45:00Z": {
    "number": "DP 6945",
    "airline": "Pobeda",
-   "to": "AER",
+   "to": "Sochi",
    "to_name": "Sochi",
-   "model": "Boeing 737-800",
-   "status": "Delayed",
+   "model": null,
+   "status": "GateClosed",
    "scheduled": "2026-12-28T00:45:00Z",
-   "actual": "2026-12-28T06:50:00Z"
+   "actual": "2026-12-28T08:00:00Z"
   },
   "SU 1573|2026-12-28T02:00:00Z": {
    "number": "SU 1573",
@@ -78,9 +78,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Delayed",
    "scheduled": "2026-12-28T05:40:00Z",
-   "actual": "2026-12-28T05:40:00Z"
+   "actual": "2026-12-28T06:40:00Z"
   },
   "A4 6025|2026-12-28T04:30:00Z": {
    "number": "A4 6025",
@@ -88,9 +88,9 @@
    "to": "TLV",
    "to_name": "Tel Aviv Yafo",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T04:30:00Z",
-   "actual": "2026-12-28T06:00:00Z"
+   "actual": "2026-12-28T07:22:00Z"
   },
   "SU 1315|2026-12-28T06:45:00Z": {
    "number": "SU 1315",
@@ -98,9 +98,49 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T06:45:00Z",
    "actual": "2026-12-28T06:45:00Z"
+  },
+  "A4 6029|2026-12-28T07:20:00Z": {
+   "number": "A4 6029",
+   "airline": "Azimuth",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T07:20:00Z",
+   "actual": "2026-12-28T07:50:00Z"
+  },
+  "U6 206|2026-12-28T08:20:00Z": {
+   "number": "U6 206",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T08:20:00Z",
+   "actual": "2026-12-28T08:20:00Z"
+  },
+  "DP 6914|2026-12-28T08:40:00Z": {
+   "number": "DP 6914",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T08:40:00Z",
+   "actual": "2026-12-28T08:40:00Z"
+  },
+  "A4 6235|2026-12-28T08:50:00Z": {
+   "number": "A4 6235",
+   "airline": "Azimuth",
+   "to": "IJK",
+   "to_name": "Izhevsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T08:50:00Z",
+   "actual": "2026-12-28T08:50:00Z"
   }
  },
  "fetched": [
@@ -108,6 +148,7 @@
   "2026-12-28T00:07:28Z",
   "2026-12-28T02:07:34Z",
   "2026-12-28T04:07:26Z",
-  "2026-12-28T06:07:29Z"
+  "2026-12-28T06:07:29Z",
+  "2026-12-28T08:07:28Z"
  ]
 }

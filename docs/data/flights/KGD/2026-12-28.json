@@ -41,6 +41,56 @@
    "status": "Expected",
    "scheduled": "2026-12-28T06:45:00Z",
    "actual": "2026-12-28T06:45:00Z"
+  },
+  "SU 1001|2026-12-28T07:15:00Z": {
+   "number": "SU 1001",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-28T07:15:00Z",
+   "actual": "2026-12-28T07:22:00Z"
+  },
+  "FV 6324|2026-12-28T07:35:00Z": {
+   "number": "FV 6324",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-28T07:35:00Z",
+   "actual": "2026-12-28T07:45:00Z"
+  },
+  "U6 404|2026-12-28T08:20:00Z": {
+   "number": "U6 404",
+   "airline": "Ural",
+   "to": "Yekaterinburg",
+   "to_name": "Yekaterinburg",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-28T08:20:00Z",
+   "actual": "2026-12-28T08:20:00Z"
+  },
+  "N4 859|2026-12-28T08:35:00Z": {
+   "number": "N4 859",
+   "airline": "Nordwind",
+   "to": "GOJ",
+   "to_name": "Nizhniy Novgorod",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T08:35:00Z",
+   "actual": "2026-12-28T08:35:00Z"
+  },
+  "5N 506|2026-12-28T09:00:00Z": {
+   "number": "5N 506",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T09:00:00Z",
+   "actual": "2026-12-28T09:00:00Z"
   }
  },
  "fetched": [
@@ -48,6 +98,7 @@
   "2026-12-28T00:07:28Z",
   "2026-12-28T02:07:34Z",
   "2026-12-28T04:07:26Z",
-  "2026-12-28T06:07:29Z"
+  "2026-12-28T06:07:29Z",
+  "2026-12-28T08:07:28Z"
  ]
 }

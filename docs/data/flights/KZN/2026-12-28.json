@@ -98,9 +98,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T06:15:00Z",
-   "actual": "2026-12-28T06:15:00Z"
+   "actual": "2026-12-28T07:17:00Z"
   },
   "N4 412|2026-12-28T06:20:00Z": {
    "number": "N4 412",
@@ -110,7 +110,87 @@
    "model": "Boeing 737",
    "status": "CheckIn",
    "scheduled": "2026-12-28T06:20:00Z",
-   "actual": "2026-12-28T06:20:00Z"
+   "actual": "2026-12-28T08:05:00Z"
+  },
+  "FV 6594|2026-12-28T08:00:00Z": {
+   "number": "FV 6594",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T08:00:00Z",
+   "actual": "2026-12-28T08:00:00Z"
+  },
+  "N4 1015|2026-12-28T08:10:00Z": {
+   "number": "N4 1015",
+   "airline": "Nordwind",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T08:10:00Z",
+   "actual": "2026-12-28T08:10:00Z"
+  },
+  "EO 2733|2026-12-28T07:00:00Z": {
+   "number": "EO 2733",
+   "airline": "Pegas Fly",
+   "to": "MMK",
+   "to_name": "Murmansk",
+   "model": "Embraer 190",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T07:00:00Z",
+   "actual": "2026-12-28T08:10:00Z"
+  },
+  "DP 973|2026-12-28T07:10:00Z": {
+   "number": "DP 973",
+   "airline": "Pobeda",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T07:10:00Z",
+   "actual": "2026-12-28T08:15:00Z"
+  },
+  "N4 60|2026-12-28T08:20:00Z": {
+   "number": "N4 60",
+   "airline": "Nordwind",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-8KN",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T08:20:00Z",
+   "actual": "2026-12-28T08:20:00Z"
+  },
+  "N4 250|2026-12-28T06:30:00Z": {
+   "number": "N4 250",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-900",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T06:30:00Z",
+   "actual": "2026-12-28T08:30:00Z"
+  },
+  "N4 244|2026-12-28T08:50:00Z": {
+   "number": "N4 244",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T08:50:00Z",
+   "actual": "2026-12-28T08:50:00Z"
+  },
+  "SU 2867|2026-12-28T09:05:00Z": {
+   "number": "SU 2867",
+   "airline": "Aeroflot",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T09:05:00Z",
+   "actual": "2026-12-28T09:05:00Z"
   }
  },
  "fetched": [
@@ -118,6 +198,7 @@
   "2026-12-28T00:07:28Z",
   "2026-12-28T02:07:34Z",
   "2026-12-28T04:07:26Z",
-  "2026-12-28T06:07:29Z"
+  "2026-12-28T06:07:29Z",
+  "2026-12-28T08:07:28Z"
  ]
 }

@@ -20,7 +20,7 @@
    "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-28T03:05:00Z",
-   "actual": "2026-12-28T05:45:00Z"
+   "actual": "2026-12-28T06:08:00Z"
   },
   "S7 2572|2026-12-28T03:20:00Z": {
    "number": "S7 2572",
@@ -88,9 +88,9 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T06:40:00Z",
-   "actual": "2026-12-28T06:40:00Z"
+   "actual": "2026-12-28T06:43:00Z"
   },
   "YC 9715|2026-12-28T07:00:00Z": {
    "number": "YC 9715",
@@ -101,6 +101,36 @@
    "status": "Expected",
    "scheduled": "2026-12-28T07:00:00Z",
    "actual": "2026-12-28T07:00:00Z"
+  },
+  "UT 542|2026-12-28T07:30:00Z": {
+   "number": "UT 542",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-500",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T07:30:00Z",
+   "actual": "2026-12-28T07:30:00Z"
+  },
+  "YC 9715|2026-12-28T07:35:00Z": {
+   "number": "YC 9715",
+   "airline": "Yamal",
+   "to": "NOJ",
+   "to_name": "Noyabrsk",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-28T07:35:00Z",
+   "actual": "2026-12-28T07:35:00Z"
+  },
+  "FV 6818|2026-12-28T08:40:00Z": {
+   "number": "FV 6818",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T08:40:00Z",
+   "actual": "2026-12-28T08:40:00Z"
   }
  },
  "fetched": [
@@ -109,6 +139,7 @@
   "2026-12-28T00:07:28Z",
   "2026-12-28T02:07:34Z",
   "2026-12-28T04:07:26Z",
-  "2026-12-28T06:07:29Z"
+  "2026-12-28T06:07:29Z",
+  "2026-12-28T08:07:28Z"
  ]
 }

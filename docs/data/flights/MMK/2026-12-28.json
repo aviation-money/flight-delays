@@ -21,6 +21,46 @@
    "status": "Departed",
    "scheduled": "2026-12-28T06:00:00Z",
    "actual": "2026-12-28T06:03:00Z"
+  },
+  "DP 6854|2026-12-28T07:10:00Z": {
+   "number": "DP 6854",
+   "airline": "Pobeda",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Canceled",
+   "scheduled": "2026-12-28T07:10:00Z",
+   "actual": "2026-12-28T07:10:00Z"
+  },
+  "SU 1781|2026-12-28T07:10:00Z": {
+   "number": "SU 1781",
+   "airline": "Aeroflot",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T07:10:00Z",
+   "actual": "2026-12-28T07:55:00Z"
+  },
+  "D2 52|2026-12-28T08:00:00Z": {
+   "number": "D2 52",
+   "airline": "Severstal Aircompany",
+   "to": "ARH",
+   "to_name": "Arkhangelsk",
+   "model": "Bombardier CRJ200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T08:00:00Z",
+   "actual": "2026-12-28T08:00:00Z"
+  },
+  "EO 2294|2026-12-28T09:00:00Z": {
+   "number": "EO 2294",
+   "airline": "Pegas Fly",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Embraer 190",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T09:00:00Z",
+   "actual": "2026-12-28T09:00:00Z"
   }
  },
  "fetched": [
@@ -28,6 +68,7 @@
   "2026-12-28T00:07:28Z",
   "2026-12-28T02:07:34Z",
   "2026-12-28T04:07:26Z",
-  "2026-12-28T06:07:29Z"
+  "2026-12-28T06:07:29Z",
+  "2026-12-28T08:07:28Z"
  ]
 }

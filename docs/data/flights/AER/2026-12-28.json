@@ -18,9 +18,9 @@
    "to": "MCX",
    "to_name": "Makhachkala",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Boarding",
    "scheduled": "2026-12-27T22:35:00Z",
-   "actual": "2026-12-28T06:30:00Z"
+   "actual": "2026-12-28T08:05:00Z"
   },
   "SU 1133|2026-12-27T22:24:00Z": {
    "number": "SU 1133",
@@ -40,7 +40,7 @@
    "model": "Boeing 737-800",
    "status": "GateClosed",
    "scheduled": "2026-12-27T23:35:00Z",
-   "actual": "2026-12-28T06:30:00Z"
+   "actual": "2026-12-28T05:05:00Z"
   },
   "A4 3025|2026-12-28T06:30:00Z": {
    "number": "A4 3025",
@@ -48,9 +48,9 @@
    "to": "TLV",
    "to_name": "Tel Aviv Yafo",
    "model": null,
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-28T06:30:00Z",
-   "actual": "2026-12-28T06:30:00Z"
+   "actual": "2026-12-28T08:15:00Z"
   },
   "A4 6032|2026-12-28T06:30:00Z": {
    "number": "A4 6032",
@@ -58,9 +58,9 @@
    "to": "Min.Vody",
    "to_name": "Min.Vody",
    "model": null,
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-28T06:30:00Z",
-   "actual": "2026-12-28T06:30:00Z"
+   "actual": "2026-12-28T08:15:00Z"
   },
   "WZ 567|2026-12-28T07:00:00Z": {
    "number": "WZ 567",
@@ -68,9 +68,9 @@
    "to": "BUS",
    "to_name": "Batumi",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-28T07:00:00Z",
-   "actual": "2026-12-28T07:00:00Z"
+   "actual": "2026-12-28T08:15:00Z"
   },
   "WZ 557|2026-12-28T03:30:00Z": {
    "number": "WZ 557",
@@ -78,9 +78,39 @@
    "to": "TBS",
    "to_name": "Tbilisi",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-28T03:30:00Z",
-   "actual": "2026-12-28T07:00:00Z"
+   "actual": "2026-12-28T08:15:00Z"
+  },
+  "YC 886|2026-12-28T07:40:00Z": {
+   "number": "YC 886",
+   "airline": "Yamal",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T07:40:00Z",
+   "actual": "2026-12-28T08:10:00Z"
+  },
+  "FV 6605|2026-12-28T08:50:00Z": {
+   "number": "FV 6605",
+   "airline": "Rossiya",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-28T08:50:00Z",
+   "actual": "2026-12-28T08:50:00Z"
+  },
+  "FV 6201|2026-12-28T05:25:00Z": {
+   "number": "FV 6201",
+   "airline": "Rossiya",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-28T05:25:00Z",
+   "actual": "2026-12-28T09:00:00Z"
   }
  },
  "fetched": [
@@ -88,6 +118,7 @@
   "2026-12-28T00:07:28Z",
   "2026-12-28T02:07:34Z",
   "2026-12-28T04:07:26Z",
-  "2026-12-28T06:07:29Z"
+  "2026-12-28T06:07:29Z",
+  "2026-12-28T08:07:28Z"
  ]
 }

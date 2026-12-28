@@ -128,9 +128,9 @@
    "to": "KRR",
    "to_name": "Krasnodar",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T03:40:00Z",
-   "actual": "2026-12-28T07:05:00Z"
+   "actual": "2026-12-28T07:12:00Z"
   },
   "UT 103|2026-12-28T04:20:00Z": {
    "number": "UT 103",
@@ -151,6 +151,36 @@
    "status": "Departed",
    "scheduled": "2026-12-28T04:45:00Z",
    "actual": "2026-12-28T05:09:00Z"
+  },
+  "RT 456|2026-12-28T08:05:00Z": {
+   "number": "RT 456",
+   "airline": "Yuvtaero",
+   "to": "NBC",
+   "to_name": "Nizhnekamsk",
+   "model": "Bombardier CRJ200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T08:05:00Z",
+   "actual": "2026-12-28T08:05:00Z"
+  },
+  "UT 139|2026-12-28T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T08:25:00Z",
+   "actual": "2026-12-28T08:25:00Z"
+  },
+  "WZ 1018|2026-12-28T08:35:00Z": {
+   "number": "WZ 1018",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-28T08:35:00Z",
+   "actual": "2026-12-28T09:05:00Z"
   }
  },
  "fetched": [
@@ -159,6 +189,7 @@
   "2026-12-28T00:07:28Z",
   "2026-12-28T02:07:34Z",
   "2026-12-28T04:07:26Z",
-  "2026-12-28T06:07:29Z"
+  "2026-12-28T06:07:29Z",
+  "2026-12-28T08:07:28Z"
  ]
 }
