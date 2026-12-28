@@ -268,9 +268,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 747-400",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-28T07:05:00Z",
-   "actual": "2026-12-28T08:40:00Z"
+   "actual": "2026-12-28T09:10:00Z"
   },
   "НИ 469Д|2026-12-28T07:30:00Z": {
    "number": "НИ 469Д",
@@ -278,9 +278,9 @@
    "to": "Bogorodskoye",
    "to_name": "Bogorodskoye",
    "model": "LET L-410",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-28T07:30:00Z",
-   "actual": "2026-12-28T07:30:00Z"
+   "actual": "2026-12-28T08:22:00Z"
   },
   "FV 5756|2026-12-28T07:30:00Z": {
    "number": "FV 5756",
@@ -298,9 +298,59 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-28T09:00:00Z",
-   "actual": "2026-12-28T09:00:00Z"
+   "actual": "2026-12-28T09:10:00Z"
+  },
+  "HZ 5624|2026-12-28T09:15:00Z": {
+   "number": "HZ 5624",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-28T09:15:00Z",
+   "actual": "2026-12-28T09:20:00Z"
+  },
+  "HZ 5642|2026-12-28T09:25:00Z": {
+   "number": "HZ 5642",
+   "airline": "Aurora",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-28T09:25:00Z",
+   "actual": "2026-12-28T09:36:00Z"
+  },
+  "FV 5702|2026-12-28T10:30:00Z": {
+   "number": "FV 5702",
+   "airline": "Rossiya",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-28T10:30:00Z",
+   "actual": "2026-12-28T10:30:00Z"
+  },
+  "HZ 5456|2026-12-28T10:35:00Z": {
+   "number": "HZ 5456",
+   "airline": "Aurora",
+   "to": "Harbin",
+   "to_name": "Harbin",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-28T10:35:00Z",
+   "actual": "2026-12-28T10:35:00Z"
+  },
+  "S7 6220|2026-12-28T10:55:00Z": {
+   "number": "S7 6220",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "del2",
+   "status": "Expected",
+   "scheduled": "2026-12-28T10:55:00Z",
+   "actual": "2026-12-28T10:55:00Z"
   }
  },
  "fetched": [
@@ -313,6 +363,7 @@
   "2026-12-28T02:07:34Z",
   "2026-12-28T04:07:26Z",
   "2026-12-28T06:07:29Z",
-  "2026-12-28T08:07:28Z"
+  "2026-12-28T08:07:28Z",
+  "2026-12-28T10:07:44Z"
  ]
 }

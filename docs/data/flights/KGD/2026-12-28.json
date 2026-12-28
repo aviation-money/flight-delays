@@ -77,10 +77,10 @@
    "airline": "Nordwind",
    "to": "GOJ",
    "to_name": "Nizhniy Novgorod",
-   "model": "Boeing 737-800",
-   "status": "Boarding",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-28T08:35:00Z",
-   "actual": "2026-12-28T08:35:00Z"
+   "actual": "2026-12-28T08:34:00Z"
   },
   "5N 506|2026-12-28T09:00:00Z": {
    "number": "5N 506",
@@ -88,9 +88,119 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T09:00:00Z",
-   "actual": "2026-12-28T09:00:00Z"
+   "actual": "2026-12-28T09:07:00Z"
+  },
+  "U6 372|2026-12-28T10:00:00Z": {
+   "number": "U6 372",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T10:00:00Z",
+   "actual": "2026-12-28T10:00:00Z"
+  },
+  "FV 6310|2026-12-28T08:55:00Z": {
+   "number": "FV 6310",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-900",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T08:55:00Z",
+   "actual": "2026-12-28T10:30:00Z"
+  },
+  "N4 2104|2026-12-28T08:15:00Z": {
+   "number": "N4 2104",
+   "airline": "Nordwind",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T08:15:00Z",
+   "actual": "2026-12-28T10:35:00Z"
+  },
+  "5N 254|2026-12-28T10:40:00Z": {
+   "number": "5N 254",
+   "airline": "Smartavia",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T10:40:00Z",
+   "actual": "2026-12-28T10:40:00Z"
+  },
+  "FV 6326|2026-12-28T10:50:00Z": {
+   "number": "FV 6326",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T10:50:00Z",
+   "actual": "2026-12-28T10:50:00Z"
+  },
+  "U6 698|2026-12-28T10:55:00Z": {
+   "number": "U6 698",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T10:55:00Z",
+   "actual": "2026-12-28T10:55:00Z"
+  },
+  "FV 6152|2026-12-28T10:55:00Z": {
+   "number": "FV 6152",
+   "airline": "Rossiya",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T10:55:00Z",
+   "actual": "2026-12-28T10:55:00Z"
+  },
+  "B2 950|2026-12-28T11:00:00Z": {
+   "number": "B2 950",
+   "airline": "Belavia",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T11:00:00Z",
+   "actual": "2026-12-28T11:00:00Z"
+  },
+  "U6 392|2026-12-28T11:00:00Z": {
+   "number": "U6 392",
+   "airline": "Ural",
+   "to": "Saint Petersburg",
+   "to_name": "Saint Petersburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T11:00:00Z",
+   "actual": "2026-12-28T11:00:00Z"
+  },
+  "DP 530|2026-12-28T06:40:00Z": {
+   "number": "DP 530",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T06:40:00Z",
+   "actual": "2026-12-28T11:05:00Z"
+  },
+  "DP 6836|2026-12-28T08:15:00Z": {
+   "number": "DP 6836",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T08:15:00Z",
+   "actual": "2026-12-28T11:05:00Z"
   }
  },
  "fetched": [
@@ -99,6 +209,7 @@
   "2026-12-28T02:07:34Z",
   "2026-12-28T04:07:26Z",
   "2026-12-28T06:07:29Z",
-  "2026-12-28T08:07:28Z"
+  "2026-12-28T08:07:28Z",
+  "2026-12-28T10:07:44Z"
  ]
 }
