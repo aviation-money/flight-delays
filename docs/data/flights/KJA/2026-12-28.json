@@ -338,7 +338,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Canceled",
    "scheduled": "2026-12-28T12:25:00Z",
    "actual": null
   },
@@ -397,7 +397,7 @@
    "airline": "Rossiya",
    "to": "CEK",
    "to_name": "Chelyabinsk",
-   "model": "Sukhoi Superjet 100-95",
+   "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-28T14:40:00Z",
    "actual": null
@@ -421,6 +421,36 @@
    "status": "Expected",
    "scheduled": "2026-12-28T15:00:00Z",
    "actual": null
+  },
+  "FV 6623|2026-12-28T15:50:00Z": {
+   "number": "FV 6623",
+   "airline": "Rossiya",
+   "to": "SYX",
+   "to_name": "Sanya",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-28T15:50:00Z",
+   "actual": null
+  },
+  "FV 6795|2026-12-28T16:00:00Z": {
+   "number": "FV 6795",
+   "airline": "Rossiya",
+   "to": "BSZ",
+   "to_name": "Bishkek",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-28T16:00:00Z",
+   "actual": null
+  },
+  "SU 1489|2026-12-28T16:25:00Z": {
+   "number": "SU 1489",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-28T16:25:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -434,6 +464,7 @@
   "2026-12-28T08:07:28Z",
   "2026-12-28T10:07:44Z",
   "2026-12-28T12:07:47Z",
-  "2026-12-28T14:07:29Z"
+  "2026-12-28T14:07:29Z",
+  "2026-12-28T16:07:31Z"
  ]
 }
