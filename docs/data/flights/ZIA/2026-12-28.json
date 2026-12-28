@@ -88,9 +88,9 @@
    "to": "NQZ",
    "to_name": "Astana",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-28T11:55:00Z",
-   "actual": "2026-12-28T11:55:00Z"
+   "actual": "2026-12-28T12:20:00Z"
   },
   "B2 954|2026-12-28T12:35:00Z": {
    "number": "B2 954",
@@ -98,9 +98,19 @@
    "to": "MSQ",
    "to_name": "Minsk",
    "model": "Embraer 195",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-28T12:35:00Z",
-   "actual": "2026-12-28T12:35:00Z"
+   "actual": "2026-12-28T12:43:00Z"
+  },
+  "WZ 15|2026-12-28T14:40:00Z": {
+   "number": "WZ 15",
+   "airline": "Red Wings",
+   "to": "TLV",
+   "to_name": "Tel Aviv Yafo",
+   "model": "Tu-204",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T14:40:00Z",
+   "actual": "2026-12-28T14:40:00Z"
   }
  },
  "fetched": [
@@ -111,6 +121,7 @@
   "2026-12-28T06:07:29Z",
   "2026-12-28T08:07:28Z",
   "2026-12-28T10:07:44Z",
-  "2026-12-28T12:07:47Z"
+  "2026-12-28T12:07:47Z",
+  "2026-12-28T14:07:29Z"
  ]
 }
