@@ -27,7 +27,7 @@
    "airline": "flydubai",
    "to": "DXB",
    "to_name": "Dubai",
-   "model": "Boeing 737",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-28T00:30:00Z",
    "actual": "2026-12-28T00:48:00Z"
@@ -45,12 +45,12 @@
   "SU 1573|2026-12-28T02:00:00Z": {
    "number": "SU 1573",
    "airline": "Aeroflot",
-   "to": "Moscow",
+   "to": "SVO",
    "to_name": "Moscow",
-   "model": null,
-   "status": "GateClosed",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-12-28T02:00:00Z",
-   "actual": "2026-12-28T02:00:00Z"
+   "actual": "2026-12-28T02:13:00Z"
   },
   "A4 6217|2026-12-28T02:50:00Z": {
    "number": "A4 6217",
@@ -58,14 +58,25 @@
    "to": "AYT",
    "to_name": "Antalya",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T02:50:00Z",
-   "actual": "2026-12-28T02:50:00Z"
+   "actual": "2026-12-28T03:43:00Z"
+  },
+  "C6 450|2026-12-28T04:25:00Z": {
+   "number": "C6 450",
+   "airline": "Centrum Air",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T04:25:00Z",
+   "actual": "2026-12-28T04:25:00Z"
   }
  },
  "fetched": [
   "2026-12-27T22:07:27Z",
   "2026-12-28T00:07:28Z",
-  "2026-12-28T02:07:34Z"
+  "2026-12-28T02:07:34Z",
+  "2026-12-28T04:07:26Z"
  ]
 }

@@ -138,7 +138,7 @@
    "to": "YKS",
    "to_name": "Yakutsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-28T00:05:00Z",
    "actual": "2026-12-28T00:14:00Z"
   },
@@ -168,7 +168,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-28T00:40:00Z",
    "actual": "2026-12-28T00:49:00Z"
   },
@@ -178,7 +178,7 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-28T01:00:00Z",
    "actual": "2026-12-28T01:11:00Z"
   },
@@ -188,9 +188,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-28T02:20:00Z",
-   "actual": "2026-12-28T02:20:00Z"
+   "actual": "2026-12-28T02:28:00Z"
   },
   "SU 5805|2026-12-28T02:05:00Z": {
    "number": "SU 5805",
@@ -200,7 +200,7 @@
    "model": "Airbus A330-300",
    "status": "Expected",
    "scheduled": "2026-12-28T02:05:00Z",
-   "actual": "2026-12-28T02:40:00Z"
+   "actual": "2026-12-28T03:14:00Z"
   },
   "EU 2718|2026-12-28T03:00:00Z": {
    "number": "EU 2718",
@@ -210,7 +210,37 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2026-12-28T03:00:00Z",
-   "actual": "2026-12-28T03:00:00Z"
+   "actual": "2026-12-28T03:15:00Z"
+  },
+  "JS 272|2026-12-28T04:05:00Z": {
+   "number": "JS 272",
+   "airline": "Air Koryo",
+   "to": "FNJ",
+   "to_name": "Pyongyang-si",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-28T04:05:00Z",
+   "actual": "2026-12-28T04:05:00Z"
+  },
+  "IO 106|2026-12-28T03:55:00Z": {
+   "number": "IO 106",
+   "airline": "IrAero",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-28T03:55:00Z",
+   "actual": "2026-12-28T04:10:00Z"
+  },
+  "JS 372|2026-12-28T04:40:00Z": {
+   "number": "JS 372",
+   "airline": "Air Koryo",
+   "to": "FNJ",
+   "to_name": "Pyongyang-si",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-28T04:40:00Z",
+   "actual": "2026-12-28T04:40:00Z"
   }
  },
  "fetched": [
@@ -220,6 +250,7 @@
   "2026-12-27T20:07:37Z",
   "2026-12-27T22:07:27Z",
   "2026-12-28T00:07:28Z",
-  "2026-12-28T02:07:34Z"
+  "2026-12-28T02:07:34Z",
+  "2026-12-28T04:07:26Z"
  ]
 }

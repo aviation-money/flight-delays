@@ -157,10 +157,80 @@
    "airline": "Khabavia",
    "to": "BQG",
    "to_name": "Bogorodskoye",
-   "model": "An-24",
-   "status": "Expected",
+   "model": "LET L-410",
+   "status": "Departed",
    "scheduled": "2026-12-28T02:00:00Z",
-   "actual": "2026-12-28T02:00:00Z"
+   "actual": "2026-12-28T02:15:00Z"
+  },
+  "HZ 4000|2026-12-28T03:30:00Z": {
+   "number": "HZ 4000",
+   "airline": "Aurora",
+   "to": "EKS",
+   "to_name": "Shakhtersk",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Departed",
+   "scheduled": "2026-12-28T03:30:00Z",
+   "actual": "2026-12-28T03:44:00Z"
+  },
+  "HZ 4122|2026-12-28T03:40:00Z": {
+   "number": "HZ 4122",
+   "airline": "Aurora",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-28T03:40:00Z",
+   "actual": "2026-12-28T03:49:00Z"
+  },
+  "FV 5707|2026-12-28T03:50:00Z": {
+   "number": "FV 5707",
+   "airline": "Rossiya",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-28T03:50:00Z",
+   "actual": "2026-12-28T03:50:00Z"
+  },
+  "HZ 5628|2026-12-28T04:00:00Z": {
+   "number": "HZ 5628",
+   "airline": "Aurora",
+   "to": "Yuzhno-Sakhalinsk",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Canceled",
+   "scheduled": "2026-12-28T04:00:00Z",
+   "actual": "2026-12-28T04:00:00Z"
+  },
+  "HZ 4010|2026-12-28T04:30:00Z": {
+   "number": "HZ 4010",
+   "airline": "Aurora",
+   "to": "OHH",
+   "to_name": "Okha",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Expected",
+   "scheduled": "2026-12-28T04:30:00Z",
+   "actual": "2026-12-28T04:30:00Z"
+  },
+  "FV 2477|2026-12-28T04:45:00Z": {
+   "number": "FV 2477",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-28T04:45:00Z",
+   "actual": "2026-12-28T04:45:00Z"
+  },
+  "S7 6523|2026-12-28T05:00:00Z": {
+   "number": "S7 6523",
+   "airline": "S7",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "del2",
+   "status": "Expected",
+   "scheduled": "2026-12-28T05:00:00Z",
+   "actual": "2026-12-28T05:00:00Z"
   }
  },
  "fetched": [
@@ -170,6 +240,7 @@
   "2026-12-27T20:07:37Z",
   "2026-12-27T22:07:27Z",
   "2026-12-28T00:07:28Z",
-  "2026-12-28T02:07:34Z"
+  "2026-12-28T02:07:34Z",
+  "2026-12-28T04:07:26Z"
  ]
 }

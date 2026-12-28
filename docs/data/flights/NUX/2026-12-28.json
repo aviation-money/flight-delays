@@ -8,9 +8,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T02:50:00Z",
-   "actual": "2026-12-28T02:50:00Z"
+   "actual": "2026-12-28T03:14:00Z"
   },
   "YC 189|2026-12-28T03:05:00Z": {
    "number": "YC 189",
@@ -18,15 +18,46 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T03:05:00Z",
-   "actual": "2026-12-28T03:05:00Z"
+   "actual": "2026-12-28T03:50:00Z"
+  },
+  "S7 2572|2026-12-28T03:20:00Z": {
+   "number": "S7 2572",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-28T03:20:00Z",
+   "actual": "2026-12-28T03:37:00Z"
+  },
+  "WZ 5505|2026-12-28T03:35:00Z": {
+   "number": "WZ 5505",
+   "airline": "Red Wings",
+   "to": "NBC",
+   "to_name": "Nizhnekamsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-28T03:35:00Z",
+   "actual": "2026-12-28T03:46:00Z"
+  },
+  "WZ 1082|2026-12-28T03:50:00Z": {
+   "number": "WZ 1082",
+   "airline": "Red Wings",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T03:50:00Z",
+   "actual": "2026-12-28T04:00:00Z"
   }
  },
  "fetched": [
   "2026-12-27T20:07:37Z",
   "2026-12-27T22:07:27Z",
   "2026-12-28T00:07:28Z",
-  "2026-12-28T02:07:34Z"
+  "2026-12-28T02:07:34Z",
+  "2026-12-28T04:07:26Z"
  ]
 }

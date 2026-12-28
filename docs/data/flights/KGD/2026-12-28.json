@@ -1,10 +1,42 @@
 {
  "airport": "KGD",
  "date": "2026-12-28",
- "flights": {},
+ "flights": {
+  "SU 1009|2026-12-28T04:10:00Z": {
+   "number": "SU 1009",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T04:10:00Z",
+   "actual": "2026-12-28T04:10:00Z"
+  },
+  "5N 252|2026-12-28T04:35:00Z": {
+   "number": "5N 252",
+   "airline": "Smartavia",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T04:35:00Z",
+   "actual": "2026-12-28T04:35:00Z"
+  },
+  "SM 926|2026-12-28T05:05:00Z": {
+   "number": "SM 926",
+   "airline": "Air Cairo",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T05:05:00Z",
+   "actual": "2026-12-28T05:05:00Z"
+  }
+ },
  "fetched": [
   "2026-12-27T22:07:27Z",
   "2026-12-28T00:07:28Z",
-  "2026-12-28T02:07:34Z"
+  "2026-12-28T02:07:34Z",
+  "2026-12-28T04:07:26Z"
  ]
 }

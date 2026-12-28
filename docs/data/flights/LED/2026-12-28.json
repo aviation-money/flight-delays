@@ -258,9 +258,9 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Airbus A320 NEO",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T02:30:00Z",
-   "actual": "2026-12-28T02:30:00Z"
+   "actual": "2026-12-28T02:59:00Z"
   },
   "FV 6011|2026-12-28T03:00:00Z": {
    "number": "FV 6011",
@@ -268,9 +268,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T03:00:00Z",
-   "actual": "2026-12-28T03:00:00Z"
+   "actual": "2026-12-28T02:59:00Z"
   },
   "FV 6810|2026-12-28T03:00:00Z": {
    "number": "FV 6810",
@@ -278,14 +278,215 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T03:00:00Z",
-   "actual": "2026-12-28T03:00:00Z"
+   "actual": "2026-12-28T02:51:00Z"
+  },
+  "VF 5094|2026-12-28T03:15:00Z": {
+   "number": "VF 5094",
+   "airline": "AJet",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-28T03:15:00Z",
+   "actual": "2026-12-28T03:08:00Z"
+  },
+  "YC 849|2026-12-28T03:50:00Z": {
+   "number": "YC 849",
+   "airline": "Yamal",
+   "to": "NOJ",
+   "to_name": "Noyabrsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-28T03:50:00Z",
+   "actual": "2026-12-28T03:55:00Z"
+  },
+  "FV 6806|2026-12-28T04:00:00Z": {
+   "number": "FV 6806",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-28T04:00:00Z",
+   "actual": "2026-12-28T03:56:00Z"
+  },
+  "FV 6051|2026-12-28T04:00:00Z": {
+   "number": "FV 6051",
+   "airline": "Rossiya",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-28T04:00:00Z",
+   "actual": "2026-12-28T03:56:00Z"
+  },
+  "TK 406|2026-12-28T03:25:00Z": {
+   "number": "TK 406",
+   "airline": "Turkish",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T03:25:00Z",
+   "actual": "2026-12-28T04:00:00Z"
+  },
+  "7R 241|2026-12-28T04:20:00Z": {
+   "number": "7R 241",
+   "airline": "RusLine",
+   "to": "NNM",
+   "to_name": "Naryan Mar",
+   "model": "Canadair CRJ 200",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T04:20:00Z",
+   "actual": "2026-12-28T04:20:00Z"
+  },
+  "FV 6808|2026-12-28T04:25:00Z": {
+   "number": "FV 6808",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T04:25:00Z",
+   "actual": "2026-12-28T04:25:00Z"
+  },
+  "FV 6587|2026-12-28T04:25:00Z": {
+   "number": "FV 6587",
+   "airline": "Rossiya",
+   "to": "SCW",
+   "to_name": "Syktyvkar",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T04:25:00Z",
+   "actual": "2026-12-28T04:25:00Z"
+  },
+  "FV 6231|2026-12-28T04:35:00Z": {
+   "number": "FV 6231",
+   "airline": "Rossiya",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T04:35:00Z",
+   "actual": "2026-12-28T04:35:00Z"
+  },
+  "FV 6323|2026-12-28T04:45:00Z": {
+   "number": "FV 6323",
+   "airline": "Rossiya",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T04:45:00Z",
+   "actual": "2026-12-28T04:45:00Z"
+  },
+  "FV 6303|2026-12-28T04:45:00Z": {
+   "number": "FV 6303",
+   "airline": "Rossiya",
+   "to": "ARH",
+   "to_name": "Arkhangelsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T04:45:00Z",
+   "actual": "2026-12-28T04:45:00Z"
+  },
+  "FV 6475|2026-12-28T04:50:00Z": {
+   "number": "FV 6475",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T04:50:00Z",
+   "actual": "2026-12-28T04:50:00Z"
+  },
+  "EO 269|2026-12-28T04:55:00Z": {
+   "number": "EO 269",
+   "airline": "Pegas Fly",
+   "to": "OSW",
+   "to_name": "Orsk",
+   "model": "Embraer 190",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T04:55:00Z",
+   "actual": "2026-12-28T04:55:00Z"
+  },
+  "FV 6593|2026-12-28T04:55:00Z": {
+   "number": "FV 6593",
+   "airline": "Rossiya",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T04:55:00Z",
+   "actual": "2026-12-28T04:55:00Z"
+  },
+  "FV 6952|2026-12-28T05:00:00Z": {
+   "number": "FV 6952",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T05:00:00Z",
+   "actual": "2026-12-28T05:00:00Z"
+  },
+  "FV 6003|2026-12-28T05:00:00Z": {
+   "number": "FV 6003",
+   "airline": "Rossiya",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T05:00:00Z",
+   "actual": "2026-12-28T05:00:00Z"
+  },
+  "7R 249|2026-12-28T05:00:00Z": {
+   "number": "7R 249",
+   "airline": "RusLine",
+   "to": "IAR",
+   "to_name": "Yaroslavl",
+   "model": "Canadair CRJ 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T05:00:00Z",
+   "actual": "2026-12-28T05:00:00Z"
+  },
+  "FV 6133|2026-12-28T05:00:00Z": {
+   "number": "FV 6133",
+   "airline": "Rossiya",
+   "to": "GRV",
+   "to_name": "Grozny",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T05:00:00Z",
+   "actual": "2026-12-28T05:00:00Z"
+  },
+  "N4 243|2026-12-28T05:00:00Z": {
+   "number": "N4 243",
+   "airline": "Nordwind",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-8KN",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T05:00:00Z",
+   "actual": "2026-12-28T05:00:00Z"
+  },
+  "D2 323|2026-12-28T05:00:00Z": {
+   "number": "D2 323",
+   "airline": "Severstal Aircompany",
+   "to": "UCT",
+   "to_name": "Ukhta",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T05:00:00Z",
+   "actual": "2026-12-28T05:00:00Z"
   }
  },
  "fetched": [
   "2026-12-27T22:07:27Z",
   "2026-12-28T00:07:28Z",
-  "2026-12-28T02:07:34Z"
+  "2026-12-28T02:07:34Z",
+  "2026-12-28T04:07:26Z"
  ]
 }

@@ -61,11 +61,62 @@
    "status": "Departed",
    "scheduled": "2026-12-28T00:35:00Z",
    "actual": "2026-12-28T00:59:00Z"
+  },
+  "HH 704|2026-12-28T04:00:00Z": {
+   "number": "HH 704",
+   "airline": "Taban",
+   "to": "FEG",
+   "to_name": "Fergana",
+   "model": "Airbus A321-200 (Sharklets)",
+   "status": "GateClosed",
+   "scheduled": "2026-12-28T04:00:00Z",
+   "actual": "2026-12-28T04:00:00Z"
+  },
+  "U6 2611|2026-12-28T04:00:00Z": {
+   "number": "U6 2611",
+   "airline": "Ural",
+   "to": "NMA",
+   "to_name": "Namangan",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T04:00:00Z",
+   "actual": "2026-12-28T04:00:00Z"
+  },
+  "U6 279|2026-12-28T04:05:00Z": {
+   "number": "U6 279",
+   "airline": "Ural",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A320-200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T04:05:00Z",
+   "actual": "2026-12-28T04:05:00Z"
+  },
+  "U6 6001|2026-12-28T04:35:00Z": {
+   "number": "U6 6001",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320-200",
+   "status": "Boarding",
+   "scheduled": "2026-12-28T04:35:00Z",
+   "actual": "2026-12-28T04:35:00Z"
+  },
+  "U6 427|2026-12-28T05:00:00Z": {
+   "number": "U6 427",
+   "airline": "Ural",
+   "to": "GRV",
+   "to_name": "Grozny",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-28T05:00:00Z",
+   "actual": "2026-12-28T05:00:00Z"
   }
  },
  "fetched": [
   "2026-12-27T22:07:27Z",
   "2026-12-28T00:07:28Z",
-  "2026-12-28T02:07:34Z"
+  "2026-12-28T02:07:34Z",
+  "2026-12-28T04:07:26Z"
  ]
 }

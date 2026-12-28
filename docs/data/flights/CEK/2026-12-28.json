@@ -8,9 +8,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-28T01:20:00Z",
-   "actual": "2026-12-28T01:50:00Z"
+   "actual": "2026-12-28T02:04:00Z"
   },
   "DP 6568|2026-12-28T00:30:00Z": {
    "number": "DP 6568",
@@ -18,19 +18,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-28T00:30:00Z",
-   "actual": "2026-12-28T02:20:00Z"
+   "actual": "2026-12-28T02:45:00Z"
   },
   "DP 745|2026-12-28T00:30:00Z": {
    "number": "DP 745",
    "airline": "Pobeda",
    "to": "IST",
    "to_name": "Istanbul",
-   "model": "Boeing 737",
-   "status": "Expected",
+   "model": "Boeing 737-800",
+   "status": "Departed",
    "scheduled": "2026-12-28T00:30:00Z",
-   "actual": "2026-12-28T02:25:00Z"
+   "actual": "2026-12-28T02:40:00Z"
   },
   "DP 550|2026-12-28T00:40:00Z": {
    "number": "DP 550",
@@ -38,9 +38,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-28T00:40:00Z",
-   "actual": "2026-12-28T02:25:00Z"
+   "actual": "2026-12-28T03:32:00Z"
   },
   "FV 6224|2026-12-28T01:05:00Z": {
    "number": "FV 6224",
@@ -48,9 +48,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-28T01:05:00Z",
-   "actual": "2026-12-28T02:35:00Z"
+   "actual": "2026-12-28T03:15:00Z"
   },
   "DP 6570|2026-12-28T01:00:00Z": {
    "number": "DP 6570",
@@ -58,9 +58,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T01:00:00Z",
-   "actual": "2026-12-28T02:45:00Z"
+   "actual": "2026-12-28T03:21:00Z"
   },
   "5N 528|2026-12-28T03:00:00Z": {
    "number": "5N 528",
@@ -68,15 +68,26 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-28T03:00:00Z",
-   "actual": "2026-12-28T03:00:00Z"
+   "actual": "2026-12-28T03:19:00Z"
+  },
+  "DP 1550|2026-12-28T01:40:00Z": {
+   "number": "DP 1550",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-28T01:40:00Z",
+   "actual": "2026-12-28T04:30:00Z"
   }
  },
  "fetched": [
   "2026-12-27T20:07:37Z",
   "2026-12-27T22:07:27Z",
   "2026-12-28T00:07:28Z",
-  "2026-12-28T02:07:34Z"
+  "2026-12-28T02:07:34Z",
+  "2026-12-28T04:07:26Z"
  ]
 }
