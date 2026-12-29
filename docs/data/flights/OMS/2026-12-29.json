@@ -158,19 +158,39 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T10:55:00Z",
-   "actual": "2026-12-29T10:55:00Z"
+   "actual": "2026-12-29T11:06:00Z"
   },
   "SU 1689|2026-12-29T11:05:00Z": {
    "number": "SU 1689",
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
-   "status": "Expected",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2026-12-29T11:05:00Z",
-   "actual": "2026-12-29T11:05:00Z"
+   "actual": "2026-12-29T11:42:00Z"
+  },
+  "N4 2128|2026-12-29T12:25:00Z": {
+   "number": "N4 2128",
+   "airline": "Nordwind",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-29T12:25:00Z",
+   "actual": "2026-12-29T12:25:00Z"
+  },
+  "S7 5346|2026-12-29T13:05:00Z": {
+   "number": "S7 5346",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "EMB170",
+   "status": "Expected",
+   "scheduled": "2026-12-29T13:05:00Z",
+   "actual": "2026-12-29T13:05:00Z"
   }
  },
  "fetched": [
@@ -182,6 +202,7 @@
   "2026-12-29T04:07:28Z",
   "2026-12-29T06:07:28Z",
   "2026-12-29T08:07:29Z",
-  "2026-12-29T10:07:40Z"
+  "2026-12-29T10:07:40Z",
+  "2026-12-29T12:07:30Z"
  ]
 }

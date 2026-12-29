@@ -238,9 +238,19 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-29T10:10:00Z",
    "actual": "2026-12-29T10:10:00Z"
+  },
+  "UT 464|2026-12-29T13:00:00Z": {
+   "number": "UT 464",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T13:00:00Z",
+   "actual": "2026-12-29T13:00:00Z"
   }
  },
  "fetched": [
@@ -251,6 +261,7 @@
   "2026-12-29T04:07:28Z",
   "2026-12-29T06:07:28Z",
   "2026-12-29T08:07:29Z",
-  "2026-12-29T10:07:40Z"
+  "2026-12-29T10:07:40Z",
+  "2026-12-29T12:07:30Z"
  ]
 }

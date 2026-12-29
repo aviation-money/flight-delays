@@ -88,9 +88,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-29T07:30:00Z",
-   "actual": "2026-12-29T10:30:00Z"
+   "actual": "2026-12-29T10:37:00Z"
   },
   "YAL 25163|2026-12-29T09:00:00Z": {
    "number": "YAL 25163",
@@ -121,6 +121,16 @@
    "status": "Expected",
    "scheduled": "2026-12-29T10:00:00Z",
    "actual": "2026-12-29T10:00:00Z"
+  },
+  "YC 146|2026-12-29T11:45:00Z": {
+   "number": "YC 146",
+   "airline": "Yamal",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-29T11:45:00Z",
+   "actual": "2026-12-29T12:10:00Z"
   }
  },
  "fetched": [
@@ -131,6 +141,7 @@
   "2026-12-29T04:07:28Z",
   "2026-12-29T06:07:28Z",
   "2026-12-29T08:07:29Z",
-  "2026-12-29T10:07:40Z"
+  "2026-12-29T10:07:40Z",
+  "2026-12-29T12:07:30Z"
  ]
 }

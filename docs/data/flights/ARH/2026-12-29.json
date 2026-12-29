@@ -58,9 +58,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-29T10:00:00Z",
-   "actual": "2026-12-29T10:00:00Z"
+   "actual": "2026-12-29T10:36:00Z"
   },
   "D2 53|2026-12-29T10:30:00Z": {
    "number": "D2 53",
@@ -68,9 +68,29 @@
    "to": "MMK",
    "to_name": "Murmansk",
    "model": "CRJ200LR",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-29T10:30:00Z",
-   "actual": "2026-12-29T10:30:00Z"
+   "actual": "2026-12-29T11:01:00Z"
+  },
+  "5N 218|2026-12-29T12:00:00Z": {
+   "number": "5N 218",
+   "airline": "Smartavia",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T12:00:00Z",
+   "actual": "2026-12-29T12:00:00Z"
+  },
+  "5N 145|2026-12-29T12:55:00Z": {
+   "number": "5N 145",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T12:55:00Z",
+   "actual": "2026-12-29T12:55:00Z"
   }
  },
  "fetched": [
@@ -80,6 +100,7 @@
   "2026-12-29T04:07:28Z",
   "2026-12-29T06:07:28Z",
   "2026-12-29T08:07:29Z",
-  "2026-12-29T10:07:40Z"
+  "2026-12-29T10:07:40Z",
+  "2026-12-29T12:07:30Z"
  ]
 }

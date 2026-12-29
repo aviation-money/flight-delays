@@ -190,7 +190,7 @@
    "model": "ATR 72",
    "status": "CheckIn",
    "scheduled": "2026-12-29T07:10:00Z",
-   "actual": "2026-12-29T11:00:00Z"
+   "actual": "2026-12-29T13:00:00Z"
   },
   "N4 2938|2026-12-29T08:40:00Z": {
    "number": "N4 2938",
@@ -208,9 +208,29 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T10:00:00Z",
-   "actual": "2026-12-29T10:00:00Z"
+   "actual": "2026-12-29T10:03:00Z"
+  },
+  "FV 6842|2026-12-29T11:15:00Z": {
+   "number": "FV 6842",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-29T11:15:00Z",
+   "actual": "2026-12-29T11:21:00Z"
+  },
+  "UT 296|2026-12-29T13:00:00Z": {
+   "number": "UT 296",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T13:00:00Z",
+   "actual": "2026-12-29T13:00:00Z"
   }
  },
  "fetched": [
@@ -221,6 +241,7 @@
   "2026-12-29T04:07:28Z",
   "2026-12-29T06:07:28Z",
   "2026-12-29T08:07:29Z",
-  "2026-12-29T10:07:40Z"
+  "2026-12-29T10:07:40Z",
+  "2026-12-29T12:07:30Z"
  ]
 }
