@@ -1,8 +1,20 @@
 {
  "airport": "YKS",
  "date": "2026-12-30",
- "flights": {},
+ "flights": {
+  "R3 501|2026-12-29T18:20:00Z": {
+   "number": "R3 501",
+   "airline": "Yakutia",
+   "to": "Kharbin",
+   "to_name": "Kharbin",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-29T18:20:00Z",
+   "actual": "2026-12-29T18:20:00Z"
+  }
+ },
  "fetched": [
-  "2026-12-29T16:07:27Z"
+  "2026-12-29T16:07:27Z",
+  "2026-12-29T18:07:45Z"
  ]
 }

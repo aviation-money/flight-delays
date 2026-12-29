@@ -228,9 +228,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-29T12:45:00Z",
-   "actual": "2026-12-29T16:45:00Z"
+   "actual": "2026-12-29T18:00:00Z"
   },
   "DP 588|2026-12-29T12:50:00Z": {
    "number": "DP 588",
@@ -305,10 +305,10 @@
   "FV 6314|2026-12-29T16:40:00Z": {
    "number": "FV 6314",
    "airline": "Rossiya",
-   "to": "Moscow",
+   "to": "SVO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Canceled",
    "scheduled": "2026-12-29T16:40:00Z",
    "actual": "2026-12-29T16:40:00Z"
   },
@@ -371,6 +371,26 @@
    "status": "Expected",
    "scheduled": "2026-12-29T17:05:00Z",
    "actual": null
+  },
+  "SU 1011|2026-12-29T17:15:00Z": {
+   "number": "SU 1011",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T17:15:00Z",
+   "actual": "2026-12-29T17:15:00Z"
+  },
+  "FV 6334|2026-12-29T13:10:00Z": {
+   "number": "FV 6334",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-29T13:10:00Z",
+   "actual": "2026-12-29T18:00:00Z"
   }
  },
  "fetched": [
@@ -383,6 +403,7 @@
   "2026-12-29T10:07:40Z",
   "2026-12-29T12:07:30Z",
   "2026-12-29T14:07:42Z",
-  "2026-12-29T16:07:27Z"
+  "2026-12-29T16:07:27Z",
+  "2026-12-29T18:07:45Z"
  ]
 }

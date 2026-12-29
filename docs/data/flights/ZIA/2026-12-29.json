@@ -148,9 +148,9 @@
    "to": "TLV",
    "to_name": "Tel Aviv Yafo",
    "model": "Tu-204",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-29T14:40:00Z",
-   "actual": "2026-12-29T15:40:00Z"
+   "actual": "2026-12-29T16:48:00Z"
   },
   "U6 2461|2026-12-29T15:10:00Z": {
    "number": "U6 2461",
@@ -160,7 +160,7 @@
    "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-12-29T15:10:00Z",
-   "actual": "2026-12-29T15:44:00Z"
+   "actual": "2026-12-29T15:55:00Z"
   },
   "U6 2447|2026-12-29T16:00:00Z": {
    "number": "U6 2447",
@@ -168,9 +168,19 @@
    "to": "OSS",
    "to_name": "Osh",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-29T16:00:00Z",
-   "actual": "2026-12-29T16:00:00Z"
+   "actual": "2026-12-29T17:15:00Z"
+  },
+  "U6 2441|2026-12-29T18:25:00Z": {
+   "number": "U6 2441",
+   "airline": "Ural",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T18:25:00Z",
+   "actual": "2026-12-29T18:25:00Z"
   }
  },
  "fetched": [
@@ -183,6 +193,7 @@
   "2026-12-29T10:07:40Z",
   "2026-12-29T12:07:30Z",
   "2026-12-29T14:07:42Z",
-  "2026-12-29T16:07:27Z"
+  "2026-12-29T16:07:27Z",
+  "2026-12-29T18:07:45Z"
  ]
 }

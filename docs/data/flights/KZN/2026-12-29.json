@@ -348,9 +348,9 @@
    "to": "REN",
    "to_name": "Orenburg",
    "model": "Canadair CRJ 200",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-29T16:20:00Z",
-   "actual": "2026-12-29T16:20:00Z"
+   "actual": "2026-12-29T16:27:00Z"
   },
   "SU 1781|2026-12-29T16:50:00Z": {
    "number": "SU 1781",
@@ -358,9 +358,59 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320 (Sharklets)",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-29T16:50:00Z",
-   "actual": "2026-12-29T16:50:00Z"
+   "actual": "2026-12-29T17:19:00Z"
+  },
+  "3F 3386|2026-12-29T17:30:00Z": {
+   "number": "3F 3386",
+   "airline": "FlyOne Armenia",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-29T17:30:00Z",
+   "actual": "2026-12-29T17:22:00Z"
+  },
+  "SU 1195|2026-12-29T17:35:00Z": {
+   "number": "SU 1195",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-29T17:35:00Z",
+   "actual": "2026-12-29T18:10:00Z"
+  },
+  "FV 6384|2026-12-29T15:20:00Z": {
+   "number": "FV 6384",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T15:20:00Z",
+   "actual": "2026-12-29T18:40:00Z"
+  },
+  "S7 7038|2026-12-29T18:30:00Z": {
+   "number": "S7 7038",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T18:30:00Z",
+   "actual": "2026-12-29T18:50:00Z"
+  },
+  "FV 6596|2026-12-29T18:20:00Z": {
+   "number": "FV 6596",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T18:20:00Z",
+   "actual": "2026-12-29T18:50:00Z"
   }
  },
  "fetched": [
@@ -373,6 +423,7 @@
   "2026-12-29T10:07:40Z",
   "2026-12-29T12:07:30Z",
   "2026-12-29T14:07:42Z",
-  "2026-12-29T16:07:27Z"
+  "2026-12-29T16:07:27Z",
+  "2026-12-29T18:07:45Z"
  ]
 }
