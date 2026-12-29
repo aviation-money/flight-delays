@@ -338,9 +338,29 @@
    "to": "ASF",
    "to_name": "Astrakhan",
    "model": "Embraer 190",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-29T14:15:00Z",
-   "actual": "2026-12-29T14:35:00Z"
+   "actual": "2026-12-29T14:54:00Z"
+  },
+  "RT 641|2026-12-29T16:20:00Z": {
+   "number": "RT 641",
+   "airline": "UVT Aero",
+   "to": "REN",
+   "to_name": "Orenburg",
+   "model": "Canadair CRJ 200",
+   "status": "Boarding",
+   "scheduled": "2026-12-29T16:20:00Z",
+   "actual": "2026-12-29T16:20:00Z"
+  },
+  "SU 1781|2026-12-29T16:50:00Z": {
+   "number": "SU 1781",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T16:50:00Z",
+   "actual": "2026-12-29T16:50:00Z"
   }
  },
  "fetched": [
@@ -352,6 +372,7 @@
   "2026-12-29T08:07:29Z",
   "2026-12-29T10:07:40Z",
   "2026-12-29T12:07:30Z",
-  "2026-12-29T14:07:42Z"
+  "2026-12-29T14:07:42Z",
+  "2026-12-29T16:07:27Z"
  ]
 }

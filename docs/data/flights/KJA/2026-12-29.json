@@ -441,6 +441,46 @@
    "status": "Departed",
    "scheduled": "2026-12-29T15:00:00Z",
    "actual": null
+  },
+  "VJ 6875|2026-12-29T15:30:00Z": {
+   "number": "VJ 6875",
+   "airline": "VietJetAir",
+   "to": "Kamran",
+   "to_name": "Kamran",
+   "model": "Airbus A330-300",
+   "status": "Unknown",
+   "scheduled": "2026-12-29T15:30:00Z",
+   "actual": null
+  },
+  "HZ 5645|2026-12-29T16:05:00Z": {
+   "number": "HZ 5645",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-29T16:05:00Z",
+   "actual": null
+  },
+  "HZ 5641|2026-12-29T16:10:00Z": {
+   "number": "HZ 5641",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-29T16:10:00Z",
+   "actual": null
+  },
+  "SU 1489|2026-12-29T16:25:00Z": {
+   "number": "SU 1489",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-29T16:25:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -454,6 +494,7 @@
   "2026-12-29T08:07:29Z",
   "2026-12-29T10:07:40Z",
   "2026-12-29T12:07:30Z",
-  "2026-12-29T14:07:42Z"
+  "2026-12-29T14:07:42Z",
+  "2026-12-29T16:07:27Z"
  ]
 }
