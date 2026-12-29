@@ -308,7 +308,7 @@
    "to": "PEK",
    "to_name": "Beijing",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T06:45:00Z",
    "actual": "2026-12-29T06:46:00Z"
   },
@@ -330,7 +330,7 @@
    "model": "Airbus A320",
    "status": "Expected",
    "scheduled": "2026-12-29T08:20:00Z",
-   "actual": "2026-12-29T08:20:00Z"
+   "actual": "2026-12-29T08:28:00Z"
   },
   "S7 6207|2026-12-29T08:30:00Z": {
    "number": "S7 6207",
@@ -340,7 +340,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-29T08:30:00Z",
-   "actual": "2026-12-29T08:30:00Z"
+   "actual": "2026-12-29T08:39:00Z"
   },
   "FV 2446|2026-12-29T08:55:00Z": {
    "number": "FV 2446",
@@ -350,7 +350,17 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2026-12-29T08:55:00Z",
-   "actual": "2026-12-29T08:55:00Z"
+   "actual": "2026-12-29T08:58:00Z"
+  },
+  "HZ 5644|2026-12-29T09:40:00Z": {
+   "number": "HZ 5644",
+   "airline": "Aurora",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-29T09:40:00Z",
+   "actual": "2026-12-29T09:49:00Z"
   }
  },
  "fetched": [
@@ -363,6 +373,7 @@
   "2026-12-29T02:07:29Z",
   "2026-12-29T04:07:28Z",
   "2026-12-29T06:07:28Z",
-  "2026-12-29T08:07:29Z"
+  "2026-12-29T08:07:29Z",
+  "2026-12-29T10:07:40Z"
  ]
 }

@@ -88,9 +88,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Boeing 737-500",
-   "status": "Delayed",
+   "status": "GateClosed",
    "scheduled": "2026-12-29T07:30:00Z",
-   "actual": "2026-12-29T08:30:00Z"
+   "actual": "2026-12-29T10:30:00Z"
   },
   "YAL 25163|2026-12-29T09:00:00Z": {
    "number": "YAL 25163",
@@ -101,6 +101,26 @@
    "status": "Expected",
    "scheduled": "2026-12-29T09:00:00Z",
    "actual": "2026-12-29T09:00:00Z"
+  },
+  "YAL 25163|2026-12-29T08:50:00Z": {
+   "number": "YAL 25163",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "TQL",
+   "to_name": "Tarko-Sale",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-29T08:50:00Z",
+   "actual": "2026-12-29T08:52:00Z"
+  },
+  "РФ 9641|2026-12-29T10:00:00Z": {
+   "number": "РФ 9641",
+   "airline": "Ministry of Emergency Situations (Russia)",
+   "to": "Sabetta",
+   "to_name": "Sabetta",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-29T10:00:00Z",
+   "actual": "2026-12-29T10:00:00Z"
   }
  },
  "fetched": [
@@ -110,6 +130,7 @@
   "2026-12-29T02:07:29Z",
   "2026-12-29T04:07:28Z",
   "2026-12-29T06:07:28Z",
-  "2026-12-29T08:07:29Z"
+  "2026-12-29T08:07:29Z",
+  "2026-12-29T10:07:40Z"
  ]
 }

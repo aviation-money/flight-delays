@@ -218,9 +218,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T08:25:00Z",
-   "actual": "2026-12-29T08:25:00Z"
+   "actual": "2026-12-29T08:43:00Z"
   },
   "S7 6438|2026-12-29T08:30:00Z": {
    "number": "S7 6438",
@@ -228,9 +228,19 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T08:30:00Z",
-   "actual": "2026-12-29T08:30:00Z"
+   "actual": "2026-12-29T08:35:00Z"
+  },
+  "YC 9846|2026-12-29T10:10:00Z": {
+   "number": "YC 9846",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-29T10:10:00Z",
+   "actual": "2026-12-29T10:10:00Z"
   }
  },
  "fetched": [
@@ -240,6 +250,7 @@
   "2026-12-29T02:07:29Z",
   "2026-12-29T04:07:28Z",
   "2026-12-29T06:07:28Z",
-  "2026-12-29T08:07:29Z"
+  "2026-12-29T08:07:29Z",
+  "2026-12-29T10:07:40Z"
  ]
 }

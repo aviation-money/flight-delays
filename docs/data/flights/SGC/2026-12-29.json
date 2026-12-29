@@ -178,9 +178,9 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-29T08:25:00Z",
-   "actual": "2026-12-29T08:25:00Z"
+   "actual": "2026-12-29T08:31:00Z"
   },
   "UT 153|2026-12-29T07:10:00Z": {
    "number": "UT 153",
@@ -190,7 +190,7 @@
    "model": "ATR 72",
    "status": "CheckIn",
    "scheduled": "2026-12-29T07:10:00Z",
-   "actual": "2026-12-29T08:30:00Z"
+   "actual": "2026-12-29T11:00:00Z"
   },
   "N4 2938|2026-12-29T08:40:00Z": {
    "number": "N4 2938",
@@ -198,9 +198,19 @@
    "to": "MCX",
    "to_name": "Makhachkala",
    "model": "Boeing 737-900",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-29T08:40:00Z",
-   "actual": "2026-12-29T08:40:00Z"
+   "actual": "2026-12-29T09:15:00Z"
+  },
+  "UT 111|2026-12-29T10:00:00Z": {
+   "number": "UT 111",
+   "airline": "UTAir",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-29T10:00:00Z",
+   "actual": "2026-12-29T10:00:00Z"
   }
  },
  "fetched": [
@@ -210,6 +220,7 @@
   "2026-12-29T02:07:29Z",
   "2026-12-29T04:07:28Z",
   "2026-12-29T06:07:28Z",
-  "2026-12-29T08:07:29Z"
+  "2026-12-29T08:07:29Z",
+  "2026-12-29T10:07:40Z"
  ]
 }

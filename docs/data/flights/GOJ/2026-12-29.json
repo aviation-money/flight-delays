@@ -38,9 +38,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-29T08:25:00Z",
-   "actual": "2026-12-29T08:25:00Z"
+   "actual": "2026-12-29T08:57:00Z"
   },
   "FV 6106|2026-12-29T09:00:00Z": {
    "number": "FV 6106",
@@ -48,9 +48,29 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-29T09:00:00Z",
-   "actual": "2026-12-29T09:00:00Z"
+   "actual": "2026-12-29T09:17:00Z"
+  },
+  "FV 6230|2026-12-29T08:40:00Z": {
+   "number": "FV 6230",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-29T08:40:00Z",
+   "actual": "2026-12-29T09:14:00Z"
+  },
+  "FV 6644|2026-12-29T09:40:00Z": {
+   "number": "FV 6644",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-29T09:40:00Z",
+   "actual": "2026-12-29T09:40:00Z"
   }
  },
  "fetched": [
@@ -59,6 +79,7 @@
   "2026-12-29T02:07:29Z",
   "2026-12-29T04:07:28Z",
   "2026-12-29T06:07:28Z",
-  "2026-12-29T08:07:29Z"
+  "2026-12-29T08:07:29Z",
+  "2026-12-29T10:07:40Z"
  ]
 }

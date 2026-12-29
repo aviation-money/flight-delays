@@ -288,7 +288,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T07:50:00Z",
    "actual": null
   },
@@ -301,6 +301,16 @@
    "status": "Expected",
    "scheduled": "2026-12-29T08:05:00Z",
    "actual": null
+  },
+  "KV 171|2026-12-29T09:10:00Z": {
+   "number": "KV 171",
+   "airline": "KrasAvia",
+   "to": "TGP",
+   "to_name": "Bor",
+   "model": "ATR 42-500",
+   "status": "Unknown",
+   "scheduled": "2026-12-29T09:10:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -311,6 +321,7 @@
   "2026-12-29T02:07:29Z",
   "2026-12-29T04:07:28Z",
   "2026-12-29T06:07:28Z",
-  "2026-12-29T08:07:29Z"
+  "2026-12-29T08:07:29Z",
+  "2026-12-29T10:07:40Z"
  ]
 }
