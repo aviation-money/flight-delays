@@ -1,0 +1,59 @@
+{
+ "airport": "SVX",
+ "date": "2026-12-30",
+ "flights": {
+  "HY 9662|2026-12-29T19:30:00Z": {
+   "number": "HY 9662",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-29T19:30:00Z",
+   "actual": "2026-12-29T19:39:00Z"
+  },
+  "U6 775|2026-12-29T19:50:00Z": {
+   "number": "U6 775",
+   "airline": "Ural",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-29T19:50:00Z",
+   "actual": "2026-12-29T19:50:00Z"
+  },
+  "FV 6420|2026-12-29T20:15:00Z": {
+   "number": "FV 6420",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-29T20:15:00Z",
+   "actual": "2026-12-29T20:15:00Z"
+  },
+  "FV 6212|2026-12-29T19:45:00Z": {
+   "number": "FV 6212",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-29T19:45:00Z",
+   "actual": "2026-12-29T20:35:00Z"
+  },
+  "WZ 5041|2026-12-29T20:40:00Z": {
+   "number": "WZ 5041",
+   "airline": "Red Wings",
+   "to": "KEJ",
+   "to_name": "Kemerovo",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T20:40:00Z",
+   "actual": "2026-12-29T20:40:00Z"
+  }
+ },
+ "fetched": [
+  "2026-12-29T20:07:32Z"
+ ]
+}

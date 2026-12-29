@@ -178,7 +178,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T15:20:00Z",
    "actual": null
   },
@@ -188,7 +188,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Unknown",
+   "status": "Departed",
    "scheduled": "2026-12-29T16:00:00Z",
    "actual": null
   },
@@ -211,6 +211,26 @@
    "status": "Expected",
    "scheduled": "2026-12-29T19:00:00Z",
    "actual": null
+  },
+  "5N 208|2026-12-29T19:20:00Z": {
+   "number": "5N 208",
+   "airline": "Smartavia",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-29T19:20:00Z",
+   "actual": null
+  },
+  "A4 9287|2026-12-29T20:00:00Z": {
+   "number": "A4 9287",
+   "airline": "Azimuth",
+   "to": "MED",
+   "to_name": "Medina",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-29T20:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -224,6 +244,7 @@
   "2026-12-29T12:07:30Z",
   "2026-12-29T14:07:42Z",
   "2026-12-29T16:07:27Z",
-  "2026-12-29T18:07:45Z"
+  "2026-12-29T18:07:45Z",
+  "2026-12-29T20:07:32Z"
  ]
 }
