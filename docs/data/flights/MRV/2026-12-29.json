@@ -78,15 +78,66 @@
    "to": "PEZ",
    "to_name": "Penza",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2026-12-29T03:20:00Z",
-   "actual": "2026-12-29T04:50:00Z"
+   "actual": "2026-12-29T05:30:00Z"
+  },
+  "U6 2865|2026-12-29T05:30:00Z": {
+   "number": "U6 2865",
+   "airline": "Ural",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-29T05:30:00Z",
+   "actual": "2026-12-29T05:30:00Z"
+  },
+  "A4 6029|2026-12-29T05:40:00Z": {
+   "number": "A4 6029",
+   "airline": "Azimuth",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-29T05:40:00Z",
+   "actual": "2026-12-29T05:40:00Z"
+  },
+  "A4 6071|2026-12-29T06:30:00Z": {
+   "number": "A4 6071",
+   "airline": "Azimuth",
+   "to": "Istanbul",
+   "to_name": "Istanbul",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-29T06:30:00Z",
+   "actual": "2026-12-29T06:30:00Z"
+  },
+  "SU 1315|2026-12-29T06:45:00Z": {
+   "number": "SU 1315",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-29T06:45:00Z",
+   "actual": "2026-12-29T06:45:00Z"
+  },
+  "A4 6201|2026-12-29T07:00:00Z": {
+   "number": "A4 6201",
+   "airline": "Azimuth",
+   "to": "CSY",
+   "to_name": "Cheboksary",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T07:00:00Z",
+   "actual": "2026-12-29T07:00:00Z"
   }
  },
  "fetched": [
   "2026-12-28T22:07:29Z",
   "2026-12-29T00:07:29Z",
   "2026-12-29T02:07:29Z",
-  "2026-12-29T04:07:28Z"
+  "2026-12-29T04:07:28Z",
+  "2026-12-29T06:07:28Z"
  ]
 }

@@ -228,7 +228,7 @@
    "to": "PEK",
    "to_name": "Beijing",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T02:20:00Z",
    "actual": "2026-12-29T02:25:00Z"
   },
@@ -240,7 +240,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-29T03:35:00Z",
-   "actual": "2026-12-29T03:35:00Z"
+   "actual": "2026-12-29T03:57:00Z"
   },
   "FV 6890|2026-12-29T03:50:00Z": {
    "number": "FV 6890",
@@ -248,9 +248,9 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T03:50:00Z",
-   "actual": "2026-12-29T03:50:00Z"
+   "actual": "2026-12-29T04:00:00Z"
   },
   "SU 5815|2026-12-29T04:10:00Z": {
    "number": "SU 5815",
@@ -270,7 +270,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2026-12-29T04:30:00Z",
-   "actual": "2026-12-29T04:30:00Z"
+   "actual": "2026-12-29T04:45:00Z"
   },
   "C6 434|2026-12-29T04:40:00Z": {
    "number": "C6 434",
@@ -280,7 +280,47 @@
    "model": "Airbus A320",
    "status": "Expected",
    "scheduled": "2026-12-29T04:40:00Z",
-   "actual": "2026-12-29T04:40:00Z"
+   "actual": "2026-12-29T05:12:00Z"
+  },
+  "S7 6201|2026-12-29T05:20:00Z": {
+   "number": "S7 6201",
+   "airline": "S7",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-29T05:20:00Z",
+   "actual": "2026-12-29T05:20:00Z"
+  },
+  "HZ 5602|2026-12-29T06:35:00Z": {
+   "number": "HZ 5602",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-29T06:35:00Z",
+   "actual": "2026-12-29T06:35:00Z"
+  },
+  "CA 810|2026-12-29T06:45:00Z": {
+   "number": "CA 810",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-29T06:45:00Z",
+   "actual": "2026-12-29T06:45:00Z"
+  },
+  "FV 6258|2026-12-29T06:10:00Z": {
+   "number": "FV 6258",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-29T06:10:00Z",
+   "actual": "2026-12-29T07:00:00Z"
   }
  },
  "fetched": [
@@ -291,6 +331,7 @@
   "2026-12-28T22:07:29Z",
   "2026-12-29T00:07:29Z",
   "2026-12-29T02:07:29Z",
-  "2026-12-29T04:07:28Z"
+  "2026-12-29T04:07:28Z",
+  "2026-12-29T06:07:28Z"
  ]
 }

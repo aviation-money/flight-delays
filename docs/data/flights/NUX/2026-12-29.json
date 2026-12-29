@@ -8,9 +8,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-29T02:50:00Z",
-   "actual": "2026-12-29T04:00:00Z"
+   "actual": "2026-12-29T04:11:00Z"
   },
   "ATI 25566|2026-12-29T03:00:00Z": {
    "number": "ATI 25566",
@@ -28,9 +28,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-29T03:20:00Z",
-   "actual": "2026-12-29T04:00:00Z"
+   "actual": "2026-12-29T04:18:00Z"
   },
   "YC 189|2026-12-29T03:05:00Z": {
    "number": "YC 189",
@@ -38,9 +38,49 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-29T03:05:00Z",
-   "actual": "2026-12-29T04:05:00Z"
+   "actual": "2026-12-29T04:06:00Z"
+  },
+  "UTH 9988|2026-12-29T05:00:00Z": {
+   "number": "UTH 9988",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "Novyy Urengoy",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-29T05:00:00Z",
+   "actual": "2026-12-29T05:21:00Z"
+  },
+  "YC 317|2026-12-29T05:25:00Z": {
+   "number": "YC 317",
+   "airline": "Yamal",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-29T05:25:00Z",
+   "actual": "2026-12-29T05:38:00Z"
+  },
+  "ЯЛ 41|2026-12-29T07:00:00Z": {
+   "number": "ЯЛ 41",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "KKQ",
+   "to_name": "Krasnoselkup",
+   "model": "Mil Mi-8",
+   "status": "Expected",
+   "scheduled": "2026-12-29T07:00:00Z",
+   "actual": "2026-12-29T07:00:00Z"
+  },
+  "UTH 8906|2026-12-29T07:00:00Z": {
+   "number": "UTH 8906",
+   "airline": "AO YuTeyr-Vertoletnye uslugi",
+   "to": "Novyy Urengoy",
+   "to_name": "Novyy Urengoy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-29T07:00:00Z",
+   "actual": "2026-12-29T07:00:00Z"
   }
  },
  "fetched": [
@@ -48,6 +88,7 @@
   "2026-12-28T22:07:29Z",
   "2026-12-29T00:07:29Z",
   "2026-12-29T02:07:29Z",
-  "2026-12-29T04:07:28Z"
+  "2026-12-29T04:07:28Z",
+  "2026-12-29T06:07:28Z"
  ]
 }

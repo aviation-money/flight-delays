@@ -208,9 +208,9 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T03:50:00Z",
-   "actual": "2026-12-29T03:50:00Z"
+   "actual": "2026-12-29T04:05:00Z"
   },
   "EU 2922|2026-12-29T03:55:00Z": {
    "number": "EU 2922",
@@ -228,9 +228,9 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T04:00:00Z",
-   "actual": "2026-12-29T04:00:00Z"
+   "actual": "2026-12-29T04:12:00Z"
   },
   "HZ 4008|2026-12-29T04:30:00Z": {
    "number": "HZ 4008",
@@ -238,9 +238,9 @@
    "to": "OHH",
    "to_name": "Okha",
    "model": "De Havilland DHC-8-400 Dash 8",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T04:30:00Z",
-   "actual": "2026-12-29T04:30:00Z"
+   "actual": "2026-12-29T04:36:00Z"
   },
   "FV 6272|2026-12-29T04:55:00Z": {
    "number": "FV 6272",
@@ -248,9 +248,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300ER",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T04:55:00Z",
-   "actual": "2026-12-29T04:55:00Z"
+   "actual": "2026-12-29T05:40:00Z"
   },
   "R3 2114|2026-12-29T00:10:00Z": {
    "number": "R3 2114",
@@ -258,9 +258,19 @@
    "to": "UUD",
    "to_name": "Ulan-Ude",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-29T00:10:00Z",
-   "actual": "2026-12-29T05:00:00Z"
+   "actual": "2026-12-29T05:19:00Z"
+  },
+  "HZ 3102|2026-12-29T05:10:00Z": {
+   "number": "HZ 3102",
+   "airline": "Aurora",
+   "to": "Nikolayevsk-na-Amure Airport",
+   "to_name": "Nikolayevsk-na-Amure Airport",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Departed",
+   "scheduled": "2026-12-29T05:10:00Z",
+   "actual": "2026-12-29T05:16:00Z"
   }
  },
  "fetched": [
@@ -271,6 +281,7 @@
   "2026-12-28T22:07:29Z",
   "2026-12-29T00:07:29Z",
   "2026-12-29T02:07:29Z",
-  "2026-12-29T04:07:28Z"
+  "2026-12-29T04:07:28Z",
+  "2026-12-29T06:07:28Z"
  ]
 }
