@@ -18,9 +18,9 @@
    "to": "PKX",
    "to_name": "Beijing",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-29T19:50:00Z",
-   "actual": "2026-12-29T19:50:00Z"
+   "actual": "2026-12-29T20:10:00Z"
   },
   "FV 6420|2026-12-29T20:15:00Z": {
    "number": "FV 6420",
@@ -28,9 +28,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-29T20:15:00Z",
-   "actual": "2026-12-29T20:15:00Z"
+   "actual": "2026-12-29T20:19:00Z"
   },
   "FV 6212|2026-12-29T19:45:00Z": {
    "number": "FV 6212",
@@ -38,9 +38,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-29T19:45:00Z",
-   "actual": "2026-12-29T20:35:00Z"
+   "actual": "2026-12-29T21:10:00Z"
   },
   "WZ 5041|2026-12-29T20:40:00Z": {
    "number": "WZ 5041",
@@ -48,12 +48,43 @@
    "to": "KEJ",
    "to_name": "Kemerovo",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-29T20:40:00Z",
-   "actual": "2026-12-29T20:40:00Z"
+   "actual": "2026-12-29T21:05:00Z"
+  },
+  "FZ 980|2026-12-29T21:20:00Z": {
+   "number": "FZ 980",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-29T21:20:00Z",
+   "actual": "2026-12-29T21:30:00Z"
+  },
+  "J2 646|2026-12-29T21:50:00Z": {
+   "number": "J2 646",
+   "airline": "AZAL Azerbaijan",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-29T21:50:00Z",
+   "actual": "2026-12-29T21:50:00Z"
+  },
+  "7R 815|2026-12-29T22:25:00Z": {
+   "number": "7R 815",
+   "airline": "RusLine",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Bombardier CRJ",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T22:25:00Z",
+   "actual": "2026-12-29T22:25:00Z"
   }
  },
  "fetched": [
-  "2026-12-29T20:07:32Z"
+  "2026-12-29T20:07:32Z",
+  "2026-12-29T22:07:49Z"
  ]
 }

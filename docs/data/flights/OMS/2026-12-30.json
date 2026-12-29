@@ -1,9 +1,21 @@
 {
  "airport": "OMS",
  "date": "2026-12-30",
- "flights": {},
+ "flights": {
+  "N4 3687|2026-12-29T22:00:00Z": {
+   "number": "N4 3687",
+   "airline": "Nordwind",
+   "to": "CXR",
+   "to_name": "Nha Trang",
+   "model": "A330-2",
+   "status": "Expected",
+   "scheduled": "2026-12-29T22:00:00Z",
+   "actual": "2026-12-29T22:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-29T18:07:45Z",
-  "2026-12-29T20:07:32Z"
+  "2026-12-29T20:07:32Z",
+  "2026-12-29T22:07:49Z"
  ]
 }
