@@ -377,7 +377,7 @@
    "airline": "Rossiya",
    "to": "SVX",
    "to_name": "Ekaterinburg",
-   "model": "Sukhoi Superjet 100-95",
+   "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-29T12:50:00Z",
    "actual": null
@@ -391,6 +391,56 @@
    "status": "Expected",
    "scheduled": "2026-12-29T13:05:00Z",
    "actual": null
+  },
+  "FV 6621|2026-12-29T13:15:00Z": {
+   "number": "FV 6621",
+   "airline": "Rossiya",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Airbus A319",
+   "status": "Unknown",
+   "scheduled": "2026-12-29T13:15:00Z",
+   "actual": null
+  },
+  "FV 6725|2026-12-29T13:25:00Z": {
+   "number": "FV 6725",
+   "airline": "Rossiya",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-29T13:25:00Z",
+   "actual": null
+  },
+  "S7 6432|2026-12-29T13:40:00Z": {
+   "number": "S7 6432",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Embraer 170",
+   "status": "Unknown",
+   "scheduled": "2026-12-29T13:40:00Z",
+   "actual": null
+  },
+  "FV 6685|2026-12-29T14:25:00Z": {
+   "number": "FV 6685",
+   "airline": "Rossiya",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Unknown",
+   "scheduled": "2026-12-29T14:25:00Z",
+   "actual": null
+  },
+  "S7 5320|2026-12-29T15:00:00Z": {
+   "number": "S7 5320",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-29T15:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -403,6 +453,7 @@
   "2026-12-29T06:07:28Z",
   "2026-12-29T08:07:29Z",
   "2026-12-29T10:07:40Z",
-  "2026-12-29T12:07:30Z"
+  "2026-12-29T12:07:30Z",
+  "2026-12-29T14:07:42Z"
  ]
 }
