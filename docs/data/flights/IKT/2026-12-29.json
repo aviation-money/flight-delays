@@ -427,7 +427,7 @@
    "airline": "Aeroflot",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737-8LJ",
    "status": "Expected",
    "scheduled": "2026-12-29T04:30:00Z",
    "actual": null
@@ -541,6 +541,26 @@
    "status": "Expected",
    "scheduled": "2026-12-29T06:30:00Z",
    "actual": null
+  },
+  "S7 6321|2026-12-29T07:30:00Z": {
+   "number": "S7 6321",
+   "airline": "S7",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-29T07:30:00Z",
+   "actual": null
+  },
+  "HZ 5655|2026-12-29T08:45:00Z": {
+   "number": "HZ 5655",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-29T08:45:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -551,6 +571,7 @@
   "2026-12-29T00:07:29Z",
   "2026-12-29T02:07:29Z",
   "2026-12-29T04:07:28Z",
-  "2026-12-29T06:07:28Z"
+  "2026-12-29T06:07:28Z",
+  "2026-12-29T08:07:29Z"
  ]
 }

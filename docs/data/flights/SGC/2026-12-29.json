@@ -171,6 +171,36 @@
    "status": "Departed",
    "scheduled": "2026-12-29T04:35:00Z",
    "actual": "2026-12-29T05:14:00Z"
+  },
+  "UT 139|2026-12-29T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-29T08:25:00Z",
+   "actual": "2026-12-29T08:25:00Z"
+  },
+  "UT 153|2026-12-29T07:10:00Z": {
+   "number": "UT 153",
+   "airline": "UTAir",
+   "to": "Beloyarskiy",
+   "to_name": "Beloyarskiy",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T07:10:00Z",
+   "actual": "2026-12-29T08:30:00Z"
+  },
+  "N4 2938|2026-12-29T08:40:00Z": {
+   "number": "N4 2938",
+   "airline": "Nordwind",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Boeing 737-900",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T08:40:00Z",
+   "actual": "2026-12-29T08:40:00Z"
   }
  },
  "fetched": [
@@ -179,6 +209,7 @@
   "2026-12-29T00:07:29Z",
   "2026-12-29T02:07:29Z",
   "2026-12-29T04:07:28Z",
-  "2026-12-29T06:07:28Z"
+  "2026-12-29T06:07:28Z",
+  "2026-12-29T08:07:29Z"
  ]
 }

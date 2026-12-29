@@ -68,9 +68,9 @@
    "to": "KKQ",
    "to_name": "Krasnoselkup",
    "model": "Mil Mi-8",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T07:00:00Z",
-   "actual": "2026-12-29T07:00:00Z"
+   "actual": "2026-12-29T06:30:00Z"
   },
   "UTH 8906|2026-12-29T07:00:00Z": {
    "number": "UTH 8906",
@@ -78,9 +78,29 @@
    "to": "Novyy Urengoy",
    "to_name": "Novyy Urengoy",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T07:00:00Z",
-   "actual": "2026-12-29T07:00:00Z"
+   "actual": "2026-12-29T07:07:00Z"
+  },
+  "UT 542|2026-12-29T07:30:00Z": {
+   "number": "UT 542",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-500",
+   "status": "Delayed",
+   "scheduled": "2026-12-29T07:30:00Z",
+   "actual": "2026-12-29T08:30:00Z"
+  },
+  "YAL 25163|2026-12-29T09:00:00Z": {
+   "number": "YAL 25163",
+   "airline": "OOO Aviatsionnaya kompaniya Yamal",
+   "to": "TQL",
+   "to_name": "Tarko-Sale",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-29T09:00:00Z",
+   "actual": "2026-12-29T09:00:00Z"
   }
  },
  "fetched": [
@@ -89,6 +109,7 @@
   "2026-12-29T00:07:29Z",
   "2026-12-29T02:07:29Z",
   "2026-12-29T04:07:28Z",
-  "2026-12-29T06:07:28Z"
+  "2026-12-29T06:07:28Z",
+  "2026-12-29T08:07:29Z"
  ]
 }
