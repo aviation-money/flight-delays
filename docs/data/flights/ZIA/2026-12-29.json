@@ -40,12 +40,43 @@
    "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-12-29T03:00:00Z",
-   "actual": "2026-12-29T03:00:00Z"
+   "actual": "2026-12-29T03:30:00Z"
+  },
+  "U6 2167|2026-12-29T04:00:00Z": {
+   "number": "U6 2167",
+   "airline": "Ural",
+   "to": "FEG",
+   "to_name": "Fergana",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-29T04:00:00Z",
+   "actual": "2026-12-29T04:00:00Z"
+  },
+  "WZ 17|2026-12-29T04:05:00Z": {
+   "number": "WZ 17",
+   "airline": "Red Wings",
+   "to": "TLV",
+   "to_name": "Tel Aviv Yafo",
+   "model": "Tu-204",
+   "status": "Boarding",
+   "scheduled": "2026-12-29T04:05:00Z",
+   "actual": "2026-12-29T04:05:00Z"
+  },
+  "WZ 551|2026-12-29T04:50:00Z": {
+   "number": "WZ 551",
+   "airline": "Red Wings",
+   "to": "BUS",
+   "to_name": "Batumi",
+   "model": "Tu-204",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T04:50:00Z",
+   "actual": "2026-12-29T04:50:00Z"
   }
  },
  "fetched": [
   "2026-12-28T22:07:29Z",
   "2026-12-29T00:07:29Z",
-  "2026-12-29T02:07:29Z"
+  "2026-12-29T02:07:29Z",
+  "2026-12-29T04:07:28Z"
  ]
 }

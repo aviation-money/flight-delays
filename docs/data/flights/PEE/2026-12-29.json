@@ -38,9 +38,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-29T01:00:00Z",
-   "actual": "2026-12-29T02:05:00Z"
+   "actual": "2026-12-29T02:16:00Z"
   },
   "SU 1395|2026-12-29T02:20:00Z": {
    "number": "SU 1395",
@@ -48,9 +48,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T02:20:00Z",
-   "actual": "2026-12-29T02:20:00Z"
+   "actual": "2026-12-29T02:22:00Z"
   },
   "5N 584|2026-12-29T02:45:00Z": {
    "number": "5N 584",
@@ -58,15 +58,26 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-29T02:45:00Z",
-   "actual": "2026-12-29T02:45:00Z"
+   "actual": "2026-12-29T02:50:00Z"
+  },
+  "DP 434|2026-12-29T00:50:00Z": {
+   "number": "DP 434",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "GateClosed",
+   "scheduled": "2026-12-29T00:50:00Z",
+   "actual": "2026-12-29T03:45:00Z"
   }
  },
  "fetched": [
   "2026-12-28T20:07:29Z",
   "2026-12-28T22:07:29Z",
   "2026-12-29T00:07:29Z",
-  "2026-12-29T02:07:29Z"
+  "2026-12-29T02:07:29Z",
+  "2026-12-29T04:07:28Z"
  ]
 }
