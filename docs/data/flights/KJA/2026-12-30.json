@@ -501,6 +501,26 @@
    "status": "Expected",
    "scheduled": "2026-12-30T15:00:00Z",
    "actual": null
+  },
+  "FV 6795|2026-12-30T15:10:00Z": {
+   "number": "FV 6795",
+   "airline": "Rossiya",
+   "to": "BSZ",
+   "to_name": "Bishkek",
+   "model": "Embraer 190",
+   "status": "Unknown",
+   "scheduled": "2026-12-30T15:10:00Z",
+   "actual": null
+  },
+  "SU 1489|2026-12-30T16:40:00Z": {
+   "number": "SU 1489",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-30T16:40:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -514,6 +534,7 @@
   "2026-12-30T08:07:28Z",
   "2026-12-30T10:07:27Z",
   "2026-12-30T12:07:30Z",
-  "2026-12-30T14:07:28Z"
+  "2026-12-30T14:07:28Z",
+  "2026-12-30T16:07:28Z"
  ]
 }

@@ -178,9 +178,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-30T11:25:00Z",
-   "actual": "2026-12-30T13:25:00Z"
+   "actual": "2026-12-30T13:42:00Z"
   },
   "FV 6392|2026-12-30T13:50:00Z": {
    "number": "FV 6392",
@@ -188,9 +188,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-30T13:50:00Z",
-   "actual": "2026-12-30T13:50:00Z"
+   "actual": "2026-12-30T14:09:00Z"
   },
   "UT 282|2026-12-30T14:00:00Z": {
    "number": "UT 282",
@@ -198,9 +198,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-30T14:00:00Z",
-   "actual": "2026-12-30T14:00:00Z"
+   "actual": "2026-12-30T14:06:00Z"
   },
   "WZ 5305|2026-12-30T14:20:00Z": {
    "number": "WZ 5305",
@@ -208,9 +208,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T14:20:00Z",
-   "actual": "2026-12-30T14:20:00Z"
+   "actual": "2026-12-30T14:35:00Z"
   },
   "Y7 4214|2026-12-30T12:20:00Z": {
    "number": "Y7 4214",
@@ -218,9 +218,59 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T12:20:00Z",
-   "actual": "2026-12-30T15:00:00Z"
+   "actual": "2026-12-30T15:36:00Z"
+  },
+  "N4 2258|2026-12-30T12:35:00Z": {
+   "number": "N4 2258",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-30T12:35:00Z",
+   "actual": "2026-12-30T16:30:00Z"
+  },
+  "WZ 5309|2026-12-30T16:50:00Z": {
+   "number": "WZ 5309",
+   "airline": "Red Wings",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T16:50:00Z",
+   "actual": "2026-12-30T16:50:00Z"
+  },
+  "S7 1074|2026-12-30T16:50:00Z": {
+   "number": "S7 1074",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T16:50:00Z",
+   "actual": "2026-12-30T16:50:00Z"
+  },
+  "IO 466|2026-12-30T16:25:00Z": {
+   "number": "IO 466",
+   "airline": "IrAero",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T16:25:00Z",
+   "actual": "2026-12-30T17:00:00Z"
+  },
+  "RT 246|2026-12-30T17:05:00Z": {
+   "number": "RT 246",
+   "airline": "UVT Aero",
+   "to": "PEE",
+   "to_name": "Perm",
+   "model": "Bombardier CRJ200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T17:05:00Z",
+   "actual": "2026-12-30T17:05:00Z"
   }
  },
  "fetched": [
@@ -233,6 +283,7 @@
   "2026-12-30T08:07:28Z",
   "2026-12-30T10:07:27Z",
   "2026-12-30T12:07:30Z",
-  "2026-12-30T14:07:28Z"
+  "2026-12-30T14:07:28Z",
+  "2026-12-30T16:07:28Z"
  ]
 }

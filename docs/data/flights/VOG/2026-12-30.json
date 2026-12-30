@@ -48,9 +48,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T11:05:00Z",
-   "actual": "2026-12-30T14:35:00Z"
+   "actual": "2026-12-30T15:16:00Z"
   },
   "S7 7068|2026-12-30T11:20:00Z": {
    "number": "S7 7068",
@@ -61,6 +61,16 @@
    "status": "Departed",
    "scheduled": "2026-12-30T11:20:00Z",
    "actual": "2026-12-30T12:51:00Z"
+  },
+  "SU 1187|2026-12-30T15:10:00Z": {
+   "number": "SU 1187",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-30T15:10:00Z",
+   "actual": "2026-12-30T15:40:00Z"
   }
  },
  "fetched": [
@@ -72,6 +82,7 @@
   "2026-12-30T08:07:28Z",
   "2026-12-30T10:07:27Z",
   "2026-12-30T12:07:30Z",
-  "2026-12-30T14:07:28Z"
+  "2026-12-30T14:07:28Z",
+  "2026-12-30T16:07:28Z"
  ]
 }

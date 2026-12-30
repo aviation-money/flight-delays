@@ -120,7 +120,7 @@
    "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2026-12-30T12:35:00Z",
-   "actual": "2026-12-30T13:32:00Z"
+   "actual": "2026-12-30T13:49:00Z"
   },
   "U6 2453|2026-12-30T11:55:00Z": {
    "number": "U6 2453",
@@ -138,9 +138,9 @@
    "to": "TBS",
    "to_name": "Tbilisi",
    "model": "Tu-204",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-30T14:00:00Z",
-   "actual": "2026-12-30T14:40:00Z"
+   "actual": "2026-12-30T15:20:00Z"
   },
   "WZ 15|2026-12-30T14:40:00Z": {
    "number": "WZ 15",
@@ -148,9 +148,29 @@
    "to": "TLV",
    "to_name": "Tel Aviv Yafo",
    "model": "Tu-204",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T14:40:00Z",
-   "actual": "2026-12-30T14:40:00Z"
+   "actual": "2026-12-30T15:24:00Z"
+  },
+  "U6 2461|2026-12-30T15:10:00Z": {
+   "number": "U6 2461",
+   "airline": "Ural",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-30T15:10:00Z",
+   "actual": "2026-12-30T15:25:00Z"
+  },
+  "U6 2447|2026-12-30T16:00:00Z": {
+   "number": "U6 2447",
+   "airline": "Ural",
+   "to": "OSS",
+   "to_name": "Osh",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-30T16:00:00Z",
+   "actual": "2026-12-30T16:00:00Z"
   }
  },
  "fetched": [
@@ -162,6 +182,7 @@
   "2026-12-30T08:07:28Z",
   "2026-12-30T10:07:27Z",
   "2026-12-30T12:07:30Z",
-  "2026-12-30T14:07:28Z"
+  "2026-12-30T14:07:28Z",
+  "2026-12-30T16:07:28Z"
  ]
 }
