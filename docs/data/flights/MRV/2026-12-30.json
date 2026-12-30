@@ -18,13 +18,24 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-30T00:30:00Z",
-   "actual": "2026-12-30T00:30:00Z"
+   "actual": "2026-12-30T00:45:00Z"
+  },
+  "A4 6203|2026-12-29T22:35:00Z": {
+   "number": "A4 6203",
+   "airline": "Azimuth",
+   "to": "MQF",
+   "to_name": "Magnitogorsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-29T22:35:00Z",
+   "actual": "2026-12-30T01:35:00Z"
   }
  },
  "fetched": [
   "2026-12-29T22:07:49Z",
-  "2026-12-30T00:07:48Z"
+  "2026-12-30T00:07:48Z",
+  "2026-12-30T02:07:29Z"
  ]
 }

@@ -88,9 +88,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-29T23:15:00Z",
-   "actual": "2026-12-29T23:50:00Z"
+   "actual": "2026-12-30T00:03:00Z"
   },
   "SU 1751|2026-12-29T23:55:00Z": {
    "number": "SU 1751",
@@ -98,9 +98,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T23:55:00Z",
-   "actual": "2026-12-29T23:55:00Z"
+   "actual": "2026-12-30T00:58:00Z"
   },
   "IO 8245|2026-12-30T00:20:00Z": {
    "number": "IO 8245",
@@ -108,9 +108,9 @@
    "to": "Ust-Nera",
    "to_name": "Ust-Nera",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-30T00:20:00Z",
-   "actual": "2026-12-30T00:20:00Z"
+   "actual": "2026-12-30T01:55:00Z"
   },
   "S7 6208|2026-12-30T00:40:00Z": {
    "number": "S7 6208",
@@ -118,9 +118,9 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-30T00:40:00Z",
-   "actual": "2026-12-30T00:40:00Z"
+   "actual": "2026-12-30T01:09:00Z"
   },
   "PI 207|2026-12-30T01:00:00Z": {
    "number": "PI 207",
@@ -128,9 +128,69 @@
    "to": "SYS",
    "to_name": "Saskylakh",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-30T01:00:00Z",
-   "actual": "2026-12-30T01:00:00Z"
+   "actual": "2026-12-30T01:51:00Z"
+  },
+  "6R 9657|2026-12-30T01:20:00Z": {
+   "number": "6R 9657",
+   "airline": "Alrosa",
+   "to": "SYS",
+   "to_name": "Saskylakh",
+   "model": "An-24",
+   "status": "Canceled",
+   "scheduled": "2026-12-30T01:20:00Z",
+   "actual": "2026-12-30T01:20:00Z"
+  },
+  "6R 9977|2026-12-30T01:40:00Z": {
+   "number": "6R 9977",
+   "airline": "Alrosa",
+   "to": "Molodo",
+   "to_name": "Molodo",
+   "model": "An-38",
+   "status": "Canceled",
+   "scheduled": "2026-12-30T01:40:00Z",
+   "actual": "2026-12-30T01:40:00Z"
+  },
+  "6R 9922|2026-12-30T01:20:00Z": {
+   "number": "6R 9922",
+   "airline": "6R",
+   "to": "Mirnyy",
+   "to_name": "Mirnyy",
+   "model": "An-38",
+   "status": "Departed",
+   "scheduled": "2026-12-30T01:20:00Z",
+   "actual": "2026-12-30T01:41:00Z"
+  },
+  "R3 443|2026-12-30T03:00:00Z": {
+   "number": "R3 443",
+   "airline": "Yakutia",
+   "to": "CKH",
+   "to_name": "Chokurdah",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-30T03:00:00Z",
+   "actual": "2026-12-30T03:00:00Z"
+  },
+  "6R 520|2026-12-30T03:00:00Z": {
+   "number": "6R 520",
+   "airline": "6R",
+   "to": "Mirnyy",
+   "to_name": "Mirnyy",
+   "model": "An-24",
+   "status": "Expected",
+   "scheduled": "2026-12-30T03:00:00Z",
+   "actual": "2026-12-30T03:00:00Z"
+  },
+  "IO 8443|2026-12-30T03:00:00Z": {
+   "number": "IO 8443",
+   "airline": "IrAero",
+   "to": "Chokurdakh",
+   "to_name": "Chokurdakh",
+   "model": null,
+   "status": "Canceled",
+   "scheduled": "2026-12-30T03:00:00Z",
+   "actual": "2026-12-30T03:00:00Z"
   }
  },
  "fetched": [
@@ -138,6 +198,7 @@
   "2026-12-29T18:07:45Z",
   "2026-12-29T20:07:32Z",
   "2026-12-29T22:07:49Z",
-  "2026-12-30T00:07:48Z"
+  "2026-12-30T00:07:48Z",
+  "2026-12-30T02:07:29Z"
  ]
 }

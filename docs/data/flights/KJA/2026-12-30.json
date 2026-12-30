@@ -48,7 +48,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T21:15:00Z",
    "actual": null
   },
@@ -97,7 +97,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A321",
+   "model": "Airbus A321-211",
    "status": "Expected",
    "scheduled": "2026-12-30T00:15:00Z",
    "actual": null
@@ -147,9 +147,149 @@
    "airline": "Rossiya",
    "to": "TJM",
    "to_name": "Tyumen",
-   "model": "Sukhoi Superjet 100-95",
+   "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2026-12-30T01:05:00Z",
+   "actual": null
+  },
+  "N4 2302|2026-12-30T01:15:00Z": {
+   "number": "N4 2302",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-900",
+   "status": "Expected",
+   "scheduled": "2026-12-30T01:15:00Z",
+   "actual": null
+  },
+  "FV 6881|2026-12-30T01:20:00Z": {
+   "number": "FV 6881",
+   "airline": "Rossiya",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Unknown",
+   "scheduled": "2026-12-30T01:20:00Z",
+   "actual": null
+  },
+  "FV 5755|2026-12-30T01:30:00Z": {
+   "number": "FV 5755",
+   "airline": "Rossiya",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-30T01:30:00Z",
+   "actual": null
+  },
+  "KV 107|2026-12-30T01:35:00Z": {
+   "number": "KV 107",
+   "airline": "KrasAvia",
+   "to": "RGK",
+   "to_name": "Gorno-Altaysk",
+   "model": "ATR 42-500",
+   "status": "Unknown",
+   "scheduled": "2026-12-30T01:35:00Z",
+   "actual": null
+  },
+  "FV 6879|2026-12-30T01:35:00Z": {
+   "number": "FV 6879",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-30T01:35:00Z",
+   "actual": null
+  },
+  "UT 6161|2026-12-30T01:40:00Z": {
+   "number": "UT 6161",
+   "airline": "UTAir",
+   "to": "Norilsk",
+   "to_name": "Norilsk",
+   "model": "Boeing 737-400",
+   "status": "Unknown",
+   "scheduled": "2026-12-30T01:40:00Z",
+   "actual": null
+  },
+  "FV 6432|2026-12-30T01:50:00Z": {
+   "number": "FV 6432",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-30T01:50:00Z",
+   "actual": null
+  },
+  "KV 171|2026-12-30T02:15:00Z": {
+   "number": "KV 171",
+   "airline": "KrasAvia",
+   "to": "TGP",
+   "to_name": "Bor",
+   "model": "ATR 42-500",
+   "status": "Unknown",
+   "scheduled": "2026-12-30T02:15:00Z",
+   "actual": null
+  },
+  "KV 215|2026-12-30T02:45:00Z": {
+   "number": "KV 215",
+   "airline": "KrasAvia",
+   "to": "TLK",
+   "to_name": "Talakan",
+   "model": "Yak 42",
+   "status": "Unknown",
+   "scheduled": "2026-12-30T02:45:00Z",
+   "actual": null
+  },
+  "FV 2455|2026-12-30T02:45:00Z": {
+   "number": "FV 2455",
+   "airline": "Rossiya",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2026-12-30T02:45:00Z",
+   "actual": null
+  },
+  "FV 6791|2026-12-30T02:50:00Z": {
+   "number": "FV 6791",
+   "airline": "Rossiya",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-30T02:50:00Z",
+   "actual": null
+  },
+  "S7 5306|2026-12-30T03:00:00Z": {
+   "number": "S7 5306",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-30T03:00:00Z",
+   "actual": null
+  },
+  "KV 161|2026-12-30T03:00:00Z": {
+   "number": "KV 161",
+   "airline": "KrasAvia",
+   "to": "VEO",
+   "to_name": "Severo-Yeniseysk",
+   "model": "ATR 42-500",
+   "status": "Unknown",
+   "scheduled": "2026-12-30T03:00:00Z",
+   "actual": null
+  },
+  "KV 355|2026-12-30T03:05:00Z": {
+   "number": "KV 355",
+   "airline": "KrasAvia",
+   "to": "Tura",
+   "to_name": "Tura",
+   "model": "An-24",
+   "status": "Unknown",
+   "scheduled": "2026-12-30T03:05:00Z",
    "actual": null
   }
  },
@@ -157,6 +297,7 @@
   "2026-12-29T18:07:45Z",
   "2026-12-29T20:07:32Z",
   "2026-12-29T22:07:49Z",
-  "2026-12-30T00:07:48Z"
+  "2026-12-30T00:07:48Z",
+  "2026-12-30T02:07:29Z"
  ]
 }

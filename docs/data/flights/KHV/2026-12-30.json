@@ -30,7 +30,7 @@
    "model": "Sukhoi Superjet 100",
    "status": "Delayed",
    "scheduled": "2026-12-29T20:10:00Z",
-   "actual": "2026-12-30T00:15:00Z"
+   "actual": "2026-12-30T02:15:00Z"
   },
   "S7 5240|2026-12-29T20:45:00Z": {
    "number": "S7 5240",
@@ -80,7 +80,7 @@
    "model": "Airbus A320 NEO",
    "status": "Departed",
    "scheduled": "2026-12-29T21:50:00Z",
-   "actual": "2026-12-29T23:41:00Z"
+   "actual": "2026-12-30T00:29:00Z"
   },
   "НИ 401Д|2026-12-29T22:50:00Z": {
    "number": "НИ 401Д",
@@ -88,9 +88,9 @@
    "to": "Okhotsk",
    "to_name": "Okhotsk",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-29T22:50:00Z",
-   "actual": "2026-12-29T23:00:00Z"
+   "actual": "2026-12-29T23:59:00Z"
   },
   "НИ 419|2026-12-29T22:50:00Z": {
    "number": "НИ 419",
@@ -98,9 +98,9 @@
    "to": "OHO",
    "to_name": "Okhotsk",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-29T22:50:00Z",
-   "actual": "2026-12-29T23:05:00Z"
+   "actual": "2026-12-30T00:34:00Z"
   },
   "S7 5238|2026-12-29T22:55:00Z": {
    "number": "S7 5238",
@@ -108,9 +108,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A321",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-29T22:55:00Z",
-   "actual": "2026-12-29T23:35:00Z"
+   "actual": "2026-12-30T00:09:00Z"
   },
   "EO 3521|2026-12-29T23:00:00Z": {
    "number": "EO 3521",
@@ -148,9 +148,9 @@
    "to": "OHO",
    "to_name": "Okhotsk",
    "model": "An-24",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-29T23:20:00Z",
-   "actual": "2026-12-29T23:50:00Z"
+   "actual": "2026-12-30T01:06:00Z"
   },
   "HZ 5684|2026-12-30T00:30:00Z": {
    "number": "HZ 5684",
@@ -158,9 +158,9 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-30T00:30:00Z",
-   "actual": "2026-12-30T00:30:00Z"
+   "actual": "2026-12-30T00:36:00Z"
   },
   "НИ 471|2026-12-30T00:30:00Z": {
    "number": "НИ 471",
@@ -178,9 +178,29 @@
    "to": "GDX",
    "to_name": "Magadan",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-30T00:55:00Z",
-   "actual": "2026-12-30T00:55:00Z"
+   "actual": "2026-12-30T01:03:00Z"
+  },
+  "VJ 6889|2026-12-30T01:20:00Z": {
+   "number": "VJ 6889",
+   "airline": "VietJetAir",
+   "to": "Kamran",
+   "to_name": "Kamran",
+   "model": "Airbus A321 NEO",
+   "status": "Expected",
+   "scheduled": "2026-12-30T01:20:00Z",
+   "actual": "2026-12-30T01:20:00Z"
+  },
+  "ТГ 2657|2026-12-30T01:10:00Z": {
+   "number": "ТГ 2657",
+   "airline": "Taiga",
+   "to": "Amurzet",
+   "to_name": "Amurzet",
+   "model": "Mil Mi-8",
+   "status": "Delayed",
+   "scheduled": "2026-12-30T01:10:00Z",
+   "actual": "2026-12-30T01:40:00Z"
   }
  },
  "fetched": [
@@ -189,6 +209,7 @@
   "2026-12-29T18:07:45Z",
   "2026-12-29T20:07:32Z",
   "2026-12-29T22:07:49Z",
-  "2026-12-30T00:07:48Z"
+  "2026-12-30T00:07:48Z",
+  "2026-12-30T02:07:29Z"
  ]
 }

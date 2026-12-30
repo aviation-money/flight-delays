@@ -15,7 +15,7 @@
   "IO 9128|2026-12-29T22:00:00Z": {
    "number": "IO 9128",
    "airline": "IrAero",
-   "to": "YKS",
+   "to": "Yakutsk",
    "to_name": "Yakutsk",
    "model": "An-24",
    "status": "Departed",
@@ -68,9 +68,9 @@
    "to": "P.-Kamchatskiy",
    "to_name": "P.-Kamchatskiy",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T23:30:00Z",
-   "actual": "2026-12-30T00:01:00Z"
+   "actual": "2026-12-30T00:08:00Z"
   },
   "IO 9701|2026-12-30T00:05:00Z": {
    "number": "IO 9701",
@@ -78,9 +78,9 @@
    "to": "Keperveem",
    "to_name": "Keperveem",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-30T00:05:00Z",
-   "actual": "2026-12-30T00:05:00Z"
+   "actual": "2026-12-30T00:11:00Z"
   },
   "IO 9703|2026-12-30T00:30:00Z": {
    "number": "IO 9703",
@@ -88,9 +88,19 @@
    "to": "Baimskaya",
    "to_name": "Baimskaya",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T00:30:00Z",
-   "actual": "2026-12-30T01:00:00Z"
+   "actual": "2026-12-30T01:18:00Z"
+  },
+  "IO 9659|2026-12-30T01:30:00Z": {
+   "number": "IO 9659",
+   "airline": "IrAero",
+   "to": "Kupol",
+   "to_name": "Kupol",
+   "model": "An-24",
+   "status": "Canceled",
+   "scheduled": "2026-12-30T01:30:00Z",
+   "actual": "2026-12-30T01:30:00Z"
   }
  },
  "fetched": [
@@ -99,6 +109,7 @@
   "2026-12-29T18:07:45Z",
   "2026-12-29T20:07:32Z",
   "2026-12-29T22:07:49Z",
-  "2026-12-30T00:07:48Z"
+  "2026-12-30T00:07:48Z",
+  "2026-12-30T02:07:29Z"
  ]
 }
