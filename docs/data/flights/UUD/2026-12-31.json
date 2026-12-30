@@ -1,9 +1,21 @@
 {
  "airport": "UUD",
  "date": "2026-12-31",
- "flights": {},
+ "flights": {
+  "S7 5256|2026-12-30T20:45:00Z": {
+   "number": "S7 5256",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T20:45:00Z",
+   "actual": "2026-12-30T20:45:00Z"
+  }
+ },
  "fetched": [
   "2026-12-30T16:07:28Z",
-  "2026-12-30T18:07:41Z"
+  "2026-12-30T18:07:41Z",
+  "2026-12-30T20:07:42Z"
  ]
 }
