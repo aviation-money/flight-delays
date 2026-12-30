@@ -28,9 +28,9 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-29T19:05:00Z",
-   "actual": "2026-12-29T23:05:00Z"
+   "actual": "2026-12-29T23:21:00Z"
   },
   "WZ 4517|2026-12-29T22:00:00Z": {
    "number": "WZ 4517",
@@ -38,9 +38,9 @@
    "to": "NBC",
    "to_name": "Nizhnekamsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-29T22:00:00Z",
-   "actual": "2026-12-29T22:30:00Z"
+   "actual": "2026-12-29T23:03:00Z"
   },
   "UT 426|2026-12-29T22:55:00Z": {
    "number": "UT 426",
@@ -48,9 +48,9 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Boarding",
    "scheduled": "2026-12-29T22:55:00Z",
-   "actual": "2026-12-29T22:55:00Z"
+   "actual": "2026-12-30T00:20:00Z"
   },
   "Y7 912|2026-12-29T22:15:00Z": {
    "number": "Y7 912",
@@ -58,13 +58,34 @@
    "to": "NSK",
    "to_name": "Norilsk",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-29T22:15:00Z",
-   "actual": "2026-12-29T23:00:00Z"
+   "actual": "2026-12-29T23:47:00Z"
+  },
+  "UT 6109|2026-12-29T23:40:00Z": {
+   "number": "UT 6109",
+   "airline": "UTAir",
+   "to": "IAA",
+   "to_name": "Igarka",
+   "model": "Boeing 737-400",
+   "status": "Canceled",
+   "scheduled": "2026-12-29T23:40:00Z",
+   "actual": "2026-12-29T23:40:00Z"
+  },
+  "UT 6577|2026-12-30T00:45:00Z": {
+   "number": "UT 6577",
+   "airline": "UTAir",
+   "to": "KGP",
+   "to_name": "Kogalym",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T00:45:00Z",
+   "actual": "2026-12-30T00:45:00Z"
   }
  },
  "fetched": [
   "2026-12-29T20:07:32Z",
-  "2026-12-29T22:07:49Z"
+  "2026-12-29T22:07:49Z",
+  "2026-12-30T00:07:48Z"
  ]
 }

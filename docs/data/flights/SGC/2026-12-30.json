@@ -1,9 +1,31 @@
 {
  "airport": "SGC",
  "date": "2026-12-30",
- "flights": {},
+ "flights": {
+  "FV 6442|2026-12-30T00:10:00Z": {
+   "number": "FV 6442",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2026-12-30T00:10:00Z",
+   "actual": "2026-12-30T00:10:00Z"
+  },
+  "DP 502|2026-12-30T00:05:00Z": {
+   "number": "DP 502",
+   "airline": "Pobeda",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T00:05:00Z",
+   "actual": "2026-12-30T01:05:00Z"
+  }
+ },
  "fetched": [
   "2026-12-29T20:07:32Z",
-  "2026-12-29T22:07:49Z"
+  "2026-12-29T22:07:49Z",
+  "2026-12-30T00:07:48Z"
  ]
 }

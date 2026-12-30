@@ -17,10 +17,10 @@
    "airline": "UTAir",
    "to": "SGC",
    "to_name": "Surgut",
-   "model": "Boeing 737-800",
-   "status": "Delayed",
+   "model": "Boeing 737-400",
+   "status": "Departed",
    "scheduled": "2026-12-29T21:35:00Z",
-   "actual": "2026-12-29T22:30:00Z"
+   "actual": "2026-12-29T23:14:00Z"
   },
   "Y7 4212|2026-12-29T22:40:00Z": {
    "number": "Y7 4212",
@@ -31,10 +31,41 @@
    "status": "Expected",
    "scheduled": "2026-12-29T22:40:00Z",
    "actual": "2026-12-29T22:40:00Z"
+  },
+  "WZ 5303|2026-12-29T23:30:00Z": {
+   "number": "WZ 5303",
+   "airline": "Red Wings",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-29T23:30:00Z",
+   "actual": "2026-12-29T23:48:00Z"
+  },
+  "U6 95|2026-12-30T00:10:00Z": {
+   "number": "U6 95",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-30T00:10:00Z",
+   "actual": "2026-12-30T00:10:00Z"
+  },
+  "FV 5963|2026-12-29T23:50:00Z": {
+   "number": "FV 5963",
+   "airline": "Rossiya",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-29T23:50:00Z",
+   "actual": "2026-12-30T00:40:00Z"
   }
  },
  "fetched": [
   "2026-12-29T20:07:32Z",
-  "2026-12-29T22:07:49Z"
+  "2026-12-29T22:07:49Z",
+  "2026-12-30T00:07:48Z"
  ]
 }

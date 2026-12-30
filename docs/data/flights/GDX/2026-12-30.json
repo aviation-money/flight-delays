@@ -18,9 +18,9 @@
    "to": "YKS",
    "to_name": "Yakutsk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T22:00:00Z",
-   "actual": "2026-12-29T22:00:00Z"
+   "actual": "2026-12-29T22:48:00Z"
   },
   "IO 131|2026-12-29T22:30:00Z": {
    "number": "IO 131",
@@ -28,9 +28,9 @@
    "to": "Severo-Evensk",
    "to_name": "Severo-Evensk",
    "model": "An-24",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-29T22:30:00Z",
-   "actual": "2026-12-29T22:30:00Z"
+   "actual": "2026-12-29T23:08:00Z"
   },
   "IO 133|2026-12-29T23:00:00Z": {
    "number": "IO 133",
@@ -38,9 +38,59 @@
    "to": "KPW",
    "to_name": "Keperveem",
    "model": "An-24",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-29T23:00:00Z",
-   "actual": "2026-12-29T23:00:00Z"
+   "actual": "2026-12-29T23:47:00Z"
+  },
+  "S7 5220|2026-12-29T23:10:00Z": {
+   "number": "S7 5220",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-29T23:10:00Z",
+   "actual": "2026-12-29T23:44:00Z"
+  },
+  "IO 9705|2026-12-29T23:30:00Z": {
+   "number": "IO 9705",
+   "airline": "IrAero",
+   "to": "Keperveem",
+   "to_name": "Keperveem",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-29T23:30:00Z",
+   "actual": "2026-12-29T23:56:00Z"
+  },
+  "PTK 9449|2026-12-29T23:30:00Z": {
+   "number": "PTK 9449",
+   "airline": "Petropavlovsk-Kamchatsky Air Enterprise",
+   "to": "P.-Kamchatskiy",
+   "to_name": "P.-Kamchatskiy",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-29T23:30:00Z",
+   "actual": "2026-12-30T00:01:00Z"
+  },
+  "IO 9701|2026-12-30T00:05:00Z": {
+   "number": "IO 9701",
+   "airline": "IrAero",
+   "to": "Keperveem",
+   "to_name": "Keperveem",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2026-12-30T00:05:00Z",
+   "actual": "2026-12-30T00:05:00Z"
+  },
+  "IO 9703|2026-12-30T00:30:00Z": {
+   "number": "IO 9703",
+   "airline": "IrAero",
+   "to": "Baimskaya",
+   "to_name": "Baimskaya",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T00:30:00Z",
+   "actual": "2026-12-30T01:00:00Z"
   }
  },
  "fetched": [
@@ -48,6 +98,7 @@
   "2026-12-29T16:07:27Z",
   "2026-12-29T18:07:45Z",
   "2026-12-29T20:07:32Z",
-  "2026-12-29T22:07:49Z"
+  "2026-12-29T22:07:49Z",
+  "2026-12-30T00:07:48Z"
  ]
 }

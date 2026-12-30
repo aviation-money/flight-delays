@@ -58,16 +58,16 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-29T21:20:00Z",
-   "actual": "2026-12-29T21:30:00Z"
+   "actual": "2026-12-29T22:07:00Z"
   },
   "J2 646|2026-12-29T21:50:00Z": {
    "number": "J2 646",
    "airline": "AZAL Azerbaijan",
    "to": "GYD",
    "to_name": "Baku",
-   "model": "Airbus A320",
+   "model": "Airbus A319",
    "status": "Departed",
    "scheduled": "2026-12-29T21:50:00Z",
    "actual": "2026-12-29T21:50:00Z"
@@ -78,13 +78,74 @@
    "to": "NJC",
    "to_name": "Nizhnevartovsk",
    "model": "Bombardier CRJ",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-29T22:25:00Z",
-   "actual": "2026-12-29T22:25:00Z"
+   "actual": "2026-12-29T22:41:00Z"
+  },
+  "FV 6122|2026-12-30T00:05:00Z": {
+   "number": "FV 6122",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-30T00:05:00Z",
+   "actual": "2026-12-30T00:05:00Z"
+  },
+  "DP 582|2026-12-29T23:30:00Z": {
+   "number": "DP 582",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2026-12-29T23:30:00Z",
+   "actual": "2026-12-30T00:10:00Z"
+  },
+  "UJ 668|2026-12-30T00:40:00Z": {
+   "number": "UJ 668",
+   "airline": "AlMasria",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T00:40:00Z",
+   "actual": "2026-12-30T00:40:00Z"
+  },
+  "SU 674|2026-12-30T00:45:00Z": {
+   "number": "SU 674",
+   "airline": "Aeroflot",
+   "to": "GOI",
+   "to_name": "Vasco da Gama",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T00:45:00Z",
+   "actual": "2026-12-30T00:45:00Z"
+  },
+  "FV 6402|2026-12-30T01:00:00Z": {
+   "number": "FV 6402",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T01:00:00Z",
+   "actual": "2026-12-30T01:00:00Z"
+  },
+  "DP 516|2026-12-30T00:30:00Z": {
+   "number": "DP 516",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T00:30:00Z",
+   "actual": "2026-12-30T01:05:00Z"
   }
  },
  "fetched": [
   "2026-12-29T20:07:32Z",
-  "2026-12-29T22:07:49Z"
+  "2026-12-29T22:07:49Z",
+  "2026-12-30T00:07:48Z"
  ]
 }
