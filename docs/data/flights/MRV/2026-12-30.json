@@ -28,14 +28,35 @@
    "to": "MQF",
    "to_name": "Magnitogorsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-29T22:35:00Z",
-   "actual": "2026-12-30T01:35:00Z"
+   "actual": "2026-12-30T02:38:00Z"
+  },
+  "SU 812|2026-12-30T04:30:00Z": {
+   "number": "SU 812",
+   "airline": "Aeroflot",
+   "to": "Istanbul",
+   "to_name": "Istanbul",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2026-12-30T04:30:00Z",
+   "actual": "2026-12-30T04:30:00Z"
+  },
+  "A4 6029|2026-12-30T04:50:00Z": {
+   "number": "A4 6029",
+   "airline": "Azimuth",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T04:50:00Z",
+   "actual": "2026-12-30T04:50:00Z"
   }
  },
  "fetched": [
   "2026-12-29T22:07:49Z",
   "2026-12-30T00:07:48Z",
-  "2026-12-30T02:07:29Z"
+  "2026-12-30T02:07:29Z",
+  "2026-12-30T04:07:27Z"
  ]
 }

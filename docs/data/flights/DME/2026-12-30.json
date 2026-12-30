@@ -78,14 +78,65 @@
    "to": "TMJ",
    "to_name": "Termez",
    "model": "Airbus A321-200 (Sharklets)",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T02:30:00Z",
-   "actual": "2026-12-30T02:30:00Z"
+   "actual": "2026-12-30T03:11:00Z"
+  },
+  "U6 2141|2026-12-30T03:40:00Z": {
+   "number": "U6 2141",
+   "airline": "Ural",
+   "to": "FEG",
+   "to_name": "Fergana",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-30T03:40:00Z",
+   "actual": "2026-12-30T03:40:00Z"
+  },
+  "U6 2127|2026-12-30T04:00:00Z": {
+   "number": "U6 2127",
+   "airline": "Ural",
+   "to": "KSQ",
+   "to_name": "Khanabad",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-30T04:00:00Z",
+   "actual": "2026-12-30T04:00:00Z"
+  },
+  "U6 279|2026-12-30T04:05:00Z": {
+   "number": "U6 279",
+   "airline": "Ural",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A320-200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-30T04:05:00Z",
+   "actual": "2026-12-30T04:05:00Z"
+  },
+  "U6 161|2026-12-30T04:35:00Z": {
+   "number": "U6 161",
+   "airline": "Ural",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Airbus A320-200",
+   "status": "Boarding",
+   "scheduled": "2026-12-30T04:35:00Z",
+   "actual": "2026-12-30T04:35:00Z"
+  },
+  "U6 427|2026-12-30T05:00:00Z": {
+   "number": "U6 427",
+   "airline": "Ural",
+   "to": "GRV",
+   "to_name": "Grozny",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T05:00:00Z",
+   "actual": "2026-12-30T05:00:00Z"
   }
  },
  "fetched": [
   "2026-12-29T22:07:49Z",
   "2026-12-30T00:07:48Z",
-  "2026-12-30T02:07:29Z"
+  "2026-12-30T02:07:29Z",
+  "2026-12-30T04:07:27Z"
  ]
 }

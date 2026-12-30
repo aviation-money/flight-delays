@@ -8,15 +8,36 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T01:05:00Z",
-   "actual": "2026-12-30T03:05:00Z"
+   "actual": "2026-12-30T03:55:00Z"
+  },
+  "5N 588|2026-12-30T03:30:00Z": {
+   "number": "5N 588",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-30T03:30:00Z",
+   "actual": "2026-12-30T03:21:00Z"
+  },
+  "FV 6454|2026-12-30T01:25:00Z": {
+   "number": "FV 6454",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-30T01:25:00Z",
+   "actual": "2026-12-30T03:30:00Z"
   }
  },
  "fetched": [
   "2026-12-29T20:07:32Z",
   "2026-12-29T22:07:49Z",
   "2026-12-30T00:07:48Z",
-  "2026-12-30T02:07:29Z"
+  "2026-12-30T02:07:29Z",
+  "2026-12-30T04:07:27Z"
  ]
 }

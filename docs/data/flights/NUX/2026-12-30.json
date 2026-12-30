@@ -8,15 +8,66 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T03:05:00Z",
-   "actual": "2026-12-30T03:05:00Z"
+   "actual": "2026-12-30T03:16:00Z"
+  },
+  "S7 2572|2026-12-30T03:20:00Z": {
+   "number": "S7 2572",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-30T03:20:00Z",
+   "actual": "2026-12-30T03:23:00Z"
+  },
+  "WZ 5505|2026-12-30T03:35:00Z": {
+   "number": "WZ 5505",
+   "airline": "Red Wings",
+   "to": "NBC",
+   "to_name": "Nizhnekamsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-30T03:35:00Z",
+   "actual": "2026-12-30T03:37:00Z"
+  },
+  "RT 336|2026-12-30T03:50:00Z": {
+   "number": "RT 336",
+   "airline": "UVT Aero",
+   "to": "UUA",
+   "to_name": "Bugulma",
+   "model": "Bombardier CRJ200",
+   "status": "Departed",
+   "scheduled": "2026-12-30T03:50:00Z",
+   "actual": "2026-12-30T03:56:00Z"
+  },
+  "RT 556|2026-12-30T04:05:00Z": {
+   "number": "RT 556",
+   "airline": "UVT Aero",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Bombardier CRJ200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-30T04:05:00Z",
+   "actual": "2026-12-30T04:05:00Z"
+  },
+  "YC 845|2026-12-30T04:40:00Z": {
+   "number": "YC 845",
+   "airline": "Yamal",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T04:40:00Z",
+   "actual": "2026-12-30T04:40:00Z"
   }
  },
  "fetched": [
   "2026-12-29T20:07:32Z",
   "2026-12-29T22:07:49Z",
   "2026-12-30T00:07:48Z",
-  "2026-12-30T02:07:29Z"
+  "2026-12-30T02:07:29Z",
+  "2026-12-30T04:07:27Z"
  ]
 }

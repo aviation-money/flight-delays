@@ -40,12 +40,43 @@
    "model": "Airbus A321",
    "status": "Departed",
    "scheduled": "2026-12-30T03:00:00Z",
-   "actual": "2026-12-30T03:00:00Z"
+   "actual": "2026-12-30T03:42:00Z"
+  },
+  "WZ 4325|2026-12-30T03:30:00Z": {
+   "number": "WZ 4325",
+   "airline": "Red Wings",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Tu-204",
+   "status": "Boarding",
+   "scheduled": "2026-12-30T03:30:00Z",
+   "actual": "2026-12-30T03:30:00Z"
+  },
+  "U6 2487|2026-12-30T03:30:00Z": {
+   "number": "U6 2487",
+   "airline": "Ural",
+   "to": "BHK",
+   "to_name": "Bukhara",
+   "model": "Airbus A321",
+   "status": "Delayed",
+   "scheduled": "2026-12-30T03:30:00Z",
+   "actual": "2026-12-30T03:55:00Z"
+  },
+  "WZ 551|2026-12-30T04:50:00Z": {
+   "number": "WZ 551",
+   "airline": "Red Wings",
+   "to": "BUS",
+   "to_name": "Batumi",
+   "model": "Tu-204",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T04:50:00Z",
+   "actual": "2026-12-30T04:50:00Z"
   }
  },
  "fetched": [
   "2026-12-29T22:07:49Z",
   "2026-12-30T00:07:48Z",
-  "2026-12-30T02:07:29Z"
+  "2026-12-30T02:07:29Z",
+  "2026-12-30T04:07:27Z"
  ]
 }

@@ -268,7 +268,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Canceled",
    "scheduled": "2026-12-30T03:00:00Z",
    "actual": null
   },
@@ -291,6 +291,36 @@
    "status": "Unknown",
    "scheduled": "2026-12-30T03:05:00Z",
    "actual": null
+  },
+  "FV 6797|2026-12-30T03:50:00Z": {
+   "number": "FV 6797",
+   "airline": "Rossiya",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Expected",
+   "scheduled": "2026-12-30T03:50:00Z",
+   "actual": null
+  },
+  "SU 1483|2026-12-30T04:05:00Z": {
+   "number": "SU 1483",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2026-12-30T04:05:00Z",
+   "actual": null
+  },
+  "A4 4042|2026-12-30T04:30:00Z": {
+   "number": "A4 4042",
+   "airline": "Azimuth",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Expected",
+   "scheduled": "2026-12-30T04:30:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -298,6 +328,7 @@
   "2026-12-29T20:07:32Z",
   "2026-12-29T22:07:49Z",
   "2026-12-30T00:07:48Z",
-  "2026-12-30T02:07:29Z"
+  "2026-12-30T02:07:29Z",
+  "2026-12-30T04:07:27Z"
  ]
 }
