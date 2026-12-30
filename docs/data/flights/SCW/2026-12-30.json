@@ -30,7 +30,7 @@
    "model": "SSJ 100-95",
    "status": "Departed",
    "scheduled": "2026-12-30T06:15:00Z",
-   "actual": "2026-12-30T06:15:00Z"
+   "actual": "2026-12-30T08:03:00Z"
   },
   "FV 6588|2026-12-30T07:35:00Z": {
    "number": "FV 6588",
@@ -38,9 +38,19 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A320",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-30T07:35:00Z",
    "actual": "2026-12-30T08:25:00Z"
+  },
+  "N4 2110|2026-12-30T10:15:00Z": {
+   "number": "N4 2110",
+   "airline": "Nordwind",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-30T10:15:00Z",
+   "actual": "2026-12-30T10:15:00Z"
   }
  },
  "fetched": [
@@ -49,6 +59,7 @@
   "2026-12-30T02:07:29Z",
   "2026-12-30T04:07:27Z",
   "2026-12-30T06:07:29Z",
-  "2026-12-30T08:07:28Z"
+  "2026-12-30T08:07:28Z",
+  "2026-12-30T10:07:27Z"
  ]
 }

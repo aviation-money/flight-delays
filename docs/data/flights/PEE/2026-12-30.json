@@ -108,9 +108,49 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T09:00:00Z",
-   "actual": "2026-12-30T09:00:00Z"
+   "actual": "2026-12-30T09:22:00Z"
+  },
+  "RT 231|2026-12-30T09:30:00Z": {
+   "number": "RT 231",
+   "airline": "UVT Aero",
+   "to": "KGP",
+   "to_name": "Kogalym",
+   "model": "Bombardier",
+   "status": "GateClosed",
+   "scheduled": "2026-12-30T09:30:00Z",
+   "actual": "2026-12-30T09:30:00Z"
+  },
+  "FV 6434|2026-12-30T07:50:00Z": {
+   "number": "FV 6434",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Departed",
+   "scheduled": "2026-12-30T07:50:00Z",
+   "actual": "2026-12-30T09:48:00Z"
+  },
+  "RT 239|2026-12-30T10:40:00Z": {
+   "number": "RT 239",
+   "airline": "UVT Aero",
+   "to": "USK",
+   "to_name": "Usinsk",
+   "model": "Bombardier",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T10:40:00Z",
+   "actual": "2026-12-30T10:40:00Z"
+  },
+  "SU 1203|2026-12-30T11:00:00Z": {
+   "number": "SU 1203",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T11:00:00Z",
+   "actual": "2026-12-30T11:00:00Z"
   }
  },
  "fetched": [
@@ -120,6 +160,7 @@
   "2026-12-30T02:07:29Z",
   "2026-12-30T04:07:27Z",
   "2026-12-30T06:07:29Z",
-  "2026-12-30T08:07:28Z"
+  "2026-12-30T08:07:28Z",
+  "2026-12-30T10:07:27Z"
  ]
 }

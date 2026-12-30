@@ -38,9 +38,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-30T04:45:00Z",
-   "actual": "2026-12-30T04:45:00Z"
+   "actual": "2026-12-30T07:56:00Z"
   },
   "N4 754|2026-12-30T00:10:00Z": {
    "number": "N4 754",
@@ -51,6 +51,26 @@
    "status": "Departed",
    "scheduled": "2026-12-30T00:10:00Z",
    "actual": "2026-12-30T07:39:00Z"
+  },
+  "SU 1459|2026-12-30T01:05:00Z": {
+   "number": "SU 1459",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-30T01:05:00Z",
+   "actual": "2026-12-30T09:11:00Z"
+  },
+  "SU 1541|2026-12-30T10:35:00Z": {
+   "number": "SU 1541",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-30T10:35:00Z",
+   "actual": "2026-12-30T11:00:00Z"
   }
  },
  "fetched": [
@@ -61,6 +81,7 @@
   "2026-12-30T02:07:29Z",
   "2026-12-30T04:07:27Z",
   "2026-12-30T06:07:29Z",
-  "2026-12-30T08:07:28Z"
+  "2026-12-30T08:07:28Z",
+  "2026-12-30T10:07:27Z"
  ]
 }

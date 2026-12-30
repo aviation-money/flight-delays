@@ -38,9 +38,29 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-30T05:15:00Z",
-   "actual": "2026-12-30T07:45:00Z"
+   "actual": "2026-12-30T08:10:00Z"
+  },
+  "UT 168|2026-12-30T08:30:00Z": {
+   "number": "UT 168",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-30T08:30:00Z",
+   "actual": "2026-12-30T09:35:00Z"
+  },
+  "UT 157|2026-12-30T09:05:00Z": {
+   "number": "UT 157",
+   "airline": "UTAir",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-30T09:05:00Z",
+   "actual": "2026-12-30T10:00:00Z"
   }
  },
  "fetched": [
@@ -51,6 +71,7 @@
   "2026-12-30T02:07:29Z",
   "2026-12-30T04:07:27Z",
   "2026-12-30T06:07:29Z",
-  "2026-12-30T08:07:28Z"
+  "2026-12-30T08:07:28Z",
+  "2026-12-30T10:07:27Z"
  ]
 }

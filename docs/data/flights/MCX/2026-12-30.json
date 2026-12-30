@@ -78,7 +78,7 @@
    "to": "MED",
    "to_name": "Medina",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-30T06:30:00Z",
    "actual": null
   },
@@ -88,7 +88,7 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-30T07:40:00Z",
    "actual": null
   },
@@ -108,7 +108,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Unknown",
+   "status": "Expected",
    "scheduled": "2026-12-30T08:40:00Z",
    "actual": null
   },
@@ -121,6 +121,36 @@
    "status": "Expected",
    "scheduled": "2026-12-30T09:00:00Z",
    "actual": null
+  },
+  "SU 1053|2026-12-30T09:20:00Z": {
+   "number": "SU 1053",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-30T09:20:00Z",
+   "actual": null
+  },
+  "DP 188|2026-12-30T10:00:00Z": {
+   "number": "DP 188",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-30T10:00:00Z",
+   "actual": null
+  },
+  "DP 505|2026-12-30T10:20:00Z": {
+   "number": "DP 505",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-30T10:20:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -129,6 +159,7 @@
   "2026-12-30T02:07:29Z",
   "2026-12-30T04:07:27Z",
   "2026-12-30T06:07:29Z",
-  "2026-12-30T08:07:28Z"
+  "2026-12-30T08:07:28Z",
+  "2026-12-30T10:07:27Z"
  ]
 }
