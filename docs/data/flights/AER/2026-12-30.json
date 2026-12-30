@@ -61,12 +61,53 @@
    "status": "GateClosed",
    "scheduled": "2026-12-30T04:00:00Z",
    "actual": "2026-12-30T04:00:00Z"
+  },
+  "WZ 567|2026-12-30T04:04:00Z": {
+   "number": "WZ 567",
+   "airline": "Red Wings",
+   "to": "BUS",
+   "to_name": "Batumi",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-30T04:04:00Z",
+   "actual": "2026-12-30T04:04:00Z"
+  },
+  "FV 6201|2026-12-30T05:25:00Z": {
+   "number": "FV 6201",
+   "airline": "Rossiya",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-30T05:25:00Z",
+   "actual": "2026-12-30T05:35:00Z"
+  },
+  "FV 6605|2026-12-30T05:10:00Z": {
+   "number": "FV 6605",
+   "airline": "Rossiya",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-30T05:10:00Z",
+   "actual": "2026-12-30T05:49:00Z"
+  },
+  "A4 5069|2026-12-30T06:40:00Z": {
+   "number": "A4 5069",
+   "airline": "Azimuth",
+   "to": "Istanbul",
+   "to_name": "Istanbul",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-30T06:40:00Z",
+   "actual": "2026-12-30T06:50:00Z"
   }
  },
  "fetched": [
   "2026-12-29T22:07:49Z",
   "2026-12-30T00:07:48Z",
   "2026-12-30T02:07:29Z",
-  "2026-12-30T04:07:27Z"
+  "2026-12-30T04:07:27Z",
+  "2026-12-30T06:07:29Z"
  ]
 }

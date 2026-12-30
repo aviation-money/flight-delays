@@ -148,9 +148,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-30T04:10:00Z",
-   "actual": "2026-12-30T04:10:00Z"
+   "actual": "2026-12-30T04:21:00Z"
   },
   "N4 866|2026-12-30T01:10:00Z": {
    "number": "N4 866",
@@ -158,9 +158,9 @@
    "to": "KGD",
    "to_name": "Kaliningrad",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T01:10:00Z",
-   "actual": "2026-12-30T04:50:00Z"
+   "actual": "2026-12-30T05:18:00Z"
   },
   "FV 6822|2026-12-30T05:00:00Z": {
    "number": "FV 6822",
@@ -168,9 +168,49 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T05:00:00Z",
-   "actual": "2026-12-30T05:00:00Z"
+   "actual": "2026-12-30T05:16:00Z"
+  },
+  "YC 9846|2026-12-30T05:10:00Z": {
+   "number": "YC 9846",
+   "airline": "Yamal",
+   "to": "SLY",
+   "to_name": "Salekhard",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-30T05:10:00Z",
+   "actual": "2026-12-30T05:20:00Z"
+  },
+  "N4 334|2026-12-30T05:40:00Z": {
+   "number": "N4 334",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-30T05:40:00Z",
+   "actual": "2026-12-30T05:49:00Z"
+  },
+  "UT 167|2026-12-30T04:35:00Z": {
+   "number": "UT 167",
+   "airline": "UTAir",
+   "to": "TOF",
+   "to_name": "Tomsk",
+   "model": "ATR 72",
+   "status": "Delayed",
+   "scheduled": "2026-12-30T04:35:00Z",
+   "actual": "2026-12-30T06:00:00Z"
+  },
+  "WZ 5306|2026-12-30T06:45:00Z": {
+   "number": "WZ 5306",
+   "airline": "Red Wings",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T06:45:00Z",
+   "actual": "2026-12-30T06:45:00Z"
   }
  },
  "fetched": [
@@ -178,6 +218,7 @@
   "2026-12-29T22:07:49Z",
   "2026-12-30T00:07:48Z",
   "2026-12-30T02:07:29Z",
-  "2026-12-30T04:07:27Z"
+  "2026-12-30T04:07:27Z",
+  "2026-12-30T06:07:29Z"
  ]
 }

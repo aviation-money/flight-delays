@@ -108,9 +108,29 @@
    "to": "Chara",
    "to_name": "Chara",
    "model": "An-24",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-30T04:15:00Z",
-   "actual": "2026-12-30T04:15:00Z"
+   "actual": "2026-12-30T04:16:00Z"
+  },
+  "CA 918|2026-12-30T05:30:00Z": {
+   "number": "CA 918",
+   "airline": "Air China",
+   "to": "Hailar",
+   "to_name": "Hailar",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-30T05:30:00Z",
+   "actual": "2026-12-30T05:32:00Z"
+  },
+  "IO 167|2026-12-30T05:50:00Z": {
+   "number": "IO 167",
+   "airline": "IrAero",
+   "to": "ABA",
+   "to_name": "Abakan",
+   "model": "Bombardier CRJ",
+   "status": "Departed",
+   "scheduled": "2026-12-30T05:50:00Z",
+   "actual": "2026-12-30T05:37:00Z"
   }
  },
  "fetched": [
@@ -120,6 +140,7 @@
   "2026-12-29T22:07:49Z",
   "2026-12-30T00:07:48Z",
   "2026-12-30T02:07:29Z",
-  "2026-12-30T04:07:27Z"
+  "2026-12-30T04:07:27Z",
+  "2026-12-30T06:07:29Z"
  ]
 }

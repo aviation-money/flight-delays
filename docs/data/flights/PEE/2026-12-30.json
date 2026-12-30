@@ -75,12 +75,12 @@
   "DP 947|2026-12-30T00:40:00Z": {
    "number": "DP 947",
    "airline": "Pobeda",
-   "to": "IST",
+   "to": "Istanbul",
    "to_name": "Istanbul",
    "model": "Boeing 737",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-30T00:40:00Z",
-   "actual": "2026-12-30T03:50:00Z"
+   "actual": "2026-12-30T04:13:00Z"
   },
   "FV 6582|2026-12-30T01:30:00Z": {
    "number": "FV 6582",
@@ -91,6 +91,16 @@
    "status": "Departed",
    "scheduled": "2026-12-30T01:30:00Z",
    "actual": "2026-12-30T03:57:00Z"
+  },
+  "5N 584|2026-12-30T02:45:00Z": {
+   "number": "5N 584",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-700",
+   "status": "Departed",
+   "scheduled": "2026-12-30T02:45:00Z",
+   "actual": "2026-12-30T05:30:00Z"
   }
  },
  "fetched": [
@@ -98,6 +108,7 @@
   "2026-12-29T22:07:49Z",
   "2026-12-30T00:07:48Z",
   "2026-12-30T02:07:29Z",
-  "2026-12-30T04:07:27Z"
+  "2026-12-30T04:07:27Z",
+  "2026-12-30T06:07:29Z"
  ]
 }

@@ -28,9 +28,9 @@
    "to": "Filanovskogo-2",
    "to_name": "Filanovskogo-2",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-30T04:30:00Z",
-   "actual": "2026-12-30T04:30:00Z"
+   "actual": "2026-12-30T04:36:00Z"
   },
   "ЛЩ 9671|2026-12-30T05:00:00Z": {
    "number": "ЛЩ 9671",
@@ -38,9 +38,19 @@
    "to": "Filanovskogo-1",
    "to_name": "Filanovskogo-1",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T05:00:00Z",
-   "actual": "2026-12-30T05:00:00Z"
+   "actual": "2026-12-30T05:06:00Z"
+  },
+  "J2 8236|2026-12-30T06:30:00Z": {
+   "number": "J2 8236",
+   "airline": "AZAL Azerbaijan",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Embraer 190",
+   "status": "Boarding",
+   "scheduled": "2026-12-30T06:30:00Z",
+   "actual": "2026-12-30T06:30:00Z"
   }
  },
  "fetched": [
@@ -48,6 +58,7 @@
   "2026-12-29T22:07:49Z",
   "2026-12-30T00:07:48Z",
   "2026-12-30T02:07:29Z",
-  "2026-12-30T04:07:27Z"
+  "2026-12-30T04:07:27Z",
+  "2026-12-30T06:07:29Z"
  ]
 }
