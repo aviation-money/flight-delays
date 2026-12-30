@@ -27,10 +27,80 @@
    "airline": "Pobeda",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-30T06:40:00Z",
-   "actual": "2026-12-30T06:50:00Z"
+   "actual": "2026-12-30T07:15:00Z"
+  },
+  "SU 1001|2026-12-30T07:15:00Z": {
+   "number": "SU 1001",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-30T07:15:00Z",
+   "actual": "2026-12-30T07:20:00Z"
+  },
+  "FV 6324|2026-12-30T07:35:00Z": {
+   "number": "FV 6324",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2026-12-30T07:35:00Z",
+   "actual": "2026-12-30T07:45:00Z"
+  },
+  "LUK 9621|2026-12-30T07:30:00Z": {
+   "number": "LUK 9621",
+   "airline": "LUK",
+   "to": "Kaliningrad",
+   "to_name": "Kaliningrad",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2026-12-30T07:30:00Z",
+   "actual": "2026-12-30T07:48:00Z"
+  },
+  "U6 698|2026-12-30T07:55:00Z": {
+   "number": "U6 698",
+   "airline": "Ural",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-30T07:55:00Z",
+   "actual": "2026-12-30T07:55:00Z"
+  },
+  "U6 504|2026-12-30T08:20:00Z": {
+   "number": "U6 504",
+   "airline": "Ural",
+   "to": "Yekaterinburg",
+   "to_name": "Yekaterinburg",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-30T08:20:00Z",
+   "actual": "2026-12-30T08:20:00Z"
+  },
+  "U6 404|2026-12-30T08:20:00Z": {
+   "number": "U6 404",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T08:20:00Z",
+   "actual": "2026-12-30T08:40:00Z"
+  },
+  "N4 855|2026-12-30T08:50:00Z": {
+   "number": "N4 855",
+   "airline": "Nordwind",
+   "to": "Samara",
+   "to_name": "Samara",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-30T08:50:00Z",
+   "actual": "2026-12-30T08:50:00Z"
   }
  },
  "fetched": [
@@ -38,6 +108,7 @@
   "2026-12-30T00:07:48Z",
   "2026-12-30T02:07:29Z",
   "2026-12-30T04:07:27Z",
-  "2026-12-30T06:07:29Z"
+  "2026-12-30T06:07:29Z",
+  "2026-12-30T08:07:28Z"
  ]
 }

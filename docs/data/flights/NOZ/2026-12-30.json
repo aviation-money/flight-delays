@@ -38,9 +38,19 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Expected",
    "scheduled": "2026-12-30T04:45:00Z",
    "actual": "2026-12-30T04:45:00Z"
+  },
+  "N4 754|2026-12-30T00:10:00Z": {
+   "number": "N4 754",
+   "airline": "Nordwind",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-30T00:10:00Z",
+   "actual": "2026-12-30T07:39:00Z"
   }
  },
  "fetched": [
@@ -50,6 +60,7 @@
   "2026-12-30T00:07:48Z",
   "2026-12-30T02:07:29Z",
   "2026-12-30T04:07:27Z",
-  "2026-12-30T06:07:29Z"
+  "2026-12-30T06:07:29Z",
+  "2026-12-30T08:07:28Z"
  ]
 }

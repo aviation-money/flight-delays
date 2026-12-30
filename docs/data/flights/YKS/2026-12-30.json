@@ -174,7 +174,7 @@
   },
   "6R 520|2026-12-30T03:00:00Z": {
    "number": "6R 520",
-   "airline": "6R",
+   "airline": "Alrosa",
    "to": "Mirnyy",
    "to_name": "Mirnyy",
    "model": "An-24",
@@ -197,10 +197,10 @@
    "airline": "Polar",
    "to": "IKS",
    "to_name": "Tiksi",
-   "model": "An-24",
-   "status": "Expected",
+   "model": "Dhc8-300",
+   "status": "Canceled",
    "scheduled": "2026-12-30T04:00:00Z",
-   "actual": "2026-12-30T04:00:00Z"
+   "actual": "2026-12-30T07:00:00Z"
   },
   "R3 491|2026-12-30T05:10:00Z": {
    "number": "R3 491",
@@ -218,9 +218,29 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-30T07:00:00Z",
-   "actual": "2026-12-30T07:00:00Z"
+   "actual": "2026-12-30T07:26:00Z"
+  },
+  "R3 443|2026-12-30T07:30:00Z": {
+   "number": "R3 443",
+   "airline": "Yakutia",
+   "to": "Chokurdakh",
+   "to_name": "Chokurdakh",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2026-12-30T07:30:00Z",
+   "actual": "2026-12-30T07:30:00Z"
+  },
+  "R3 401|2026-12-29T21:35:00Z": {
+   "number": "R3 401",
+   "airline": "Yakutia",
+   "to": "Cherskiy",
+   "to_name": "Cherskiy",
+   "model": "An-24",
+   "status": "Delayed",
+   "scheduled": "2026-12-29T21:35:00Z",
+   "actual": "2026-12-30T08:00:00Z"
   }
  },
  "fetched": [
@@ -231,6 +251,7 @@
   "2026-12-30T00:07:48Z",
   "2026-12-30T02:07:29Z",
   "2026-12-30T04:07:27Z",
-  "2026-12-30T06:07:29Z"
+  "2026-12-30T06:07:29Z",
+  "2026-12-30T08:07:28Z"
  ]
 }

@@ -18,9 +18,39 @@
    "to": "ARH",
    "to_name": "Arkhangelsk",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-30T06:00:00Z",
    "actual": "2026-12-30T06:00:00Z"
+  },
+  "DP 6854|2026-12-30T07:30:00Z": {
+   "number": "DP 6854",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-30T07:30:00Z",
+   "actual": "2026-12-30T07:46:00Z"
+  },
+  "FV 6478|2026-12-30T08:55:00Z": {
+   "number": "FV 6478",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-30T08:55:00Z",
+   "actual": "2026-12-30T08:55:00Z"
+  },
+  "FV 6344|2026-12-30T09:05:00Z": {
+   "number": "FV 6344",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T09:05:00Z",
+   "actual": "2026-12-30T09:05:00Z"
   }
  },
  "fetched": [
@@ -28,6 +58,7 @@
   "2026-12-30T00:07:48Z",
   "2026-12-30T02:07:29Z",
   "2026-12-30T04:07:27Z",
-  "2026-12-30T06:07:29Z"
+  "2026-12-30T06:07:29Z",
+  "2026-12-30T08:07:28Z"
  ]
 }
