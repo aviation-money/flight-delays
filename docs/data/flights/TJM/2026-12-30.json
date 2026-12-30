@@ -268,9 +268,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T12:35:00Z",
-   "actual": "2026-12-30T12:35:00Z"
+   "actual": "2026-12-30T13:04:00Z"
   },
   "UT 225|2026-12-30T04:50:00Z": {
    "number": "UT 225",
@@ -278,9 +278,9 @@
    "to": "URJ",
    "to_name": "Uray",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T04:50:00Z",
-   "actual": "2026-12-30T12:50:00Z"
+   "actual": "2026-12-30T13:05:00Z"
   },
   "UT 464|2026-12-30T13:00:00Z": {
    "number": "UT 464",
@@ -288,9 +288,9 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T13:00:00Z",
-   "actual": "2026-12-30T13:00:00Z"
+   "actual": "2026-12-30T13:28:00Z"
   },
   "UT 749|2026-12-30T13:05:00Z": {
    "number": "UT 749",
@@ -298,9 +298,39 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-30T13:05:00Z",
-   "actual": "2026-12-30T13:05:00Z"
+   "actual": "2026-12-30T13:34:00Z"
+  },
+  "UT 209|2026-12-30T14:00:00Z": {
+   "number": "UT 209",
+   "airline": "UTAir",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-30T14:00:00Z",
+   "actual": "2026-12-30T14:00:00Z"
+  },
+  "UT 543|2026-12-30T14:05:00Z": {
+   "number": "UT 543",
+   "airline": "UTAir",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-500",
+   "status": "GateClosed",
+   "scheduled": "2026-12-30T14:05:00Z",
+   "actual": "2026-12-30T14:05:00Z"
+  },
+  "FV 6764|2026-12-30T15:05:00Z": {
+   "number": "FV 6764",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T15:05:00Z",
+   "actual": "2026-12-30T15:05:00Z"
   }
  },
  "fetched": [
@@ -312,6 +342,7 @@
   "2026-12-30T06:07:29Z",
   "2026-12-30T08:07:28Z",
   "2026-12-30T10:07:27Z",
-  "2026-12-30T12:07:30Z"
+  "2026-12-30T12:07:30Z",
+  "2026-12-30T14:07:28Z"
  ]
 }
