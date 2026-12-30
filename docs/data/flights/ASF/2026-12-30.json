@@ -85,7 +85,7 @@
   "A4 5048|2026-12-30T08:10:00Z": {
    "number": "A4 5048",
    "airline": "Azimuth",
-   "to": "Sochi",
+   "to": "AER",
    "to_name": "Sochi",
    "model": "Sukhoi Superjet 100",
    "status": "Departed",
@@ -108,9 +108,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-30T09:40:00Z",
-   "actual": "2026-12-30T09:40:00Z"
+   "actual": "2026-12-30T10:03:00Z"
   },
   "ЛЩ 9651|2026-12-30T10:30:00Z": {
    "number": "ЛЩ 9651",
@@ -118,9 +118,9 @@
    "to": "Korchagina-MLSP",
    "to_name": "Korchagina-MLSP",
    "model": null,
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-30T10:30:00Z",
-   "actual": "2026-12-30T10:30:00Z"
+   "actual": "2026-12-30T10:31:00Z"
   },
   "ЛЩ 9653|2026-12-30T11:00:00Z": {
    "number": "ЛЩ 9653",
@@ -128,9 +128,19 @@
    "to": "Korchagina-MLSP",
    "to_name": "Korchagina-MLSP",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-30T11:00:00Z",
    "actual": "2026-12-30T11:00:00Z"
+  },
+  "SU 1677|2026-12-30T12:45:00Z": {
+   "number": "SU 1677",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T12:45:00Z",
+   "actual": "2026-12-30T12:45:00Z"
   }
  },
  "fetched": [
@@ -141,6 +151,7 @@
   "2026-12-30T04:07:27Z",
   "2026-12-30T06:07:29Z",
   "2026-12-30T08:07:28Z",
-  "2026-12-30T10:07:27Z"
+  "2026-12-30T10:07:27Z",
+  "2026-12-30T12:07:30Z"
  ]
 }

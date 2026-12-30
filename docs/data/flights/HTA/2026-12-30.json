@@ -141,6 +141,26 @@
    "status": "Departed",
    "scheduled": "2026-12-30T07:15:00Z",
    "actual": "2026-12-30T07:19:00Z"
+  },
+  "IO 106|2026-12-30T09:50:00Z": {
+   "number": "IO 106",
+   "airline": "IrAero",
+   "to": "Irkutsk",
+   "to_name": "Irkutsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-30T09:50:00Z",
+   "actual": "2026-12-30T11:39:00Z"
+  },
+  "IO 168|2026-12-30T12:50:00Z": {
+   "number": "IO 168",
+   "airline": "IrAero",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Bombardier CRJ",
+   "status": "CheckIn",
+   "scheduled": "2026-12-30T12:50:00Z",
+   "actual": "2026-12-30T12:50:00Z"
   }
  },
  "fetched": [
@@ -153,6 +173,7 @@
   "2026-12-30T04:07:27Z",
   "2026-12-30T06:07:29Z",
   "2026-12-30T08:07:28Z",
-  "2026-12-30T10:07:27Z"
+  "2026-12-30T10:07:27Z",
+  "2026-12-30T12:07:30Z"
  ]
 }

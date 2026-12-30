@@ -40,7 +40,7 @@
    "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2026-12-30T07:35:00Z",
-   "actual": "2026-12-30T08:25:00Z"
+   "actual": "2026-12-30T10:14:00Z"
   },
   "N4 2110|2026-12-30T10:15:00Z": {
    "number": "N4 2110",
@@ -48,9 +48,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-30T10:15:00Z",
-   "actual": "2026-12-30T10:15:00Z"
+   "actual": "2026-12-30T10:45:00Z"
+  },
+  "FV 6388|2026-12-30T11:10:00Z": {
+   "number": "FV 6388",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "SSJ 100-95",
+   "status": "Departed",
+   "scheduled": "2026-12-30T11:10:00Z",
+   "actual": "2026-12-30T11:10:00Z"
   }
  },
  "fetched": [
@@ -60,6 +70,7 @@
   "2026-12-30T04:07:27Z",
   "2026-12-30T06:07:29Z",
   "2026-12-30T08:07:28Z",
-  "2026-12-30T10:07:27Z"
+  "2026-12-30T10:07:27Z",
+  "2026-12-30T12:07:30Z"
  ]
 }
