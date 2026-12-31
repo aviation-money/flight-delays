@@ -918,9 +918,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-31T11:55:00Z",
-   "actual": "2026-12-31T11:55:00Z"
+   "actual": "2026-12-31T12:00:00Z"
   },
   "SU 852|2026-12-31T12:25:00Z": {
    "number": "SU 852",
@@ -928,9 +928,49 @@
    "to": "SYX",
    "to_name": "Sanya",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-31T12:25:00Z",
-   "actual": "2026-12-31T12:25:00Z"
+   "actual": "2026-12-31T12:35:00Z"
+  },
+  "S7 5751|2026-12-31T13:20:00Z": {
+   "number": "S7 5751",
+   "airline": "S7",
+   "to": "TFU",
+   "to_name": "Chengdu",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-31T13:20:00Z",
+   "actual": "2026-12-31T13:20:00Z"
+  },
+  "S7 2514|2026-12-31T13:35:00Z": {
+   "number": "S7 2514",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-31T13:35:00Z",
+   "actual": "2026-12-31T13:39:00Z"
+  },
+  "R3 465|2026-12-31T06:25:00Z": {
+   "number": "R3 465",
+   "airline": "Yakutia",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-31T06:25:00Z",
+   "actual": "2026-12-31T13:44:00Z"
+  },
+  "S7 5743|2026-12-31T14:00:00Z": {
+   "number": "S7 5743",
+   "airline": "S7",
+   "to": "CAN",
+   "to_name": "Guangzhou",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T14:00:00Z",
+   "actual": "2026-12-31T14:00:00Z"
   }
  },
  "fetched": [
@@ -943,6 +983,7 @@
   "2026-12-31T06:07:47Z",
   "2026-12-31T08:07:31Z",
   "2026-12-31T10:07:28Z",
-  "2026-12-31T12:07:29Z"
+  "2026-12-31T12:07:29Z",
+  "2026-12-31T14:07:25Z"
  ]
 }

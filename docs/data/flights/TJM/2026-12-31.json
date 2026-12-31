@@ -227,7 +227,7 @@
    "airline": "Nordwind",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737",
    "status": "Departed",
    "scheduled": "2026-12-31T11:35:00Z",
    "actual": "2026-12-31T11:35:00Z"
@@ -238,7 +238,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T12:35:00Z",
    "actual": "2026-12-31T12:35:00Z"
   },
@@ -248,9 +248,19 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T12:50:00Z",
-   "actual": "2026-12-31T12:50:00Z"
+   "actual": "2026-12-31T13:05:00Z"
+  },
+  "UT 1299|2026-12-31T13:35:00Z": {
+   "number": "UT 1299",
+   "airline": "UTAir",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T13:35:00Z",
+   "actual": "2026-12-31T13:35:00Z"
   }
  },
  "fetched": [
@@ -262,6 +272,7 @@
   "2026-12-31T06:07:47Z",
   "2026-12-31T08:07:31Z",
   "2026-12-31T10:07:28Z",
-  "2026-12-31T12:07:29Z"
+  "2026-12-31T12:07:29Z",
+  "2026-12-31T14:07:25Z"
  ]
 }

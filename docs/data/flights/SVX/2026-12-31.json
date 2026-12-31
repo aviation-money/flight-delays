@@ -648,9 +648,89 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T12:55:00Z",
-   "actual": "2026-12-31T12:55:00Z"
+   "actual": "2026-12-31T13:00:00Z"
+  },
+  "S7 5012|2026-12-31T13:20:00Z": {
+   "number": "S7 5012",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2026-12-31T13:20:00Z",
+   "actual": "2026-12-31T13:21:00Z"
+  },
+  "WZ 1033|2026-12-31T13:40:00Z": {
+   "number": "WZ 1033",
+   "airline": "Red Wings",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T13:40:00Z",
+   "actual": "2026-12-31T13:40:00Z"
+  },
+  "U6 875|2026-12-31T13:45:00Z": {
+   "number": "U6 875",
+   "airline": "Ural",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T13:45:00Z",
+   "actual": "2026-12-31T13:45:00Z"
+  },
+  "U6 266|2026-12-31T14:00:00Z": {
+   "number": "U6 266",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T14:00:00Z",
+   "actual": "2026-12-31T14:00:00Z"
+  },
+  "UT 112|2026-12-31T14:00:00Z": {
+   "number": "UT 112",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T14:00:00Z",
+   "actual": "2026-12-31T14:00:00Z"
+  },
+  "SU 1403|2026-12-31T14:05:00Z": {
+   "number": "SU 1403",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T14:05:00Z",
+   "actual": "2026-12-31T14:05:00Z"
+  },
+  "FV 6404|2026-12-31T14:05:00Z": {
+   "number": "FV 6404",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T14:05:00Z",
+   "actual": "2026-12-31T14:05:00Z"
+  },
+  "WZ 1025|2026-12-31T14:35:00Z": {
+   "number": "WZ 1025",
+   "airline": "Red Wings",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2026-12-31T14:35:00Z",
+   "actual": "2026-12-31T14:35:00Z"
   }
  },
  "fetched": [
@@ -662,6 +742,7 @@
   "2026-12-31T06:07:47Z",
   "2026-12-31T08:07:31Z",
   "2026-12-31T10:07:28Z",
-  "2026-12-31T12:07:29Z"
+  "2026-12-31T12:07:29Z",
+  "2026-12-31T14:07:25Z"
  ]
 }

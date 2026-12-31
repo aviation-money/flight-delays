@@ -68,9 +68,39 @@
    "to": "CEK",
    "to_name": "Chelyabinsk",
    "model": "Bombardier CRJ200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T12:55:00Z",
-   "actual": "2026-12-31T12:55:00Z"
+   "actual": "2026-12-31T13:27:00Z"
+  },
+  "5G 121|2026-12-31T13:10:00Z": {
+   "number": "5G 121",
+   "airline": "Shirak Avia",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Boeing 737-500",
+   "status": "Delayed",
+   "scheduled": "2026-12-31T13:10:00Z",
+   "actual": "2026-12-31T14:30:00Z"
+  },
+  "FV 6108|2026-12-31T14:40:00Z": {
+   "number": "FV 6108",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T14:40:00Z",
+   "actual": "2026-12-31T14:40:00Z"
+  },
+  "WZ 2030|2026-12-31T14:25:00Z": {
+   "number": "WZ 2030",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Delayed",
+   "scheduled": "2026-12-31T14:25:00Z",
+   "actual": "2026-12-31T14:40:00Z"
   }
  },
  "fetched": [
@@ -81,6 +111,7 @@
   "2026-12-31T06:07:47Z",
   "2026-12-31T08:07:31Z",
   "2026-12-31T10:07:28Z",
-  "2026-12-31T12:07:29Z"
+  "2026-12-31T12:07:29Z",
+  "2026-12-31T14:07:25Z"
  ]
 }

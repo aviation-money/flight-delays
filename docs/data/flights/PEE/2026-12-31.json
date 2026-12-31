@@ -138,9 +138,19 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-31T12:10:00Z",
    "actual": "2026-12-31T12:10:00Z"
+  },
+  "DP 6514|2026-12-31T14:10:00Z": {
+   "number": "DP 6514",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Delayed",
+   "scheduled": "2026-12-31T14:10:00Z",
+   "actual": "2026-12-31T14:10:00Z"
   }
  },
  "fetched": [
@@ -152,6 +162,7 @@
   "2026-12-31T06:07:47Z",
   "2026-12-31T08:07:31Z",
   "2026-12-31T10:07:28Z",
-  "2026-12-31T12:07:29Z"
+  "2026-12-31T12:07:29Z",
+  "2026-12-31T14:07:25Z"
  ]
 }

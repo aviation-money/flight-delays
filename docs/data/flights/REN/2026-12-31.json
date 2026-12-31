@@ -61,6 +61,26 @@
    "status": "Departed",
    "scheduled": "2026-12-31T08:40:00Z",
    "actual": "2026-12-31T08:55:00Z"
+  },
+  "SU 1249|2026-12-31T13:45:00Z": {
+   "number": "SU 1249",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-31T13:45:00Z",
+   "actual": "2026-12-31T13:59:00Z"
+  },
+  "N4 78|2026-12-31T14:20:00Z": {
+   "number": "N4 78",
+   "airline": "Nordwind",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-900",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T14:20:00Z",
+   "actual": "2026-12-31T14:20:00Z"
   }
  },
  "fetched": [
@@ -72,6 +92,7 @@
   "2026-12-31T06:07:47Z",
   "2026-12-31T08:07:31Z",
   "2026-12-31T10:07:28Z",
-  "2026-12-31T12:07:29Z"
+  "2026-12-31T12:07:29Z",
+  "2026-12-31T14:07:25Z"
  ]
 }
