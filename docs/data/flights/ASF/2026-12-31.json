@@ -98,9 +98,19 @@
    "to": "Filanovskogo-1",
    "to_name": "Filanovskogo-1",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T10:30:00Z",
    "actual": "2026-12-31T10:30:00Z"
+  },
+  "SU 1677|2026-12-31T12:30:00Z": {
+   "number": "SU 1677",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-31T12:30:00Z",
+   "actual": "2026-12-31T12:30:00Z"
   }
  },
  "fetched": [
@@ -111,6 +121,7 @@
   "2026-12-31T04:07:28Z",
   "2026-12-31T06:07:47Z",
   "2026-12-31T08:07:31Z",
-  "2026-12-31T10:07:28Z"
+  "2026-12-31T10:07:28Z",
+  "2026-12-31T12:07:29Z"
  ]
 }

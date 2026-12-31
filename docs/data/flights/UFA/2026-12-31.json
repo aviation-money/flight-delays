@@ -278,7 +278,7 @@
    "to": "TAS",
    "to_name": "Tashkent",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-31T10:10:00Z",
    "actual": "2026-12-31T10:10:00Z"
   },
@@ -288,9 +288,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T10:55:00Z",
-   "actual": "2026-12-31T10:55:00Z"
+   "actual": "2026-12-31T11:09:00Z"
   },
   "SU 864|2026-12-31T11:00:00Z": {
    "number": "SU 864",
@@ -298,9 +298,59 @@
    "to": "SYX",
    "to_name": "Sanya",
    "model": "Airbus A330-300",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T11:00:00Z",
-   "actual": "2026-12-31T11:00:00Z"
+   "actual": "2026-12-31T11:06:00Z"
+  },
+  "S7 5046|2026-12-31T11:25:00Z": {
+   "number": "S7 5046",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-31T11:25:00Z",
+   "actual": "2026-12-31T11:29:00Z"
+  },
+  "SU 1235|2026-12-31T11:35:00Z": {
+   "number": "SU 1235",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-31T11:35:00Z",
+   "actual": "2026-12-31T11:38:00Z"
+  },
+  "DP 6502|2026-12-31T12:50:00Z": {
+   "number": "DP 6502",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T12:50:00Z",
+   "actual": "2026-12-31T12:50:00Z"
+  },
+  "S7 1138|2026-12-31T13:00:00Z": {
+   "number": "S7 1138",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T13:00:00Z",
+   "actual": "2026-12-31T13:00:00Z"
+  },
+  "EO 770|2026-12-31T13:05:00Z": {
+   "number": "EO 770",
+   "airline": "Pegas Fly",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Embraer 190",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T13:05:00Z",
+   "actual": "2026-12-31T13:05:00Z"
   }
  },
  "fetched": [
@@ -311,6 +361,7 @@
   "2026-12-31T04:07:28Z",
   "2026-12-31T06:07:47Z",
   "2026-12-31T08:07:31Z",
-  "2026-12-31T10:07:28Z"
+  "2026-12-31T10:07:28Z",
+  "2026-12-31T12:07:29Z"
  ]
 }
