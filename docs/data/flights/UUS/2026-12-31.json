@@ -108,9 +108,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 777-300ER",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T03:50:00Z",
-   "actual": "2026-12-31T03:50:00Z"
+   "actual": "2026-12-31T03:48:00Z"
   },
   "HZ 3018|2026-12-31T04:15:00Z": {
    "number": "HZ 3018",
@@ -118,9 +118,9 @@
    "to": "Kurilsk",
    "to_name": "Kurilsk",
    "model": "Bombardier Dash 8 Q400 / DHC-8-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-31T04:15:00Z",
-   "actual": "2026-12-31T04:15:00Z"
+   "actual": "2026-12-31T04:12:00Z"
   },
   "FV 2476|2026-12-31T04:25:00Z": {
    "number": "FV 2476",
@@ -128,9 +128,29 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-31T04:25:00Z",
-   "actual": "2026-12-31T04:25:00Z"
+   "actual": "2026-12-31T04:20:00Z"
+  },
+  "FV 2458|2026-12-31T05:30:00Z": {
+   "number": "FV 2458",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2026-12-31T05:30:00Z",
+   "actual": "2026-12-31T05:27:00Z"
+  },
+  "SU 1747|2026-12-31T06:00:00Z": {
+   "number": "SU 1747",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2026-12-31T06:00:00Z",
+   "actual": "2026-12-31T06:00:00Z"
   }
  },
  "fetched": [
@@ -141,6 +161,7 @@
   "2026-12-30T22:07:29Z",
   "2026-12-31T00:07:30Z",
   "2026-12-31T02:07:28Z",
-  "2026-12-31T04:07:28Z"
+  "2026-12-31T04:07:28Z",
+  "2026-12-31T06:07:47Z"
  ]
 }
