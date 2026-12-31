@@ -228,7 +228,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T15:20:00Z",
    "actual": null
   },
@@ -261,6 +261,26 @@
    "status": "Expected",
    "scheduled": "2026-12-31T18:00:00Z",
    "actual": null
+  },
+  "J9 7012|2026-12-31T19:15:00Z": {
+   "number": "J9 7012",
+   "airline": "Jazeera",
+   "to": "MED",
+   "to_name": "Medina",
+   "model": "Airbus A320 NEO",
+   "status": "Expected",
+   "scheduled": "2026-12-31T19:15:00Z",
+   "actual": null
+  },
+  "N4 228|2026-12-31T20:00:00Z": {
+   "number": "N4 228",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-900",
+   "status": "Expected",
+   "scheduled": "2026-12-31T20:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -274,6 +294,7 @@
   "2026-12-31T12:07:29Z",
   "2026-12-31T14:07:25Z",
   "2026-12-31T16:07:23Z",
-  "2026-12-31T18:07:28Z"
+  "2026-12-31T18:07:28Z",
+  "2026-12-31T20:07:42Z"
  ]
 }

@@ -421,6 +421,26 @@
    "status": "Departed",
    "scheduled": "2026-12-31T15:50:00Z",
    "actual": "2026-12-31T16:00:00Z"
+  },
+  "N4 739|2026-12-31T20:00:00Z": {
+   "number": "N4 739",
+   "airline": "Nordwind",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Boeing 737-900",
+   "status": "Boarding",
+   "scheduled": "2026-12-31T20:00:00Z",
+   "actual": "2026-12-31T20:00:00Z"
+  },
+  "FZ 954|2026-12-31T20:55:00Z": {
+   "number": "FZ 954",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T20:55:00Z",
+   "actual": "2026-12-31T20:55:00Z"
   }
  },
  "fetched": [
@@ -434,6 +454,7 @@
   "2026-12-31T12:07:29Z",
   "2026-12-31T14:07:25Z",
   "2026-12-31T16:07:23Z",
-  "2026-12-31T18:07:28Z"
+  "2026-12-31T18:07:28Z",
+  "2026-12-31T20:07:42Z"
  ]
 }
