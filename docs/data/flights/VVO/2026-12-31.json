@@ -218,7 +218,7 @@
    "to": "YKS",
    "to_name": "Yakutsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T03:10:00Z",
    "actual": "2026-12-31T03:13:00Z"
   },
@@ -238,7 +238,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T04:30:00Z",
    "actual": "2026-12-31T04:39:00Z"
   },
@@ -248,7 +248,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T05:20:00Z",
    "actual": "2026-12-31T05:25:00Z"
   },
@@ -260,7 +260,7 @@
    "model": "Airbus A330-300",
    "status": "Expected",
    "scheduled": "2026-12-31T06:05:00Z",
-   "actual": "2026-12-31T06:05:00Z"
+   "actual": "2026-12-31T06:20:00Z"
   },
   "CA 810|2026-12-31T06:45:00Z": {
    "number": "CA 810",
@@ -270,7 +270,27 @@
    "model": "Airbus A320",
    "status": "Expected",
    "scheduled": "2026-12-31T06:45:00Z",
-   "actual": "2026-12-31T06:45:00Z"
+   "actual": "2026-12-31T06:55:00Z"
+  },
+  "CA 812|2026-12-31T08:20:00Z": {
+   "number": "CA 812",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2026-12-31T08:20:00Z",
+   "actual": "2026-12-31T08:20:00Z"
+  },
+  "KN 878|2026-12-31T09:05:00Z": {
+   "number": "KN 878",
+   "airline": "China United",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-31T09:05:00Z",
+   "actual": "2026-12-31T09:05:00Z"
   }
  },
  "fetched": [
@@ -282,6 +302,7 @@
   "2026-12-31T00:07:30Z",
   "2026-12-31T02:07:28Z",
   "2026-12-31T04:07:28Z",
-  "2026-12-31T06:07:47Z"
+  "2026-12-31T06:07:47Z",
+  "2026-12-31T08:07:31Z"
  ]
 }
