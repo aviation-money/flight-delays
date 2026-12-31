@@ -408,7 +408,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T05:10:00Z",
    "actual": null
   },
@@ -451,6 +451,16 @@
    "status": "Expected",
    "scheduled": "2026-12-31T09:05:00Z",
    "actual": null
+  },
+  "IO 167|2026-12-31T10:05:00Z": {
+   "number": "IO 167",
+   "airline": "IrAero",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-31T10:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -462,6 +472,7 @@
   "2026-12-31T02:07:28Z",
   "2026-12-31T04:07:28Z",
   "2026-12-31T06:07:47Z",
-  "2026-12-31T08:07:31Z"
+  "2026-12-31T08:07:31Z",
+  "2026-12-31T10:07:28Z"
  ]
 }

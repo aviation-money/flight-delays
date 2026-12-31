@@ -48,9 +48,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T07:30:00Z",
-   "actual": "2026-12-31T08:35:00Z"
+   "actual": "2026-12-31T08:55:00Z"
   },
   "FV 6478|2026-12-31T08:55:00Z": {
    "number": "FV 6478",
@@ -58,9 +58,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T08:55:00Z",
-   "actual": "2026-12-31T08:55:00Z"
+   "actual": "2026-12-31T09:05:00Z"
   },
   "FV 6344|2026-12-31T09:05:00Z": {
    "number": "FV 6344",
@@ -68,9 +68,59 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T09:05:00Z",
-   "actual": "2026-12-31T09:05:00Z"
+   "actual": "2026-12-31T09:17:00Z"
+  },
+  "D2 54|2026-12-31T09:45:00Z": {
+   "number": "D2 54",
+   "airline": "Severstal Aircompany",
+   "to": "Cherepovets",
+   "to_name": "Cherepovets",
+   "model": "Bombardier CRJ200",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T09:45:00Z",
+   "actual": "2026-12-31T09:45:00Z"
+  },
+  "5N 522|2026-12-31T09:40:00Z": {
+   "number": "5N 522",
+   "airline": "Smartavia",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-31T09:40:00Z",
+   "actual": "2026-12-31T09:45:00Z"
+  },
+  "SU 1323|2026-12-31T10:15:00Z": {
+   "number": "SU 1323",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T10:15:00Z",
+   "actual": "2026-12-31T10:15:00Z"
+  },
+  "FV 6396|2026-12-31T10:40:00Z": {
+   "number": "FV 6396",
+   "airline": "Rossiya",
+   "to": "Saint-Petersburg",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T10:40:00Z",
+   "actual": "2026-12-31T10:40:00Z"
+  },
+  "FV 6342|2026-12-31T10:55:00Z": {
+   "number": "FV 6342",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T10:55:00Z",
+   "actual": "2026-12-31T10:55:00Z"
   }
  },
  "fetched": [
@@ -79,6 +129,7 @@
   "2026-12-31T02:07:28Z",
   "2026-12-31T04:07:28Z",
   "2026-12-31T06:07:47Z",
-  "2026-12-31T08:07:31Z"
+  "2026-12-31T08:07:31Z",
+  "2026-12-31T10:07:28Z"
  ]
 }

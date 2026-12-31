@@ -28,9 +28,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100-95",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T07:20:00Z",
-   "actual": "2026-12-31T07:20:00Z"
+   "actual": "2026-12-31T07:24:00Z"
   },
   "5N 3307|2026-12-31T08:25:00Z": {
    "number": "5N 3307",
@@ -38,9 +38,49 @@
    "to": "NNM",
    "to_name": "Naryan Mar",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T08:25:00Z",
-   "actual": "2026-12-31T08:25:00Z"
+   "actual": "2026-12-31T08:59:00Z"
+  },
+  "5N 143|2026-12-31T09:40:00Z": {
+   "number": "5N 143",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T09:40:00Z",
+   "actual": "2026-12-31T09:40:00Z"
+  },
+  "FV 6338|2026-12-31T10:00:00Z": {
+   "number": "FV 6338",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Boarding",
+   "scheduled": "2026-12-31T10:00:00Z",
+   "actual": "2026-12-31T10:00:00Z"
+  },
+  "5N 218|2026-12-31T10:10:00Z": {
+   "number": "5N 218",
+   "airline": "Smartavia",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T10:10:00Z",
+   "actual": "2026-12-31T10:10:00Z"
+  },
+  "FV 6306|2026-12-31T10:30:00Z": {
+   "number": "FV 6306",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T10:30:00Z",
+   "actual": "2026-12-31T10:30:00Z"
   }
  },
  "fetched": [
@@ -49,6 +89,7 @@
   "2026-12-31T02:07:28Z",
   "2026-12-31T04:07:28Z",
   "2026-12-31T06:07:47Z",
-  "2026-12-31T08:07:31Z"
+  "2026-12-31T08:07:31Z",
+  "2026-12-31T10:07:28Z"
  ]
 }

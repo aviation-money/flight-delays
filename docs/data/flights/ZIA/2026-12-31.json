@@ -78,9 +78,29 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Boeing 737-900",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T09:00:00Z",
-   "actual": "2026-12-31T09:00:00Z"
+   "actual": "2026-12-31T09:13:00Z"
+  },
+  "U6 8445|2026-12-31T06:50:00Z": {
+   "number": "U6 8445",
+   "airline": "Ural",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-31T06:50:00Z",
+   "actual": "2026-12-31T09:23:00Z"
+  },
+  "U6 2427|2026-12-31T08:00:00Z": {
+   "number": "U6 2427",
+   "airline": "Ural",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Airbus A321",
+   "status": "Delayed",
+   "scheduled": "2026-12-31T08:00:00Z",
+   "actual": "2026-12-31T10:15:00Z"
   }
  },
  "fetched": [
@@ -89,6 +109,7 @@
   "2026-12-31T02:07:28Z",
   "2026-12-31T04:07:28Z",
   "2026-12-31T06:07:47Z",
-  "2026-12-31T08:07:31Z"
+  "2026-12-31T08:07:31Z",
+  "2026-12-31T10:07:28Z"
  ]
 }

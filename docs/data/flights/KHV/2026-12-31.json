@@ -218,9 +218,9 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus Industrie А320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T08:30:00Z",
-   "actual": "2026-12-31T08:30:00Z"
+   "actual": "2026-12-31T09:00:00Z"
   },
   "HZ 5601|2026-12-31T09:00:00Z": {
    "number": "HZ 5601",
@@ -228,9 +228,29 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T09:00:00Z",
-   "actual": "2026-12-31T09:00:00Z"
+   "actual": "2026-12-31T09:07:00Z"
+  },
+  "IO 312|2026-12-31T10:10:00Z": {
+   "number": "IO 312",
+   "airline": "IrAero",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Airbus A319",
+   "status": "Delayed",
+   "scheduled": "2026-12-31T10:10:00Z",
+   "actual": "2026-12-31T10:10:00Z"
+  },
+  "FV 5702|2026-12-31T10:30:00Z": {
+   "number": "FV 5702",
+   "airline": "Rossiya",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2026-12-31T10:30:00Z",
+   "actual": "2026-12-31T10:30:00Z"
   }
  },
  "fetched": [
@@ -243,6 +263,7 @@
   "2026-12-31T02:07:28Z",
   "2026-12-31T04:07:28Z",
   "2026-12-31T06:07:47Z",
-  "2026-12-31T08:07:31Z"
+  "2026-12-31T08:07:31Z",
+  "2026-12-31T10:07:28Z"
  ]
 }

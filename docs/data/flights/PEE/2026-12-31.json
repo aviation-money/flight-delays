@@ -108,9 +108,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-31T08:00:00Z",
-   "actual": "2026-12-31T08:00:00Z"
+   "actual": "2026-12-31T08:30:00Z"
+  },
+  "FV 6130|2026-12-31T10:45:00Z": {
+   "number": "FV 6130",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T10:45:00Z",
+   "actual": "2026-12-31T10:45:00Z"
+  },
+  "SU 1203|2026-12-31T11:00:00Z": {
+   "number": "SU 1203",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T11:00:00Z",
+   "actual": "2026-12-31T11:00:00Z"
   }
  },
  "fetched": [
@@ -120,6 +140,7 @@
   "2026-12-31T02:07:28Z",
   "2026-12-31T04:07:28Z",
   "2026-12-31T06:07:47Z",
-  "2026-12-31T08:07:31Z"
+  "2026-12-31T08:07:31Z",
+  "2026-12-31T10:07:28Z"
  ]
 }
