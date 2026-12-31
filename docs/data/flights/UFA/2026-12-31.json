@@ -388,9 +388,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T14:40:00Z",
-   "actual": "2026-12-31T14:40:00Z"
+   "actual": "2026-12-31T14:41:00Z"
+  },
+  "SU 1259|2026-12-31T16:40:00Z": {
+   "number": "SU 1259",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T16:40:00Z",
+   "actual": "2026-12-31T16:40:00Z"
   }
  },
  "fetched": [
@@ -403,6 +413,7 @@
   "2026-12-31T08:07:31Z",
   "2026-12-31T10:07:28Z",
   "2026-12-31T12:07:29Z",
-  "2026-12-31T14:07:25Z"
+  "2026-12-31T14:07:25Z",
+  "2026-12-31T16:07:23Z"
  ]
 }

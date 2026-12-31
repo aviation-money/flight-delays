@@ -68,7 +68,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T12:40:00Z",
    "actual": null
   },
@@ -88,8 +88,18 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A319",
-   "status": "Unknown",
+   "status": "Departed",
    "scheduled": "2026-12-31T14:55:00Z",
+   "actual": "2026-12-31T14:55:00Z"
+  },
+  "FV 6376|2026-12-31T15:55:00Z": {
+   "number": "FV 6376",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2026-12-31T15:55:00Z",
    "actual": null
   }
  },
@@ -103,6 +113,7 @@
   "2026-12-31T08:07:31Z",
   "2026-12-31T10:07:28Z",
   "2026-12-31T12:07:29Z",
-  "2026-12-31T14:07:25Z"
+  "2026-12-31T14:07:25Z",
+  "2026-12-31T16:07:23Z"
  ]
 }

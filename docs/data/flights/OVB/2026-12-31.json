@@ -968,9 +968,49 @@
    "to": "CAN",
    "to_name": "Guangzhou",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-31T14:00:00Z",
-   "actual": "2026-12-31T14:00:00Z"
+   "actual": "2026-12-31T14:15:00Z"
+  },
+  "S7 5271|2026-12-31T15:50:00Z": {
+   "number": "S7 5271",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-31T15:50:00Z",
+   "actual": "2026-12-31T15:50:00Z"
+  },
+  "S7 5257|2026-12-31T15:55:00Z": {
+   "number": "S7 5257",
+   "airline": "S7",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2026-12-31T15:55:00Z",
+   "actual": "2026-12-31T15:55:00Z"
+  },
+  "S7 5723|2026-12-31T16:30:00Z": {
+   "number": "S7 5723",
+   "airline": "S7",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-31T16:30:00Z",
+   "actual": "2026-12-31T16:30:00Z"
+  },
+  "S7 5237|2026-12-31T16:35:00Z": {
+   "number": "S7 5237",
+   "airline": "S7",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-31T16:35:00Z",
+   "actual": "2026-12-31T16:35:00Z"
   }
  },
  "fetched": [
@@ -984,6 +1024,7 @@
   "2026-12-31T08:07:31Z",
   "2026-12-31T10:07:28Z",
   "2026-12-31T12:07:29Z",
-  "2026-12-31T14:07:25Z"
+  "2026-12-31T14:07:25Z",
+  "2026-12-31T16:07:23Z"
  ]
 }

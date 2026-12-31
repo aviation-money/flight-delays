@@ -187,10 +187,50 @@
    "airline": "Rossiya",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "model": "Airbus A319",
+   "status": "Departed",
    "scheduled": "2026-12-31T14:55:00Z",
-   "actual": "2026-12-31T14:55:00Z"
+   "actual": "2026-12-31T15:07:00Z"
+  },
+  "D2 52|2026-12-31T15:15:00Z": {
+   "number": "D2 52",
+   "airline": "Severstal Aircompany",
+   "to": "ARH",
+   "to_name": "Arkhangelsk",
+   "model": "Bombardier CRJ200",
+   "status": "Departed",
+   "scheduled": "2026-12-31T15:15:00Z",
+   "actual": "2026-12-31T15:16:00Z"
+  },
+  "SU 1329|2026-12-31T15:55:00Z": {
+   "number": "SU 1329",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-31T15:55:00Z",
+   "actual": "2026-12-31T15:55:00Z"
+  },
+  "FV 6396|2026-12-31T16:15:00Z": {
+   "number": "FV 6396",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T16:15:00Z",
+   "actual": "2026-12-31T16:15:00Z"
+  },
+  "DP 6856|2026-12-31T17:00:00Z": {
+   "number": "DP 6856",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T17:00:00Z",
+   "actual": "2026-12-31T17:00:00Z"
   }
  },
  "fetched": [
@@ -202,6 +242,7 @@
   "2026-12-31T08:07:31Z",
   "2026-12-31T10:07:28Z",
   "2026-12-31T12:07:29Z",
-  "2026-12-31T14:07:25Z"
+  "2026-12-31T14:07:25Z",
+  "2026-12-31T16:07:23Z"
  ]
 }

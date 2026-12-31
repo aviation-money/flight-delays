@@ -538,9 +538,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Airbus A380-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-31T13:25:00Z",
-   "actual": "2026-12-31T13:25:00Z"
+   "actual": "2026-12-31T14:12:00Z"
   },
   "U6 167|2026-12-31T13:55:00Z": {
    "number": "U6 167",
@@ -548,7 +548,7 @@
    "to": "KGD",
    "to_name": "Kaliningrad",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2026-12-31T13:55:00Z",
    "actual": "2026-12-31T13:55:00Z"
   },
@@ -558,9 +558,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Airbus A320-200",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2026-12-31T14:15:00Z",
-   "actual": "2026-12-31T14:15:00Z"
+   "actual": "2026-12-31T14:24:00Z"
   },
   "D2 258|2026-12-31T14:15:00Z": {
    "number": "D2 258",
@@ -568,7 +568,7 @@
    "to": "CEE",
    "to_name": "Cherepovets",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-31T14:15:00Z",
    "actual": "2026-12-31T14:15:00Z"
   },
@@ -578,9 +578,59 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320-200",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T14:45:00Z",
-   "actual": "2026-12-31T14:45:00Z"
+   "actual": "2026-12-31T14:52:00Z"
+  },
+  "S7 3031|2026-12-31T15:45:00Z": {
+   "number": "S7 3031",
+   "airline": "S7",
+   "to": "UUD",
+   "to_name": "Ulan-Ude",
+   "model": "Airbus A320-200",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T15:45:00Z",
+   "actual": "2026-12-31T15:45:00Z"
+  },
+  "S7 3007|2026-12-31T15:20:00Z": {
+   "number": "S7 3007",
+   "airline": "S7",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Airbus A320 NEO",
+   "status": "Departed",
+   "scheduled": "2026-12-31T15:20:00Z",
+   "actual": "2026-12-31T15:48:00Z"
+  },
+  "EK 132|2026-12-31T16:00:00Z": {
+   "number": "EK 132",
+   "airline": "Emirates",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Airbus A380-800",
+   "status": "Boarding",
+   "scheduled": "2026-12-31T16:00:00Z",
+   "actual": "2026-12-31T16:00:00Z"
+  },
+  "U6 2771|2026-12-31T16:45:00Z": {
+   "number": "U6 2771",
+   "airline": "Ural",
+   "to": "SKD",
+   "to_name": "Samarkand",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T16:45:00Z",
+   "actual": "2026-12-31T16:45:00Z"
+  },
+  "B2 956|2026-12-31T16:55:00Z": {
+   "number": "B2 956",
+   "airline": "Belavia",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Embraer 195",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T16:55:00Z",
+   "actual": "2026-12-31T16:55:00Z"
   }
  },
  "fetched": [
@@ -592,6 +642,7 @@
   "2026-12-31T08:07:31Z",
   "2026-12-31T10:07:28Z",
   "2026-12-31T12:07:29Z",
-  "2026-12-31T14:07:25Z"
+  "2026-12-31T14:07:25Z",
+  "2026-12-31T16:07:23Z"
  ]
 }

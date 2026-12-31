@@ -505,10 +505,10 @@
   "SU 1125|2026-12-31T13:56:00Z": {
    "number": "SU 1125",
    "airline": "Aeroflot",
-   "to": "Moscow",
+   "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T13:56:00Z",
    "actual": "2026-12-31T13:56:00Z"
   },
@@ -521,6 +521,66 @@
    "status": "GateClosed",
    "scheduled": "2026-12-31T14:10:00Z",
    "actual": "2026-12-31T14:10:00Z"
+  },
+  "UJ 132|2026-12-31T14:09:00Z": {
+   "number": "UJ 132",
+   "airline": "AlMasria",
+   "to": "Sharm El Sheikh",
+   "to_name": "Sharm El Sheikh",
+   "model": "Boeing 737-400",
+   "status": "Departed",
+   "scheduled": "2026-12-31T14:09:00Z",
+   "actual": "2026-12-31T14:09:00Z"
+  },
+  "FV 6641|2026-12-31T15:35:00Z": {
+   "number": "FV 6641",
+   "airline": "Rossiya",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-31T15:35:00Z",
+   "actual": "2026-12-31T15:35:00Z"
+  },
+  "DP 6946|2026-12-31T15:41:00Z": {
+   "number": "DP 6946",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-31T15:41:00Z",
+   "actual": "2026-12-31T15:41:00Z"
+  },
+  "SU 1127|2026-12-31T16:30:00Z": {
+   "number": "SU 1127",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2026-12-31T16:30:00Z",
+   "actual": "2026-12-31T16:30:00Z"
+  },
+  "FV 6560|2026-12-31T16:35:00Z": {
+   "number": "FV 6560",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T16:35:00Z",
+   "actual": "2026-12-31T16:35:00Z"
+  },
+  "DP 114|2026-12-31T16:40:00Z": {
+   "number": "DP 114",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-31T16:40:00Z",
+   "actual": "2026-12-31T16:40:00Z"
   }
  },
  "fetched": [
@@ -532,6 +592,7 @@
   "2026-12-31T08:07:31Z",
   "2026-12-31T10:07:28Z",
   "2026-12-31T12:07:29Z",
-  "2026-12-31T14:07:25Z"
+  "2026-12-31T14:07:25Z",
+  "2026-12-31T16:07:23Z"
  ]
 }
