@@ -8,12 +8,23 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T20:40:00Z",
-   "actual": "2026-12-31T20:40:00Z"
+   "actual": "2026-12-31T21:20:00Z"
+  },
+  "SZ 212|2026-12-31T21:50:00Z": {
+   "number": "SZ 212",
+   "airline": "Somon Air",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T21:50:00Z",
+   "actual": "2026-12-31T21:50:00Z"
   }
  },
  "fetched": [
-  "2026-12-31T20:07:42Z"
+  "2026-12-31T20:07:42Z",
+  "2026-12-31T22:07:23Z"
  ]
 }

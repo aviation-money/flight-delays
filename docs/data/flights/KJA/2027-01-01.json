@@ -1,9 +1,21 @@
 {
  "airport": "KJA",
  "date": "2027-01-01",
- "flights": {},
+ "flights": {
+  "SU 814|2026-12-31T21:20:00Z": {
+   "number": "SU 814",
+   "airline": "Aeroflot",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2026-12-31T21:20:00Z",
+   "actual": null
+  }
+ },
  "fetched": [
   "2026-12-31T18:07:28Z",
-  "2026-12-31T20:07:42Z"
+  "2026-12-31T20:07:42Z",
+  "2026-12-31T22:07:23Z"
  ]
 }

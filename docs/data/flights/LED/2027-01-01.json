@@ -1,0 +1,49 @@
+{
+ "airport": "LED",
+ "date": "2027-01-01",
+ "flights": {
+  "N4 307|2026-12-31T21:45:00Z": {
+   "number": "N4 307",
+   "airline": "Nordwind",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "Boeing 737-8KN",
+   "status": "Departed",
+   "scheduled": "2026-12-31T21:45:00Z",
+   "actual": "2026-12-31T21:39:00Z"
+  },
+  "N4 255|2026-12-31T21:45:00Z": {
+   "number": "N4 255",
+   "airline": "Nordwind",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-31T21:45:00Z",
+   "actual": "2026-12-31T21:43:00Z"
+  },
+  "N4 313|2026-12-31T21:50:00Z": {
+   "number": "N4 313",
+   "airline": "Nordwind",
+   "to": "BAX",
+   "to_name": "Barnaul",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-31T21:50:00Z",
+   "actual": "2026-12-31T21:49:00Z"
+  },
+  "SZ 204|2026-12-31T23:00:00Z": {
+   "number": "SZ 204",
+   "airline": "Somon Air",
+   "to": "DYU",
+   "to_name": "Dushanbe",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T23:00:00Z",
+   "actual": "2026-12-31T23:00:00Z"
+  }
+ },
+ "fetched": [
+  "2026-12-31T22:07:23Z"
+ ]
+}

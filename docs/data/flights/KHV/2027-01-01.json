@@ -18,9 +18,9 @@
    "to": "HKT",
    "to_name": "Phuket",
    "model": "Boeing 777-300ER",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T20:15:00Z",
-   "actual": "2026-12-31T20:15:00Z"
+   "actual": "2026-12-31T20:28:00Z"
   },
   "S7 5240|2026-12-31T20:45:00Z": {
    "number": "S7 5240",
@@ -31,12 +31,23 @@
    "status": "Canceled",
    "scheduled": "2026-12-31T20:45:00Z",
    "actual": "2026-12-31T20:45:00Z"
+  },
+  "S7 5238|2026-12-31T22:55:00Z": {
+   "number": "S7 5238",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus Industrie А321 sharklets",
+   "status": "Expected",
+   "scheduled": "2026-12-31T22:55:00Z",
+   "actual": "2026-12-31T22:55:00Z"
   }
  },
  "fetched": [
   "2026-12-31T14:07:25Z",
   "2026-12-31T16:07:23Z",
   "2026-12-31T18:07:28Z",
-  "2026-12-31T20:07:42Z"
+  "2026-12-31T20:07:42Z",
+  "2026-12-31T22:07:23Z"
  ]
 }
