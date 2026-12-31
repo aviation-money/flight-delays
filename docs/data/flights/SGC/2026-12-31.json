@@ -77,10 +77,10 @@
    "airline": "UTAir",
    "to": "VKO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2026-12-31T02:00:00Z",
-   "actual": "2026-12-31T02:00:00Z"
+   "actual": "2026-12-31T02:21:00Z"
   },
   "UT 111|2026-12-31T02:15:00Z": {
    "number": "UT 111",
@@ -88,7 +88,7 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "ATR 72",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2026-12-31T02:15:00Z",
    "actual": "2026-12-31T02:15:00Z"
   },
@@ -98,9 +98,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T02:40:00Z",
-   "actual": "2026-12-31T02:40:00Z"
+   "actual": "2026-12-31T03:00:00Z"
   },
   "SU 1513|2026-12-31T03:00:00Z": {
    "number": "SU 1513",
@@ -108,15 +108,86 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T03:00:00Z",
-   "actual": "2026-12-31T03:00:00Z"
+   "actual": "2026-12-31T03:06:00Z"
+  },
+  "RT 456|2026-12-31T03:20:00Z": {
+   "number": "RT 456",
+   "airline": "Yuvtaero",
+   "to": "NBC",
+   "to_name": "Nizhnekamsk",
+   "model": "Bombardier CRJ200",
+   "status": "Departed",
+   "scheduled": "2026-12-31T03:20:00Z",
+   "actual": "2026-12-31T03:34:00Z"
+  },
+  "UT 511|2026-12-31T03:50:00Z": {
+   "number": "UT 511",
+   "airline": "UTAir",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-31T03:50:00Z",
+   "actual": "2026-12-31T03:50:00Z"
+  },
+  "S7 5348|2026-12-31T03:55:00Z": {
+   "number": "S7 5348",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2026-12-31T03:55:00Z",
+   "actual": "2026-12-31T03:55:00Z"
+  },
+  "UT 481|2026-12-31T04:05:00Z": {
+   "number": "UT 481",
+   "airline": "UTAir",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Boeing 737-400",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T04:05:00Z",
+   "actual": "2026-12-31T04:05:00Z"
+  },
+  "UT 103|2026-12-31T04:20:00Z": {
+   "number": "UT 103",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T04:20:00Z",
+   "actual": "2026-12-31T04:20:00Z"
+  },
+  "FV 6444|2026-12-31T04:35:00Z": {
+   "number": "FV 6444",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T04:35:00Z",
+   "actual": "2026-12-31T04:35:00Z"
+  },
+  "UT 115|2026-12-31T01:35:00Z": {
+   "number": "UT 115",
+   "airline": "UTAir",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2026-12-31T01:35:00Z",
+   "actual": "2026-12-31T04:45:00Z"
   }
  },
  "fetched": [
   "2026-12-30T20:07:42Z",
   "2026-12-30T22:07:29Z",
   "2026-12-31T00:07:30Z",
-  "2026-12-31T02:07:28Z"
+  "2026-12-31T02:07:28Z",
+  "2026-12-31T04:07:28Z"
  ]
 }
