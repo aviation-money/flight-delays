@@ -748,9 +748,9 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-31T14:20:00Z",
-   "actual": "2026-12-31T16:20:00Z"
+   "actual": "2026-12-31T16:41:00Z"
   },
   "SU 1415|2026-12-31T16:50:00Z": {
    "number": "SU 1415",
@@ -758,9 +758,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2026-12-31T16:50:00Z",
-   "actual": "2026-12-31T16:50:00Z"
+   "actual": "2026-12-31T16:52:00Z"
+  },
+  "FV 6208|2026-12-31T16:15:00Z": {
+   "number": "FV 6208",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2026-12-31T16:15:00Z",
+   "actual": "2026-12-31T18:50:00Z"
   }
  },
  "fetched": [
@@ -774,6 +784,7 @@
   "2026-12-31T10:07:28Z",
   "2026-12-31T12:07:29Z",
   "2026-12-31T14:07:25Z",
-  "2026-12-31T16:07:23Z"
+  "2026-12-31T16:07:23Z",
+  "2026-12-31T18:07:28Z"
  ]
 }
