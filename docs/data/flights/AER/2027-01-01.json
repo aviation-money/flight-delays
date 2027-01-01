@@ -98,7 +98,7 @@
    "to": "KVX",
    "to_name": "Kirov",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T09:35:00Z",
    "actual": "2027-01-01T09:35:00Z"
   },
@@ -128,9 +128,9 @@
    "to": "GSV",
    "to_name": "Saratov",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T10:15:00Z",
-   "actual": "2027-01-01T10:15:00Z"
+   "actual": "2027-01-01T10:27:00Z"
   },
   "SU 1137|2027-01-01T10:20:00Z": {
    "number": "SU 1137",
@@ -171,6 +171,166 @@
    "status": "Expected",
    "scheduled": "2027-01-01T11:05:00Z",
    "actual": "2027-01-01T11:05:00Z"
+  },
+  "S7 5104|2027-01-01T09:59:00Z": {
+   "number": "S7 5104",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T09:59:00Z",
+   "actual": "2027-01-01T09:59:00Z"
+  },
+  "DP 315|2027-01-01T10:02:00Z": {
+   "number": "DP 315",
+   "airline": "Pobeda",
+   "to": "ULV",
+   "to_name": "Ulyanovsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T10:02:00Z",
+   "actual": "2027-01-01T10:02:00Z"
+  },
+  "SU 1137|2027-01-01T10:11:00Z": {
+   "number": "SU 1137",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T10:11:00Z",
+   "actual": "2027-01-01T10:11:00Z"
+  },
+  "WZ 555|2027-01-01T10:51:00Z": {
+   "number": "WZ 555",
+   "airline": "Red Wings",
+   "to": "BUS",
+   "to_name": "Batumi",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2027-01-01T10:51:00Z",
+   "actual": "2027-01-01T10:51:00Z"
+  },
+  "S7 2042|2027-01-01T10:56:00Z": {
+   "number": "S7 2042",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2027-01-01T10:56:00Z",
+   "actual": "2027-01-01T10:56:00Z"
+  },
+  "N4 411|2027-01-01T10:58:00Z": {
+   "number": "N4 411",
+   "airline": "Nordwind",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T10:58:00Z",
+   "actual": "2027-01-01T10:58:00Z"
+  },
+  "SU 1135|2027-01-01T11:06:00Z": {
+   "number": "SU 1135",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2027-01-01T11:06:00Z",
+   "actual": "2027-01-01T11:06:00Z"
+  },
+  "EY 858|2027-01-01T11:14:00Z": {
+   "number": "EY 858",
+   "airline": "Etihad",
+   "to": "AUH",
+   "to_name": "Abu Dhabi",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Departed",
+   "scheduled": "2027-01-01T11:14:00Z",
+   "actual": "2027-01-01T11:14:00Z"
+  },
+  "DP 337|2027-01-01T11:18:00Z": {
+   "number": "DP 337",
+   "airline": "Pobeda",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T11:18:00Z",
+   "actual": "2027-01-01T11:18:00Z"
+  },
+  "SU 1139|2027-01-01T11:44:00Z": {
+   "number": "SU 1139",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T11:44:00Z",
+   "actual": "2027-01-01T11:44:00Z"
+  },
+  "U6 548|2027-01-01T11:55:00Z": {
+   "number": "U6 548",
+   "airline": "Ural",
+   "to": "St-Petersburg",
+   "to_name": "St-Petersburg",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-01T11:55:00Z",
+   "actual": "2027-01-01T11:55:00Z"
+  },
+  "SU 1119|2027-01-01T11:55:00Z": {
+   "number": "SU 1119",
+   "airline": "Aeroflot",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-01T11:55:00Z",
+   "actual": "2027-01-01T11:55:00Z"
+  },
+  "UT 268|2027-01-01T12:10:00Z": {
+   "number": "UT 268",
+   "airline": "UTAir",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T12:10:00Z",
+   "actual": "2027-01-01T12:10:00Z"
+  },
+  "JU 179|2027-01-01T12:25:00Z": {
+   "number": "JU 179",
+   "airline": "Air Serbia",
+   "to": "BEG",
+   "to_name": "Belgrade",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T12:25:00Z",
+   "actual": "2027-01-01T12:25:00Z"
+  },
+  "5N 546|2027-01-01T12:45:00Z": {
+   "number": "5N 546",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T12:45:00Z",
+   "actual": "2027-01-01T12:45:00Z"
+  },
+  "SU 1151|2027-01-01T13:05:00Z": {
+   "number": "SU 1151",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2027-01-01T13:05:00Z",
+   "actual": "2027-01-01T13:05:00Z"
   }
  },
  "fetched": [
@@ -180,6 +340,7 @@
   "2027-01-01T04:07:24Z",
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
-  "2027-01-01T10:07:22Z"
+  "2027-01-01T10:07:22Z",
+  "2027-01-01T12:07:47Z"
  ]
 }

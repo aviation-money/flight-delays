@@ -128,9 +128,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T10:40:00Z",
-   "actual": "2027-01-01T10:40:00Z"
+   "actual": "2027-01-01T10:44:00Z"
   },
   "DP 6582|2027-01-01T11:05:00Z": {
    "number": "DP 6582",
@@ -138,9 +138,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T11:05:00Z",
-   "actual": "2027-01-01T11:05:00Z"
+   "actual": "2027-01-01T11:17:00Z"
+  },
+  "S7 5032|2027-01-01T11:25:00Z": {
+   "number": "S7 5032",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2027-01-01T11:25:00Z",
+   "actual": "2027-01-01T11:24:00Z"
+  },
+  "FV 6390|2027-01-01T12:00:00Z": {
+   "number": "FV 6390",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-900",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T12:00:00Z",
+   "actual": "2027-01-01T12:00:00Z"
   }
  },
  "fetched": [
@@ -151,6 +171,7 @@
   "2027-01-01T04:07:24Z",
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
-  "2027-01-01T10:07:22Z"
+  "2027-01-01T10:07:22Z",
+  "2027-01-01T12:07:47Z"
  ]
 }

@@ -7,10 +7,10 @@
    "airline": "Rossiya",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "SSJ 100-95",
+   "model": "Sukhoi Superjet 100",
    "status": "Departed",
    "scheduled": "2027-01-01T09:15:00Z",
-   "actual": "2027-01-01T09:15:00Z"
+   "actual": "2027-01-01T10:52:00Z"
   },
   "FV 6588|2027-01-01T10:10:00Z": {
    "number": "FV 6588",
@@ -18,9 +18,19 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T10:10:00Z",
    "actual": "2027-01-01T10:10:00Z"
+  },
+  "EO 2296|2027-01-01T12:00:00Z": {
+   "number": "EO 2296",
+   "airline": "Pegas Fly",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Embraer 190",
+   "status": "Expected",
+   "scheduled": "2027-01-01T12:00:00Z",
+   "actual": "2027-01-01T12:00:00Z"
   }
  },
  "fetched": [
@@ -30,6 +40,7 @@
   "2027-01-01T04:07:24Z",
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
-  "2027-01-01T10:07:22Z"
+  "2027-01-01T10:07:22Z",
+  "2027-01-01T12:07:47Z"
  ]
 }

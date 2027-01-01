@@ -208,7 +208,7 @@
    "to": "PEK",
    "to_name": "Beijing",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T08:20:00Z",
    "actual": "2027-01-01T08:25:00Z"
   },
@@ -221,6 +221,36 @@
    "status": "Expected",
    "scheduled": "2027-01-01T09:05:00Z",
    "actual": "2027-01-01T09:16:00Z"
+  },
+  "SU 856|2027-01-01T11:45:00Z": {
+   "number": "SU 856",
+   "airline": "Aeroflot",
+   "to": "SYX",
+   "to_name": "Sanya",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T11:45:00Z",
+   "actual": "2027-01-01T11:45:00Z"
+  },
+  "EU 2718|2027-01-01T09:40:00Z": {
+   "number": "EU 2718",
+   "airline": "Chengdu",
+   "to": "HRB",
+   "to_name": "Harbin",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2027-01-01T09:40:00Z",
+   "actual": "2027-01-01T11:51:00Z"
+  },
+  "FV 6647|2027-01-01T12:25:00Z": {
+   "number": "FV 6647",
+   "airline": "Rossiya",
+   "to": "PVG",
+   "to_name": "Shanghai",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2027-01-01T12:25:00Z",
+   "actual": "2027-01-01T12:25:00Z"
   }
  },
  "fetched": [
@@ -234,6 +264,7 @@
   "2027-01-01T04:07:24Z",
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
-  "2027-01-01T10:07:22Z"
+  "2027-01-01T10:07:22Z",
+  "2027-01-01T12:07:47Z"
  ]
 }

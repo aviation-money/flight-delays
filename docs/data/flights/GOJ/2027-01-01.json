@@ -21,6 +21,26 @@
    "status": "Departed",
    "scheduled": "2027-01-01T06:30:00Z",
    "actual": "2027-01-01T06:50:00Z"
+  },
+  "FV 6222|2027-01-01T12:20:00Z": {
+   "number": "FV 6222",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T12:20:00Z",
+   "actual": "2027-01-01T12:20:00Z"
+  },
+  "5N 510|2027-01-01T12:30:00Z": {
+   "number": "5N 510",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T12:30:00Z",
+   "actual": "2027-01-01T12:30:00Z"
   }
  },
  "fetched": [
@@ -30,6 +50,7 @@
   "2027-01-01T04:07:24Z",
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
-  "2027-01-01T10:07:22Z"
+  "2027-01-01T10:07:22Z",
+  "2027-01-01T12:07:47Z"
  ]
 }

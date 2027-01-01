@@ -88,9 +88,19 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "ATR 72",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T10:55:00Z",
-   "actual": "2027-01-01T10:55:00Z"
+   "actual": "2027-01-01T11:03:00Z"
+  },
+  "S7 5346|2027-01-01T13:05:00Z": {
+   "number": "S7 5346",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "EMB170",
+   "status": "Expected",
+   "scheduled": "2027-01-01T13:05:00Z",
+   "actual": "2027-01-01T13:05:00Z"
   }
  },
  "fetched": [
@@ -102,6 +112,7 @@
   "2027-01-01T04:07:24Z",
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
-  "2027-01-01T10:07:22Z"
+  "2027-01-01T10:07:22Z",
+  "2027-01-01T12:07:47Z"
  ]
 }

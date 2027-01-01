@@ -68,9 +68,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T09:40:00Z",
-   "actual": "2027-01-01T10:00:00Z"
+   "actual": "2027-01-01T10:23:00Z"
   },
   "SU 1323|2027-01-01T10:15:00Z": {
    "number": "SU 1323",
@@ -78,9 +78,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T10:15:00Z",
-   "actual": "2027-01-01T10:15:00Z"
+   "actual": "2027-01-01T10:29:00Z"
   },
   "5N 522|2027-01-01T10:50:00Z": {
    "number": "5N 522",
@@ -88,9 +88,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T10:50:00Z",
-   "actual": "2027-01-01T10:50:00Z"
+   "actual": "2027-01-01T11:02:00Z"
+  },
+  "FV 6342|2027-01-01T12:10:00Z": {
+   "number": "FV 6342",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T12:10:00Z",
+   "actual": "2027-01-01T12:10:00Z"
   }
  },
  "fetched": [
@@ -100,6 +110,7 @@
   "2027-01-01T04:07:24Z",
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
-  "2027-01-01T10:07:22Z"
+  "2027-01-01T10:07:22Z",
+  "2027-01-01T12:07:47Z"
  ]
 }

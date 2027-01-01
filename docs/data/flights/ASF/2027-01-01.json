@@ -78,9 +78,9 @@
    "to": "BRIZ SPBU",
    "to_name": "BRIZ SPBU",
    "model": null,
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T10:30:00Z",
-   "actual": "2027-01-01T10:30:00Z"
+   "actual": "2027-01-01T10:32:00Z"
   },
   "SU 1679|2027-01-01T09:40:00Z": {
    "number": "SU 1679",
@@ -88,9 +88,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T09:40:00Z",
-   "actual": "2027-01-01T10:40:00Z"
+   "actual": "2027-01-01T10:46:00Z"
+  },
+  "ЛЩ 9657|2027-01-01T11:30:00Z": {
+   "number": "ЛЩ 9657",
+   "airline": "Mars Avia",
+   "to": "Korchagina-MLSP",
+   "to_name": "Korchagina-MLSP",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T11:30:00Z",
+   "actual": "2027-01-01T11:30:00Z"
   }
  },
  "fetched": [
@@ -101,6 +111,7 @@
   "2027-01-01T04:07:24Z",
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
-  "2027-01-01T10:07:22Z"
+  "2027-01-01T10:07:22Z",
+  "2027-01-01T12:07:47Z"
  ]
 }
