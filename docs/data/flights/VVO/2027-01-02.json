@@ -28,7 +28,7 @@
    "to": "PKC",
    "to_name": "Petropavlovsk-Kamchatskiy",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T16:55:00Z",
    "actual": "2027-01-01T17:08:00Z"
   },
@@ -60,7 +60,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2027-01-01T19:50:00Z",
-   "actual": "2027-01-01T19:50:00Z"
+   "actual": "2027-01-01T20:05:00Z"
   },
   "CZ 8326|2027-01-01T20:15:00Z": {
    "number": "CZ 8326",
@@ -70,7 +70,7 @@
    "model": "Airbus A320 NEO",
    "status": "Expected",
    "scheduled": "2027-01-01T20:15:00Z",
-   "actual": "2027-01-01T20:15:00Z"
+   "actual": "2027-01-01T20:22:00Z"
   },
   "S7 6215|2027-01-01T20:30:00Z": {
    "number": "S7 6215",
@@ -80,7 +80,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2027-01-01T20:30:00Z",
-   "actual": "2027-01-01T21:00:00Z"
+   "actual": "2027-01-01T21:50:00Z"
   },
   "FV 2461|2027-01-01T21:05:00Z": {
    "number": "FV 2461",
@@ -90,13 +90,64 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2027-01-01T21:05:00Z",
-   "actual": "2027-01-01T21:05:00Z"
+   "actual": "2027-01-01T21:13:00Z"
+  },
+  "U6 572|2027-01-01T21:20:00Z": {
+   "number": "U6 572",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": null,
+   "status": "Expected",
+   "scheduled": "2027-01-01T21:20:00Z",
+   "actual": "2027-01-01T21:20:00Z"
+  },
+  "S7 6404|2027-01-01T21:45:00Z": {
+   "number": "S7 6404",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-01T21:45:00Z",
+   "actual": "2027-01-01T22:00:00Z"
+  },
+  "HZ 5600|2027-01-01T22:00:00Z": {
+   "number": "HZ 5600",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-01T22:00:00Z",
+   "actual": "2027-01-01T22:00:00Z"
+  },
+  "HZ 5644|2027-01-01T22:20:00Z": {
+   "number": "HZ 5644",
+   "airline": "Aurora",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-01T22:20:00Z",
+   "actual": "2027-01-01T22:20:00Z"
+  },
+  "S7 5204|2027-01-01T22:50:00Z": {
+   "number": "S7 5204",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T22:50:00Z",
+   "actual": "2027-01-01T22:50:00Z"
   }
  },
  "fetched": [
   "2027-01-01T14:07:24Z",
   "2027-01-01T16:07:25Z",
   "2027-01-01T18:07:24Z",
-  "2027-01-01T20:07:23Z"
+  "2027-01-01T20:07:23Z",
+  "2027-01-01T22:07:41Z"
  ]
 }

@@ -1,0 +1,69 @@
+{
+ "airport": "VKO",
+ "date": "2027-01-02",
+ "flights": {
+  "DP 733|2027-01-01T21:20:00Z": {
+   "number": "DP 733",
+   "airline": "Pobeda",
+   "to": "TMJ",
+   "to_name": "Termez",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T21:20:00Z",
+   "actual": "2027-01-01T21:34:00Z"
+  },
+  "J2 810|2027-01-01T21:40:00Z": {
+   "number": "J2 810",
+   "airline": "AZAL Azerbaijan",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Boeing 787-8",
+   "status": "Departed",
+   "scheduled": "2027-01-01T21:40:00Z",
+   "actual": "2027-01-01T21:53:00Z"
+  },
+  "TK 410|2027-01-01T21:35:00Z": {
+   "number": "TK 410",
+   "airline": "Turkish",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A321 NEO",
+   "status": "Departed",
+   "scheduled": "2027-01-01T21:35:00Z",
+   "actual": "2027-01-01T21:55:00Z"
+  },
+  "FZ 952|2027-01-01T21:25:00Z": {
+   "number": "FZ 952",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737 MAX 8",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T21:25:00Z",
+   "actual": "2027-01-01T21:55:00Z"
+  },
+  "UT 355|2027-01-01T22:10:00Z": {
+   "number": "UT 355",
+   "airline": "UTAir",
+   "to": "GRV",
+   "to_name": "Grozny",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T22:10:00Z",
+   "actual": "2027-01-01T22:10:00Z"
+  },
+  "TK 412|2027-01-01T23:05:00Z": {
+   "number": "TK 412",
+   "airline": "Turkish",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A330-300",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T23:05:00Z",
+   "actual": "2027-01-01T23:05:00Z"
+  }
+ },
+ "fetched": [
+  "2027-01-01T22:07:41Z"
+ ]
+}

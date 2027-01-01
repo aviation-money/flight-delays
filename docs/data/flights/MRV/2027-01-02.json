@@ -1,0 +1,39 @@
+{
+ "airport": "MRV",
+ "date": "2027-01-02",
+ "flights": {
+  "A4 6121|2027-01-01T21:10:00Z": {
+   "number": "A4 6121",
+   "airline": "Azimuth",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2027-01-01T21:10:00Z",
+   "actual": "2027-01-01T21:43:00Z"
+  },
+  "A4 6287|2027-01-01T21:45:00Z": {
+   "number": "A4 6287",
+   "airline": "Azimuth",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T21:45:00Z",
+   "actual": "2027-01-01T22:05:00Z"
+  },
+  "N4 806|2027-01-01T22:45:00Z": {
+   "number": "N4 806",
+   "airline": "Nordwind",
+   "to": "GOJ",
+   "to_name": "Nizhniy Novgorod",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T22:45:00Z",
+   "actual": "2027-01-01T22:45:00Z"
+  }
+ },
+ "fetched": [
+  "2027-01-01T22:07:41Z"
+ ]
+}

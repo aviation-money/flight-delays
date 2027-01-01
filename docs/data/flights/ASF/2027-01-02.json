@@ -1,8 +1,20 @@
 {
  "airport": "ASF",
  "date": "2027-01-02",
- "flights": {},
+ "flights": {
+  "A4 4057|2027-01-01T22:45:00Z": {
+   "number": "A4 4057",
+   "airline": "Azimuth",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T22:45:00Z",
+   "actual": "2027-01-01T22:45:00Z"
+  }
+ },
  "fetched": [
-  "2027-01-01T20:07:23Z"
+  "2027-01-01T20:07:23Z",
+  "2027-01-01T22:07:41Z"
  ]
 }

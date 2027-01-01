@@ -8,12 +8,53 @@
    "to": "UGC",
    "to_name": "Urgench",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T20:50:00Z",
-   "actual": "2027-01-01T20:50:00Z"
+   "actual": "2027-01-01T21:10:00Z"
+  },
+  "FZ 996|2027-01-01T20:40:00Z": {
+   "number": "FZ 996",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T20:40:00Z",
+   "actual": "2027-01-01T21:30:00Z"
+  },
+  "UT 478|2027-01-01T21:35:00Z": {
+   "number": "UT 478",
+   "airline": "UTAir",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T21:35:00Z",
+   "actual": "2027-01-01T21:35:00Z"
+  },
+  "NE 447|2027-01-01T21:30:00Z": {
+   "number": "NE 447",
+   "airline": "Nesma",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T21:30:00Z",
+   "actual": "2027-01-01T22:05:00Z"
+  },
+  "UJ 642|2027-01-01T22:10:00Z": {
+   "number": "UJ 642",
+   "airline": "AlMasria",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": null,
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T22:10:00Z",
+   "actual": "2027-01-01T22:10:00Z"
   }
  },
  "fetched": [
-  "2027-01-01T20:07:23Z"
+  "2027-01-01T20:07:23Z",
+  "2027-01-01T22:07:41Z"
  ]
 }
