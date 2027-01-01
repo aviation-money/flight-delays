@@ -11,6 +11,36 @@
    "status": "Departed",
    "scheduled": "2027-01-01T06:35:00Z",
    "actual": "2027-01-01T07:14:00Z"
+  },
+  "DP 6864|2027-01-01T13:30:00Z": {
+   "number": "DP 6864",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T13:30:00Z",
+   "actual": "2027-01-01T13:44:00Z"
+  },
+  "WZ 5048|2027-01-01T14:10:00Z": {
+   "number": "WZ 5048",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T14:10:00Z",
+   "actual": "2027-01-01T14:10:00Z"
+  },
+  "NE 661|2027-01-01T14:20:00Z": {
+   "number": "NE 661",
+   "airline": "Nesma",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T14:20:00Z",
+   "actual": "2027-01-01T14:20:00Z"
   }
  },
  "fetched": [
@@ -22,6 +52,7 @@
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
   "2027-01-01T10:07:22Z",
-  "2027-01-01T12:07:47Z"
+  "2027-01-01T12:07:47Z",
+  "2027-01-01T14:07:24Z"
  ]
 }

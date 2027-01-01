@@ -88,9 +88,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T12:35:00Z",
-   "actual": "2027-01-01T12:35:00Z"
+   "actual": "2027-01-01T12:27:00Z"
   },
   "UT 464|2027-01-01T13:00:00Z": {
    "number": "UT 464",
@@ -98,9 +98,39 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T13:00:00Z",
-   "actual": "2027-01-01T13:00:00Z"
+   "actual": "2027-01-01T13:20:00Z"
+  },
+  "UT 209|2027-01-01T14:00:00Z": {
+   "number": "UT 209",
+   "airline": "UTAir",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T14:00:00Z",
+   "actual": "2027-01-01T14:00:00Z"
+  },
+  "UT 543|2027-01-01T14:05:00Z": {
+   "number": "UT 543",
+   "airline": "UTAir",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-500",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T14:05:00Z",
+   "actual": "2027-01-01T14:05:00Z"
+  },
+  "FV 6764|2027-01-01T15:05:00Z": {
+   "number": "FV 6764",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T15:05:00Z",
+   "actual": "2027-01-01T15:05:00Z"
   }
  },
  "fetched": [
@@ -112,6 +142,7 @@
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
   "2027-01-01T10:07:22Z",
-  "2027-01-01T12:07:47Z"
+  "2027-01-01T12:07:47Z",
+  "2027-01-01T14:07:24Z"
  ]
 }

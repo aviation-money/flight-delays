@@ -458,9 +458,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737 MAX 8",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T12:00:00Z",
-   "actual": "2027-01-01T12:00:00Z"
+   "actual": "2027-01-01T12:18:00Z"
   },
   "PC 1581|2027-01-01T12:20:00Z": {
    "number": "PC 1581",
@@ -468,9 +468,9 @@
    "to": "AYT",
    "to_name": "Antalya",
    "model": "Airbus A320 NEO",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T12:20:00Z",
-   "actual": "2027-01-01T12:20:00Z"
+   "actual": "2027-01-01T12:19:00Z"
   },
   "FV 6028|2027-01-01T12:30:00Z": {
    "number": "FV 6028",
@@ -478,9 +478,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100-95",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T12:30:00Z",
-   "actual": "2027-01-01T12:30:00Z"
+   "actual": "2027-01-01T12:42:00Z"
   },
   "J2 816|2027-01-01T13:00:00Z": {
    "number": "J2 816",
@@ -491,6 +491,96 @@
    "status": "Canceled",
    "scheduled": "2027-01-01T13:00:00Z",
    "actual": "2027-01-01T13:00:00Z"
+  },
+  "DP 191|2027-01-01T13:40:00Z": {
+   "number": "DP 191",
+   "airline": "Pobeda",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T13:40:00Z",
+   "actual": "2027-01-01T13:49:00Z"
+  },
+  "FV 6032|2027-01-01T14:00:00Z": {
+   "number": "FV 6032",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T14:00:00Z",
+   "actual": "2027-01-01T13:55:00Z"
+  },
+  "DP 159|2027-01-01T14:05:00Z": {
+   "number": "DP 159",
+   "airline": "Pobeda",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T14:05:00Z",
+   "actual": "2027-01-01T14:05:00Z"
+  },
+  "B2 980|2027-01-01T14:15:00Z": {
+   "number": "B2 980",
+   "airline": "Belavia",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Embraer 190",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T14:15:00Z",
+   "actual": "2027-01-01T14:15:00Z"
+  },
+  "PC 389|2027-01-01T14:25:00Z": {
+   "number": "PC 389",
+   "airline": "Pegasus",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Airbus A321 NEO",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T14:25:00Z",
+   "actual": "2027-01-01T14:25:00Z"
+  },
+  "DP 213|2027-01-01T14:25:00Z": {
+   "number": "DP 213",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T14:25:00Z",
+   "actual": "2027-01-01T14:25:00Z"
+  },
+  "A4 7007|2027-01-01T14:30:00Z": {
+   "number": "A4 7007",
+   "airline": "Azimuth",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T14:30:00Z",
+   "actual": "2027-01-01T14:30:00Z"
+  },
+  "DV 1004|2027-01-01T15:00:00Z": {
+   "number": "DV 1004",
+   "airline": "SCAT",
+   "to": "CIT",
+   "to_name": "Shymkent",
+   "model": "Boeing 737 MAX 8",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T15:00:00Z",
+   "actual": "2027-01-01T15:00:00Z"
+  },
+  "DP 967|2027-01-01T15:00:00Z": {
+   "number": "DP 967",
+   "airline": "Pobeda",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T15:00:00Z",
+   "actual": "2027-01-01T15:00:00Z"
   }
  },
  "fetched": [
@@ -501,6 +591,7 @@
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
   "2027-01-01T10:07:22Z",
-  "2027-01-01T12:07:47Z"
+  "2027-01-01T12:07:47Z",
+  "2027-01-01T14:07:24Z"
  ]
 }

@@ -285,12 +285,12 @@
   "U6 697|2027-01-01T12:00:00Z": {
    "number": "U6 697",
    "airline": "Ural",
-   "to": "Kaliningrad",
+   "to": "KGD",
    "to_name": "Kaliningrad",
    "model": "Airbus A320-200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T12:00:00Z",
-   "actual": "2027-01-01T12:00:00Z"
+   "actual": "2027-01-01T12:17:00Z"
   },
   "S7 1165|2027-01-01T12:10:00Z": {
    "number": "S7 1165",
@@ -298,9 +298,9 @@
    "to": "IJK",
    "to_name": "Izhevsk",
    "model": "Airbus A319",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T12:10:00Z",
-   "actual": "2027-01-01T12:10:00Z"
+   "actual": "2027-01-01T12:19:00Z"
   },
   "G9 951|2027-01-01T12:20:00Z": {
    "number": "G9 951",
@@ -308,7 +308,7 @@
    "to": "SHJ",
    "to_name": "Sharjah",
    "model": "Airbus A321-200 (Sharklets)",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2027-01-01T12:20:00Z",
    "actual": "2027-01-01T12:20:00Z"
   },
@@ -318,9 +318,9 @@
    "to": "CAI",
    "to_name": "Cairo",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T12:45:00Z",
-   "actual": "2027-01-01T12:45:00Z"
+   "actual": "2027-01-01T13:12:00Z"
   },
   "U6 347|2027-01-01T13:00:00Z": {
    "number": "U6 347",
@@ -328,9 +328,9 @@
    "to": "MRV",
    "to_name": "Mineralnyye Vody",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T13:00:00Z",
-   "actual": "2027-01-01T13:00:00Z"
+   "actual": "2027-01-01T13:17:00Z"
   },
   "S7 1015|2027-01-01T13:00:00Z": {
    "number": "S7 1015",
@@ -338,9 +338,69 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T13:00:00Z",
-   "actual": "2027-01-01T13:00:00Z"
+   "actual": "2027-01-01T13:19:00Z"
+  },
+  "EK 134|2027-01-01T13:25:00Z": {
+   "number": "EK 134",
+   "airline": "Emirates",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Airbus A380-800",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T13:25:00Z",
+   "actual": "2027-01-01T13:25:00Z"
+  },
+  "U6 167|2027-01-01T13:55:00Z": {
+   "number": "U6 167",
+   "airline": "Ural",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T13:55:00Z",
+   "actual": "2027-01-01T13:55:00Z"
+  },
+  "S7 2511|2027-01-01T13:40:00Z": {
+   "number": "S7 2511",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2027-01-01T13:40:00Z",
+   "actual": "2027-01-01T13:58:00Z"
+  },
+  "RJ 178|2027-01-01T14:05:00Z": {
+   "number": "RJ 178",
+   "airline": "Royal Jordanian",
+   "to": "AMM",
+   "to_name": "Amman",
+   "model": "Airbus A321-200 (Sharklets)",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T14:05:00Z",
+   "actual": "2027-01-01T14:05:00Z"
+  },
+  "S7 1073|2027-01-01T14:15:00Z": {
+   "number": "S7 1073",
+   "airline": "S7",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Airbus A320-200",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T14:15:00Z",
+   "actual": "2027-01-01T14:15:00Z"
+  },
+  "U6 267|2027-01-01T14:45:00Z": {
+   "number": "U6 267",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320-200",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T14:45:00Z",
+   "actual": "2027-01-01T14:45:00Z"
   }
  },
  "fetched": [
@@ -351,6 +411,7 @@
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
   "2027-01-01T10:07:22Z",
-  "2027-01-01T12:07:47Z"
+  "2027-01-01T12:07:47Z",
+  "2027-01-01T14:07:24Z"
  ]
 }

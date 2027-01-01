@@ -80,17 +80,37 @@
    "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2027-01-01T11:55:00Z",
-   "actual": "2027-01-01T11:55:00Z"
+   "actual": "2027-01-01T12:03:00Z"
   },
   "B2 954|2027-01-01T12:35:00Z": {
    "number": "B2 954",
    "airline": "Belavia",
    "to": "MSQ",
    "to_name": "Minsk",
-   "model": "Embraer 190",
-   "status": "Boarding",
+   "model": "Embraer 195",
+   "status": "Departed",
    "scheduled": "2027-01-01T12:35:00Z",
-   "actual": "2027-01-01T12:35:00Z"
+   "actual": "2027-01-01T12:34:00Z"
+  },
+  "WZ 565|2027-01-01T14:00:00Z": {
+   "number": "WZ 565",
+   "airline": "Red Wings",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T14:00:00Z",
+   "actual": "2027-01-01T14:00:00Z"
+  },
+  "WZ 15|2027-01-01T14:40:00Z": {
+   "number": "WZ 15",
+   "airline": "Red Wings",
+   "to": "TLV",
+   "to_name": "Tel Aviv Yafo",
+   "model": "Tu-204",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T14:40:00Z",
+   "actual": "2027-01-01T14:40:00Z"
   }
  },
  "fetched": [
@@ -101,6 +121,7 @@
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
   "2027-01-01T10:07:22Z",
-  "2027-01-01T12:07:47Z"
+  "2027-01-01T12:07:47Z",
+  "2027-01-01T14:07:24Z"
  ]
 }

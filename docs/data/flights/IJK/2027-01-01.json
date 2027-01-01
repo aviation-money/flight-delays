@@ -25,7 +25,7 @@
   "I8 305|2027-01-01T11:30:00Z": {
    "number": "I8 305",
    "airline": "Izhavia",
-   "to": "DME",
+   "to": "Moscow",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
    "status": "Unknown",
@@ -38,8 +38,38 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T12:20:00Z",
+   "actual": "2027-01-01T12:15:00Z"
+  },
+  "A4 6236|2027-01-01T13:20:00Z": {
+   "number": "A4 6236",
+   "airline": "Azimuth",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2027-01-01T13:20:00Z",
+   "actual": null
+  },
+  "DP 624|2027-01-01T14:25:00Z": {
+   "number": "DP 624",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T14:25:00Z",
+   "actual": null
+  },
+  "S7 1166|2027-01-01T14:55:00Z": {
+   "number": "S7 1166",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A319",
+   "status": "Unknown",
+   "scheduled": "2027-01-01T14:55:00Z",
    "actual": null
   }
  },
@@ -52,6 +82,7 @@
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
   "2027-01-01T10:07:22Z",
-  "2027-01-01T12:07:47Z"
+  "2027-01-01T12:07:47Z",
+  "2027-01-01T14:07:24Z"
  ]
 }

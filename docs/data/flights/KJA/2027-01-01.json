@@ -157,7 +157,7 @@
    "airline": "Rossiya",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Airbus A319",
+   "model": "Airbus A320",
    "status": "Expected",
    "scheduled": "2027-01-01T11:45:00Z",
    "actual": null
@@ -187,9 +187,69 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A321",
+   "model": "Airbus A320",
    "status": "Expected",
    "scheduled": "2027-01-01T13:05:00Z",
+   "actual": null
+  },
+  "FV 6725|2027-01-01T13:25:00Z": {
+   "number": "FV 6725",
+   "airline": "Rossiya",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-01T13:25:00Z",
+   "actual": null
+  },
+  "S7 6432|2027-01-01T13:40:00Z": {
+   "number": "S7 6432",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Embraer 170",
+   "status": "Unknown",
+   "scheduled": "2027-01-01T13:40:00Z",
+   "actual": null
+  },
+  "IO 473|2027-01-01T14:00:00Z": {
+   "number": "IO 473",
+   "airline": "IrAero",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Expected",
+   "scheduled": "2027-01-01T14:00:00Z",
+   "actual": null
+  },
+  "FV 6791|2027-01-01T14:10:00Z": {
+   "number": "FV 6791",
+   "airline": "Rossiya",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-01T14:10:00Z",
+   "actual": null
+  },
+  "FV 6685|2027-01-01T14:25:00Z": {
+   "number": "FV 6685",
+   "airline": "Rossiya",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Unknown",
+   "scheduled": "2027-01-01T14:25:00Z",
+   "actual": null
+  },
+  "FV 6795|2027-01-01T15:05:00Z": {
+   "number": "FV 6795",
+   "airline": "Rossiya",
+   "to": "BSZ",
+   "to_name": "Bishkek",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Expected",
+   "scheduled": "2027-01-01T15:05:00Z",
    "actual": null
   }
  },
@@ -203,6 +263,7 @@
   "2027-01-01T06:07:22Z",
   "2027-01-01T08:07:22Z",
   "2027-01-01T10:07:22Z",
-  "2027-01-01T12:07:47Z"
+  "2027-01-01T12:07:47Z",
+  "2027-01-01T14:07:24Z"
  ]
 }
