@@ -41,6 +41,36 @@
    "status": "Departed",
    "scheduled": "2027-01-01T05:20:00Z",
    "actual": "2027-01-01T05:20:00Z"
+  },
+  "DP 6948|2027-01-01T07:14:00Z": {
+   "number": "DP 6948",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T07:14:00Z",
+   "actual": "2027-01-01T07:14:00Z"
+  },
+  "A4 5037|2027-01-01T08:10:00Z": {
+   "number": "A4 5037",
+   "airline": "Azimuth",
+   "to": "PEZ",
+   "to_name": "Penza",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T08:10:00Z",
+   "actual": "2027-01-01T08:10:00Z"
+  },
+  "U6 220|2027-01-01T08:55:00Z": {
+   "number": "U6 220",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-01T08:55:00Z",
+   "actual": "2027-01-01T08:55:00Z"
   }
  },
  "fetched": [
@@ -48,6 +78,7 @@
   "2027-01-01T00:07:26Z",
   "2027-01-01T02:07:25Z",
   "2027-01-01T04:07:24Z",
-  "2027-01-01T06:07:22Z"
+  "2027-01-01T06:07:22Z",
+  "2027-01-01T08:07:22Z"
  ]
 }

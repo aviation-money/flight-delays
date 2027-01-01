@@ -178,9 +178,9 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T06:35:00Z",
-   "actual": "2027-01-01T06:35:00Z"
+   "actual": "2027-01-01T07:08:00Z"
   },
   "U6 274|2027-01-01T07:00:00Z": {
    "number": "U6 274",
@@ -188,9 +188,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2027-01-01T07:00:00Z",
-   "actual": "2027-01-01T07:00:00Z"
+   "actual": "2027-01-01T07:30:00Z"
   },
   "U6 225|2027-01-01T07:00:00Z": {
    "number": "U6 225",
@@ -198,9 +198,69 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T07:00:00Z",
-   "actual": "2027-01-01T07:00:00Z"
+   "actual": "2027-01-01T07:12:00Z"
+  },
+  "U6 773|2027-01-01T07:25:00Z": {
+   "number": "U6 773",
+   "airline": "Ural",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T07:25:00Z",
+   "actual": "2027-01-01T07:40:00Z"
+  },
+  "WZ 1073|2027-01-01T07:40:00Z": {
+   "number": "WZ 1073",
+   "airline": "Red Wings",
+   "to": "ALA",
+   "to_name": "Almaty",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2027-01-01T07:40:00Z",
+   "actual": "2027-01-01T07:52:00Z"
+  },
+  "WZ 1403|2027-01-01T07:55:00Z": {
+   "number": "WZ 1403",
+   "airline": "Red Wings",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T07:55:00Z",
+   "actual": "2027-01-01T07:55:00Z"
+  },
+  "U6 219|2027-01-01T08:00:00Z": {
+   "number": "U6 219",
+   "airline": "Ural",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T08:00:00Z",
+   "actual": "2027-01-01T08:00:00Z"
+  },
+  "WZ 1017|2027-01-01T08:50:00Z": {
+   "number": "WZ 1017",
+   "airline": "Red Wings",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T08:50:00Z",
+   "actual": "2027-01-01T08:50:00Z"
+  },
+  "U6 209|2027-01-01T09:00:00Z": {
+   "number": "U6 209",
+   "airline": "Ural",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T09:00:00Z",
+   "actual": "2027-01-01T09:00:00Z"
   }
  },
  "fetched": [
@@ -209,6 +269,7 @@
   "2027-01-01T00:07:26Z",
   "2027-01-01T02:07:25Z",
   "2027-01-01T04:07:24Z",
-  "2027-01-01T06:07:22Z"
+  "2027-01-01T06:07:22Z",
+  "2027-01-01T08:07:22Z"
  ]
 }

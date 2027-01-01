@@ -108,7 +108,7 @@
    "to": "PEK",
    "to_name": "Beijing",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T03:35:00Z",
    "actual": "2027-01-01T03:45:00Z"
   },
@@ -150,7 +150,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2027-01-01T05:20:00Z",
-   "actual": "2027-01-01T05:50:00Z"
+   "actual": "2027-01-01T07:55:00Z"
   },
   "HZ 5606|2027-01-01T06:15:00Z": {
    "number": "HZ 5606",
@@ -158,9 +158,9 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T06:15:00Z",
-   "actual": "2027-01-01T06:15:00Z"
+   "actual": "2027-01-01T06:26:00Z"
   },
   "HZ 4216|2027-01-01T06:20:00Z": {
    "number": "HZ 4216",
@@ -170,7 +170,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2027-01-01T06:20:00Z",
-   "actual": "2027-01-01T06:20:00Z"
+   "actual": "2027-01-01T06:28:00Z"
   },
   "HZ 5602|2027-01-01T06:35:00Z": {
    "number": "HZ 5602",
@@ -178,9 +178,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T06:35:00Z",
-   "actual": "2027-01-01T06:35:00Z"
+   "actual": "2027-01-01T06:49:00Z"
   },
   "CA 810|2027-01-01T06:45:00Z": {
    "number": "CA 810",
@@ -191,6 +191,36 @@
    "status": "Expected",
    "scheduled": "2027-01-01T06:45:00Z",
    "actual": "2027-01-01T06:45:00Z"
+  },
+  "SU 1701|2027-01-01T08:05:00Z": {
+   "number": "SU 1701",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A330-300",
+   "status": "Expected",
+   "scheduled": "2027-01-01T08:05:00Z",
+   "actual": "2027-01-01T08:05:00Z"
+  },
+  "CA 812|2027-01-01T08:20:00Z": {
+   "number": "CA 812",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-01T08:20:00Z",
+   "actual": "2027-01-01T08:20:00Z"
+  },
+  "KN 878|2027-01-01T09:05:00Z": {
+   "number": "KN 878",
+   "airline": "China United",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T09:05:00Z",
+   "actual": "2027-01-01T09:05:00Z"
   }
  },
  "fetched": [
@@ -202,6 +232,7 @@
   "2027-01-01T00:07:26Z",
   "2027-01-01T02:07:25Z",
   "2027-01-01T04:07:24Z",
-  "2027-01-01T06:07:22Z"
+  "2027-01-01T06:07:22Z",
+  "2027-01-01T08:07:22Z"
  ]
 }

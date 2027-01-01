@@ -208,9 +208,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus Industrie А330-200",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T07:05:00Z",
-   "actual": "2027-01-01T07:05:00Z"
+   "actual": "2027-01-01T07:24:00Z"
+  },
+  "FV 5756|2027-01-01T08:40:00Z": {
+   "number": "FV 5756",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-01T08:40:00Z",
+   "actual": "2027-01-01T08:40:00Z"
   }
  },
  "fetched": [
@@ -222,6 +232,7 @@
   "2027-01-01T00:07:26Z",
   "2027-01-01T02:07:25Z",
   "2027-01-01T04:07:24Z",
-  "2027-01-01T06:07:22Z"
+  "2027-01-01T06:07:22Z",
+  "2027-01-01T08:07:22Z"
  ]
 }

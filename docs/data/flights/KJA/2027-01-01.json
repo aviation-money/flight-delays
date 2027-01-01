@@ -101,6 +101,36 @@
    "status": "Expected",
    "scheduled": "2027-01-01T04:00:00Z",
    "actual": null
+  },
+  "Y7 207|2027-01-01T07:20:00Z": {
+   "number": "Y7 207",
+   "airline": "NordStar",
+   "to": "Norilsk",
+   "to_name": "Norilsk",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2027-01-01T07:20:00Z",
+   "actual": null
+  },
+  "S7 5308|2027-01-01T07:50:00Z": {
+   "number": "S7 5308",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2027-01-01T07:50:00Z",
+   "actual": null
+  },
+  "FV 6841|2027-01-01T08:05:00Z": {
+   "number": "FV 6841",
+   "airline": "Rossiya",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Sukhoi Superjet 100-95",
+   "status": "Expected",
+   "scheduled": "2027-01-01T08:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -110,6 +140,7 @@
   "2027-01-01T00:07:26Z",
   "2027-01-01T02:07:25Z",
   "2027-01-01T04:07:24Z",
-  "2027-01-01T06:07:22Z"
+  "2027-01-01T06:07:22Z",
+  "2027-01-01T08:07:22Z"
  ]
 }

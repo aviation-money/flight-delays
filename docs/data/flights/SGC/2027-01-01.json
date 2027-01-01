@@ -31,6 +31,36 @@
    "status": "Departed",
    "scheduled": "2027-01-01T03:40:00Z",
    "actual": "2027-01-01T03:52:00Z"
+  },
+  "UT 403|2027-01-01T07:15:00Z": {
+   "number": "UT 403",
+   "airline": "UTAir",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-500",
+   "status": "Departed",
+   "scheduled": "2027-01-01T07:15:00Z",
+   "actual": "2027-01-01T07:29:00Z"
+  },
+  "S7 5348|2027-01-01T07:50:00Z": {
+   "number": "S7 5348",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2027-01-01T07:50:00Z",
+   "actual": "2027-01-01T07:51:00Z"
+  },
+  "UT 139|2027-01-01T08:25:00Z": {
+   "number": "UT 139",
+   "airline": "UTAir",
+   "to": "OMS",
+   "to_name": "Omsk",
+   "model": "ATR 72",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T08:25:00Z",
+   "actual": "2027-01-01T08:25:00Z"
   }
  },
  "fetched": [
@@ -39,6 +69,7 @@
   "2027-01-01T00:07:26Z",
   "2027-01-01T02:07:25Z",
   "2027-01-01T04:07:24Z",
-  "2027-01-01T06:07:22Z"
+  "2027-01-01T06:07:22Z",
+  "2027-01-01T08:07:22Z"
  ]
 }

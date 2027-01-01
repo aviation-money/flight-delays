@@ -18,9 +18,9 @@
    "to": "GYD",
    "to_name": "Baku",
    "model": "Embraer 190",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T06:30:00Z",
-   "actual": "2027-01-01T06:30:00Z"
+   "actual": "2027-01-01T06:38:00Z"
   },
   "ЛЩ 9653|2027-01-01T06:30:00Z": {
    "number": "ЛЩ 9653",
@@ -28,9 +28,29 @@
    "to": "Korchagina-MLSP",
    "to_name": "Korchagina-MLSP",
    "model": null,
-   "status": "GateClosed",
+   "status": "Boarding",
    "scheduled": "2027-01-01T06:30:00Z",
    "actual": "2027-01-01T06:30:00Z"
+  },
+  "DP 6962|2027-01-01T08:20:00Z": {
+   "number": "DP 6962",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T08:20:00Z",
+   "actual": "2027-01-01T08:20:00Z"
+  },
+  "ЛЩ 9657|2027-01-01T08:30:00Z": {
+   "number": "ЛЩ 9657",
+   "airline": "Mars Avia",
+   "to": "Korchagina-MLSP",
+   "to_name": "Korchagina-MLSP",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2027-01-01T08:30:00Z",
+   "actual": "2027-01-01T08:30:00Z"
   }
  },
  "fetched": [
@@ -39,6 +59,7 @@
   "2027-01-01T00:07:26Z",
   "2027-01-01T02:07:25Z",
   "2027-01-01T04:07:24Z",
-  "2027-01-01T06:07:22Z"
+  "2027-01-01T06:07:22Z",
+  "2027-01-01T08:07:22Z"
  ]
 }

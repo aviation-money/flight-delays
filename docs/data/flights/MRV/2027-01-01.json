@@ -38,9 +38,49 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T06:45:00Z",
-   "actual": "2027-01-01T06:45:00Z"
+   "actual": "2027-01-01T06:46:00Z"
+  },
+  "U6 206|2027-01-01T08:20:00Z": {
+   "number": "U6 206",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T08:20:00Z",
+   "actual": "2027-01-01T08:20:00Z"
+  },
+  "A4 6091|2027-01-01T08:30:00Z": {
+   "number": "A4 6091",
+   "airline": "Azimuth",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T08:30:00Z",
+   "actual": "2027-01-01T08:30:00Z"
+  },
+  "A4 6093|2027-01-01T08:50:00Z": {
+   "number": "A4 6093",
+   "airline": "Azimuth",
+   "to": "JED",
+   "to_name": "Jeddah",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T08:50:00Z",
+   "actual": "2027-01-01T08:50:00Z"
+  },
+  "A4 6235|2027-01-01T09:00:00Z": {
+   "number": "A4 6235",
+   "airline": "Azimuth",
+   "to": "IJK",
+   "to_name": "Izhevsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T09:00:00Z",
+   "actual": "2027-01-01T09:00:00Z"
   }
  },
  "fetched": [
@@ -48,6 +88,7 @@
   "2027-01-01T00:07:26Z",
   "2027-01-01T02:07:25Z",
   "2027-01-01T04:07:24Z",
-  "2027-01-01T06:07:22Z"
+  "2027-01-01T06:07:22Z",
+  "2027-01-01T08:07:22Z"
  ]
 }
