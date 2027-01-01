@@ -218,19 +218,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T14:05:00Z",
-   "actual": "2027-01-01T14:05:00Z"
+   "actual": "2027-01-01T14:14:00Z"
   },
   "A4 6069|2027-01-01T14:10:00Z": {
    "number": "A4 6069",
    "airline": "Azimuth",
-   "to": "IST",
+   "to": "Istanbul",
    "to_name": "Istanbul",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T14:10:00Z",
-   "actual": "2027-01-01T14:10:00Z"
+   "actual": "2027-01-01T14:48:00Z"
   },
   "FV 6358|2027-01-01T14:40:00Z": {
    "number": "FV 6358",
@@ -238,9 +238,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T14:40:00Z",
-   "actual": "2027-01-01T14:40:00Z"
+   "actual": "2027-01-01T14:43:00Z"
   },
   "A4 6167|2027-01-01T14:50:00Z": {
    "number": "A4 6167",
@@ -248,9 +248,9 @@
    "to": "NJC",
    "to_name": "Nizhnevartovsk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T14:50:00Z",
-   "actual": "2027-01-01T14:50:00Z"
+   "actual": "2027-01-01T15:21:00Z"
   },
   "SU 1351|2027-01-01T14:50:00Z": {
    "number": "SU 1351",
@@ -258,9 +258,69 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T14:50:00Z",
-   "actual": "2027-01-01T14:50:00Z"
+   "actual": "2027-01-01T14:58:00Z"
+  },
+  "S7 2168|2027-01-01T15:10:00Z": {
+   "number": "S7 2168",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2027-01-01T15:10:00Z",
+   "actual": "2027-01-01T15:10:00Z"
+  },
+  "A4 1170|2027-01-01T15:10:00Z": {
+   "number": "A4 1170",
+   "airline": "Azimuth",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2027-01-01T15:10:00Z",
+   "actual": "2027-01-01T15:10:00Z"
+  },
+  "A4 6031|2027-01-01T15:30:00Z": {
+   "number": "A4 6031",
+   "airline": "Azimuth",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T15:30:00Z",
+   "actual": "2027-01-01T15:30:00Z"
+  },
+  "SU 1317|2027-01-01T15:40:00Z": {
+   "number": "SU 1317",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2027-01-01T15:40:00Z",
+   "actual": "2027-01-01T15:52:00Z"
+  },
+  "U6 1877|2027-01-01T16:50:00Z": {
+   "number": "U6 1877",
+   "airline": "Ural",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2027-01-01T16:50:00Z",
+   "actual": "2027-01-01T16:50:00Z"
+  },
+  "DP 6912|2027-01-01T16:25:00Z": {
+   "number": "DP 6912",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T16:25:00Z",
+   "actual": "2027-01-01T16:55:00Z"
   }
  },
  "fetched": [
@@ -272,6 +332,7 @@
   "2027-01-01T08:07:22Z",
   "2027-01-01T10:07:22Z",
   "2027-01-01T12:07:47Z",
-  "2027-01-01T14:07:24Z"
+  "2027-01-01T14:07:24Z",
+  "2027-01-01T16:07:25Z"
  ]
 }

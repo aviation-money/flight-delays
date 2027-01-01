@@ -57,7 +57,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Expected",
    "scheduled": "2027-01-01T11:40:00Z",
    "actual": null
@@ -91,6 +91,26 @@
    "status": "Expected",
    "scheduled": "2027-01-01T13:40:00Z",
    "actual": null
+  },
+  "SU 1057|2027-01-01T15:20:00Z": {
+   "number": "SU 1057",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-01T15:20:00Z",
+   "actual": null
+  },
+  "DP 6922|2027-01-01T16:00:00Z": {
+   "number": "DP 6922",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T16:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -102,6 +122,7 @@
   "2027-01-01T08:07:22Z",
   "2027-01-01T10:07:22Z",
   "2027-01-01T12:07:47Z",
-  "2027-01-01T14:07:24Z"
+  "2027-01-01T14:07:24Z",
+  "2027-01-01T16:07:25Z"
  ]
 }

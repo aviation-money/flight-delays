@@ -18,7 +18,7 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T11:50:00Z",
    "actual": null
   },
@@ -31,6 +31,16 @@
    "status": "Expected",
    "scheduled": "2027-01-01T12:50:00Z",
    "actual": null
+  },
+  "SU 1497|2027-01-01T16:30:00Z": {
+   "number": "SU 1497",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-01T16:30:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -42,6 +52,7 @@
   "2027-01-01T08:07:22Z",
   "2027-01-01T10:07:22Z",
   "2027-01-01T12:07:47Z",
-  "2027-01-01T14:07:24Z"
+  "2027-01-01T14:07:24Z",
+  "2027-01-01T16:07:25Z"
  ]
 }

@@ -28,9 +28,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T14:10:00Z",
-   "actual": "2027-01-01T14:10:00Z"
+   "actual": "2027-01-01T14:17:00Z"
   },
   "NE 661|2027-01-01T14:20:00Z": {
    "number": "NE 661",
@@ -38,9 +38,29 @@
    "to": "HRG",
    "to_name": "Hurghada",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T14:20:00Z",
-   "actual": "2027-01-01T14:20:00Z"
+   "actual": "2027-01-01T14:45:00Z"
+  },
+  "DP 6862|2027-01-01T15:45:00Z": {
+   "number": "DP 6862",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T15:45:00Z",
+   "actual": "2027-01-01T15:45:00Z"
+  },
+  "SU 1359|2027-01-01T15:55:00Z": {
+   "number": "SU 1359",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T15:55:00Z",
+   "actual": "2027-01-01T15:56:00Z"
   }
  },
  "fetched": [
@@ -53,6 +73,7 @@
   "2027-01-01T08:07:22Z",
   "2027-01-01T10:07:22Z",
   "2027-01-01T12:07:47Z",
-  "2027-01-01T14:07:24Z"
+  "2027-01-01T14:07:24Z",
+  "2027-01-01T16:07:25Z"
  ]
 }

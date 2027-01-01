@@ -57,10 +57,10 @@
    "airline": "Pobeda",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-800",
-   "status": "Expected",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2027-01-01T14:25:00Z",
-   "actual": null
+   "actual": "2027-01-01T14:42:00Z"
   },
   "S7 1166|2027-01-01T14:55:00Z": {
    "number": "S7 1166",
@@ -68,8 +68,38 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A319",
-   "status": "Unknown",
+   "status": "Departed",
    "scheduled": "2027-01-01T14:55:00Z",
+   "actual": "2027-01-01T15:02:00Z"
+  },
+  "FV 6376|2027-01-01T15:55:00Z": {
+   "number": "FV 6376",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-900",
+   "status": "Expected",
+   "scheduled": "2027-01-01T15:55:00Z",
+   "actual": null
+  },
+  "I8 307|2027-01-01T16:30:00Z": {
+   "number": "I8 307",
+   "airline": "Izhavia",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2027-01-01T16:30:00Z",
+   "actual": null
+  },
+  "N4 354|2027-01-01T16:40:00Z": {
+   "number": "N4 354",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T16:40:00Z",
    "actual": null
   }
  },
@@ -83,6 +113,7 @@
   "2027-01-01T08:07:22Z",
   "2027-01-01T10:07:22Z",
   "2027-01-01T12:07:47Z",
-  "2027-01-01T14:07:24Z"
+  "2027-01-01T14:07:24Z",
+  "2027-01-01T16:07:25Z"
  ]
 }
