@@ -1,9 +1,21 @@
 {
  "airport": "SGC",
  "date": "2027-01-01",
- "flights": {},
+ "flights": {
+  "FV 6514|2026-12-31T23:30:00Z": {
+   "number": "FV 6514",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T23:30:00Z",
+   "actual": "2026-12-31T23:30:00Z"
+  }
+ },
  "fetched": [
   "2026-12-31T20:07:42Z",
-  "2026-12-31T22:07:23Z"
+  "2026-12-31T22:07:23Z",
+  "2027-01-01T00:07:26Z"
  ]
 }

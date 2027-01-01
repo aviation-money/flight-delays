@@ -18,9 +18,9 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2026-12-31T21:25:00Z",
-   "actual": "2026-12-31T21:53:00Z"
+   "actual": "2026-12-31T22:07:00Z"
   },
   "S7 5262|2026-12-31T22:10:00Z": {
    "number": "S7 5262",
@@ -28,15 +28,36 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T22:10:00Z",
-   "actual": "2026-12-31T22:10:00Z"
+   "actual": "2026-12-31T22:23:00Z"
+  },
+  "S7 3008|2026-12-31T23:15:00Z": {
+   "number": "S7 3008",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2026-12-31T23:15:00Z",
+   "actual": "2026-12-31T23:33:00Z"
+  },
+  "SU 1751|2026-12-31T23:55:00Z": {
+   "number": "SU 1751",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2026-12-31T23:55:00Z",
+   "actual": "2026-12-31T23:55:00Z"
   }
  },
  "fetched": [
   "2026-12-31T16:07:23Z",
   "2026-12-31T18:07:28Z",
   "2026-12-31T20:07:42Z",
-  "2026-12-31T22:07:23Z"
+  "2026-12-31T22:07:23Z",
+  "2027-01-01T00:07:26Z"
  ]
 }

@@ -37,10 +37,70 @@
    "airline": "S7",
    "to": "OVB",
    "to_name": "Novosibirsk",
-   "model": "Airbus Industrie А321 sharklets",
-   "status": "Expected",
+   "model": "Airbus A321",
+   "status": "Departed",
    "scheduled": "2026-12-31T22:55:00Z",
-   "actual": "2026-12-31T22:55:00Z"
+   "actual": "2026-12-31T23:30:00Z"
+  },
+  "НИ 401|2026-12-31T23:20:00Z": {
+   "number": "НИ 401",
+   "airline": "Khabavia",
+   "to": "Okhotsk",
+   "to_name": "Okhotsk",
+   "model": "An-24",
+   "status": "Canceled",
+   "scheduled": "2026-12-31T23:20:00Z",
+   "actual": "2026-12-31T23:20:00Z"
+  },
+  "R3 296|2026-12-31T23:30:00Z": {
+   "number": "R3 296",
+   "airline": "Yakutia",
+   "to": "Yakutsk",
+   "to_name": "Yakutsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Canceled",
+   "scheduled": "2026-12-31T23:30:00Z",
+   "actual": "2026-12-31T23:30:00Z"
+  },
+  "S7 6511|2026-12-31T23:10:00Z": {
+   "number": "S7 6511",
+   "airline": "S7",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus Industrie А320",
+   "status": "Departed",
+   "scheduled": "2026-12-31T23:10:00Z",
+   "actual": "2026-12-31T23:44:00Z"
+  },
+  "НИ 415|2026-12-31T23:50:00Z": {
+   "number": "НИ 415",
+   "airline": "Khabavia",
+   "to": "Nelkan",
+   "to_name": "Nelkan",
+   "model": "An-24",
+   "status": "Canceled",
+   "scheduled": "2026-12-31T23:50:00Z",
+   "actual": "2026-12-31T23:50:00Z"
+  },
+  "S7 6220|2027-01-01T00:05:00Z": {
+   "number": "S7 6220",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T00:05:00Z",
+   "actual": "2026-12-31T23:55:00Z"
+  },
+  "HZ 5684|2027-01-01T00:30:00Z": {
+   "number": "HZ 5684",
+   "airline": "Aurora",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-01T00:30:00Z",
+   "actual": "2027-01-01T00:30:00Z"
   }
  },
  "fetched": [
@@ -48,6 +108,7 @@
   "2026-12-31T16:07:23Z",
   "2026-12-31T18:07:28Z",
   "2026-12-31T20:07:42Z",
-  "2026-12-31T22:07:23Z"
+  "2026-12-31T22:07:23Z",
+  "2027-01-01T00:07:26Z"
  ]
 }

@@ -21,9 +21,30 @@
    "status": "Departed",
    "scheduled": "2026-12-31T21:25:00Z",
    "actual": "2026-12-31T21:47:00Z"
+  },
+  "VF 276|2026-12-31T23:50:00Z": {
+   "number": "VF 276",
+   "airline": "AJet",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Boeing 737 MAX 8",
+   "status": "GateClosed",
+   "scheduled": "2026-12-31T23:50:00Z",
+   "actual": "2026-12-31T23:50:00Z"
+  },
+  "PC 387|2027-01-01T00:10:00Z": {
+   "number": "PC 387",
+   "airline": "Pegasus",
+   "to": "SAW",
+   "to_name": "Istanbul",
+   "model": "Airbus A321 NEO",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T00:10:00Z",
+   "actual": "2027-01-01T00:10:00Z"
   }
  },
  "fetched": [
-  "2026-12-31T22:07:23Z"
+  "2026-12-31T22:07:23Z",
+  "2027-01-01T00:07:26Z"
  ]
 }

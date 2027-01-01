@@ -1,10 +1,42 @@
 {
  "airport": "OMS",
  "date": "2027-01-01",
- "flights": {},
+ "flights": {
+  "DP 6524|2026-12-31T23:20:00Z": {
+   "number": "DP 6524",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2026-12-31T23:20:00Z",
+   "actual": "2026-12-31T23:45:00Z"
+  },
+  "S7 2566|2027-01-01T00:25:00Z": {
+   "number": "S7 2566",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-01T00:25:00Z",
+   "actual": "2027-01-01T00:25:00Z"
+  },
+  "DP 6522|2027-01-01T01:05:00Z": {
+   "number": "DP 6522",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T01:05:00Z",
+   "actual": "2027-01-01T01:05:00Z"
+  }
+ },
  "fetched": [
   "2026-12-31T18:07:28Z",
   "2026-12-31T20:07:42Z",
-  "2026-12-31T22:07:23Z"
+  "2026-12-31T22:07:23Z",
+  "2027-01-01T00:07:26Z"
  ]
 }
