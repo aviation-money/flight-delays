@@ -491,6 +491,56 @@
    "status": "Expected",
    "scheduled": "2027-01-01T16:35:00Z",
    "actual": "2027-01-01T16:35:00Z"
+  },
+  "DP 6946|2027-01-01T16:09:00Z": {
+   "number": "DP 6946",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T16:09:00Z",
+   "actual": "2027-01-01T16:09:00Z"
+  },
+  "SU 1127|2027-01-01T16:34:00Z": {
+   "number": "SU 1127",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2027-01-01T16:34:00Z",
+   "actual": "2027-01-01T16:34:00Z"
+  },
+  "FV 6568|2027-01-01T17:04:00Z": {
+   "number": "FV 6568",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2027-01-01T17:04:00Z",
+   "actual": "2027-01-01T17:04:00Z"
+  },
+  "DP 5942|2027-01-01T17:28:00Z": {
+   "number": "DP 5942",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T17:28:00Z",
+   "actual": "2027-01-01T17:28:00Z"
+  },
+  "FV 6876|2027-01-01T18:40:00Z": {
+   "number": "FV 6876",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T18:40:00Z",
+   "actual": "2027-01-01T18:40:00Z"
   }
  },
  "fetched": [
@@ -503,6 +553,7 @@
   "2027-01-01T10:07:22Z",
   "2027-01-01T12:07:47Z",
   "2027-01-01T14:07:24Z",
-  "2027-01-01T16:07:25Z"
+  "2027-01-01T16:07:25Z",
+  "2027-01-01T18:07:24Z"
  ]
 }

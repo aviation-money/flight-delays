@@ -77,7 +77,7 @@
    "airline": "Pobeda",
    "to": "VKO",
    "to_name": "Moscow",
-   "model": "Boeing 737",
+   "model": "Boeing 737-800",
    "status": "Departed",
    "scheduled": "2027-01-01T13:10:00Z",
    "actual": "2027-01-01T14:12:00Z"
@@ -98,9 +98,29 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T16:40:00Z",
    "actual": "2027-01-01T16:40:00Z"
+  },
+  "S7 5030|2027-01-01T17:55:00Z": {
+   "number": "S7 5030",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T17:55:00Z",
+   "actual": "2027-01-01T17:55:00Z"
+  },
+  "SU 1427|2027-01-01T18:30:00Z": {
+   "number": "SU 1427",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Expected",
+   "scheduled": "2027-01-01T18:30:00Z",
+   "actual": "2027-01-01T18:30:00Z"
   }
  },
  "fetched": [
@@ -114,6 +134,7 @@
   "2027-01-01T10:07:22Z",
   "2027-01-01T12:07:47Z",
   "2027-01-01T14:07:24Z",
-  "2027-01-01T16:07:25Z"
+  "2027-01-01T16:07:25Z",
+  "2027-01-01T18:07:24Z"
  ]
 }

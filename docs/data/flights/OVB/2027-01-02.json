@@ -1,0 +1,59 @@
+{
+ "airport": "OVB",
+ "date": "2027-01-02",
+ "flights": {
+  "S7 5255|2027-01-01T17:15:00Z": {
+   "number": "S7 5255",
+   "airline": "S7",
+   "to": "UUD",
+   "to_name": "Ulan-Ude",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2027-01-01T17:15:00Z",
+   "actual": "2027-01-01T17:27:00Z"
+  },
+  "S7 5277|2027-01-01T17:05:00Z": {
+   "number": "S7 5277",
+   "airline": "S7",
+   "to": "IKT",
+   "to_name": "Irkutsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T17:05:00Z",
+   "actual": "2027-01-01T17:35:00Z"
+  },
+  "S7 5245|2027-01-01T17:40:00Z": {
+   "number": "S7 5245",
+   "airline": "S7",
+   "to": "NER",
+   "to_name": "Neryungri",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T17:40:00Z",
+   "actual": "2027-01-01T17:40:00Z"
+  },
+  "S7 5503|2027-01-01T17:30:00Z": {
+   "number": "S7 5503",
+   "airline": "S7",
+   "to": "ALA",
+   "to_name": "Almaty",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2027-01-01T17:30:00Z",
+   "actual": "2027-01-01T17:50:00Z"
+  },
+  "S7 5263|2027-01-01T18:45:00Z": {
+   "number": "S7 5263",
+   "airline": "S7",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T18:45:00Z",
+   "actual": "2027-01-01T18:45:00Z"
+  }
+ },
+ "fetched": [
+  "2027-01-01T18:07:24Z"
+ ]
+}
