@@ -68,9 +68,9 @@
    "to": "MSQ",
    "to_name": "Minsk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T07:00:00Z",
-   "actual": "2027-01-01T07:00:00Z"
+   "actual": "2027-01-01T07:51:00Z"
   },
   "WZ 2331|2027-01-01T08:00:00Z": {
    "number": "WZ 2331",
@@ -78,9 +78,9 @@
    "to": "MCX",
    "to_name": "Makhachkala",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T08:00:00Z",
-   "actual": "2027-01-01T08:00:00Z"
+   "actual": "2027-01-01T08:29:00Z"
   },
   "FV 5967|2027-01-01T08:00:00Z": {
    "number": "FV 5967",
@@ -88,9 +88,9 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T08:00:00Z",
-   "actual": "2027-01-01T08:00:00Z"
+   "actual": "2027-01-01T08:11:00Z"
   },
   "WZ 5305|2027-01-01T08:50:00Z": {
    "number": "WZ 5305",
@@ -98,9 +98,49 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T08:50:00Z",
-   "actual": "2027-01-01T08:50:00Z"
+   "actual": "2027-01-01T08:57:00Z"
+  },
+  "5N 532|2027-01-01T09:50:00Z": {
+   "number": "5N 532",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T09:50:00Z",
+   "actual": "2027-01-01T09:50:00Z"
+  },
+  "SU 1605|2027-01-01T09:55:00Z": {
+   "number": "SU 1605",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2027-01-01T09:55:00Z",
+   "actual": "2027-01-01T09:57:00Z"
+  },
+  "FV 6949|2027-01-01T10:40:00Z": {
+   "number": "FV 6949",
+   "airline": "Rossiya",
+   "to": "EVN",
+   "to_name": "Yerevan",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T10:40:00Z",
+   "actual": "2027-01-01T10:40:00Z"
+  },
+  "DP 6582|2027-01-01T11:05:00Z": {
+   "number": "DP 6582",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T11:05:00Z",
+   "actual": "2027-01-01T11:05:00Z"
   }
  },
  "fetched": [
@@ -110,6 +150,7 @@
   "2027-01-01T02:07:25Z",
   "2027-01-01T04:07:24Z",
   "2027-01-01T06:07:22Z",
-  "2027-01-01T08:07:22Z"
+  "2027-01-01T08:07:22Z",
+  "2027-01-01T10:07:22Z"
  ]
 }

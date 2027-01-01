@@ -261,6 +261,36 @@
    "status": "Unknown",
    "scheduled": "2027-01-01T08:00:00Z",
    "actual": null
+  },
+  "S7 3020|2027-01-01T09:30:00Z": {
+   "number": "S7 3020",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Unknown",
+   "scheduled": "2027-01-01T09:30:00Z",
+   "actual": null
+  },
+  "IO 123|2027-01-01T09:55:00Z": {
+   "number": "IO 123",
+   "airline": "IrAero",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2027-01-01T09:55:00Z",
+   "actual": null
+  },
+  "CA 870|2027-01-01T10:00:00Z": {
+   "number": "CA 870",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T10:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -272,6 +302,7 @@
   "2027-01-01T02:07:25Z",
   "2027-01-01T04:07:24Z",
   "2027-01-01T06:07:22Z",
-  "2027-01-01T08:07:22Z"
+  "2027-01-01T08:07:22Z",
+  "2027-01-01T10:07:22Z"
  ]
 }

@@ -28,9 +28,9 @@
    "to": "ARH",
    "to_name": "Arkhangelsk",
    "model": "Bombardier CRJ200",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T08:00:00Z",
-   "actual": "2027-01-01T08:00:00Z"
+   "actual": "2027-01-01T08:01:00Z"
   },
   "FV 6478|2027-01-01T08:55:00Z": {
    "number": "FV 6478",
@@ -38,9 +38,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T08:55:00Z",
-   "actual": "2027-01-01T08:55:00Z"
+   "actual": "2027-01-01T09:05:00Z"
   },
   "N4 2294|2027-01-01T07:30:00Z": {
    "number": "N4 2294",
@@ -58,9 +58,39 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T09:05:00Z",
-   "actual": "2027-01-01T09:05:00Z"
+   "actual": "2027-01-01T09:20:00Z"
+  },
+  "5N 508|2027-01-01T09:40:00Z": {
+   "number": "5N 508",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T09:40:00Z",
+   "actual": "2027-01-01T10:00:00Z"
+  },
+  "SU 1323|2027-01-01T10:15:00Z": {
+   "number": "SU 1323",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T10:15:00Z",
+   "actual": "2027-01-01T10:15:00Z"
+  },
+  "5N 522|2027-01-01T10:50:00Z": {
+   "number": "5N 522",
+   "airline": "Smartavia",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T10:50:00Z",
+   "actual": "2027-01-01T10:50:00Z"
   }
  },
  "fetched": [
@@ -69,6 +99,7 @@
   "2027-01-01T02:07:25Z",
   "2027-01-01T04:07:24Z",
   "2027-01-01T06:07:22Z",
-  "2027-01-01T08:07:22Z"
+  "2027-01-01T08:07:22Z",
+  "2027-01-01T10:07:22Z"
  ]
 }

@@ -1,7 +1,28 @@
 {
  "airport": "IJK",
  "date": "2027-01-01",
- "flights": {},
+ "flights": {
+  "I8 925|2027-01-01T09:30:00Z": {
+   "number": "I8 925",
+   "airline": "Izhavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2027-01-01T09:30:00Z",
+   "actual": null
+  },
+  "SU 1295|2027-01-01T09:50:00Z": {
+   "number": "SU 1295",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-01T09:50:00Z",
+   "actual": null
+  }
+ },
  "fetched": [
   "2026-12-31T20:07:42Z",
   "2026-12-31T22:07:23Z",
@@ -9,6 +30,7 @@
   "2027-01-01T02:07:25Z",
   "2027-01-01T04:07:24Z",
   "2027-01-01T06:07:22Z",
-  "2027-01-01T08:07:22Z"
+  "2027-01-01T08:07:22Z",
+  "2027-01-01T10:07:22Z"
  ]
 }

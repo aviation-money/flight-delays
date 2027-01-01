@@ -81,6 +81,36 @@
    "status": "Departed",
    "scheduled": "2027-01-01T07:45:00Z",
    "actual": "2027-01-01T07:45:00Z"
+  },
+  "SU 1231|2027-01-01T09:10:00Z": {
+   "number": "SU 1231",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2027-01-01T09:10:00Z",
+   "actual": "2027-01-01T09:10:00Z"
+  },
+  "FV 6606|2027-01-01T09:30:00Z": {
+   "number": "FV 6606",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T09:30:00Z",
+   "actual": "2027-01-01T09:36:00Z"
+  },
+  "S7 1136|2027-01-01T11:05:00Z": {
+   "number": "S7 1136",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T11:05:00Z",
+   "actual": "2027-01-01T11:05:00Z"
   }
  },
  "fetched": [
@@ -90,6 +120,7 @@
   "2027-01-01T02:07:25Z",
   "2027-01-01T04:07:24Z",
   "2027-01-01T06:07:22Z",
-  "2027-01-01T08:07:22Z"
+  "2027-01-01T08:07:22Z",
+  "2027-01-01T10:07:22Z"
  ]
 }
