@@ -7,14 +7,25 @@
    "airline": "flydubai",
    "to": "DXB",
    "to_name": "Dubai",
-   "model": "Boeing 737",
-   "status": "Boarding",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
    "scheduled": "2027-01-01T00:30:00Z",
    "actual": "2027-01-01T00:30:00Z"
+  },
+  "A4 6069|2027-01-01T03:00:00Z": {
+   "number": "A4 6069",
+   "airline": "Azimuth",
+   "to": "Istanbul",
+   "to_name": "Istanbul",
+   "model": "Sukhoi Superjet 100",
+   "status": "Canceled",
+   "scheduled": "2027-01-01T03:00:00Z",
+   "actual": "2027-01-01T03:00:00Z"
   }
  },
  "fetched": [
   "2026-12-31T22:07:23Z",
-  "2027-01-01T00:07:26Z"
+  "2027-01-01T00:07:26Z",
+  "2027-01-01T02:07:25Z"
  ]
 }

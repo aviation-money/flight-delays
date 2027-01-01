@@ -18,9 +18,9 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T00:25:00Z",
-   "actual": "2027-01-01T00:25:00Z"
+   "actual": "2027-01-01T00:30:00Z"
   },
   "DP 6522|2027-01-01T01:05:00Z": {
    "number": "DP 6522",
@@ -28,15 +28,36 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T01:05:00Z",
-   "actual": "2027-01-01T01:05:00Z"
+   "actual": "2027-01-01T01:12:00Z"
+  },
+  "SU 1639|2027-01-01T02:05:00Z": {
+   "number": "SU 1639",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T02:05:00Z",
+   "actual": "2027-01-01T02:05:00Z"
+  },
+  "N4 308|2027-01-01T02:40:00Z": {
+   "number": "N4 308",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T02:40:00Z",
+   "actual": "2027-01-01T02:40:00Z"
   }
  },
  "fetched": [
   "2026-12-31T18:07:28Z",
   "2026-12-31T20:07:42Z",
   "2026-12-31T22:07:23Z",
-  "2027-01-01T00:07:26Z"
+  "2027-01-01T00:07:26Z",
+  "2027-01-01T02:07:25Z"
  ]
 }

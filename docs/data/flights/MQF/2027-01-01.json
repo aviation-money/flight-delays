@@ -1,10 +1,22 @@
 {
  "airport": "MQF",
  "date": "2027-01-01",
- "flights": {},
+ "flights": {
+  "SU 1429|2027-01-01T01:15:00Z": {
+   "number": "SU 1429",
+   "airline": "Aeroflot",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Canceled",
+   "scheduled": "2027-01-01T01:15:00Z",
+   "actual": "2027-01-01T01:15:00Z"
+  }
+ },
  "fetched": [
   "2026-12-31T20:07:42Z",
   "2026-12-31T22:07:23Z",
-  "2027-01-01T00:07:26Z"
+  "2027-01-01T00:07:26Z",
+  "2027-01-01T02:07:25Z"
  ]
 }

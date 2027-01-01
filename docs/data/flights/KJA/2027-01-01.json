@@ -41,12 +41,63 @@
    "status": "Expected",
    "scheduled": "2027-01-01T01:00:00Z",
    "actual": null
+  },
+  "UT 6161|2027-01-01T01:25:00Z": {
+   "number": "UT 6161",
+   "airline": "UTAir",
+   "to": "Norilsk",
+   "to_name": "Norilsk",
+   "model": "Boeing 737-400",
+   "status": "Unknown",
+   "scheduled": "2027-01-01T01:25:00Z",
+   "actual": null
+  },
+  "FV 6432|2027-01-01T01:50:00Z": {
+   "number": "FV 6432",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T01:50:00Z",
+   "actual": null
+  },
+  "N4 2302|2027-01-01T02:05:00Z": {
+   "number": "N4 2302",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T02:05:00Z",
+   "actual": null
+  },
+  "FV 2455|2027-01-01T02:45:00Z": {
+   "number": "FV 2455",
+   "airline": "Rossiya",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-01T02:45:00Z",
+   "actual": null
+  },
+  "FV 5755|2027-01-01T03:05:00Z": {
+   "number": "FV 5755",
+   "airline": "Rossiya",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-01T03:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2026-12-31T18:07:28Z",
   "2026-12-31T20:07:42Z",
   "2026-12-31T22:07:23Z",
-  "2027-01-01T00:07:26Z"
+  "2027-01-01T00:07:26Z",
+  "2027-01-01T02:07:25Z"
  ]
 }

@@ -98,7 +98,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2026-12-31T22:15:00Z",
    "actual": null
   },
@@ -131,6 +131,56 @@
    "status": "Expected",
    "scheduled": "2027-01-01T00:30:00Z",
    "actual": null
+  },
+  "S7 3018|2027-01-01T01:25:00Z": {
+   "number": "S7 3018",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Unknown",
+   "scheduled": "2027-01-01T01:25:00Z",
+   "actual": null
+  },
+  "IO 105|2027-01-01T01:35:00Z": {
+   "number": "IO 105",
+   "airline": "IrAero",
+   "to": "HTA",
+   "to_name": "Chita",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-01T01:35:00Z",
+   "actual": null
+  },
+  "S7 6409|2027-01-01T01:45:00Z": {
+   "number": "S7 6409",
+   "airline": "S7",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T01:45:00Z",
+   "actual": null
+  },
+  "S7 6309|2027-01-01T02:05:00Z": {
+   "number": "S7 6309",
+   "airline": "S7",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2027-01-01T02:05:00Z",
+   "actual": null
+  },
+  "N4 744|2027-01-01T03:00:00Z": {
+   "number": "N4 744",
+   "airline": "Nordwind",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T03:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -138,6 +188,7 @@
   "2026-12-31T18:07:28Z",
   "2026-12-31T20:07:42Z",
   "2026-12-31T22:07:23Z",
-  "2027-01-01T00:07:26Z"
+  "2027-01-01T00:07:26Z",
+  "2027-01-01T02:07:25Z"
  ]
 }

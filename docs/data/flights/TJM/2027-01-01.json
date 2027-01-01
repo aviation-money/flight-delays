@@ -11,11 +11,32 @@
    "status": "Canceled",
    "scheduled": "2027-01-01T01:00:00Z",
    "actual": "2027-01-01T01:00:00Z"
+  },
+  "UT 287|2027-01-01T02:55:00Z": {
+   "number": "UT 287",
+   "airline": "UTAir",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T02:55:00Z",
+   "actual": "2027-01-01T02:55:00Z"
+  },
+  "DP 6562|2027-01-01T03:05:00Z": {
+   "number": "DP 6562",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T03:05:00Z",
+   "actual": "2027-01-01T03:05:00Z"
   }
  },
  "fetched": [
   "2026-12-31T20:07:42Z",
   "2026-12-31T22:07:23Z",
-  "2027-01-01T00:07:26Z"
+  "2027-01-01T00:07:26Z",
+  "2027-01-01T02:07:25Z"
  ]
 }
