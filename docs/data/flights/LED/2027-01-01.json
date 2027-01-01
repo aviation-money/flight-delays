@@ -81,11 +81,92 @@
    "status": "Departed",
    "scheduled": "2027-01-01T01:10:00Z",
    "actual": "2027-01-01T00:56:00Z"
+  },
+  "TK 406|2027-01-01T03:25:00Z": {
+   "number": "TK 406",
+   "airline": "Turkish",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T03:25:00Z",
+   "actual": "2027-01-01T03:19:00Z"
+  },
+  "DP 509|2027-01-01T04:05:00Z": {
+   "number": "DP 509",
+   "airline": "Pobeda",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Boeing 737-800(sv)",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T04:05:00Z",
+   "actual": "2027-01-01T04:05:00Z"
+  },
+  "7R 241|2027-01-01T04:20:00Z": {
+   "number": "7R 241",
+   "airline": "RusLine",
+   "to": "NNM",
+   "to_name": "Naryan Mar",
+   "model": "Bombardier CRJ200",
+   "status": "Canceled",
+   "scheduled": "2027-01-01T04:20:00Z",
+   "actual": "2027-01-01T04:20:00Z"
+  },
+  "SM 902|2027-01-01T04:30:00Z": {
+   "number": "SM 902",
+   "airline": "Air Cairo",
+   "to": "SSH",
+   "to_name": "Sharm el Sheikh",
+   "model": "Airbus A320 NEO",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T04:30:00Z",
+   "actual": "2027-01-01T04:30:00Z"
+  },
+  "FV 6475|2027-01-01T04:50:00Z": {
+   "number": "FV 6475",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T04:50:00Z",
+   "actual": "2027-01-01T04:50:00Z"
+  },
+  "DP 537|2027-01-01T04:55:00Z": {
+   "number": "DP 537",
+   "airline": "Pobeda",
+   "to": "STW",
+   "to_name": "Stavropol",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T04:55:00Z",
+   "actual": "2027-01-01T04:55:00Z"
+  },
+  "D2 323|2027-01-01T05:00:00Z": {
+   "number": "D2 323",
+   "airline": "Severstal Aircompany",
+   "to": "UCT",
+   "to_name": "Ukhta",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T05:00:00Z",
+   "actual": "2027-01-01T05:00:00Z"
+  },
+  "AT 241|2027-01-01T05:05:00Z": {
+   "number": "AT 241",
+   "airline": "Royal Air Maroc",
+   "to": "CMN",
+   "to_name": "Casablanca",
+   "model": "Boeing 737-800 (winglets)",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T05:05:00Z",
+   "actual": "2027-01-01T05:05:00Z"
   }
  },
  "fetched": [
   "2026-12-31T22:07:23Z",
   "2027-01-01T00:07:26Z",
-  "2027-01-01T02:07:25Z"
+  "2027-01-01T02:07:25Z",
+  "2027-01-01T04:07:24Z"
  ]
 }

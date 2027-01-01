@@ -11,11 +11,42 @@
    "status": "Departed",
    "scheduled": "2026-12-31T21:55:00Z",
    "actual": "2026-12-31T22:23:00Z"
+  },
+  "U6 2127|2027-01-01T04:00:00Z": {
+   "number": "U6 2127",
+   "airline": "Ural",
+   "to": "KSQ",
+   "to_name": "Khanabad",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T04:00:00Z",
+   "actual": "2027-01-01T04:00:00Z"
+  },
+  "U6 279|2027-01-01T04:05:00Z": {
+   "number": "U6 279",
+   "airline": "Ural",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A320-200",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T04:05:00Z",
+   "actual": "2027-01-01T04:05:00Z"
+  },
+  "U6 427|2027-01-01T05:00:00Z": {
+   "number": "U6 427",
+   "airline": "Ural",
+   "to": "GRV",
+   "to_name": "Grozny",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T05:00:00Z",
+   "actual": "2027-01-01T05:00:00Z"
   }
  },
  "fetched": [
   "2026-12-31T22:07:23Z",
   "2027-01-01T00:07:26Z",
-  "2027-01-01T02:07:25Z"
+  "2027-01-01T02:07:25Z",
+  "2027-01-01T04:07:24Z"
  ]
 }

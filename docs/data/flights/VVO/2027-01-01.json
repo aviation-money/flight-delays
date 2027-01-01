@@ -100,7 +100,47 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2027-01-01T02:20:00Z",
-   "actual": "2027-01-01T02:20:00Z"
+   "actual": "2027-01-01T02:31:00Z"
+  },
+  "CA 612|2027-01-01T03:35:00Z": {
+   "number": "CA 612",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-01T03:35:00Z",
+   "actual": "2027-01-01T03:45:00Z"
+  },
+  "S7 6269|2027-01-01T03:25:00Z": {
+   "number": "S7 6269",
+   "airline": "S7",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T03:25:00Z",
+   "actual": "2027-01-01T03:55:00Z"
+  },
+  "SU 5805|2027-01-01T02:05:00Z": {
+   "number": "SU 5805",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A330-300",
+   "status": "Expected",
+   "scheduled": "2027-01-01T02:05:00Z",
+   "actual": "2027-01-01T04:20:00Z"
+  },
+  "S7 6261|2027-01-01T04:30:00Z": {
+   "number": "S7 6261",
+   "airline": "S7",
+   "to": "BKK",
+   "to_name": "Bangkok",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T04:30:00Z",
+   "actual": "2027-01-01T04:30:00Z"
   }
  },
  "fetched": [
@@ -110,6 +150,7 @@
   "2026-12-31T20:07:42Z",
   "2026-12-31T22:07:23Z",
   "2027-01-01T00:07:26Z",
-  "2027-01-01T02:07:25Z"
+  "2027-01-01T02:07:25Z",
+  "2027-01-01T04:07:24Z"
  ]
 }

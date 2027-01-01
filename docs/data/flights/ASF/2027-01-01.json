@@ -1,11 +1,23 @@
 {
  "airport": "ASF",
  "date": "2027-01-01",
- "flights": {},
+ "flights": {
+  "ЛЩ 9651|2027-01-01T04:30:00Z": {
+   "number": "ЛЩ 9651",
+   "airline": "Mars Avia",
+   "to": "Korchagina-MLSP",
+   "to_name": "Korchagina-MLSP",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2027-01-01T04:30:00Z",
+   "actual": "2027-01-01T04:30:00Z"
+  }
+ },
  "fetched": [
   "2026-12-31T20:07:42Z",
   "2026-12-31T22:07:23Z",
   "2027-01-01T00:07:26Z",
-  "2027-01-01T02:07:25Z"
+  "2027-01-01T02:07:25Z",
+  "2027-01-01T04:07:24Z"
  ]
 }

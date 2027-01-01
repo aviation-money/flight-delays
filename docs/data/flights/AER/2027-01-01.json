@@ -1,10 +1,22 @@
 {
  "airport": "AER",
  "date": "2027-01-01",
- "flights": {},
+ "flights": {
+  "WZ 557|2027-01-01T03:33:00Z": {
+   "number": "WZ 557",
+   "airline": "Red Wings",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2027-01-01T03:33:00Z",
+   "actual": "2027-01-01T03:33:00Z"
+  }
+ },
  "fetched": [
   "2026-12-31T22:07:23Z",
   "2027-01-01T00:07:26Z",
-  "2027-01-01T02:07:25Z"
+  "2027-01-01T02:07:25Z",
+  "2027-01-01T04:07:24Z"
  ]
 }

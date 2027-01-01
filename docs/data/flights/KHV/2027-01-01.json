@@ -108,9 +108,9 @@
    "to": "Fukuok",
    "to_name": "Fukuok",
    "model": "Airbus A321 NEO",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2027-01-01T01:20:00Z",
-   "actual": "2027-01-01T02:35:00Z"
+   "actual": "2027-01-01T03:09:00Z"
   },
   "FV 2467|2027-01-01T02:55:00Z": {
    "number": "FV 2467",
@@ -121,6 +121,76 @@
    "status": "Canceled",
    "scheduled": "2027-01-01T02:55:00Z",
    "actual": "2027-01-01T02:55:00Z"
+  },
+  "HZ 5619|2027-01-01T03:45:00Z": {
+   "number": "HZ 5619",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-01T03:45:00Z",
+   "actual": "2027-01-01T03:45:00Z"
+  },
+  "HZ 5628|2027-01-01T04:00:00Z": {
+   "number": "HZ 5628",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-01T04:00:00Z",
+   "actual": "2027-01-01T04:00:00Z"
+  },
+  "НИ 469|2027-01-01T04:00:00Z": {
+   "number": "НИ 469",
+   "airline": "Khabavia",
+   "to": "Bogorodskoye",
+   "to_name": "Bogorodskoye",
+   "model": "An-24",
+   "status": "Canceled",
+   "scheduled": "2027-01-01T04:00:00Z",
+   "actual": "2027-01-01T04:00:00Z"
+  },
+  "HZ 3102|2027-01-01T04:15:00Z": {
+   "number": "HZ 3102",
+   "airline": "Aurora",
+   "to": "Nikolayevsk-na-Amure Airport",
+   "to_name": "Nikolayevsk-na-Amure Airport",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Expected",
+   "scheduled": "2027-01-01T04:15:00Z",
+   "actual": "2027-01-01T04:15:00Z"
+  },
+  "S7 8321|2027-01-01T04:30:00Z": {
+   "number": "S7 8321",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus Industrie А320",
+   "status": "Expected",
+   "scheduled": "2027-01-01T04:30:00Z",
+   "actual": "2027-01-01T04:30:00Z"
+  },
+  "SU 5919|2027-01-01T04:35:00Z": {
+   "number": "SU 5919",
+   "airline": "Aeroflot",
+   "to": "Moscow",
+   "to_name": "Moscow",
+   "model": "Airbus Industrie А330-300",
+   "status": "Canceled",
+   "scheduled": "2027-01-01T04:35:00Z",
+   "actual": "2027-01-01T04:35:00Z"
+  },
+  "FV 6272|2027-01-01T04:55:00Z": {
+   "number": "FV 6272",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300",
+   "status": "Expected",
+   "scheduled": "2027-01-01T04:55:00Z",
+   "actual": "2027-01-01T04:55:00Z"
   }
  },
  "fetched": [
@@ -130,6 +200,7 @@
   "2026-12-31T20:07:42Z",
   "2026-12-31T22:07:23Z",
   "2027-01-01T00:07:26Z",
-  "2027-01-01T02:07:25Z"
+  "2027-01-01T02:07:25Z",
+  "2027-01-01T04:07:24Z"
  ]
 }

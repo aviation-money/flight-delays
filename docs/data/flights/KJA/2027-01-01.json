@@ -67,7 +67,7 @@
    "airline": "Nordwind",
    "to": "LED",
    "to_name": "Saint-Petersburg",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737",
    "status": "Expected",
    "scheduled": "2027-01-01T02:05:00Z",
    "actual": null
@@ -91,6 +91,16 @@
    "status": "Expected",
    "scheduled": "2027-01-01T03:05:00Z",
    "actual": null
+  },
+  "SU 1495|2027-01-01T04:00:00Z": {
+   "number": "SU 1495",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-01T04:00:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -98,6 +108,7 @@
   "2026-12-31T20:07:42Z",
   "2026-12-31T22:07:23Z",
   "2027-01-01T00:07:26Z",
-  "2027-01-01T02:07:25Z"
+  "2027-01-01T02:07:25Z",
+  "2027-01-01T04:07:24Z"
  ]
 }

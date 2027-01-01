@@ -38,9 +38,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T02:05:00Z",
-   "actual": "2027-01-01T02:05:00Z"
+   "actual": "2027-01-01T02:07:00Z"
   },
   "N4 308|2027-01-01T02:40:00Z": {
    "number": "N4 308",
@@ -48,9 +48,19 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T02:40:00Z",
-   "actual": "2027-01-01T02:40:00Z"
+   "actual": "2027-01-01T02:45:00Z"
+  },
+  "IQ 522|2027-01-01T04:00:00Z": {
+   "number": "IQ 522",
+   "airline": "Qazaq Air",
+   "to": "NQZ",
+   "to_name": "Astana",
+   "model": "Bombardier Dash 8 Q400 / DHC-8-400",
+   "status": "Departed",
+   "scheduled": "2027-01-01T04:00:00Z",
+   "actual": "2027-01-01T03:49:00Z"
   }
  },
  "fetched": [
@@ -58,6 +68,7 @@
   "2026-12-31T20:07:42Z",
   "2026-12-31T22:07:23Z",
   "2027-01-01T00:07:26Z",
-  "2027-01-01T02:07:25Z"
+  "2027-01-01T02:07:25Z",
+  "2027-01-01T04:07:24Z"
  ]
 }
