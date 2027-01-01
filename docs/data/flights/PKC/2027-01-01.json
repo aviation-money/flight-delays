@@ -18,9 +18,19 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T04:45:00Z",
-   "actual": "2027-01-01T04:45:00Z"
+   "actual": "2027-01-01T04:54:00Z"
+  },
+  "HZ 5615|2027-01-01T05:55:00Z": {
+   "number": "HZ 5615",
+   "airline": "Aurora",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T05:55:00Z",
+   "actual": "2027-01-01T05:55:00Z"
   }
  },
  "fetched": [
@@ -32,6 +42,7 @@
   "2026-12-31T22:07:23Z",
   "2027-01-01T00:07:26Z",
   "2027-01-01T02:07:25Z",
-  "2027-01-01T04:07:24Z"
+  "2027-01-01T04:07:24Z",
+  "2027-01-01T06:07:22Z"
  ]
 }

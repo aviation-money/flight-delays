@@ -98,9 +98,9 @@
    "to": "DWC",
    "to_name": "Jebel Ali",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T04:00:00Z",
-   "actual": "2027-01-01T04:00:00Z"
+   "actual": "2027-01-01T04:27:00Z"
   },
   "DP 839|2027-01-01T04:00:00Z": {
    "number": "DP 839",
@@ -108,9 +108,9 @@
    "to": "AYT",
    "to_name": "Antalya",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T04:00:00Z",
-   "actual": "2027-01-01T04:00:00Z"
+   "actual": "2027-01-01T04:31:00Z"
   },
   "UT 757|2027-01-01T04:35:00Z": {
    "number": "UT 757",
@@ -118,9 +118,9 @@
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
    "model": "Boeing 737-800",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2027-01-01T04:35:00Z",
-   "actual": "2027-01-01T04:35:00Z"
+   "actual": "2027-01-01T05:00:00Z"
   },
   "FZ 970|2027-01-01T04:50:00Z": {
    "number": "FZ 970",
@@ -128,9 +128,9 @@
    "to": "DXB",
    "to_name": "Dubai",
    "model": "Boeing 737 MAX 8",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2027-01-01T04:50:00Z",
-   "actual": "2027-01-01T04:50:00Z"
+   "actual": "2027-01-01T05:27:00Z"
   },
   "TK 420|2027-01-01T04:55:00Z": {
    "number": "TK 420",
@@ -138,9 +138,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Airbus A330-300",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2027-01-01T04:55:00Z",
-   "actual": "2027-01-01T04:55:00Z"
+   "actual": "2027-01-01T05:24:00Z"
   },
   "FV 6170|2027-01-01T05:00:00Z": {
    "number": "FV 6170",
@@ -148,9 +148,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100-95",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T05:00:00Z",
-   "actual": "2027-01-01T05:00:00Z"
+   "actual": "2027-01-01T05:14:00Z"
   },
   "DP 111|2027-01-01T05:05:00Z": {
    "number": "DP 111",
@@ -158,15 +158,116 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T05:05:00Z",
-   "actual": "2027-01-01T05:05:00Z"
+   "actual": "2027-01-01T05:22:00Z"
+  },
+  "NE 619|2027-01-01T05:20:00Z": {
+   "number": "NE 619",
+   "airline": "Nesma",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2027-01-01T05:20:00Z",
+   "actual": "2027-01-01T05:44:00Z"
+  },
+  "NE 605|2027-01-01T05:30:00Z": {
+   "number": "NE 605",
+   "airline": "Nesma",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T05:30:00Z",
+   "actual": "2027-01-01T05:45:00Z"
+  },
+  "DP 157|2027-01-01T05:50:00Z": {
+   "number": "DP 157",
+   "airline": "Pobeda",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T05:50:00Z",
+   "actual": "2027-01-01T05:50:00Z"
+  },
+  "UT 809|2027-01-01T05:30:00Z": {
+   "number": "UT 809",
+   "airline": "UTAir",
+   "to": "SKD",
+   "to_name": "Samarkand",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T05:30:00Z",
+   "actual": "2027-01-01T05:52:00Z"
+  },
+  "DP 835|2027-01-01T05:35:00Z": {
+   "number": "DP 835",
+   "airline": "Pobeda",
+   "to": "GZP",
+   "to_name": "Gazipaşa",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T05:35:00Z",
+   "actual": "2027-01-01T05:53:00Z"
+  },
+  "DP 793|2027-01-01T06:00:00Z": {
+   "number": "DP 793",
+   "airline": "Pobeda",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T06:00:00Z",
+   "actual": "2027-01-01T06:00:00Z"
+  },
+  "DP 995|2027-01-01T06:05:00Z": {
+   "number": "DP 995",
+   "airline": "Pobeda",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T06:05:00Z",
+   "actual": "2027-01-01T06:05:00Z"
+  },
+  "B2 982|2027-01-01T06:15:00Z": {
+   "number": "B2 982",
+   "airline": "Belavia",
+   "to": "MSQ",
+   "to_name": "Minsk",
+   "model": "Embraer 190",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T06:15:00Z",
+   "actual": "2027-01-01T06:15:00Z"
+  },
+  "UT 373|2027-01-01T07:00:00Z": {
+   "number": "UT 373",
+   "airline": "UTAir",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T07:00:00Z",
+   "actual": "2027-01-01T07:00:00Z"
+  },
+  "ВГ 2391|2027-01-01T07:05:00Z": {
+   "number": "ВГ 2391",
+   "airline": "Vologda Air Company",
+   "to": "VGD",
+   "to_name": "Vologda",
+   "model": "Yak 40",
+   "status": "Canceled",
+   "scheduled": "2027-01-01T07:05:00Z",
+   "actual": "2027-01-01T07:05:00Z"
   }
  },
  "fetched": [
   "2026-12-31T22:07:23Z",
   "2027-01-01T00:07:26Z",
   "2027-01-01T02:07:25Z",
-  "2027-01-01T04:07:24Z"
+  "2027-01-01T04:07:24Z",
+  "2027-01-01T06:07:22Z"
  ]
 }

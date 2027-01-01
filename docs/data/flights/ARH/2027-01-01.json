@@ -1,11 +1,23 @@
 {
  "airport": "ARH",
  "date": "2027-01-01",
- "flights": {},
+ "flights": {
+  "D2 53|2027-01-01T06:00:00Z": {
+   "number": "D2 53",
+   "airline": "Severstal Aircompany",
+   "to": "MMK",
+   "to_name": "Murmansk",
+   "model": "CRJ200LR",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T06:00:00Z",
+   "actual": "2027-01-01T06:00:00Z"
+  }
+ },
  "fetched": [
   "2026-12-31T22:07:23Z",
   "2027-01-01T00:07:26Z",
   "2027-01-01T02:07:25Z",
-  "2027-01-01T04:07:24Z"
+  "2027-01-01T04:07:24Z",
+  "2027-01-01T06:07:22Z"
  ]
 }
