@@ -1478,9 +1478,9 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T18:10:00Z",
-   "actual": "2027-01-01T18:10:00Z"
+   "actual": "2027-01-01T18:08:00Z"
   },
   "FV 6471|2027-01-01T18:30:00Z": {
    "number": "FV 6471",
@@ -1488,9 +1488,9 @@
    "to": "OMS",
    "to_name": "Omsk",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T18:30:00Z",
-   "actual": "2027-01-01T18:30:00Z"
+   "actual": "2027-01-01T18:27:00Z"
   },
   "FV 6573|2027-01-01T18:35:00Z": {
    "number": "FV 6573",
@@ -1498,9 +1498,9 @@
    "to": "KJA",
    "to_name": "Krasnoyarsk",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T18:35:00Z",
-   "actual": "2027-01-01T18:35:00Z"
+   "actual": "2027-01-01T18:42:00Z"
   },
   "UT 544|2027-01-01T18:35:00Z": {
    "number": "UT 544",
@@ -1508,9 +1508,9 @@
    "to": "TJM",
    "to_name": "Tyumen",
    "model": "Boeing 737-500",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T18:35:00Z",
-   "actual": "2027-01-01T18:35:00Z"
+   "actual": "2027-01-01T18:30:00Z"
   },
   "DP 6824|2027-01-01T18:45:00Z": {
    "number": "DP 6824",
@@ -1518,9 +1518,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T18:45:00Z",
-   "actual": "2027-01-01T18:45:00Z"
+   "actual": "2027-01-01T18:52:00Z"
   },
   "DV 1018|2027-01-01T16:30:00Z": {
    "number": "DV 1018",
@@ -1528,9 +1528,9 @@
    "to": "CIT",
    "to_name": "Shymkent",
    "model": "Boeing 737 MAX 8",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T16:30:00Z",
-   "actual": "2027-01-01T19:00:00Z"
+   "actual": "2027-01-01T19:14:00Z"
   },
   "FV 6187|2027-01-01T19:00:00Z": {
    "number": "FV 6187",
@@ -1538,7 +1538,7 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T19:00:00Z",
    "actual": "2027-01-01T19:00:00Z"
   },
@@ -1548,9 +1548,159 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-01T19:00:00Z",
-   "actual": "2027-01-01T19:00:00Z"
+   "actual": "2027-01-01T18:54:00Z"
+  },
+  "FV 6541|2027-01-01T19:10:00Z": {
+   "number": "FV 6541",
+   "airline": "Rossiya",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2027-01-01T19:10:00Z",
+   "actual": "2027-01-01T19:09:00Z"
+  },
+  "3U 3816|2027-01-01T19:20:00Z": {
+   "number": "3U 3816",
+   "airline": "Sichuan",
+   "to": "TFU",
+   "to_name": "Chengdu",
+   "model": "Airbus A330-200",
+   "status": "Departed",
+   "scheduled": "2027-01-01T19:20:00Z",
+   "actual": "2027-01-01T19:16:00Z"
+  },
+  "5N 571|2027-01-01T19:40:00Z": {
+   "number": "5N 571",
+   "airline": "Smartavia",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T19:40:00Z",
+   "actual": "2027-01-01T19:33:00Z"
+  },
+  "FV 6441|2027-01-01T19:50:00Z": {
+   "number": "FV 6441",
+   "airline": "Rossiya",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2027-01-01T19:50:00Z",
+   "actual": "2027-01-01T19:41:00Z"
+  },
+  "N4 309|2027-01-01T19:50:00Z": {
+   "number": "N4 309",
+   "airline": "Nordwind",
+   "to": "TOF",
+   "to_name": "Tomsk",
+   "model": "Boeing 737-8KN",
+   "status": "Departed",
+   "scheduled": "2027-01-01T19:50:00Z",
+   "actual": "2027-01-01T19:48:00Z"
+  },
+  "HY 632|2027-01-01T19:50:00Z": {
+   "number": "HY 632",
+   "airline": "Uzbekistan",
+   "to": "TAS",
+   "to_name": "Tashkent",
+   "model": "Airbus A320 NEO",
+   "status": "Departed",
+   "scheduled": "2027-01-01T19:50:00Z",
+   "actual": "2027-01-01T19:51:00Z"
+  },
+  "FV 6098|2027-01-01T20:00:00Z": {
+   "number": "FV 6098",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2027-01-01T20:00:00Z",
+   "actual": "2027-01-01T19:55:00Z"
+  },
+  "DP 559|2027-01-01T19:55:00Z": {
+   "number": "DP 559",
+   "airline": "Pobeda",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-01T19:55:00Z",
+   "actual": "2027-01-01T20:01:00Z"
+  },
+  "EK 176|2027-01-01T20:15:00Z": {
+   "number": "EK 176",
+   "airline": "Emirates",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 777-300",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T20:15:00Z",
+   "actual": "2027-01-01T20:15:00Z"
+  },
+  "DP 595|2027-01-01T20:25:00Z": {
+   "number": "DP 595",
+   "airline": "Pobeda",
+   "to": "MCX",
+   "to_name": "Makhachkala",
+   "model": "Boeing 737-800(sv)",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T20:25:00Z",
+   "actual": "2027-01-01T20:25:00Z"
+  },
+  "FZ 992|2027-01-01T20:35:00Z": {
+   "number": "FZ 992",
+   "airline": "flydubai",
+   "to": "DXB",
+   "to_name": "Dubai",
+   "model": "Boeing 737 MAX 8",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T20:35:00Z",
+   "actual": "2027-01-01T20:35:00Z"
+  },
+  "FV 6411|2027-01-01T20:40:00Z": {
+   "number": "FV 6411",
+   "airline": "Rossiya",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T20:40:00Z",
+   "actual": "2027-01-01T20:40:00Z"
+  },
+  "FV 6451|2027-01-01T20:40:00Z": {
+   "number": "FV 6451",
+   "airline": "Rossiya",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T20:40:00Z",
+   "actual": "2027-01-01T20:40:00Z"
+  },
+  "DP 515|2027-01-01T20:45:00Z": {
+   "number": "DP 515",
+   "airline": "Pobeda",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T20:45:00Z",
+   "actual": "2027-01-01T20:45:00Z"
+  },
+  "N4 331|2027-01-01T20:50:00Z": {
+   "number": "N4 331",
+   "airline": "Nordwind",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-900",
+   "status": "CheckIn",
+   "scheduled": "2027-01-01T20:50:00Z",
+   "actual": "2027-01-01T20:50:00Z"
   }
  },
  "fetched": [
@@ -1564,6 +1714,7 @@
   "2027-01-01T12:07:47Z",
   "2027-01-01T14:07:24Z",
   "2027-01-01T16:07:25Z",
-  "2027-01-01T18:07:24Z"
+  "2027-01-01T18:07:24Z",
+  "2027-01-01T20:07:23Z"
  ]
 }

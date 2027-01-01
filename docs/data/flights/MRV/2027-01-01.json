@@ -307,7 +307,7 @@
    "airline": "Ural",
    "to": "SSH",
    "to_name": "Sharm el Sheikh",
-   "model": "Airbus A321",
+   "model": "Airbus A321 NEO",
    "status": "Departed",
    "scheduled": "2027-01-01T16:50:00Z",
    "actual": "2027-01-01T17:33:00Z"
@@ -348,9 +348,29 @@
    "to": "SKX",
    "to_name": "Saransk",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T17:45:00Z",
-   "actual": "2027-01-01T17:45:00Z"
+   "actual": "2027-01-01T18:29:00Z"
+  },
+  "N4 702|2027-01-01T19:40:00Z": {
+   "number": "N4 702",
+   "airline": "Nordwind",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T19:40:00Z",
+   "actual": "2027-01-01T20:25:00Z"
+  },
+  "SU 2816|2027-01-01T20:55:00Z": {
+   "number": "SU 2816",
+   "airline": "Aeroflot",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-01T20:55:00Z",
+   "actual": "2027-01-01T20:55:00Z"
   }
  },
  "fetched": [
@@ -364,6 +384,7 @@
   "2027-01-01T12:07:47Z",
   "2027-01-01T14:07:24Z",
   "2027-01-01T16:07:25Z",
-  "2027-01-01T18:07:24Z"
+  "2027-01-01T18:07:24Z",
+  "2027-01-01T20:07:23Z"
  ]
 }

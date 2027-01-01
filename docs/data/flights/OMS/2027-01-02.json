@@ -1,8 +1,20 @@
 {
  "airport": "OMS",
  "date": "2027-01-02",
- "flights": {},
+ "flights": {
+  "FV 6846|2027-01-01T19:30:00Z": {
+   "number": "FV 6846",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2027-01-01T19:30:00Z",
+   "actual": "2027-01-01T19:30:00Z"
+  }
+ },
  "fetched": [
-  "2027-01-01T18:07:24Z"
+  "2027-01-01T18:07:24Z",
+  "2027-01-01T20:07:23Z"
  ]
 }

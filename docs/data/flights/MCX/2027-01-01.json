@@ -98,7 +98,7 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T15:20:00Z",
    "actual": null
   },
@@ -107,7 +107,7 @@
    "airline": "Pobeda",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
+   "model": "Boeing 737",
    "status": "Expected",
    "scheduled": "2027-01-01T16:00:00Z",
    "actual": null
@@ -131,6 +131,26 @@
    "status": "Expected",
    "scheduled": "2027-01-01T19:00:00Z",
    "actual": null
+  },
+  "N4 706|2027-01-01T19:20:00Z": {
+   "number": "N4 706",
+   "airline": "Nordwind",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2027-01-01T19:20:00Z",
+   "actual": null
+  },
+  "A4 4083|2027-01-01T20:10:00Z": {
+   "number": "A4 4083",
+   "airline": "Azimuth",
+   "to": "JED",
+   "to_name": "Jeddah",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2027-01-01T20:10:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -144,6 +164,7 @@
   "2027-01-01T12:07:47Z",
   "2027-01-01T14:07:24Z",
   "2027-01-01T16:07:25Z",
-  "2027-01-01T18:07:24Z"
+  "2027-01-01T18:07:24Z",
+  "2027-01-01T20:07:23Z"
  ]
 }

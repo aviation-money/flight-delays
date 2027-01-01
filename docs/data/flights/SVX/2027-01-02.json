@@ -1,0 +1,49 @@
+{
+ "airport": "SVX",
+ "date": "2027-01-02",
+ "flights": {
+  "SU 1021|2027-01-01T19:50:00Z": {
+   "number": "SU 1021",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T19:50:00Z",
+   "actual": "2027-01-01T19:50:00Z"
+  },
+  "U6 775|2027-01-01T19:50:00Z": {
+   "number": "U6 775",
+   "airline": "Ural",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Airbus A319",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T19:50:00Z",
+   "actual": "2027-01-01T19:50:00Z"
+  },
+  "WZ 5003|2027-01-01T19:50:00Z": {
+   "number": "WZ 5003",
+   "airline": "Red Wings",
+   "to": "TOF",
+   "to_name": "Tomsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2027-01-01T19:50:00Z",
+   "actual": "2027-01-01T20:00:00Z"
+  },
+  "N4 3831|2027-01-01T20:15:00Z": {
+   "number": "N4 3831",
+   "airline": "Nordwind",
+   "to": "PQC",
+   "to_name": "Duong Dong",
+   "model": "Boeing 777-200",
+   "status": "Boarding",
+   "scheduled": "2027-01-01T20:15:00Z",
+   "actual": "2027-01-01T20:15:00Z"
+  }
+ },
+ "fetched": [
+  "2027-01-01T20:07:23Z"
+ ]
+}
