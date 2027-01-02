@@ -98,7 +98,7 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T05:50:00Z",
    "actual": "2027-01-02T05:50:00Z"
   },
@@ -111,6 +111,56 @@
    "status": "GateClosed",
    "scheduled": "2027-01-02T06:05:00Z",
    "actual": "2027-01-02T06:05:00Z"
+  },
+  "FV 6129|2027-01-02T06:00:00Z": {
+   "number": "FV 6129",
+   "airline": "Rossiya",
+   "to": "PEE",
+   "to_name": "Perm",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-02T06:00:00Z",
+   "actual": "2027-01-02T06:00:00Z"
+  },
+  "WZ 567|2027-01-02T07:09:00Z": {
+   "number": "WZ 567",
+   "airline": "Red Wings",
+   "to": "BUS",
+   "to_name": "Batumi",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2027-01-02T07:09:00Z",
+   "actual": "2027-01-02T07:09:00Z"
+  },
+  "SU 1153|2027-01-02T08:05:00Z": {
+   "number": "SU 1153",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T08:05:00Z",
+   "actual": "2027-01-02T08:05:00Z"
+  },
+  "UT 514|2027-01-02T08:10:00Z": {
+   "number": "UT 514",
+   "airline": "UTAir",
+   "to": "TJM",
+   "to_name": "Tyumen",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T08:10:00Z",
+   "actual": "2027-01-02T08:10:00Z"
+  },
+  "U6 220|2027-01-02T08:55:00Z": {
+   "number": "U6 220",
+   "airline": "Ural",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-02T08:55:00Z",
+   "actual": "2027-01-02T08:55:00Z"
   }
  },
  "fetched": [
@@ -118,6 +168,7 @@
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
-  "2027-01-02T06:07:23Z"
+  "2027-01-02T06:07:23Z",
+  "2027-01-02T08:07:24Z"
  ]
 }

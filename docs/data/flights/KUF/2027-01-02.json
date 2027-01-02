@@ -78,9 +78,9 @@
    "to": "BUS",
    "to_name": "Batumi",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T06:35:00Z",
-   "actual": "2027-01-02T06:35:00Z"
+   "actual": "2027-01-02T07:11:00Z"
   },
   "SU 1603|2027-01-02T06:25:00Z": {
    "number": "SU 1603",
@@ -88,9 +88,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2027-01-02T06:25:00Z",
-   "actual": "2027-01-02T06:40:00Z"
+   "actual": "2027-01-02T07:27:00Z"
   },
   "DP 332|2027-01-02T06:25:00Z": {
    "number": "DP 332",
@@ -98,9 +98,29 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2027-01-02T06:25:00Z",
-   "actual": "2027-01-02T06:55:00Z"
+   "actual": "2027-01-02T07:13:00Z"
+  },
+  "FV 6232|2027-01-02T08:00:00Z": {
+   "number": "FV 6232",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T08:00:00Z",
+   "actual": "2027-01-02T08:00:00Z"
+  },
+  "WZ 4519|2027-01-02T09:00:00Z": {
+   "number": "WZ 4519",
+   "airline": "Red Wings",
+   "to": "GOJ",
+   "to_name": "Nizhniy Novgorod",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2027-01-02T09:00:00Z",
+   "actual": "2027-01-02T09:00:00Z"
   }
  },
  "fetched": [
@@ -109,6 +129,7 @@
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
-  "2027-01-02T06:07:23Z"
+  "2027-01-02T06:07:23Z",
+  "2027-01-02T08:07:24Z"
  ]
 }

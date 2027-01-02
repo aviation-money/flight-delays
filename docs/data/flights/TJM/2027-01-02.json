@@ -8,9 +8,9 @@
    "to": "Sharm el Sheikh",
    "to_name": "Sharm el Sheikh",
    "model": null,
-   "status": "GateClosed",
+   "status": "Expected",
    "scheduled": "2027-01-01T20:15:00Z",
-   "actual": "2027-01-01T23:55:00Z"
+   "actual": "2027-01-02T08:00:00Z"
   },
   "YC 185|2027-01-02T00:05:00Z": {
    "number": "YC 185",
@@ -171,6 +171,16 @@
    "status": "Departed",
    "scheduled": "2027-01-02T05:50:00Z",
    "actual": "2027-01-02T06:01:00Z"
+  },
+  "SU 1505|2027-01-02T08:25:00Z": {
+   "number": "SU 1505",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-02T08:25:00Z",
+   "actual": "2027-01-02T09:05:00Z"
   }
  },
  "fetched": [
@@ -179,6 +189,7 @@
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
-  "2027-01-02T06:07:23Z"
+  "2027-01-02T06:07:23Z",
+  "2027-01-02T08:07:24Z"
  ]
 }

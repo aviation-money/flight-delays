@@ -18,9 +18,79 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T06:40:00Z",
-   "actual": "2027-01-02T06:40:00Z"
+   "actual": "2027-01-02T07:17:00Z"
+  },
+  "SU 1001|2027-01-02T07:15:00Z": {
+   "number": "SU 1001",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T07:15:00Z",
+   "actual": "2027-01-02T07:40:00Z"
+  },
+  "FV 6324|2027-01-02T07:35:00Z": {
+   "number": "FV 6324",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T07:35:00Z",
+   "actual": "2027-01-02T07:40:00Z"
+  },
+  "U6 698|2027-01-02T07:55:00Z": {
+   "number": "U6 698",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T07:55:00Z",
+   "actual": "2027-01-02T08:00:00Z"
+  },
+  "N4 2104|2027-01-02T08:30:00Z": {
+   "number": "N4 2104",
+   "airline": "Nordwind",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T08:30:00Z",
+   "actual": "2027-01-02T08:30:00Z"
+  },
+  "DP 6836|2027-01-02T08:20:00Z": {
+   "number": "DP 6836",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T08:20:00Z",
+   "actual": "2027-01-02T08:50:00Z"
+  },
+  "N4 855|2027-01-02T08:50:00Z": {
+   "number": "N4 855",
+   "airline": "Nordwind",
+   "to": "KUF",
+   "to_name": "Samara",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T08:50:00Z",
+   "actual": "2027-01-02T08:50:00Z"
+  },
+  "5N 506|2027-01-02T08:55:00Z": {
+   "number": "5N 506",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T08:55:00Z",
+   "actual": "2027-01-02T08:55:00Z"
   }
  },
  "fetched": [
@@ -28,6 +98,7 @@
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
-  "2027-01-02T06:07:23Z"
+  "2027-01-02T06:07:23Z",
+  "2027-01-02T08:07:24Z"
  ]
 }

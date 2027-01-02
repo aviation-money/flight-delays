@@ -118,9 +118,9 @@
    "to": "DYU",
    "to_name": "Dushanbe",
    "model": "Airbus A320",
-   "status": "Boarding",
+   "status": "Departed",
    "scheduled": "2027-01-02T05:50:00Z",
-   "actual": "2027-01-02T05:50:00Z"
+   "actual": "2027-01-02T06:06:00Z"
   },
   "WZ 1070|2027-01-02T06:00:00Z": {
    "number": "WZ 1070",
@@ -128,9 +128,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Sukhoi Superjet 100-95",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T06:00:00Z",
-   "actual": "2027-01-02T06:20:00Z"
+   "actual": "2027-01-02T06:53:00Z"
   },
   "DP 779|2027-01-02T06:25:00Z": {
    "number": "DP 779",
@@ -138,9 +138,9 @@
    "to": "DWC",
    "to_name": "Jebel Ali",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T06:25:00Z",
-   "actual": "2027-01-02T06:25:00Z"
+   "actual": "2027-01-02T07:50:00Z"
   },
   "WZ 1501|2027-01-02T06:50:00Z": {
    "number": "WZ 1501",
@@ -148,9 +148,99 @@
    "to": "TBS",
    "to_name": "Tbilisi",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T06:50:00Z",
-   "actual": "2027-01-02T06:50:00Z"
+   "actual": "2027-01-02T07:26:00Z"
+  },
+  "RT 529|2027-01-02T07:40:00Z": {
+   "number": "RT 529",
+   "airline": "UVT Aero",
+   "to": "GRV",
+   "to_name": "Grozny",
+   "model": "Bombardier CRJ200",
+   "status": "Departed",
+   "scheduled": "2027-01-02T07:40:00Z",
+   "actual": "2027-01-02T07:56:00Z"
+  },
+  "FV 6594|2027-01-02T08:00:00Z": {
+   "number": "FV 6594",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T08:00:00Z",
+   "actual": "2027-01-02T08:00:00Z"
+  },
+  "SU 1277|2027-01-02T07:50:00Z": {
+   "number": "SU 1277",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320 (Sharklets)",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T07:50:00Z",
+   "actual": "2027-01-02T08:05:00Z"
+  },
+  "DP 973|2027-01-02T07:50:00Z": {
+   "number": "DP 973",
+   "airline": "Pobeda",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T07:50:00Z",
+   "actual": "2027-01-02T08:15:00Z"
+  },
+  "N4 1441|2027-01-02T07:30:00Z": {
+   "number": "N4 1441",
+   "airline": "Nordwind",
+   "to": "KQT",
+   "to_name": "Kurgan-Tyube",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T07:30:00Z",
+   "actual": "2027-01-02T08:30:00Z"
+  },
+  "N4 60|2027-01-02T08:40:00Z": {
+   "number": "N4 60",
+   "airline": "Nordwind",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T08:40:00Z",
+   "actual": "2027-01-02T08:40:00Z"
+  },
+  "N4 731|2027-01-02T08:45:00Z": {
+   "number": "N4 731",
+   "airline": "Nordwind",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T08:45:00Z",
+   "actual": "2027-01-02T08:45:00Z"
+  },
+  "N4 244|2027-01-02T08:50:00Z": {
+   "number": "N4 244",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T08:50:00Z",
+   "actual": "2027-01-02T08:50:00Z"
+  },
+  "N4 709|2027-01-02T08:55:00Z": {
+   "number": "N4 709",
+   "airline": "Nordwind",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Boeing 737-900",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T08:55:00Z",
+   "actual": "2027-01-02T08:55:00Z"
   }
  },
  "fetched": [
@@ -158,6 +248,7 @@
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
-  "2027-01-02T06:07:23Z"
+  "2027-01-02T06:07:23Z",
+  "2027-01-02T08:07:24Z"
  ]
 }

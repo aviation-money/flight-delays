@@ -190,7 +190,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2027-01-02T00:40:00Z",
-   "actual": "2027-01-02T06:40:00Z"
+   "actual": "2027-01-02T07:22:00Z"
   },
   "R3 492|2027-01-02T04:50:00Z": {
    "number": "R3 492",
@@ -198,7 +198,7 @@
    "to": "YKS",
    "to_name": "Yakutsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T04:50:00Z",
    "actual": "2027-01-02T04:56:00Z"
   },
@@ -208,9 +208,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T06:35:00Z",
-   "actual": "2027-01-02T06:35:00Z"
+   "actual": "2027-01-02T06:36:00Z"
   },
   "CA 810|2027-01-02T06:45:00Z": {
    "number": "CA 810",
@@ -221,6 +221,46 @@
    "status": "Expected",
    "scheduled": "2027-01-02T06:45:00Z",
    "actual": "2027-01-02T06:45:00Z"
+  },
+  "HZ 5608|2027-01-02T07:55:00Z": {
+   "number": "HZ 5608",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-02T07:55:00Z",
+   "actual": "2027-01-02T07:55:00Z"
+  },
+  "CA 812|2027-01-02T08:20:00Z": {
+   "number": "CA 812",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-02T08:20:00Z",
+   "actual": "2027-01-02T08:20:00Z"
+  },
+  "S7 6207|2027-01-02T08:30:00Z": {
+   "number": "S7 6207",
+   "airline": "S7",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-02T08:30:00Z",
+   "actual": "2027-01-02T08:30:00Z"
+  },
+  "KN 878|2027-01-02T09:05:00Z": {
+   "number": "KN 878",
+   "airline": "China United",
+   "to": "PKX",
+   "to_name": "Beijing",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-02T09:05:00Z",
+   "actual": "2027-01-02T09:05:00Z"
   }
  },
  "fetched": [
@@ -232,6 +272,7 @@
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
-  "2027-01-02T06:07:23Z"
+  "2027-01-02T06:07:23Z",
+  "2027-01-02T08:07:24Z"
  ]
 }

@@ -168,9 +168,9 @@
    "to": "Bovanenkovo",
    "to_name": "Bovanenkovo",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "CheckIn",
    "scheduled": "2027-01-02T03:05:00Z",
-   "actual": "2027-01-02T06:30:00Z"
+   "actual": "2027-01-02T08:15:00Z"
   },
   "YC 349|2027-01-02T04:20:00Z": {
    "number": "YC 349",
@@ -181,6 +181,46 @@
    "status": "Departed",
    "scheduled": "2027-01-02T04:20:00Z",
    "actual": "2027-01-02T04:28:00Z"
+  },
+  "WZ 1026|2027-01-02T07:50:00Z": {
+   "number": "WZ 1026",
+   "airline": "Red Wings",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2027-01-02T07:50:00Z",
+   "actual": "2027-01-02T07:50:00Z"
+  },
+  "UT 185|2027-01-02T07:55:00Z": {
+   "number": "UT 185",
+   "airline": "UTAir",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Boeing 737-500",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T07:55:00Z",
+   "actual": "2027-01-02T07:55:00Z"
+  },
+  "SU 2865|2027-01-02T07:45:00Z": {
+   "number": "SU 2865",
+   "airline": "Aeroflot",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T07:45:00Z",
+   "actual": "2027-01-02T08:30:00Z"
+  },
+  "UT 133|2027-01-02T08:55:00Z": {
+   "number": "UT 133",
+   "airline": "UTAir",
+   "to": "KZN",
+   "to_name": "Kazan",
+   "model": "ATR 72",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T08:55:00Z",
+   "actual": "2027-01-02T08:55:00Z"
   }
  },
  "fetched": [
@@ -189,6 +229,7 @@
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
-  "2027-01-02T06:07:23Z"
+  "2027-01-02T06:07:23Z",
+  "2027-01-02T08:07:24Z"
  ]
 }

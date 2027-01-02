@@ -70,7 +70,27 @@
    "model": "An-24",
    "status": "Delayed",
    "scheduled": "2027-01-02T05:35:00Z",
-   "actual": "2027-01-02T06:30:00Z"
+   "actual": "2027-01-02T08:30:00Z"
+  },
+  "FV 2456|2027-01-02T07:10:00Z": {
+   "number": "FV 2456",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-02T07:10:00Z",
+   "actual": "2027-01-02T07:19:00Z"
+  },
+  "SU 1751|2027-01-01T23:55:00Z": {
+   "number": "SU 1751",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Delayed",
+   "scheduled": "2027-01-01T23:55:00Z",
+   "actual": "2027-01-02T08:25:00Z"
   }
  },
  "fetched": [
@@ -81,6 +101,7 @@
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
-  "2027-01-02T06:07:23Z"
+  "2027-01-02T06:07:23Z",
+  "2027-01-02T08:07:24Z"
  ]
 }

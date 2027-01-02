@@ -35,7 +35,7 @@
   "A4 5048|2027-01-02T05:25:00Z": {
    "number": "A4 5048",
    "airline": "Azimuth",
-   "to": "AER",
+   "to": "Sochi",
    "to_name": "Sochi",
    "model": "Sukhoi Superjet 100",
    "status": "Departed",
@@ -55,12 +55,32 @@
   "A4 4063|2027-01-02T06:25:00Z": {
    "number": "A4 4063",
    "airline": "Azimuth",
-   "to": "Baku",
+   "to": "GYD",
    "to_name": "Baku",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T06:25:00Z",
-   "actual": "2027-01-02T06:25:00Z"
+   "actual": "2027-01-02T07:24:00Z"
+  },
+  "ЛЩ 9685|2027-01-02T07:30:00Z": {
+   "number": "ЛЩ 9685",
+   "airline": "Mars Avia",
+   "to": "Filanovskogo-2",
+   "to_name": "Filanovskogo-2",
+   "model": null,
+   "status": "Departed",
+   "scheduled": "2027-01-02T07:30:00Z",
+   "actual": "2027-01-02T07:35:00Z"
+  },
+  "ЛЩ 9661|2027-01-02T08:30:00Z": {
+   "number": "ЛЩ 9661",
+   "airline": "Mars Avia",
+   "to": "Grayfer",
+   "to_name": "Grayfer",
+   "model": null,
+   "status": "Boarding",
+   "scheduled": "2027-01-02T08:30:00Z",
+   "actual": "2027-01-02T08:30:00Z"
   }
  },
  "fetched": [
@@ -69,6 +89,7 @@
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
-  "2027-01-02T06:07:23Z"
+  "2027-01-02T06:07:23Z",
+  "2027-01-02T08:07:24Z"
  ]
 }
