@@ -238,7 +238,7 @@
    "to": "DME",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Unknown",
+   "status": "Expected",
    "scheduled": "2027-01-02T01:25:00Z",
    "actual": null
   },
@@ -297,7 +297,7 @@
    "airline": "S7",
    "to": "DME",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A319",
    "status": "Unknown",
    "scheduled": "2027-01-02T03:40:00Z",
    "actual": null
@@ -371,6 +371,26 @@
    "status": "Expected",
    "scheduled": "2027-01-02T05:05:00Z",
    "actual": null
+  },
+  "S7 5230|2027-01-02T05:10:00Z": {
+   "number": "S7 5230",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Expected",
+   "scheduled": "2027-01-02T05:10:00Z",
+   "actual": null
+  },
+  "S7 6321|2027-01-02T06:25:00Z": {
+   "number": "S7 6321",
+   "airline": "S7",
+   "to": "HKT",
+   "to_name": "Phuket",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2027-01-02T06:25:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -380,6 +400,7 @@
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
-  "2027-01-02T04:07:24Z"
+  "2027-01-02T04:07:24Z",
+  "2027-01-02T06:07:23Z"
  ]
 }

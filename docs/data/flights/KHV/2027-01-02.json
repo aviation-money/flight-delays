@@ -108,9 +108,9 @@
    "to": "JMU",
    "to_name": "Jiamusi",
    "model": "Comac C909/ARJ21-700",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T03:55:00Z",
-   "actual": "2027-01-02T03:55:00Z"
+   "actual": "2027-01-02T04:10:00Z"
   },
   "HZ 5628|2027-01-02T04:00:00Z": {
    "number": "HZ 5628",
@@ -128,9 +128,29 @@
    "to": "Nikolayevsk-na-Amure Airport",
    "to_name": "Nikolayevsk-na-Amure Airport",
    "model": "De Havilland DHC-8-400 Dash 8",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T04:30:00Z",
-   "actual": "2027-01-02T04:30:00Z"
+   "actual": "2027-01-02T04:36:00Z"
+  },
+  "SU 5807|2027-01-02T05:15:00Z": {
+   "number": "SU 5807",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus Industrie А330-200",
+   "status": "Departed",
+   "scheduled": "2027-01-02T05:15:00Z",
+   "actual": "2027-01-02T05:35:00Z"
+  },
+  "FV 6280|2027-01-02T07:05:00Z": {
+   "number": "FV 6280",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300ER",
+   "status": "Expected",
+   "scheduled": "2027-01-02T07:05:00Z",
+   "actual": "2027-01-02T07:05:00Z"
   }
  },
  "fetched": [
@@ -141,6 +161,7 @@
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
-  "2027-01-02T04:07:24Z"
+  "2027-01-02T04:07:24Z",
+  "2027-01-02T06:07:23Z"
  ]
 }

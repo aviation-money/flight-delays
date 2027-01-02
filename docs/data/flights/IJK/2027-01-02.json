@@ -25,11 +25,21 @@
   "I8 301|2027-01-02T04:00:00Z": {
    "number": "I8 301",
    "airline": "Izhavia",
-   "to": "DME",
+   "to": "Moscow",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
    "status": "Unknown",
    "scheduled": "2027-01-02T04:00:00Z",
+   "actual": null
+  },
+  "FV 6382|2027-01-02T06:00:00Z": {
+   "number": "FV 6382",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2027-01-02T06:00:00Z",
    "actual": null
   }
  },
@@ -38,6 +48,7 @@
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
-  "2027-01-02T04:07:24Z"
+  "2027-01-02T04:07:24Z",
+  "2027-01-02T06:07:23Z"
  ]
 }

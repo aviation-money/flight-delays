@@ -1,11 +1,33 @@
 {
  "airport": "CSY",
  "date": "2027-01-02",
- "flights": {},
+ "flights": {
+  "A4 6201|2027-01-02T05:45:00Z": {
+   "number": "A4 6201",
+   "airline": "Azimuth",
+   "to": "SGC",
+   "to_name": "Surgut",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2027-01-02T05:45:00Z",
+   "actual": null
+  },
+  "DP 6808|2027-01-02T06:00:00Z": {
+   "number": "DP 6808",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-02T06:00:00Z",
+   "actual": null
+  }
+ },
  "fetched": [
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
-  "2027-01-02T04:07:24Z"
+  "2027-01-02T04:07:24Z",
+  "2027-01-02T06:07:23Z"
  ]
 }

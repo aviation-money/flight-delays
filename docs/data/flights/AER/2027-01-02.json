@@ -78,15 +78,46 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T04:55:00Z",
    "actual": "2027-01-02T04:55:00Z"
+  },
+  "FV 6643|2027-01-02T05:07:00Z": {
+   "number": "FV 6643",
+   "airline": "Rossiya",
+   "to": "GOJ",
+   "to_name": "Nizhniy Novgorod",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-02T05:07:00Z",
+   "actual": "2027-01-02T05:07:00Z"
+  },
+  "DP 112|2027-01-02T05:50:00Z": {
+   "number": "DP 112",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-02T05:50:00Z",
+   "actual": "2027-01-02T05:50:00Z"
+  },
+  "FV 6129|2027-01-02T06:05:00Z": {
+   "number": "FV 6129",
+   "airline": "Rossiya",
+   "to": "PEE",
+   "to_name": "Perm",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T06:05:00Z",
+   "actual": "2027-01-02T06:05:00Z"
   }
  },
  "fetched": [
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
-  "2027-01-02T04:07:24Z"
+  "2027-01-02T04:07:24Z",
+  "2027-01-02T06:07:23Z"
  ]
 }

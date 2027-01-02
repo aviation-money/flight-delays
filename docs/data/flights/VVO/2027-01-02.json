@@ -180,7 +180,7 @@
    "model": "Airbus A350-900",
    "status": "Expected",
    "scheduled": "2027-01-02T04:10:00Z",
-   "actual": "2027-01-02T04:10:00Z"
+   "actual": "2027-01-02T04:24:00Z"
   },
   "HZ 5680|2027-01-02T00:40:00Z": {
    "number": "HZ 5680",
@@ -190,7 +190,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2027-01-02T00:40:00Z",
-   "actual": "2027-01-02T04:40:00Z"
+   "actual": "2027-01-02T06:40:00Z"
   },
   "R3 492|2027-01-02T04:50:00Z": {
    "number": "R3 492",
@@ -200,7 +200,27 @@
    "model": "Sukhoi Superjet 100",
    "status": "Expected",
    "scheduled": "2027-01-02T04:50:00Z",
-   "actual": "2027-01-02T04:50:00Z"
+   "actual": "2027-01-02T04:56:00Z"
+  },
+  "HZ 5602|2027-01-02T06:35:00Z": {
+   "number": "HZ 5602",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-02T06:35:00Z",
+   "actual": "2027-01-02T06:35:00Z"
+  },
+  "CA 810|2027-01-02T06:45:00Z": {
+   "number": "CA 810",
+   "airline": "Air China",
+   "to": "PEK",
+   "to_name": "Beijing",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-02T06:45:00Z",
+   "actual": "2027-01-02T06:45:00Z"
   }
  },
  "fetched": [
@@ -211,6 +231,7 @@
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
-  "2027-01-02T04:07:24Z"
+  "2027-01-02T04:07:24Z",
+  "2027-01-02T06:07:23Z"
  ]
 }

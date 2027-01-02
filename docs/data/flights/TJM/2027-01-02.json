@@ -148,9 +148,9 @@
    "to": "NUX",
    "to_name": "Novyy Urengoy",
    "model": "Boeing 737-500",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-02T04:10:00Z",
-   "actual": "2027-01-02T04:10:00Z"
+   "actual": "2027-01-02T04:23:00Z"
   },
   "UT 217|2027-01-02T04:40:00Z": {
    "number": "UT 217",
@@ -158,9 +158,19 @@
    "to": "RGK",
    "to_name": "Gorno-Altaysk",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T04:40:00Z",
-   "actual": "2027-01-02T04:40:00Z"
+   "actual": "2027-01-02T04:45:00Z"
+  },
+  "UT 225|2027-01-02T05:50:00Z": {
+   "number": "UT 225",
+   "airline": "UTAir",
+   "to": "URJ",
+   "to_name": "Uray",
+   "model": "ATR 72",
+   "status": "Departed",
+   "scheduled": "2027-01-02T05:50:00Z",
+   "actual": "2027-01-02T06:01:00Z"
   }
  },
  "fetched": [
@@ -168,6 +178,7 @@
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
-  "2027-01-02T04:07:24Z"
+  "2027-01-02T04:07:24Z",
+  "2027-01-02T06:07:23Z"
  ]
 }

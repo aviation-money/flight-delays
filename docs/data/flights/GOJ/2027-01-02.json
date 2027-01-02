@@ -17,16 +17,37 @@
    "airline": "Nordwind",
    "to": "KGD",
    "to_name": "Kaliningrad",
-   "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2027-01-02T04:40:00Z",
-   "actual": "2027-01-02T04:40:00Z"
+   "actual": "2027-01-02T04:50:00Z"
+  },
+  "FV 6226|2027-01-02T06:00:00Z": {
+   "number": "FV 6226",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T06:00:00Z",
+   "actual": "2027-01-02T06:00:00Z"
+  },
+  "EO 2272|2027-01-02T06:50:00Z": {
+   "number": "EO 2272",
+   "airline": "Pegas Fly",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Embraer 190",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T06:50:00Z",
+   "actual": "2027-01-02T06:50:00Z"
   }
  },
  "fetched": [
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
-  "2027-01-02T04:07:24Z"
+  "2027-01-02T04:07:24Z",
+  "2027-01-02T06:07:23Z"
  ]
 }

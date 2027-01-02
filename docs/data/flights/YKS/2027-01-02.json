@@ -51,6 +51,26 @@
    "status": "Departed",
    "scheduled": "2027-01-02T00:35:00Z",
    "actual": "2027-01-02T00:05:00Z"
+  },
+  "IO 181|2027-01-02T05:20:00Z": {
+   "number": "IO 181",
+   "airline": "IrAero",
+   "to": "ULK",
+   "to_name": "Lensk",
+   "model": "An-24",
+   "status": "Canceled",
+   "scheduled": "2027-01-02T05:20:00Z",
+   "actual": "2027-01-02T05:20:00Z"
+  },
+  "6R 522|2027-01-02T05:35:00Z": {
+   "number": "6R 522",
+   "airline": "Alrosa",
+   "to": "MJZ",
+   "to_name": "Mirny",
+   "model": "An-24",
+   "status": "Delayed",
+   "scheduled": "2027-01-02T05:35:00Z",
+   "actual": "2027-01-02T06:30:00Z"
   }
  },
  "fetched": [
@@ -60,6 +80,7 @@
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
-  "2027-01-02T04:07:24Z"
+  "2027-01-02T04:07:24Z",
+  "2027-01-02T06:07:23Z"
  ]
 }

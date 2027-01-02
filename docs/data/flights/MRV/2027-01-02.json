@@ -68,9 +68,9 @@
    "to": "ASF",
    "to_name": "Astrakhan",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-02T04:10:00Z",
-   "actual": "2027-01-02T04:10:00Z"
+   "actual": "2027-01-02T04:36:00Z"
   },
   "SU 812|2027-01-02T04:10:00Z": {
    "number": "SU 812",
@@ -78,9 +78,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-02T04:10:00Z",
-   "actual": "2027-01-02T04:10:00Z"
+   "actual": "2027-01-02T04:22:00Z"
   },
   "SU 612|2027-01-02T04:40:00Z": {
    "number": "SU 612",
@@ -88,9 +88,9 @@
    "to": "EVN",
    "to_name": "Yerevan",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T04:40:00Z",
-   "actual": "2027-01-02T04:40:00Z"
+   "actual": "2027-01-02T04:57:00Z"
   },
   "YC 478|2027-01-02T05:00:00Z": {
    "number": "YC 478",
@@ -98,9 +98,9 @@
    "to": "SLY",
    "to_name": "Salekhard",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T05:00:00Z",
-   "actual": "2027-01-02T05:00:00Z"
+   "actual": "2027-01-02T05:23:00Z"
   },
   "A4 6287|2027-01-02T05:00:00Z": {
    "number": "A4 6287",
@@ -111,12 +111,43 @@
    "status": "Canceled",
    "scheduled": "2027-01-02T05:00:00Z",
    "actual": "2027-01-02T05:00:00Z"
+  },
+  "A4 6073|2027-01-02T06:35:00Z": {
+   "number": "A4 6073",
+   "airline": "Azimuth",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T06:35:00Z",
+   "actual": "2027-01-02T06:35:00Z"
+  },
+  "SU 1315|2027-01-02T06:45:00Z": {
+   "number": "SU 1315",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T06:45:00Z",
+   "actual": "2027-01-02T06:45:00Z"
+  },
+  "A4 6069|2027-01-02T06:55:00Z": {
+   "number": "A4 6069",
+   "airline": "Azimuth",
+   "to": "Istanbul",
+   "to_name": "Istanbul",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T06:55:00Z",
+   "actual": "2027-01-02T06:55:00Z"
   }
  },
  "fetched": [
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
   "2027-01-02T02:07:24Z",
-  "2027-01-02T04:07:24Z"
+  "2027-01-02T04:07:24Z",
+  "2027-01-02T06:07:23Z"
  ]
 }
