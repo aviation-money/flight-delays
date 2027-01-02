@@ -1,10 +1,32 @@
 {
  "airport": "HMA",
  "date": "2027-01-02",
- "flights": {},
+ "flights": {
+  "SU 1383|2027-01-02T01:50:00Z": {
+   "number": "SU 1383",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2027-01-02T01:50:00Z",
+   "actual": "2027-01-02T01:57:00Z"
+  },
+  "UT 300|2027-01-02T03:00:00Z": {
+   "number": "UT 300",
+   "airline": "UTAir",
+   "to": "HMA",
+   "to_name": "Khanty-Mansiysk",
+   "model": "ATR 72",
+   "status": "Canceled",
+   "scheduled": "2027-01-02T03:00:00Z",
+   "actual": "2027-01-02T03:00:00Z"
+  }
+ },
  "fetched": [
   "2027-01-01T20:07:23Z",
   "2027-01-01T22:07:41Z",
-  "2027-01-02T00:07:25Z"
+  "2027-01-02T00:07:25Z",
+  "2027-01-02T02:07:24Z"
  ]
 }

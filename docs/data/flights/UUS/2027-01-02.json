@@ -18,9 +18,19 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A321",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2027-01-01T22:45:00Z",
-   "actual": "2027-01-01T22:45:00Z"
+   "actual": "2027-01-02T03:00:00Z"
+  },
+  "HZ 3016|2027-01-01T23:20:00Z": {
+   "number": "HZ 3016",
+   "airline": "Aurora",
+   "to": "Kurilsk",
+   "to_name": "Kurilsk",
+   "model": "Bombardier Dash 8 Q400 / DHC-8-400",
+   "status": "Delayed",
+   "scheduled": "2027-01-01T23:20:00Z",
+   "actual": "2027-01-02T03:00:00Z"
   }
  },
  "fetched": [
@@ -29,6 +39,7 @@
   "2027-01-01T18:07:24Z",
   "2027-01-01T20:07:23Z",
   "2027-01-01T22:07:41Z",
-  "2027-01-02T00:07:25Z"
+  "2027-01-02T00:07:25Z",
+  "2027-01-02T02:07:24Z"
  ]
 }

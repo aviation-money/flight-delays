@@ -1,11 +1,33 @@
 {
  "airport": "NSK",
  "date": "2027-01-02",
- "flights": {},
+ "flights": {
+  "S7 5304|2027-01-02T01:45:00Z": {
+   "number": "S7 5304",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-02T01:45:00Z",
+   "actual": null
+  },
+  "S7 2582|2027-01-02T02:15:00Z": {
+   "number": "S7 2582",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Unknown",
+   "scheduled": "2027-01-02T02:15:00Z",
+   "actual": null
+  }
+ },
  "fetched": [
   "2027-01-01T18:07:24Z",
   "2027-01-01T20:07:23Z",
   "2027-01-01T22:07:41Z",
-  "2027-01-02T00:07:25Z"
+  "2027-01-02T00:07:25Z",
+  "2027-01-02T02:07:24Z"
  ]
 }

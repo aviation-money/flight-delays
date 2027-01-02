@@ -68,9 +68,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-02T00:05:00Z",
-   "actual": "2027-01-02T00:05:00Z"
+   "actual": "2027-01-02T00:13:00Z"
   },
   "DP 516|2027-01-02T00:30:00Z": {
    "number": "DP 516",
@@ -78,9 +78,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T00:30:00Z",
-   "actual": "2027-01-02T00:30:00Z"
+   "actual": "2027-01-02T00:57:00Z"
   },
   "U6 813|2027-01-02T00:35:00Z": {
    "number": "U6 813",
@@ -88,9 +88,9 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Airbus A319",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T00:35:00Z",
-   "actual": "2027-01-02T00:35:00Z"
+   "actual": "2027-01-02T01:08:00Z"
   },
   "DP 783|2027-01-02T00:40:00Z": {
    "number": "DP 783",
@@ -107,10 +107,10 @@
    "airline": "Aeroflot",
    "to": "GOI",
    "to_name": "Vasco da Gama",
-   "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "model": "Boeing 737-8LJ",
+   "status": "Departed",
    "scheduled": "2027-01-02T00:45:00Z",
-   "actual": "2027-01-02T00:45:00Z"
+   "actual": "2027-01-02T00:49:00Z"
   },
   "DP 406|2027-01-02T00:50:00Z": {
    "number": "DP 406",
@@ -118,14 +118,135 @@
    "to": "VKO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T00:50:00Z",
-   "actual": "2027-01-02T00:50:00Z"
+   "actual": "2027-01-02T00:52:00Z"
+  },
+  "DP 340|2027-01-02T01:15:00Z": {
+   "number": "DP 340",
+   "airline": "Pobeda",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "Canceled",
+   "scheduled": "2027-01-02T01:15:00Z",
+   "actual": "2027-01-02T01:15:00Z"
+  },
+  "FV 6402|2027-01-02T01:10:00Z": {
+   "number": "FV 6402",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A319",
+   "status": "Departed",
+   "scheduled": "2027-01-02T01:10:00Z",
+   "actual": "2027-01-02T01:22:00Z"
+  },
+  "UJ 668|2027-01-02T00:05:00Z": {
+   "number": "UJ 668",
+   "airline": "AlMasria",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T00:05:00Z",
+   "actual": "2027-01-02T01:45:00Z"
+  },
+  "DP 563|2027-01-02T00:50:00Z": {
+   "number": "DP 563",
+   "airline": "Pobeda",
+   "to": "KRR",
+   "to_name": "Krasnodar",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-02T00:50:00Z",
+   "actual": "2027-01-02T01:46:00Z"
+  },
+  "U6 264|2027-01-02T01:50:00Z": {
+   "number": "U6 264",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T01:50:00Z",
+   "actual": "2027-01-02T01:50:00Z"
+  },
+  "S7 5018|2027-01-02T01:50:00Z": {
+   "number": "S7 5018",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2027-01-02T01:50:00Z",
+   "actual": "2027-01-02T01:50:00Z"
+  },
+  "SU 2817|2027-01-02T02:00:00Z": {
+   "number": "SU 2817",
+   "airline": "Aeroflot",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T02:00:00Z",
+   "actual": "2027-01-02T02:00:00Z"
+  },
+  "5N 502|2027-01-02T02:10:00Z": {
+   "number": "5N 502",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T02:10:00Z",
+   "actual": "2027-01-02T02:10:00Z"
+  },
+  "U6 2627|2027-01-02T02:30:00Z": {
+   "number": "U6 2627",
+   "airline": "Ural",
+   "to": "NQZ",
+   "to_name": "Astana",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T02:30:00Z",
+   "actual": "2027-01-02T02:30:00Z"
+  },
+  "SU 632|2027-01-02T02:45:00Z": {
+   "number": "SU 632",
+   "airline": "Aeroflot",
+   "to": "GOI",
+   "to_name": "Vasco da Gama",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T02:45:00Z",
+   "actual": "2027-01-02T02:45:00Z"
+  },
+  "5N 294|2027-01-02T02:50:00Z": {
+   "number": "5N 294",
+   "airline": "Smartavia",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T02:50:00Z",
+   "actual": "2027-01-02T02:50:00Z"
+  },
+  "U6 225|2027-01-02T03:00:00Z": {
+   "number": "U6 225",
+   "airline": "Ural",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T03:00:00Z",
+   "actual": "2027-01-02T03:00:00Z"
   }
  },
  "fetched": [
   "2027-01-01T20:07:23Z",
   "2027-01-01T22:07:41Z",
-  "2027-01-02T00:07:25Z"
+  "2027-01-02T00:07:25Z",
+  "2027-01-02T02:07:24Z"
  ]
 }

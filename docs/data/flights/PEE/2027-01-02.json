@@ -8,9 +8,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T00:20:00Z",
-   "actual": "2027-01-02T00:20:00Z"
+   "actual": "2027-01-02T01:06:00Z"
   },
   "DP 947|2027-01-02T00:40:00Z": {
    "number": "DP 947",
@@ -18,7 +18,7 @@
    "to": "IST",
    "to_name": "Istanbul",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T00:40:00Z",
    "actual": "2027-01-02T00:40:00Z"
   },
@@ -28,14 +28,55 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T01:00:00Z",
-   "actual": "2027-01-02T01:00:00Z"
+   "actual": "2027-01-02T01:15:00Z"
+  },
+  "FV 6582|2027-01-02T01:30:00Z": {
+   "number": "FV 6582",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus",
+   "status": "Departed",
+   "scheduled": "2027-01-02T01:30:00Z",
+   "actual": "2027-01-02T01:34:00Z"
+  },
+  "SU 1395|2027-01-02T02:20:00Z": {
+   "number": "SU 1395",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T02:20:00Z",
+   "actual": "2027-01-02T02:20:00Z"
+  },
+  "IO 483|2027-01-02T02:30:00Z": {
+   "number": "IO 483",
+   "airline": "IrAero",
+   "to": "GYD",
+   "to_name": "Baku",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2027-01-02T02:30:00Z",
+   "actual": "2027-01-02T02:30:00Z"
+  },
+  "5N 584|2027-01-02T02:45:00Z": {
+   "number": "5N 584",
+   "airline": "Smartavia",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T02:45:00Z",
+   "actual": "2027-01-02T02:45:00Z"
   }
  },
  "fetched": [
   "2027-01-01T20:07:23Z",
   "2027-01-01T22:07:41Z",
-  "2027-01-02T00:07:25Z"
+  "2027-01-02T00:07:25Z",
+  "2027-01-02T02:07:24Z"
  ]
 }
