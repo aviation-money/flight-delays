@@ -178,9 +178,29 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T08:25:00Z",
-   "actual": "2027-01-02T09:05:00Z"
+   "actual": "2027-01-02T09:14:00Z"
+  },
+  "S7 5356|2027-01-02T10:10:00Z": {
+   "number": "S7 5356",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T10:10:00Z",
+   "actual": "2027-01-02T10:10:00Z"
+  },
+  "UT 287|2027-01-02T10:30:00Z": {
+   "number": "UT 287",
+   "airline": "UTAir",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "ATR 72",
+   "status": "Expected",
+   "scheduled": "2027-01-02T10:30:00Z",
+   "actual": "2027-01-02T10:30:00Z"
   }
  },
  "fetched": [
@@ -190,6 +210,7 @@
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
   "2027-01-02T06:07:23Z",
-  "2027-01-02T08:07:24Z"
+  "2027-01-02T08:07:24Z",
+  "2027-01-02T10:07:23Z"
  ]
 }

@@ -20,7 +20,27 @@
    "model": "Airbus A320",
    "status": "Departed",
    "scheduled": "2027-01-02T07:35:00Z",
-   "actual": "2027-01-02T07:35:00Z"
+   "actual": "2027-01-02T09:28:00Z"
+  },
+  "5N 172|2027-01-02T10:45:00Z": {
+   "number": "5N 172",
+   "airline": "Smartavia",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2027-01-02T10:45:00Z",
+   "actual": "2027-01-02T10:45:00Z"
+  },
+  "FV 6406|2027-01-02T06:15:00Z": {
+   "number": "FV 6406",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "SSJ 100-95",
+   "status": "Delayed",
+   "scheduled": "2027-01-02T06:15:00Z",
+   "actual": "2027-01-02T10:55:00Z"
   }
  },
  "fetched": [
@@ -29,6 +49,7 @@
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
   "2027-01-02T06:07:23Z",
-  "2027-01-02T08:07:24Z"
+  "2027-01-02T08:07:24Z",
+  "2027-01-02T10:07:23Z"
  ]
 }

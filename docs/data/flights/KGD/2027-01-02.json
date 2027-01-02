@@ -28,9 +28,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Airbus A321",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-02T07:15:00Z",
-   "actual": "2027-01-02T07:40:00Z"
+   "actual": "2027-01-02T08:03:00Z"
   },
   "FV 6324|2027-01-02T07:35:00Z": {
    "number": "FV 6324",
@@ -38,29 +38,29 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-02T07:35:00Z",
-   "actual": "2027-01-02T07:40:00Z"
+   "actual": "2027-01-02T08:15:00Z"
   },
   "U6 698|2027-01-02T07:55:00Z": {
    "number": "U6 698",
    "airline": "Ural",
    "to": "DME",
    "to_name": "Moscow",
-   "model": "Airbus A321",
-   "status": "GateClosed",
+   "model": "Airbus A320",
+   "status": "Departed",
    "scheduled": "2027-01-02T07:55:00Z",
-   "actual": "2027-01-02T08:00:00Z"
+   "actual": "2027-01-02T08:13:00Z"
   },
   "N4 2104|2027-01-02T08:30:00Z": {
    "number": "N4 2104",
    "airline": "Nordwind",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Boeing 737-800",
-   "status": "Boarding",
+   "model": "Boeing 737",
+   "status": "Departed",
    "scheduled": "2027-01-02T08:30:00Z",
-   "actual": "2027-01-02T08:30:00Z"
+   "actual": "2027-01-02T08:32:00Z"
   },
   "DP 6836|2027-01-02T08:20:00Z": {
    "number": "DP 6836",
@@ -68,9 +68,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T08:20:00Z",
-   "actual": "2027-01-02T08:50:00Z"
+   "actual": "2027-01-02T09:11:00Z"
   },
   "N4 855|2027-01-02T08:50:00Z": {
    "number": "N4 855",
@@ -78,9 +78,9 @@
    "to": "KUF",
    "to_name": "Samara",
    "model": "Boeing 737-800",
-   "status": "CheckIn",
+   "status": "Delayed",
    "scheduled": "2027-01-02T08:50:00Z",
-   "actual": "2027-01-02T08:50:00Z"
+   "actual": "2027-01-02T10:20:00Z"
   },
   "5N 506|2027-01-02T08:55:00Z": {
    "number": "5N 506",
@@ -88,9 +88,79 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-02T08:55:00Z",
+   "actual": "2027-01-02T09:44:00Z"
+  },
+  "U6 392|2027-01-02T10:00:00Z": {
+   "number": "U6 392",
+   "airline": "Ural",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T10:00:00Z",
+   "actual": "2027-01-02T10:00:00Z"
+  },
+  "N4 284|2027-01-02T10:20:00Z": {
+   "number": "N4 284",
+   "airline": "Nordwind",
+   "to": "Saint Petersburg",
+   "to_name": "Saint Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-02T10:20:00Z",
+   "actual": "2027-01-02T10:20:00Z"
+  },
+  "N4 282|2027-01-02T10:20:00Z": {
+   "number": "N4 282",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T10:20:00Z",
+   "actual": "2027-01-02T10:20:00Z"
+  },
+  "U6 372|2027-01-02T10:00:00Z": {
+   "number": "U6 372",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T10:00:00Z",
+   "actual": "2027-01-02T10:35:00Z"
+  },
+  "FV 6310|2027-01-02T08:55:00Z": {
+   "number": "FV 6310",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-900",
    "status": "CheckIn",
    "scheduled": "2027-01-02T08:55:00Z",
-   "actual": "2027-01-02T08:55:00Z"
+   "actual": "2027-01-02T10:50:00Z"
+  },
+  "FV 6326|2027-01-02T10:50:00Z": {
+   "number": "FV 6326",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T10:50:00Z",
+   "actual": "2027-01-02T10:50:00Z"
+  },
+  "B2 950|2027-01-02T11:00:00Z": {
+   "number": "B2 950",
+   "airline": "Belavia",
+   "to": "Minsk",
+   "to_name": "Minsk",
+   "model": "Embraer 195",
+   "status": "Departed",
+   "scheduled": "2027-01-02T11:00:00Z",
+   "actual": "2027-01-02T11:05:00Z"
   }
  },
  "fetched": [
@@ -99,6 +169,7 @@
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
   "2027-01-02T06:07:23Z",
-  "2027-01-02T08:07:24Z"
+  "2027-01-02T08:07:24Z",
+  "2027-01-02T10:07:23Z"
  ]
 }

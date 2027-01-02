@@ -320,7 +320,7 @@
    "model": "Airbus A320",
    "status": "Delayed",
    "scheduled": "2027-01-02T03:00:00Z",
-   "actual": "2027-01-02T07:00:00Z"
+   "actual": "2027-01-02T11:00:00Z"
   },
   "U6 737|2027-01-02T01:35:00Z": {
    "number": "U6 737",
@@ -330,7 +330,7 @@
    "model": "Airbus A320",
    "status": "Delayed",
    "scheduled": "2027-01-02T01:35:00Z",
-   "actual": "2027-01-02T07:00:00Z"
+   "actual": "2027-01-02T10:30:00Z"
   },
   "U6 623|2027-01-02T05:05:00Z": {
    "number": "U6 623",
@@ -428,9 +428,9 @@
    "to": "TBS",
    "to_name": "Tbilisi",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-02T07:55:00Z",
-   "actual": "2027-01-02T07:55:00Z"
+   "actual": "2027-01-02T08:23:00Z"
   },
   "WZ 1073|2027-01-02T07:40:00Z": {
    "number": "WZ 1073",
@@ -438,9 +438,9 @@
    "to": "ALA",
    "to_name": "Almaty",
    "model": "Sukhoi Superjet 100",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-02T07:40:00Z",
-   "actual": "2027-01-02T08:05:00Z"
+   "actual": "2027-01-02T08:44:00Z"
   },
   "U6 219|2027-01-02T08:40:00Z": {
    "number": "U6 219",
@@ -448,9 +448,9 @@
    "to": "AER",
    "to_name": "Sochi",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "GateClosed",
    "scheduled": "2027-01-02T08:40:00Z",
-   "actual": "2027-01-02T08:40:00Z"
+   "actual": "2027-01-02T09:50:00Z"
   },
   "WZ 5053|2027-01-02T08:50:00Z": {
    "number": "WZ 5053",
@@ -458,9 +458,9 @@
    "to": "RGK",
    "to_name": "Gorno-Altaysk",
    "model": "Sukhoi Superjet 100",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T08:50:00Z",
-   "actual": "2027-01-02T08:50:00Z"
+   "actual": "2027-01-02T09:19:00Z"
   },
   "7R 825|2027-01-02T08:50:00Z": {
    "number": "7R 825",
@@ -468,9 +468,9 @@
    "to": "Beloyarskij",
    "to_name": "Beloyarskij",
    "model": null,
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T08:50:00Z",
-   "actual": "2027-01-02T08:50:00Z"
+   "actual": "2027-01-02T09:11:00Z"
   },
   "U6 209|2027-01-02T09:00:00Z": {
    "number": "U6 209",
@@ -478,9 +478,9 @@
    "to": "KRR",
    "to_name": "Krasnodar",
    "model": "Airbus A320",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T09:00:00Z",
-   "actual": "2027-01-02T09:00:00Z"
+   "actual": "2027-01-02T09:08:00Z"
   },
   "MP 9631|2027-01-02T09:00:00Z": {
    "number": "MP 9631",
@@ -488,9 +488,9 @@
    "to": "KZN",
    "to_name": "Kazan",
    "model": null,
-   "status": "Expected",
+   "status": "GateClosed",
    "scheduled": "2027-01-02T09:00:00Z",
-   "actual": "2027-01-02T09:00:00Z"
+   "actual": "2027-01-02T10:00:00Z"
   },
   "UT 262|2027-01-02T09:05:00Z": {
    "number": "UT 262",
@@ -498,9 +498,59 @@
    "to": "URJ",
    "to_name": "Uray",
    "model": "ATR 72",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T09:05:00Z",
-   "actual": "2027-01-02T09:05:00Z"
+   "actual": "2027-01-02T09:24:00Z"
+  },
+  "SU 1401|2027-01-02T08:55:00Z": {
+   "number": "SU 1401",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2027-01-02T08:55:00Z",
+   "actual": "2027-01-02T09:56:00Z"
+  },
+  "WZ 1005|2027-01-02T10:15:00Z": {
+   "number": "WZ 1005",
+   "airline": "Red Wings",
+   "to": "NJC",
+   "to_name": "Nizhnevartovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T10:15:00Z",
+   "actual": "2027-01-02T10:15:00Z"
+  },
+  "S7 5014|2027-01-02T10:20:00Z": {
+   "number": "S7 5014",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Embraer 170",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T10:20:00Z",
+   "actual": "2027-01-02T10:20:00Z"
+  },
+  "U6 503|2027-01-02T10:30:00Z": {
+   "number": "U6 503",
+   "airline": "Ural",
+   "to": "KGD",
+   "to_name": "Kaliningrad",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T10:30:00Z",
+   "actual": "2027-01-02T10:30:00Z"
+  },
+  "U6 268|2027-01-02T11:00:00Z": {
+   "number": "U6 268",
+   "airline": "Ural",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T11:00:00Z",
+   "actual": "2027-01-02T11:00:00Z"
   }
  },
  "fetched": [
@@ -510,6 +560,7 @@
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
   "2027-01-02T06:07:23Z",
-  "2027-01-02T08:07:24Z"
+  "2027-01-02T08:07:24Z",
+  "2027-01-02T10:07:23Z"
  ]
 }

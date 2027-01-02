@@ -188,7 +188,7 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T00:40:00Z",
    "actual": "2027-01-02T07:22:00Z"
   },
@@ -218,7 +218,7 @@
    "to": "PEK",
    "to_name": "Beijing",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T06:45:00Z",
    "actual": "2027-01-02T06:45:00Z"
   },
@@ -228,9 +228,9 @@
    "to": "UUS",
    "to_name": "Yuzhno-Sakhalinsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T07:55:00Z",
-   "actual": "2027-01-02T07:55:00Z"
+   "actual": "2027-01-02T08:10:00Z"
   },
   "CA 812|2027-01-02T08:20:00Z": {
    "number": "CA 812",
@@ -240,7 +240,7 @@
    "model": "Airbus A320",
    "status": "Expected",
    "scheduled": "2027-01-02T08:20:00Z",
-   "actual": "2027-01-02T08:20:00Z"
+   "actual": "2027-01-02T08:38:00Z"
   },
   "S7 6207|2027-01-02T08:30:00Z": {
    "number": "S7 6207",
@@ -250,7 +250,7 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2027-01-02T08:30:00Z",
-   "actual": "2027-01-02T08:30:00Z"
+   "actual": "2027-01-02T08:41:00Z"
   },
   "KN 878|2027-01-02T09:05:00Z": {
    "number": "KN 878",
@@ -260,7 +260,17 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2027-01-02T09:05:00Z",
-   "actual": "2027-01-02T09:05:00Z"
+   "actual": "2027-01-02T09:13:00Z"
+  },
+  "HZ 5606|2027-01-02T02:20:00Z": {
+   "number": "HZ 5606",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-02T02:20:00Z",
+   "actual": "2027-01-02T10:10:00Z"
   }
  },
  "fetched": [
@@ -273,6 +283,7 @@
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
   "2027-01-02T06:07:23Z",
-  "2027-01-02T08:07:24Z"
+  "2027-01-02T08:07:24Z",
+  "2027-01-02T10:07:23Z"
  ]
 }

@@ -81,6 +81,26 @@
    "status": "Departed",
    "scheduled": "2027-01-02T06:10:00Z",
    "actual": "2027-01-02T06:10:00Z"
+  },
+  "FV 6130|2027-01-02T10:45:00Z": {
+   "number": "FV 6130",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T10:45:00Z",
+   "actual": "2027-01-02T10:45:00Z"
+  },
+  "SU 1203|2027-01-02T11:00:00Z": {
+   "number": "SU 1203",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T11:00:00Z",
+   "actual": "2027-01-02T11:00:00Z"
   }
  },
  "fetched": [
@@ -90,6 +110,7 @@
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
   "2027-01-02T06:07:23Z",
-  "2027-01-02T08:07:24Z"
+  "2027-01-02T08:07:24Z",
+  "2027-01-02T10:07:23Z"
  ]
 }

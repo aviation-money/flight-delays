@@ -70,7 +70,7 @@
    "model": "An-24",
    "status": "Delayed",
    "scheduled": "2027-01-02T05:35:00Z",
-   "actual": "2027-01-02T08:30:00Z"
+   "actual": "2027-01-02T10:00:00Z"
   },
   "FV 2456|2027-01-02T07:10:00Z": {
    "number": "FV 2456",
@@ -88,9 +88,19 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2027-01-01T23:55:00Z",
-   "actual": "2027-01-02T08:25:00Z"
+   "actual": "2027-01-02T08:35:00Z"
+  },
+  "R3 295|2027-01-02T10:00:00Z": {
+   "number": "R3 295",
+   "airline": "Yakutia",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2027-01-02T10:00:00Z",
+   "actual": "2027-01-02T10:00:00Z"
   }
  },
  "fetched": [
@@ -102,6 +112,7 @@
   "2027-01-02T02:07:24Z",
   "2027-01-02T04:07:24Z",
   "2027-01-02T06:07:23Z",
-  "2027-01-02T08:07:24Z"
+  "2027-01-02T08:07:24Z",
+  "2027-01-02T10:07:23Z"
  ]
 }
