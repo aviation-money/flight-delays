@@ -7,7 +7,7 @@
    "airline": "Aeroflot",
    "to": "SVO",
    "to_name": "Moscow",
-   "model": "Airbus A320",
+   "model": "Airbus A320 (Sharklets)",
    "status": "Departed",
    "scheduled": "2027-01-01T19:50:00Z",
    "actual": "2027-01-01T19:57:00Z"
@@ -37,7 +37,7 @@
    "airline": "Nordwind",
    "to": "PQC",
    "to_name": "Duong Dong",
-   "model": "Boeing 777-200",
+   "model": "Boeing 777-300",
    "status": "Departed",
    "scheduled": "2027-01-01T20:15:00Z",
    "actual": "2027-01-01T21:04:00Z"
@@ -61,10 +61,71 @@
    "status": "Departed",
    "scheduled": "2027-01-01T21:50:00Z",
    "actual": "2027-01-01T21:53:00Z"
+  },
+  "FV 6122|2027-01-02T00:05:00Z": {
+   "number": "FV 6122",
+   "airline": "Rossiya",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T00:05:00Z",
+   "actual": "2027-01-02T00:05:00Z"
+  },
+  "DP 516|2027-01-02T00:30:00Z": {
+   "number": "DP 516",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T00:30:00Z",
+   "actual": "2027-01-02T00:30:00Z"
+  },
+  "U6 813|2027-01-02T00:35:00Z": {
+   "number": "U6 813",
+   "airline": "Ural",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Airbus A319",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T00:35:00Z",
+   "actual": "2027-01-02T00:35:00Z"
+  },
+  "DP 783|2027-01-02T00:40:00Z": {
+   "number": "DP 783",
+   "airline": "Pobeda",
+   "to": "DWC",
+   "to_name": "Jebel Ali",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T00:40:00Z",
+   "actual": "2027-01-02T00:40:00Z"
+  },
+  "SU 674|2027-01-02T00:45:00Z": {
+   "number": "SU 674",
+   "airline": "Aeroflot",
+   "to": "GOI",
+   "to_name": "Vasco da Gama",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T00:45:00Z",
+   "actual": "2027-01-02T00:45:00Z"
+  },
+  "DP 406|2027-01-02T00:50:00Z": {
+   "number": "DP 406",
+   "airline": "Pobeda",
+   "to": "VKO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T00:50:00Z",
+   "actual": "2027-01-02T00:50:00Z"
   }
  },
  "fetched": [
   "2027-01-01T20:07:23Z",
-  "2027-01-01T22:07:41Z"
+  "2027-01-01T22:07:41Z",
+  "2027-01-02T00:07:25Z"
  ]
 }

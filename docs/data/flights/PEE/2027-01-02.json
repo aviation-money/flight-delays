@@ -1,9 +1,41 @@
 {
  "airport": "PEE",
  "date": "2027-01-02",
- "flights": {},
+ "flights": {
+  "DP 570|2027-01-02T00:20:00Z": {
+   "number": "DP 570",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737",
+   "status": "Expected",
+   "scheduled": "2027-01-02T00:20:00Z",
+   "actual": "2027-01-02T00:20:00Z"
+  },
+  "DP 947|2027-01-02T00:40:00Z": {
+   "number": "DP 947",
+   "airline": "Pobeda",
+   "to": "IST",
+   "to_name": "Istanbul",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T00:40:00Z",
+   "actual": "2027-01-02T00:40:00Z"
+  },
+  "DP 6512|2027-01-02T01:00:00Z": {
+   "number": "DP 6512",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T01:00:00Z",
+   "actual": "2027-01-02T01:00:00Z"
+  }
+ },
  "fetched": [
   "2027-01-01T20:07:23Z",
-  "2027-01-01T22:07:41Z"
+  "2027-01-01T22:07:41Z",
+  "2027-01-02T00:07:25Z"
  ]
 }

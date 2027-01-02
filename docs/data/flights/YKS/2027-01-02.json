@@ -8,9 +8,9 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Airbus A320",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T22:10:00Z",
-   "actual": "2027-01-01T22:10:00Z"
+   "actual": "2027-01-01T22:19:00Z"
   },
   "R3 475|2027-01-01T22:40:00Z": {
    "number": "R3 475",
@@ -18,9 +18,9 @@
    "to": "LED",
    "to_name": "Saint-Petersburg",
    "model": "Boeing 737-700",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T22:40:00Z",
-   "actual": "2027-01-01T22:40:00Z"
+   "actual": "2027-01-01T23:08:00Z"
   },
   "S7 6402|2027-01-01T21:25:00Z": {
    "number": "S7 6402",
@@ -28,15 +28,36 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Boeing 737-800",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2027-01-01T21:25:00Z",
-   "actual": "2027-01-01T22:50:00Z"
+   "actual": "2027-01-01T23:01:00Z"
+  },
+  "R3 491|2027-01-02T00:30:00Z": {
+   "number": "R3 491",
+   "airline": "Yakutia",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2027-01-02T00:30:00Z",
+   "actual": "2027-01-02T00:30:00Z"
+  },
+  "S7 5264|2027-01-02T00:35:00Z": {
+   "number": "S7 5264",
+   "airline": "S7",
+   "to": "OVB",
+   "to_name": "Novosibirsk",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-02T00:35:00Z",
+   "actual": "2027-01-02T00:35:00Z"
   }
  },
  "fetched": [
   "2027-01-01T16:07:25Z",
   "2027-01-01T18:07:24Z",
   "2027-01-01T20:07:23Z",
-  "2027-01-01T22:07:41Z"
+  "2027-01-01T22:07:41Z",
+  "2027-01-02T00:07:25Z"
  ]
 }

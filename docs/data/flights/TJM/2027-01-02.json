@@ -10,11 +10,52 @@
    "model": null,
    "status": "GateClosed",
    "scheduled": "2027-01-01T20:15:00Z",
-   "actual": "2027-01-01T22:00:00Z"
+   "actual": "2027-01-01T23:55:00Z"
+  },
+  "YC 185|2027-01-02T00:05:00Z": {
+   "number": "YC 185",
+   "airline": "Yamal",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Airbus A320",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T00:05:00Z",
+   "actual": "2027-01-02T00:05:00Z"
+  },
+  "YC 177|2027-01-02T00:15:00Z": {
+   "number": "YC 177",
+   "airline": "Yamal",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": null,
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T00:15:00Z",
+   "actual": "2027-01-02T00:15:00Z"
+  },
+  "FV 6452|2027-01-02T00:45:00Z": {
+   "number": "FV 6452",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T00:45:00Z",
+   "actual": "2027-01-02T00:45:00Z"
+  },
+  "N4 332|2027-01-02T01:05:00Z": {
+   "number": "N4 332",
+   "airline": "Nordwind",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-900",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T01:05:00Z",
+   "actual": "2027-01-02T01:05:00Z"
   }
  },
  "fetched": [
   "2027-01-01T20:07:23Z",
-  "2027-01-01T22:07:41Z"
+  "2027-01-01T22:07:41Z",
+  "2027-01-02T00:07:25Z"
  ]
 }

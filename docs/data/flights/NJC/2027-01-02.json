@@ -8,7 +8,7 @@
    "to": "UFA",
    "to_name": "Ufa",
    "model": "Boeing 737-400",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T19:30:00Z",
    "actual": null
   },
@@ -31,10 +31,21 @@
    "status": "Expected",
    "scheduled": "2027-01-01T23:00:00Z",
    "actual": null
+  },
+  "SU 1647|2027-01-02T00:45:00Z": {
+   "number": "SU 1647",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Expected",
+   "scheduled": "2027-01-02T00:45:00Z",
+   "actual": null
   }
  },
  "fetched": [
   "2027-01-01T20:07:23Z",
-  "2027-01-01T22:07:41Z"
+  "2027-01-01T22:07:41Z",
+  "2027-01-02T00:07:25Z"
  ]
 }

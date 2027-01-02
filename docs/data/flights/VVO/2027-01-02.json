@@ -88,7 +88,7 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T21:05:00Z",
    "actual": "2027-01-01T21:13:00Z"
   },
@@ -100,7 +100,7 @@
    "model": null,
    "status": "Expected",
    "scheduled": "2027-01-01T21:20:00Z",
-   "actual": "2027-01-01T21:20:00Z"
+   "actual": "2027-01-01T21:54:00Z"
   },
   "S7 6404|2027-01-01T21:45:00Z": {
    "number": "S7 6404",
@@ -110,7 +110,7 @@
    "model": "Airbus A319",
    "status": "Expected",
    "scheduled": "2027-01-01T21:45:00Z",
-   "actual": "2027-01-01T22:00:00Z"
+   "actual": "2027-01-01T22:12:00Z"
   },
   "HZ 5600|2027-01-01T22:00:00Z": {
    "number": "HZ 5600",
@@ -118,9 +118,9 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T22:00:00Z",
-   "actual": "2027-01-01T22:00:00Z"
+   "actual": "2027-01-01T22:10:00Z"
   },
   "HZ 5644|2027-01-01T22:20:00Z": {
    "number": "HZ 5644",
@@ -140,7 +140,37 @@
    "model": "Boeing 737-800",
    "status": "Expected",
    "scheduled": "2027-01-01T22:50:00Z",
-   "actual": "2027-01-01T22:50:00Z"
+   "actual": "2027-01-01T23:09:00Z"
+  },
+  "IO 106|2027-01-02T00:05:00Z": {
+   "number": "IO 106",
+   "airline": "IrAero",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-02T00:05:00Z",
+   "actual": "2027-01-02T00:05:00Z"
+  },
+  "S7 6221|2027-01-02T00:50:00Z": {
+   "number": "S7 6221",
+   "airline": "S7",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-02T00:50:00Z",
+   "actual": "2027-01-02T00:50:00Z"
+  },
+  "FV 5701|2027-01-02T01:00:00Z": {
+   "number": "FV 5701",
+   "airline": "Rossiya",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2027-01-02T01:00:00Z",
+   "actual": "2027-01-02T01:00:00Z"
   }
  },
  "fetched": [
@@ -148,6 +178,7 @@
   "2027-01-01T16:07:25Z",
   "2027-01-01T18:07:24Z",
   "2027-01-01T20:07:23Z",
-  "2027-01-01T22:07:41Z"
+  "2027-01-01T22:07:41Z",
+  "2027-01-02T00:07:25Z"
  ]
 }

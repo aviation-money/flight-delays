@@ -18,13 +18,64 @@
    "to": "SGC",
    "to_name": "Surgut",
    "model": "Boeing 737-400",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-01T22:10:00Z",
-   "actual": "2027-01-01T22:10:00Z"
+   "actual": "2027-01-01T22:35:00Z"
+  },
+  "DP 6504|2027-01-02T00:05:00Z": {
+   "number": "DP 6504",
+   "airline": "Pobeda",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T00:05:00Z",
+   "actual": "2027-01-02T00:05:00Z"
+  },
+  "WZ 1081|2027-01-02T00:20:00Z": {
+   "number": "WZ 1081",
+   "airline": "Red Wings",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Sukhoi Superjet 100",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T00:20:00Z",
+   "actual": "2027-01-02T00:20:00Z"
+  },
+  "FV 6412|2027-01-02T00:30:00Z": {
+   "number": "FV 6412",
+   "airline": "Rossiya",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Sukhoi Superjet 100",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T00:30:00Z",
+   "actual": "2027-01-02T00:30:00Z"
+  },
+  "DP 560|2027-01-02T00:40:00Z": {
+   "number": "DP 560",
+   "airline": "Pobeda",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T00:40:00Z",
+   "actual": "2027-01-02T00:40:00Z"
+  },
+  "UT 6577|2027-01-02T00:45:00Z": {
+   "number": "UT 6577",
+   "airline": "UTAir",
+   "to": "KGP",
+   "to_name": "Kogalym",
+   "model": "Boeing 737-500",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T00:45:00Z",
+   "actual": "2027-01-02T00:45:00Z"
   }
  },
  "fetched": [
   "2027-01-01T20:07:23Z",
-  "2027-01-01T22:07:41Z"
+  "2027-01-01T22:07:41Z",
+  "2027-01-02T00:07:25Z"
  ]
 }

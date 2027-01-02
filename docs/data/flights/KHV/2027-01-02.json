@@ -8,9 +8,9 @@
    "to": "SVX",
    "to_name": "Ekaterinburg",
    "model": "Airbus A320 NEO",
-   "status": "Delayed",
+   "status": "Departed",
    "scheduled": "2027-01-01T21:50:00Z",
-   "actual": "2027-01-01T22:00:00Z"
+   "actual": "2027-01-01T23:04:00Z"
   },
   "HZ 5603|2027-01-01T22:15:00Z": {
    "number": "HZ 5603",
@@ -18,19 +18,59 @@
    "to": "VVO",
    "to_name": "Vladivostok",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-01T22:15:00Z",
-   "actual": "2027-01-01T22:15:00Z"
+   "actual": "2027-01-01T22:45:00Z"
   },
   "S7 5238|2027-01-01T22:55:00Z": {
    "number": "S7 5238",
    "airline": "S7",
    "to": "OVB",
    "to_name": "Novosibirsk",
-   "model": "Airbus Industrie А321 sharklets",
-   "status": "Expected",
+   "model": "Airbus A321",
+   "status": "Departed",
    "scheduled": "2027-01-01T22:55:00Z",
-   "actual": "2027-01-01T22:55:00Z"
+   "actual": "2027-01-01T23:44:00Z"
+  },
+  "HZ 3100|2027-01-01T23:15:00Z": {
+   "number": "HZ 3100",
+   "airline": "Aurora",
+   "to": "Nikolayevsk-na-Amure Airport",
+   "to_name": "Nikolayevsk-na-Amure Airport",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Expected",
+   "scheduled": "2027-01-01T23:15:00Z",
+   "actual": "2027-01-01T23:15:00Z"
+  },
+  "НИ 401|2027-01-01T23:20:00Z": {
+   "number": "НИ 401",
+   "airline": "Khabavia",
+   "to": "Okhotsk",
+   "to_name": "Okhotsk",
+   "model": "An-24",
+   "status": "Canceled",
+   "scheduled": "2027-01-01T23:20:00Z",
+   "actual": "2027-01-01T23:20:00Z"
+  },
+  "HZ 5684|2027-01-02T00:30:00Z": {
+   "number": "HZ 5684",
+   "airline": "Aurora",
+   "to": "PKC",
+   "to_name": "Petropavlovsk-Kamchatskiy",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-02T00:30:00Z",
+   "actual": "2027-01-02T00:30:00Z"
+  },
+  "HZ 5612|2027-01-02T00:55:00Z": {
+   "number": "HZ 5612",
+   "airline": "Aurora",
+   "to": "GDX",
+   "to_name": "Magadan",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-02T00:55:00Z",
+   "actual": "2027-01-02T00:55:00Z"
   }
  },
  "fetched": [
@@ -38,6 +78,7 @@
   "2027-01-01T16:07:25Z",
   "2027-01-01T18:07:24Z",
   "2027-01-01T20:07:23Z",
-  "2027-01-01T22:07:41Z"
+  "2027-01-01T22:07:41Z",
+  "2027-01-02T00:07:25Z"
  ]
 }
