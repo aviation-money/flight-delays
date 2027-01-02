@@ -81,6 +81,56 @@
    "status": "Canceled",
    "scheduled": "2027-01-02T02:20:00Z",
    "actual": "2027-01-02T02:20:00Z"
+  },
+  "S7 6222|2027-01-02T03:20:00Z": {
+   "number": "S7 6222",
+   "airline": "S7",
+   "to": "VVO",
+   "to_name": "Vladivostok",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-02T03:20:00Z",
+   "actual": "2027-01-02T03:34:00Z"
+  },
+  "FV 2477|2027-01-02T03:30:00Z": {
+   "number": "FV 2477",
+   "airline": "Rossiya",
+   "to": "BQS",
+   "to_name": "Blagoveschensk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2027-01-02T03:30:00Z",
+   "actual": "2027-01-02T03:48:00Z"
+  },
+  "EU 2922|2027-01-02T03:55:00Z": {
+   "number": "EU 2922",
+   "airline": "Chengdu",
+   "to": "JMU",
+   "to_name": "Jiamusi",
+   "model": "Comac C909/ARJ21-700",
+   "status": "Expected",
+   "scheduled": "2027-01-02T03:55:00Z",
+   "actual": "2027-01-02T03:55:00Z"
+  },
+  "HZ 5628|2027-01-02T04:00:00Z": {
+   "number": "HZ 5628",
+   "airline": "Aurora",
+   "to": "Yuzhno-Sakhalinsk",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Canceled",
+   "scheduled": "2027-01-02T04:00:00Z",
+   "actual": "2027-01-02T04:00:00Z"
+  },
+  "HZ 3102|2027-01-02T04:30:00Z": {
+   "number": "HZ 3102",
+   "airline": "Aurora",
+   "to": "Nikolayevsk-na-Amure Airport",
+   "to_name": "Nikolayevsk-na-Amure Airport",
+   "model": "De Havilland DHC-8-400 Dash 8",
+   "status": "Expected",
+   "scheduled": "2027-01-02T04:30:00Z",
+   "actual": "2027-01-02T04:30:00Z"
   }
  },
  "fetched": [
@@ -90,6 +140,7 @@
   "2027-01-01T20:07:23Z",
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
-  "2027-01-02T02:07:24Z"
+  "2027-01-02T02:07:24Z",
+  "2027-01-02T04:07:24Z"
  ]
 }

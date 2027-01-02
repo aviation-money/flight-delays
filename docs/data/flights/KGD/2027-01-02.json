@@ -1,10 +1,22 @@
 {
  "airport": "KGD",
  "date": "2027-01-02",
- "flights": {},
+ "flights": {
+  "SU 1009|2027-01-02T04:10:00Z": {
+   "number": "SU 1009",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T04:10:00Z",
+   "actual": "2027-01-02T04:10:00Z"
+  }
+ },
  "fetched": [
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
-  "2027-01-02T02:07:24Z"
+  "2027-01-02T02:07:24Z",
+  "2027-01-02T04:07:24Z"
  ]
 }

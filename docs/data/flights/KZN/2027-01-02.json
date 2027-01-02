@@ -81,11 +81,42 @@
    "status": "Departed",
    "scheduled": "2027-01-02T00:50:00Z",
    "actual": "2027-01-02T01:21:00Z"
+  },
+  "SU 1279|2027-01-02T03:50:00Z": {
+   "number": "SU 1279",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T03:50:00Z",
+   "actual": "2027-01-02T03:41:00Z"
+  },
+  "NE 651|2027-01-02T04:05:00Z": {
+   "number": "NE 651",
+   "airline": "Nesma",
+   "to": "HRG",
+   "to_name": "Hurghada",
+   "model": "Airbus A320",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T04:05:00Z",
+   "actual": "2027-01-02T04:05:00Z"
+  },
+  "RT 651|2027-01-02T04:20:00Z": {
+   "number": "RT 651",
+   "airline": "UVT Aero",
+   "to": "RMZ",
+   "to_name": "Tobolsk",
+   "model": "Canadair CRJ 200",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T04:20:00Z",
+   "actual": "2027-01-02T04:20:00Z"
   }
  },
  "fetched": [
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
-  "2027-01-02T02:07:24Z"
+  "2027-01-02T02:07:24Z",
+  "2027-01-02T04:07:24Z"
  ]
 }

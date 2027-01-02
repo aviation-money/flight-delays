@@ -208,7 +208,7 @@
    "to": "OVB",
    "to_name": "Novosibirsk",
    "model": "Embraer 170",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T00:30:00Z",
    "actual": null
   },
@@ -291,6 +291,86 @@
    "status": "Expected",
    "scheduled": "2027-01-02T03:05:00Z",
    "actual": null
+  },
+  "S7 3022|2027-01-02T03:40:00Z": {
+   "number": "S7 3022",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Unknown",
+   "scheduled": "2027-01-02T03:40:00Z",
+   "actual": null
+  },
+  "S7 6419|2027-01-02T03:45:00Z": {
+   "number": "S7 6419",
+   "airline": "S7",
+   "to": "UFA",
+   "to_name": "Ufa",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-02T03:45:00Z",
+   "actual": null
+  },
+  "S7 6447|2027-01-02T04:05:00Z": {
+   "number": "S7 6447",
+   "airline": "S7",
+   "to": "NER",
+   "to_name": "Neryungri",
+   "model": "Embraer 170",
+   "status": "Unknown",
+   "scheduled": "2027-01-02T04:05:00Z",
+   "actual": null
+  },
+  "FV 6882|2027-01-02T04:10:00Z": {
+   "number": "FV 6882",
+   "airline": "Rossiya",
+   "to": "KJA",
+   "to_name": "Krasnoyarsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Unknown",
+   "scheduled": "2027-01-02T04:10:00Z",
+   "actual": null
+  },
+  "6R 542|2027-01-02T04:15:00Z": {
+   "number": "6R 542",
+   "airline": "Alrosa",
+   "to": "MJZ",
+   "to_name": "Mirny",
+   "model": "Boeing 737-800",
+   "status": "Unknown",
+   "scheduled": "2027-01-02T04:15:00Z",
+   "actual": null
+  },
+  "SU 2875|2027-01-02T04:30:00Z": {
+   "number": "SU 2875",
+   "airline": "Aeroflot",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-02T04:30:00Z",
+   "actual": null
+  },
+  "S7 6415|2027-01-02T04:40:00Z": {
+   "number": "S7 6415",
+   "airline": "S7",
+   "to": "SVX",
+   "to_name": "Ekaterinburg",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-02T04:40:00Z",
+   "actual": null
+  },
+  "SU 1563|2027-01-02T05:05:00Z": {
+   "number": "SU 1563",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 737-800",
+   "status": "Expected",
+   "scheduled": "2027-01-02T05:05:00Z",
+   "actual": null
   }
  },
  "fetched": [
@@ -299,6 +379,7 @@
   "2027-01-01T20:07:23Z",
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
-  "2027-01-02T02:07:24Z"
+  "2027-01-02T02:07:24Z",
+  "2027-01-02T04:07:24Z"
  ]
 }

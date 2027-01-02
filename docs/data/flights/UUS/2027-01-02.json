@@ -10,7 +10,7 @@
    "model": "Boeing 737-800",
    "status": "GateClosed",
    "scheduled": "2027-01-01T21:50:00Z",
-   "actual": "2027-01-01T21:50:00Z"
+   "actual": "2027-01-02T03:15:00Z"
   },
   "S7 5258|2027-01-01T22:45:00Z": {
    "number": "S7 5258",
@@ -31,6 +31,36 @@
    "status": "Delayed",
    "scheduled": "2027-01-01T23:20:00Z",
    "actual": "2027-01-02T03:00:00Z"
+  },
+  "FV 6284|2027-01-02T03:35:00Z": {
+   "number": "FV 6284",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Boeing 777-300",
+   "status": "Expected",
+   "scheduled": "2027-01-02T03:35:00Z",
+   "actual": "2027-01-02T03:35:00Z"
+  },
+  "HZ 5627|2027-01-02T00:40:00Z": {
+   "number": "HZ 5627",
+   "airline": "Aurora",
+   "to": "KHV",
+   "to_name": "Khabarovsk",
+   "model": "Airbus A319",
+   "status": "Delayed",
+   "scheduled": "2027-01-02T00:40:00Z",
+   "actual": "2027-01-02T04:10:00Z"
+  },
+  "FV 6274|2027-01-02T03:35:00Z": {
+   "number": "FV 6274",
+   "airline": "Rossiya",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": null,
+   "status": "Delayed",
+   "scheduled": "2027-01-02T03:35:00Z",
+   "actual": "2027-01-02T04:45:00Z"
   }
  },
  "fetched": [
@@ -40,6 +70,7 @@
   "2027-01-01T20:07:23Z",
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
-  "2027-01-02T02:07:24Z"
+  "2027-01-02T02:07:24Z",
+  "2027-01-02T04:07:24Z"
  ]
 }

@@ -148,7 +148,7 @@
    "to": "BQS",
    "to_name": "Blagoveschensk",
    "model": "Airbus A319",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T00:05:00Z",
    "actual": "2027-01-02T00:10:00Z"
   },
@@ -158,7 +158,7 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Boeing 737-800",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T00:50:00Z",
    "actual": "2027-01-02T00:50:00Z"
   },
@@ -168,9 +168,39 @@
    "to": "KHV",
    "to_name": "Khabarovsk",
    "model": "Sukhoi Superjet 100",
-   "status": "Expected",
+   "status": "Departed",
    "scheduled": "2027-01-02T01:00:00Z",
    "actual": "2027-01-02T01:05:00Z"
+  },
+  "SU 1703|2027-01-02T04:10:00Z": {
+   "number": "SU 1703",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A350-900",
+   "status": "Expected",
+   "scheduled": "2027-01-02T04:10:00Z",
+   "actual": "2027-01-02T04:10:00Z"
+  },
+  "HZ 5680|2027-01-02T00:40:00Z": {
+   "number": "HZ 5680",
+   "airline": "Aurora",
+   "to": "UUS",
+   "to_name": "Yuzhno-Sakhalinsk",
+   "model": "Airbus A319",
+   "status": "Expected",
+   "scheduled": "2027-01-02T00:40:00Z",
+   "actual": "2027-01-02T04:40:00Z"
+  },
+  "R3 492|2027-01-02T04:50:00Z": {
+   "number": "R3 492",
+   "airline": "Yakutia",
+   "to": "YKS",
+   "to_name": "Yakutsk",
+   "model": "Sukhoi Superjet 100",
+   "status": "Expected",
+   "scheduled": "2027-01-02T04:50:00Z",
+   "actual": "2027-01-02T04:50:00Z"
   }
  },
  "fetched": [
@@ -180,6 +210,7 @@
   "2027-01-01T20:07:23Z",
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
-  "2027-01-02T02:07:24Z"
+  "2027-01-02T02:07:24Z",
+  "2027-01-02T04:07:24Z"
  ]
 }

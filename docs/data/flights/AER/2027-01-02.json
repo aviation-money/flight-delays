@@ -40,7 +40,7 @@
    "model": "Boeing 737",
    "status": "GateClosed",
    "scheduled": "2027-01-01T23:35:00Z",
-   "actual": "2027-01-02T00:05:00Z"
+   "actual": "2027-01-02T05:00:00Z"
   },
   "SU 1129|2027-01-02T03:05:00Z": {
    "number": "SU 1129",
@@ -51,11 +51,42 @@
    "status": "Expected",
    "scheduled": "2027-01-02T03:05:00Z",
    "actual": "2027-01-02T03:05:00Z"
+  },
+  "SU 1129|2027-01-02T02:50:00Z": {
+   "number": "SU 1129",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A321",
+   "status": "Departed",
+   "scheduled": "2027-01-02T02:50:00Z",
+   "actual": "2027-01-02T02:50:00Z"
+  },
+  "WZ 557|2027-01-02T03:16:00Z": {
+   "number": "WZ 557",
+   "airline": "Red Wings",
+   "to": "TBS",
+   "to_name": "Tbilisi",
+   "model": "Sukhoi Superjet 100",
+   "status": "Departed",
+   "scheduled": "2027-01-02T03:16:00Z",
+   "actual": "2027-01-02T03:16:00Z"
+  },
+  "YC 386|2027-01-02T04:55:00Z": {
+   "number": "YC 386",
+   "airline": "Yamal",
+   "to": "NUX",
+   "to_name": "Novyy Urengoy",
+   "model": "Airbus A320",
+   "status": "Expected",
+   "scheduled": "2027-01-02T04:55:00Z",
+   "actual": "2027-01-02T04:55:00Z"
   }
  },
  "fetched": [
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
-  "2027-01-02T02:07:24Z"
+  "2027-01-02T02:07:24Z",
+  "2027-01-02T04:07:24Z"
  ]
 }

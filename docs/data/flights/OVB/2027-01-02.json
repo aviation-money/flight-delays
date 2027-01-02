@@ -310,7 +310,7 @@
    "model": "Airbus A320",
    "status": "CheckIn",
    "scheduled": "2027-01-02T00:40:00Z",
-   "actual": "2027-01-02T00:40:00Z"
+   "actual": "2027-01-02T04:30:00Z"
   },
   "DP 6526|2027-01-02T00:50:00Z": {
    "number": "DP 6526",
@@ -398,9 +398,9 @@
    "to": "IKT",
    "to_name": "Irkutsk",
    "model": "Embraer 170",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-02T02:10:00Z",
-   "actual": "2027-01-02T02:10:00Z"
+   "actual": "2027-01-02T03:06:00Z"
   },
   "9Z 6615|2027-01-02T01:20:00Z": {
    "number": "9Z 6615",
@@ -408,9 +408,9 @@
    "to": "Pattaya",
    "to_name": "Pattaya",
    "model": null,
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-02T01:20:00Z",
-   "actual": "2027-01-02T02:10:00Z"
+   "actual": "2027-01-02T02:18:00Z"
   },
   "5N 238|2027-01-02T02:10:00Z": {
    "number": "5N 238",
@@ -418,9 +418,9 @@
    "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-02T02:10:00Z",
-   "actual": "2027-01-02T02:10:00Z"
+   "actual": "2027-01-02T02:35:00Z"
   },
   "S7 5701|2027-01-02T02:15:00Z": {
    "number": "S7 5701",
@@ -428,19 +428,19 @@
    "to": "BKK",
    "to_name": "Bangkok",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-02T02:15:00Z",
-   "actual": "2027-01-02T02:15:00Z"
+   "actual": "2027-01-02T02:21:00Z"
   },
   "SU 1549|2027-01-02T02:20:00Z": {
    "number": "SU 1549",
    "airline": "Aeroflot",
-   "to": "Moscow",
+   "to": "SVO",
    "to_name": "Moscow",
    "model": "Boeing 737-800",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-02T02:20:00Z",
-   "actual": "2027-01-02T02:20:00Z"
+   "actual": "2027-01-02T02:28:00Z"
   },
   "S7 7067|2027-01-02T02:25:00Z": {
    "number": "S7 7067",
@@ -448,9 +448,9 @@
    "to": "VOG",
    "to_name": "Volgograd",
    "model": "Airbus A320",
-   "status": "GateClosed",
+   "status": "Departed",
    "scheduled": "2027-01-02T02:25:00Z",
-   "actual": "2027-01-02T02:25:00Z"
+   "actual": "2027-01-02T02:30:00Z"
   },
   "S7 7001|2027-01-02T03:00:00Z": {
    "number": "S7 7001",
@@ -458,9 +458,139 @@
    "to": "BAX",
    "to_name": "Barnaul",
    "model": "Embraer 170",
-   "status": "CheckIn",
+   "status": "Departed",
    "scheduled": "2027-01-02T03:00:00Z",
-   "actual": "2027-01-02T03:00:00Z"
+   "actual": "2027-01-02T03:08:00Z"
+  },
+  "SHE 6615|2027-01-02T02:19:00Z": {
+   "number": "SHE 6615",
+   "airline": "Shell Aircraft",
+   "to": "Unknown",
+   "to_name": "Unknown",
+   "model": "Airbus A330-200",
+   "status": "Departed",
+   "scheduled": "2027-01-02T02:19:00Z",
+   "actual": "2027-01-02T02:19:00Z"
+  },
+  "SU 1307|2027-01-02T03:15:00Z": {
+   "number": "SU 1307",
+   "airline": "Aeroflot",
+   "to": "SVO",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "Departed",
+   "scheduled": "2027-01-02T03:15:00Z",
+   "actual": "2027-01-02T03:33:00Z"
+  },
+  "S7 7009|2027-01-02T03:15:00Z": {
+   "number": "S7 7009",
+   "airline": "S7",
+   "to": "NOZ",
+   "to_name": "Novokuznetsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2027-01-02T03:15:00Z",
+   "actual": "2027-01-02T03:37:00Z"
+  },
+  "S7 7013|2027-01-02T03:50:00Z": {
+   "number": "S7 7013",
+   "airline": "S7",
+   "to": "TOF",
+   "to_name": "Tomsk",
+   "model": "Embraer 170",
+   "status": "Departed",
+   "scheduled": "2027-01-02T03:50:00Z",
+   "actual": "2027-01-02T03:45:00Z"
+  },
+  "S7 5103|2027-01-02T03:45:00Z": {
+   "number": "S7 5103",
+   "airline": "S7",
+   "to": "AER",
+   "to_name": "Sochi",
+   "model": "Boeing 737-800",
+   "status": "Departed",
+   "scheduled": "2027-01-02T03:45:00Z",
+   "actual": "2027-01-02T03:47:00Z"
+  },
+  "S7 5367|2027-01-02T04:00:00Z": {
+   "number": "S7 5367",
+   "airline": "S7",
+   "to": "RGK",
+   "to_name": "Gorno-Altaysk",
+   "model": "Embraer 170",
+   "status": "GateClosed",
+   "scheduled": "2027-01-02T04:00:00Z",
+   "actual": "2027-01-02T04:00:00Z"
+  },
+  "S7 5127|2027-01-02T04:25:00Z": {
+   "number": "S7 5127",
+   "airline": "S7",
+   "to": "MRV",
+   "to_name": "Mineralnyye Vody",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T04:25:00Z",
+   "actual": "2027-01-02T04:25:00Z"
+  },
+  "S7 5003|2027-01-02T04:25:00Z": {
+   "number": "S7 5003",
+   "airline": "S7",
+   "to": "LED",
+   "to_name": "Saint-Petersburg",
+   "model": "Airbus A321",
+   "status": "Boarding",
+   "scheduled": "2027-01-02T04:25:00Z",
+   "actual": "2027-01-02T04:25:00Z"
+  },
+  "S7 2512|2027-01-02T04:40:00Z": {
+   "number": "S7 2512",
+   "airline": "S7",
+   "to": "DME",
+   "to_name": "Moscow",
+   "model": "Airbus A320",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T04:40:00Z",
+   "actual": "2027-01-02T04:40:00Z"
+  },
+  "S7 5523|2027-01-02T04:40:00Z": {
+   "number": "S7 5523",
+   "airline": "S7",
+   "to": "UKK",
+   "to_name": "Ust Kamenogorsk",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T04:40:00Z",
+   "actual": "2027-01-02T04:40:00Z"
+  },
+  "S7 5501|2027-01-02T04:45:00Z": {
+   "number": "S7 5501",
+   "airline": "S7",
+   "to": "ALA",
+   "to_name": "Almaty",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T04:45:00Z",
+   "actual": "2027-01-02T04:45:00Z"
+  },
+  "S7 5515|2027-01-02T05:05:00Z": {
+   "number": "S7 5515",
+   "airline": "S7",
+   "to": "NQZ",
+   "to_name": "Astana",
+   "model": "Embraer 170",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T05:05:00Z",
+   "actual": "2027-01-02T05:05:00Z"
+  },
+  "S7 5883|2027-01-02T04:30:00Z": {
+   "number": "S7 5883",
+   "airline": "S7",
+   "to": "AYT",
+   "to_name": "Antalya",
+   "model": "Boeing 737-800",
+   "status": "CheckIn",
+   "scheduled": "2027-01-02T04:30:00Z",
+   "actual": "2027-01-02T05:05:00Z"
   }
  },
  "fetched": [
@@ -468,6 +598,7 @@
   "2027-01-01T20:07:23Z",
   "2027-01-01T22:07:41Z",
   "2027-01-02T00:07:25Z",
-  "2027-01-02T02:07:24Z"
+  "2027-01-02T02:07:24Z",
+  "2027-01-02T04:07:24Z"
  ]
 }
